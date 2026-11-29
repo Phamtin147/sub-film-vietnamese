@@ -20,9 +20,14 @@
 | **Linka (リンカ)** | Đồng đội mới của Lent (`Twice Exceptional`) | Nữ (~16) | Ban đầu nhút nhát, nay tự tin tiến bộ nhanh (`Em - Anh Lent`). Thiên phú *Tu La Đạo (Asura Realm)*, kỹ năng *Đòn Đánh Khởi Đầu*. |
 | **Roger (ロジャー)** | Đội trưởng `Meteor Shower` | Nam (~25) | Hào sảng, trượng nghĩa, từng mời Lent gia nhập đội. Gọi Lent: `Tôi/Anh - Cậu`; Lent gọi `Anh Roger - Em`. |
 | **Namilia (ナミリア)** | Hỗ trợ pháp sư (`Meteor Shower`) | Nữ (~23) | Quyến rũ, hay trêu chọc Lent, rất nể trọng tinh thần hỗ trợ của Lent (`Chị - Em / Lent`). |
-| **Jin / Fuuga / Comet** | Thành viên `Meteor Shower` | Jin (Tank, càu nhàu Roger), Fuuga (Thương thủ), Comet (Phong pháp sư ít nói) | Tập trung chinh phục Tầng 8 "Dãy Núi Wyvern" của Mê cung Melva. |
+| **Jin / Fuuga / Comet** | Thành viên `Meteor Shower` | Jin (Tank, càu nhàu Roger), Fuuga (Thương thủ), Comet (Nữ, vóc nhỏ, pháp sư thiên tài tự cao: `Tôi - Cậu`, Lent gọi `Cô Comet`) | Tập trung chinh phục Tầng 8 "Dãy Núi Wyvern" của Mê cung Melva. |
 | **Tirami** | Cán bộ / Trọng tài Hội Mạo Hiểm Giả | Lịch sự, công minh | Đứng ra làm trọng tài tuyên thệ quyết đấu giữa Lent và Skypiercers (`Tôi - Cậu Lent / Anh Guy`). |
 | **Gorou** | Thợ rèn học việc | Nam (~18) | Bạn cũ của Lent (`Tớ - Cậu / Lent`). |
+| **Izumi (Tập 09)** | Nhân viên trị liệu Hội Mạo Hiểm Giả | Nữ (trung niên, vạm vỡ) | Thẳng tính, cộc cằn với lũ ăn quỵt Skypiercers, bôi thuốc rẻ tiền (`Tôi - Các người`). |
+| **Destra & Sinistra / Rory / Celica / Shannon** | Tổ đội `Sói Bạc Hai Đầu` (*Two-Headed Silver Wolves*) | Destra & Sinistra (anh em song sinh nam, Song Kiếm Sĩ hạng S), Rory (Trinh Sát A), Celica (Trị Liệu B), Shannon (Pháp Sư A) | Khinh bỉ Skypiercers, thân thiện và nể phục Lent (`Tôi/Bọn tôi - Cậu Lent`). |
+| **Kina (Tập 09)** | Cô bé thú nhân tai mèo chăm hoa ở Melva | Nữ (~10–12) | Dễ thương, thân thiện, quen Suzu (`Em - Chị` với Linka). |
+| **Suzu (Tập 09)** | Con gái chủ tiệm *Yagyu-do* | Nữ (~8–10, bé xíu mặc kimono hồng tạp dề xanh) | Tinh ranh, chèo kéo khách cực gắt bán hàng Viễn Đông (`Bố - Con` với Rindou; gọi khách `Quý cô / Anh trai`, Lent gọi `em / nhóc`). |
+| **Rindou (Tập 09)** | Nghệ nhân / Chủ tiệm *Yagyu-do* | Nam (~55–65, tóc bạc râu ngắn) | Lão nghệ nhân Viễn Đông khó tính, tự tôn nghề may kimono phòng ngự (`Bố - Con` với Suzu; `Ta - Cô bé / Cậu` với Linka/Lent). |
 
 ---
 

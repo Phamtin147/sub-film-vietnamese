@@ -40,19 +40,26 @@
 7. **Karen Moriya & Ayame Moriya (Tập 32 / S02E07)**:
    - **Karen Moriya**: Chị gái của Ayame, đàn chị thân với Chinatsu (`Chii`) và Taiki (`Chị Karen - Em`).
    - **Ayame Moriya**: Em gái Karen, bạn cùng lứa với Hina (`Hinacchi`), ban đầu nhận định mình chỉ thích trai đẹp nóng bỏng kiểu *Yusa*. Xưng hô: `Em - Chị Karen`; `Tớ/Mình - Cậu/Hinacchi`.
-8. **Ông bà ngoại/nội của Chinatsu tại Nagano (Tập 32 / S02E07)**:
-   - *Xưng hô*: **Ông / Bà - Cháu (`Chii` / Chinatsu)**. Trong hồi ức thời trẻ ở lữ quán truyền thống: Ông (lúc trẻ giao rau củ) nói với Bà bằng `Tôi - Em/Cô`.
+8. **Ông bà ngoại/nội của Chinatsu tại Nagano (Tập 32–33 / S02E07–08)**:
+   - *Xưng hô*: **Ông / Bà - Cháu (`Chii` / Chinatsu)**; với Taiki: **Ông / Bà - Cháu (`Taiki`)**. Trong hồi ức thời trẻ ở lữ quán truyền thống: Ông (lúc trẻ giao rau củ) nói với Bà bằng `Tôi - Em/Cô`.
+9. **Bố mẹ Chinatsu — Fuyuki Kano & Mẹ Chinatsu (Tập 33 / S02E08)**:
+   - **Fuyuki Kano**: Bố của Chinatsu (công tác nước ngoài, về Nagano dịp năm mới).
+   - **Mẹ Chinatsu**: Dịu dàng, thân với gia đình Taiki (`Mẹ - Con` với Chinatsu; `Cô - Cháu / Taiki` với Taiki; gọi mẹ/bố chồng là `mẹ/bố`).
+10. **Đàn anh CLB Cầu lông — Haryu & Nishida (Tập 33 / S02E08)**:
+   - **Haryu & Nishida**: Đàn anh hơn Taiki & Kyo 1 khóa, đi trượt tuyết cùng nhau tại Shiga Kogen (Nagano).
+   - *Xưng hô*: Haryu & Nishida gọi nhau `Tôi - Cậu`; với Taiki/Kyo: `Anh - Em / Chú / Taiki`; Taiki & Kyo gọi Haryu/Nishida: `Em - Anh` (kính ngữ lịch sự).
 
 ---
 
 ## 3. BẢNG MA TRẬN XƯNG HÔ CHÉO
 | Nhân vật phát ngôn | Đối tượng tiếp nhận | Xưng (Người nói) | Gọi (Người nghe) | Sắc thái văn phong |
 | :--- | :--- | :--- | :--- | :--- |
-| **Taiki** | Chinatsu | Em | Chị Chinatsu | Kính trọng, ấm áp, ngượng ngùng |
-| **Chinatsu** | Taiki | Chị | Taiki / Em | Dịu dàng, tin cậy, quan tâm |
+| **Taiki** | Chinatsu | Em | Chị Chinatsu | Kính trọng, ấm áp, chân thành (kể cả khi tỏ tình & hẹn hò) |
+| **Chinatsu** | Taiki | Chị | Em / Taiki | Dịu dàng, tin cậy, ngọt ngào (KHÔNG dùng `Chị - Cậu` cứng nhắc) |
 | **Taiki** | Hina | Tớ | Cậu / Hina | Tự nhiên, bạn thân chí cốt |
 | **Hina** | Taiki | Tớ / Hina | Cậu / Taiki | Tinh nghịch, hờn dỗi đáng yêu |
 | **Taiki** | Kyo | Tao / Tớ | Mày / Kyo | Thẳng thắn, bạn bè thân thiết |
+| **Taiki / Kyo** | Haryu / Nishida | Em | Anh | Lễ phép đàn em – đàn anh trong CLB |
 
 ---
 
@@ -61,9 +68,10 @@
 - **Inter-High (Giải toàn quốc học sinh THPT)**: Đại hội Thể thao Toàn quốc THPT (Inter-High).
 - **Badminton Club / Basketball Club**: CLB Cầu lông / CLB Bóng rổ.
 - **Morning Practice (Asaren)**: Luyện tập buổi sáng.
+- **Shiga Kogen / Lake Konami / Kurofushi / Yudanaka**: Cao nguyên Shiga (Shiga Kogen), Hồ Konami, ga Kurofushi, ga Yudanaka (tỉnh Nagano).
 
 ---
 
 ## 5. BẢN ĐỊA HÓA CREDITS
-- **Phụ đề Việt ngữ**: Netflix Official / Khử tofu & Biên chế Fonts: Amtia(NOFACE)
-- **Typography**: Segoe UI (Unicode UTF-8 with BOM)
+- **Phụ đề Việt ngữ**: Amtia(NOFACE) (biên dịch chuẩn Fansub theo Arabic-First Priority + đối chiếu JP/EN)
+- **Typography**: Segoe UI (Unicode NFC, UTF-8 with BOM)
