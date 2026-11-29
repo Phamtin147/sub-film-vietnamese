@@ -84,7 +84,10 @@
 * **Mặt Nạ Vong Linh (*Aries* - Cấp độ nguy hiểm 4)**: Kiệt tác của Gaston Roux có tri giác và khả năng nói chuyện như **Mặt Nạ Võ Thần**, cho phép điều khiển người chết; gọi Rinne là *"người bạn thân mến"*.
 * **Necro**: Thành viên giáo phái hồi sinh người chết đi cùng Akane tại Iris, khuôn mặt có dấu ấn kỳ lạ giống xác sống, tôn kính Rinne (*"Ngài Rinne"*).
 * **Rayen**: Thanh niên bí ẩn chạm mặt Peru trước mộ Gaston, biết rõ thân thế *Peru d'Arrest* và căm hận cậu, thực chất thuộc phe Rinne/Necro.
-* **Bà chủ quán ở Iris (*Shopkeeper*)**: Người phụ nữ bán hàng hiền lành ở thị trấn Iris, tôn kính ngài Gaston và khuyên nhóm Peru tránh xa giáo phái kỳ lạ kia.
+* **Chủ tiệm ở Iris (*Shopkeeper*)**: Người chú/bác lớn tuổi hiền lành bán hàng ở thị trấn Iris, quen biết Peru từ nhỏ và tôn kính sư phụ Gaston; Peru gọi *chú / bác*, chú gọi Peru là *cháu*.
+* **Taki (Tập 8)**: Cậu bé kém Mok 2 tuổi thời thơ ấu, hậu đậu nhưng luôn cố gắng hết mình; Peru khiến Mok nhớ tới Taki nên quyết sống chết bảo vệ cậu.
+* **Kẻ bí ẩn (*Villain* - Tập 8)**: Đồng minh ngầm ngang hàng với Rinne và Clown, chuyên "gieo hạt giống" tạo Masquerader suốt hai năm qua (coi Mok — *Kẻ Đeo Mặt Nạ Khói* — là "mầm cây" quan trọng trong kế hoạch, còn Tina là hạt giống đã héo úa). Xưng hô với Rinne: `Tôi - Cậu / Bạn hiền`; Rinne gọi `Ngươi`.
+* **Khoảng Không Giữa Sinh Và Tử / Các Cánh Cổng (`Gate 17`, `Gate 34`, `Gate 107`)**: Dòng sông phân cách cõi sống và cõi chết nơi Rinne cùng *Aries* săn tìm vong linh và triệu hồi các Cánh Cổng.
 
 ---
 
