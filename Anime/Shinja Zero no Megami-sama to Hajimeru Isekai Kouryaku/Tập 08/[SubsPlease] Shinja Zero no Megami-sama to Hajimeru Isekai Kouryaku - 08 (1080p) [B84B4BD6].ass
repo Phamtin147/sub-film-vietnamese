@@ -1,0 +1,397 @@
+﻿[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayDepth: 0
+PlayResX: 640
+PlayResY: 360
+ScaledBorderAndShadow: yes
+Title: Vietnamese Fansub (VietSub by Amtia(NOFACE))
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,28,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: TopLeft,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,7,20,20,23,1
+Style: TopCenter,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: TopRight,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,9,20,20,23,1
+Style: CenterLeft,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,4,20,20,23,1
+Style: CenterCenter,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,5,20,20,23,1
+Style: CenterRight,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,6,20,20,23,1
+Style: BottomLeft,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,1,20,20,23,1
+Style: BottomCenter,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: BottomRight,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,3,20,20,23,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.17,0:00:08.79,BottomCenter,,0,0,0,,Kia chẳng phải là Anh Hùng Ánh Sáng sao?
+Dialogue: 0,0:00:14.00,0:00:15.54,BottomCenter,,0,0,0,,Ô Uế Long sao?!
+Dialogue: 0,0:00:26.54,0:00:28.25,BottomCenter,,0,0,0,,Saki! Mọi người!
+Dialogue: 0,0:01:00.79,0:01:01.79,BottomCenter,,0,0,0,,Cái gì?!
+Dialogue: 0,0:01:02.42,0:01:03.33,BottomCenter,,0,0,0,,Mọi người có sao không?!
+Dialogue: 0,0:01:03.96,0:01:05.13,BottomCenter,,0,0,0,,Không sao.
+Dialogue: 0,0:01:05.21,0:01:06.17,BottomCenter,,0,0,0,,Vâng!
+Dialogue: 0,0:01:06.25,0:01:07.79,BottomCenter,,0,0,0,,Chào nhé, Sakurai-kun.
+Dialogue: 0,0:01:09.79,0:01:11.21,BottomCenter,,0,0,0,,Takatsuki-kun?!
+Dialogue: 0,0:02:42.67,0:02:45.46,TopCenter,,0,0,0,,TAKATSUKI MAKOTO TRÒ CHUYỆN VỚI CÁC TINH LINH
+Dialogue: 0,0:02:45.54,0:02:46.54,BottomCenter,,0,0,0,,Cậu ổn chứ?
+Dialogue: 0,0:02:46.63,0:02:48.92,BottomCenter,,0,0,0,,Vậy ma pháp vừa rồi là của cậu sao?!
+Dialogue: 0,0:02:49.00,0:02:51.42,BottomCenter,,0,0,0,,Cậu đã cứu bọn tớ! Cảm ơn nhé!
+Dialogue: 0,0:02:51.75,0:02:52.75,BottomCenter,,0,0,0,,Hở?
+Dialogue: 0,0:02:52.83,0:02:55.42,BottomCenter,,0,0,0,,Đó có phải là Saki-chan không?
+Dialogue: 0,0:02:56.88,0:02:58.58,BottomCenter,,0,0,0,,Aya-chan đấy à?
+Dialogue: 0,0:02:58.67,0:03:01.08,BottomCenter,,0,0,0,,Oa! Lâu quá không gặp!
+Dialogue: 0,0:03:01.17,0:03:03.29,BottomCenter,,0,0,0,,Mừng quá đi mất! Thấy cậu bình an là tốt rồi!
+Dialogue: 0,0:03:03.38,0:03:04.71,BottomCenter,,0,0,0,,Cậu có bị thương không, Saki-chan?
+Dialogue: 0,0:03:04.79,0:03:06.08,BottomCenter,,0,0,0,,- Trông như các cậu vừa bị tấn công vậy.\N- Vừa rồi là Ô Uế Long phải không?
+Dialogue: 0,0:03:06.17,0:03:07.71,BottomCenter,,0,0,0,,Tớ không sao, không sao đâu.
+Dialogue: 0,0:03:07.79,0:03:09.08,BottomCenter,,0,0,0,,Ừ.
+Dialogue: 0,0:03:09.17,0:03:11.21,BottomCenter,,0,0,0,,Bọn tớ đang giao chiến với con rồng thứ hai
+Dialogue: 0,0:03:11.29,0:03:13.21,BottomCenter,,0,0,0,,thì con rồng còn lại bất ngờ tập kích.
+Dialogue: 0,0:03:13.29,0:03:17.67,BottomCenter,,0,0,0,,Bọn tớ định rút lui để chỉnh đốn đội hình,\Nnhưng nó lại đuổi theo sát nút.
+Dialogue: 0,0:03:19.25,0:03:23.21,BottomCenter,,0,0,0,,Nói thẳng ra là chiến dịch của bọn tớ thất bại rồi.
+Dialogue: 0,0:03:23.29,0:03:26.08,BottomCenter,,0,0,0,,May mắn là chưa có ai\Nthiệt mạng cả.
+Dialogue: 0,0:03:26.17,0:03:31.21,BottomCenter,,0,0,0,,Mọi chuyện đã chẳng ra nông nỗi này\Nnếu cô gái kia chịu ra tay giúp một chút!
+Dialogue: 0,0:03:31.50,0:03:34.63,BottomCenter,,0,0,0,,Ngài ấy là quân bài dự phòng\Nphòng trường hợp bọn tớ thất bại,
+Dialogue: 0,0:03:34.71,0:03:37.25,BottomCenter,,0,0,0,,nên chúng ta không thể ỷ lại vào Đại Hiền Giả được.
+Dialogue: 0,0:03:37.33,0:03:39.29,BottomCenter,,0,0,0,,Hả? Đại Hiền Giả sao?!
+Dialogue: 0,0:03:39.38,0:03:42.08,BottomCenter,,0,0,0,,Bạch Đại Hiền Giả cũng đang ở đây á?!
+Dialogue: 0,0:03:42.46,0:03:44.83,BottomCenter,,0,0,0,,Bạch Đại Hiền Giả là ai thế?
+Dialogue: 0,0:03:45.83,0:03:47.50,BottomCenter,,0,0,0,,Makoto, đừng nói với tớ là
+Dialogue: 0,0:03:47.58,0:03:48.75,BottomCenter,,0,0,0,,cậu không biết ngài ấy là ai nhé?
+Dialogue: 0,0:03:48.83,0:03:49.92,BottomCenter,,0,0,0,,Biết ai cơ?
+Dialogue: 0,0:03:51.33,0:03:54.38,BottomCenter,,0,0,0,,Người được mệnh danh là\Nkẻ mạnh nhất lục địa này đấy.
+Dialogue: 0,0:03:54.46,0:03:55.46,BottomCenter,,0,0,0,,Ừm!
+Dialogue: 0,0:03:55.54,0:03:57.33,BottomCenter,,0,0,0,,Là hình mẫu mà mọi pháp sư đều hằng ngưỡng mộ!
+Dialogue: 0,0:03:57.42,0:03:58.71,BottomCenter,,0,0,0,,Ồ, ghê thật.
+Dialogue: 0,0:04:00.54,0:04:03.58,BottomCenter,,0,0,0,,Bọn tớ không thể cứ thế báo cáo thất bại được.
+Dialogue: 0,0:04:03.96,0:04:07.58,BottomCenter,,0,0,0,,Chuyện đó sẽ gây rắc rối lớn\Ncho công chúa Noelle mất.
+Dialogue: 0,0:04:10.71,0:04:12.88,TopCenter,,0,0,0,,BẠN CÓ GIÚP ĐỠ ANH HÙNG ÁNH SÁNG KHÔNG?
+Dialogue: 0,0:04:12.96,0:04:14.54,BottomCenter,,0,0,0,,À đúng rồi, Makoto!
+Dialogue: 0,0:04:14.63,0:04:17.29,BottomCenter,,0,0,0,,Nhớ kết bạn thân thiết\Nvới Anh Hùng Ánh Sáng đấy nhé.
+Dialogue: 0,0:04:18.79,0:04:21.54,BottomCenter,,0,0,0,,{\i1}Nếu làm theo lời khuyên{\i0}\N{\i1}của nữ thần nhà mình thì...{\i0}
+Dialogue: 0,0:04:24.21,0:04:25.29,BottomCenter,,0,0,0,,Sakurai-kun.
+Dialogue: 0,0:04:26.79,0:04:28.08,BottomCenter,,0,0,0,,Cậu có cần tớ giúp một tay không?
+Dialogue: 0,0:04:29.04,0:04:30.08,BottomCenter,,0,0,0,,Hả?
+Dialogue: 0,0:04:30.17,0:04:31.46,BottomCenter,,0,0,0,,Cậu giúp thì làm được gì—
+Dialogue: 0,0:04:31.54,0:04:32.46,BottomCenter,,0,0,0,,Cậu nói thật sao?!
+Dialogue: 0,0:04:32.54,0:04:33.75,BottomCenter,,0,0,0,,Nhờ cậu đấy, Takatsuki-kun!
+Dialogue: 0,0:04:33.83,0:04:34.83,BottomCenter,,0,0,0,,Ryousuke!
+Dialogue: 0,0:04:34.92,0:04:36.42,BottomCenter,,0,0,0,,Cậu có kế sách gì hay à?
+Dialogue: 0,0:04:36.50,0:04:39.00,BottomCenter,,0,0,0,,Chà, phải thử mới biết được.
+Dialogue: 0,0:04:39.08,0:04:40.42,BottomCenter,,0,0,0,,Cảm ơn cậu.
+Dialogue: 0,0:04:40.50,0:04:41.96,BottomCenter,,0,0,0,,Bọn tớ hết sạch cách rồi.
+Dialogue: 0,0:04:42.42,0:04:43.38,BottomCenter,,0,0,0,,Được thôi.
+Dialogue: 0,0:04:46.21,0:04:47.33,BottomCenter,,0,0,0,,Này!
+Dialogue: 0,0:04:48.29,0:04:50.25,BottomCenter,,0,0,0,,Tớ vừa soi cậu ta bằng Thấu Thị Ma Lực rồi,
+Dialogue: 0,0:04:50.33,0:04:54.29,BottomCenter,,0,0,0,,lượng ma lực của Takatsuki-kun\Ncòn thấp hơn cả dân thường nữa.
+Dialogue: 0,0:04:54.38,0:04:56.67,BottomCenter,,0,0,0,,Chắc chắn cậu ta lười biếng\Nchẳng chịu luyện tập gì rồi.
+Dialogue: 0,0:04:56.75,0:05:00.67,BottomCenter,,0,0,0,,Hồi đi học cũng toàn cắm đầu chơi game\Nchứ có chịu học hành gì đâu.
+Dialogue: 0,0:05:00.75,0:05:04.17,BottomCenter,,0,0,0,,Nhưng cậu ấy vừa mới cứu chúng ta mà.
+Dialogue: 0,0:05:04.25,0:05:05.75,BottomCenter,,0,0,0,,Thì cũng...
+Dialogue: 0,0:05:06.08,0:05:09.25,BottomCenter,,0,0,0,,Tớ tin Takatsuki-kun nhất định sẽ\Nnghĩ ra cách giúp bọn mình thôi.
+Dialogue: 0,0:05:10.29,0:05:13.42,BottomCenter,,0,0,0,,Cái đó chỉ là niềm tin\Nvô căn cứ thôi chứ gì.
+Dialogue: 0,0:05:13.71,0:05:18.08,BottomCenter,,0,0,0,,Được rồi, Lucy, cô Nina, nhờ hai người hộ tống\Ntoàn bộ Kỵ Sĩ Đoàn Soleil ra khỏi mê cung nhé.
+Dialogue: 0,0:05:18.17,0:05:19.33,BottomCenter,,0,0,0,,Hả?!
+Dialogue: 0,0:05:19.42,0:05:22.54,BottomCenter,,0,0,0,,{\i1}Không dẫn theo cô gái có lượng ma lực{\i0}\N{\i1}khổng lồ kia đi cùng sao?!{\i0}
+Dialogue: 0,0:05:24.46,0:05:27.38,BottomCenter,,0,0,0,,Sasan, nhờ cậu dẫn đường\Ncho bọn tớ trong mê cung nhé?
+Dialogue: 0,0:05:27.46,0:05:28.42,BottomCenter,,0,0,0,,Tất nhiên rồi.
+Dialogue: 0,0:05:28.50,0:05:29.58,BottomCenter,,0,0,0,,Sướng nhất Aya nhé.
+Dialogue: 0,0:05:29.67,0:05:31.38,BottomCenter,,0,0,0,,Xin cậu hãy bảo trọng.
+Dialogue: 0,0:05:31.46,0:05:32.88,BottomCenter,,0,0,0,,Đừng có cố quá sức đấy nhé?
+Dialogue: 0,0:05:32.96,0:05:33.96,BottomCenter,,0,0,0,,- Biết rồi.\N{\i1}- Đến cả đồng đội cậu ta cũng thấy lo lắng kìa.{\i0}
+Dialogue: 0,0:05:34.04,0:05:35.33,BottomCenter,,0,0,0,,{\i1}Đến cả đồng đội cậu ta cũng thấy lo lắng kìa.{\i0}
+Dialogue: 0,0:05:35.42,0:05:37.38,BottomCenter,,0,0,0,,Nào, lên đường thôi!
+Dialogue: 0,0:05:37.46,0:05:38.54,BottomCenter,,0,0,0,,Ừ.
+Dialogue: 0,0:05:38.88,0:05:41.29,BottomCenter,,0,0,0,,{\i1}Takatsuki-kun hoàn toàn không hiểu{\i0}
+Dialogue: 0,0:05:42.50,0:05:44.29,BottomCenter,,0,0,0,,{\i1}kẻ địch trước mắt đáng sợ đến mức nào đâu.{\i0}
+Dialogue: 0,0:05:54.83,0:05:57.58,BottomCenter,,0,0,0,,Đây chính là sào huyệt của lũ Ô Uế Long.
+Dialogue: 0,0:05:57.96,0:05:59.75,BottomCenter,,0,0,0,,Cậu thấy cái hang kia chứ?
+Dialogue: 0,0:05:59.83,0:06:01.50,BottomCenter,,0,0,0,,Chúng đang ở trong đó.
+Dialogue: 0,0:06:01.58,0:06:02.88,BottomCenter,,0,0,0,,Ra là vậy.
+Dialogue: 0,0:06:02.96,0:06:06.46,BottomCenter,,0,0,0,,Bên trong có tới hai con, mà bọn tớ\Nlại không quen chiến đấu dưới nước.
+Dialogue: 0,0:06:06.54,0:06:09.71,BottomCenter,,0,0,0,,Thêm nữa dưới lòng đất cũng quá thiếu ánh sáng.
+Dialogue: 0,0:06:10.71,0:06:15.46,BottomCenter,,0,0,0,,Vậy nếu bằng cách nào đó tớ lôi được\Nkẻ địch ra ngoài mê cung thì sao?
+Dialogue: 0,0:06:16.38,0:06:17.42,BottomCenter,,0,0,0,,Phải đấy.
+Dialogue: 0,0:06:17.50,0:06:18.75,BottomCenter,,0,0,0,,Nếu cậu kéo được chúng ra ngoài,
+Dialogue: 0,0:06:18.83,0:06:21.21,BottomCenter,,0,0,0,,tớ có thể phát huy toàn bộ uy lực kỹ năng của mình.
+Dialogue: 0,0:06:21.29,0:06:23.04,BottomCenter,,0,0,0,,Tỷ lệ chiến thắng sẽ tăng lên gấp bội!
+Dialogue: 0,0:06:23.13,0:06:25.67,BottomCenter,,0,0,0,,Đúng là danh bất hư truyền, Anh Hùng Ánh Sáng.
+Dialogue: 0,0:06:25.75,0:06:29.17,BottomCenter,,0,0,0,,Được rồi, vậy trước tiên hãy lôi\Nkẻ địch lên khỏi mặt nước đã.
+Dialogue: 0,0:06:29.25,0:06:30.42,BottomCenter,,0,0,0,,{\i1}Hả?{\i0}
+Dialogue: 0,0:06:30.50,0:06:32.96,BottomCenter,,0,0,0,,{\i1}Với chút ma lực cỏn con đó{\i0}\N{\i1}thì làm sao cậu ta làm nổi chứ!{\i0}
+Dialogue: 0,0:06:34.13,0:06:35.13,BottomCenter,,0,0,0,,Phải rồi.
+Dialogue: 0,0:06:35.21,0:06:37.71,BottomCenter,,0,0,0,,Khu vực này có rất nhiều tinh linh.
+Dialogue: 0,0:06:37.79,0:06:38.67,BottomCenter,,0,0,0,,Chà.
+Dialogue: 0,0:06:38.75,0:06:40.25,BottomCenter,,0,0,0,,Cậu nhìn thấy tinh linh thật sao?
+Dialogue: 0,0:06:40.33,0:06:41.29,BottomCenter,,0,0,0,,Đỉnh quá đi.
+Dialogue: 0,0:06:41.38,0:06:43.38,BottomCenter,,0,0,0,,Mọi người lùi lại một chút được không?
+Dialogue: 0,0:06:43.46,0:06:45.79,BottomCenter,,0,0,0,,{\i1}Cậu ta chỉ đang nói nhăng nói cuội thôi.{\i0}
+Dialogue: 0,0:06:45.88,0:06:49.46,BottomCenter,,0,0,0,,{\i1}Ngay cả kỹ năng Thấu Thị Ma Lực của mình{\i0}\N{\i1}cũng có thấy gì đâu cơ chứ.{\i0}
+Dialogue: 0,0:06:54.50,0:06:58.13,BottomCenter,,0,0,0,,Này các tinh linh ơi! Mọi người khỏe chứ?
+Dialogue: 0,0:07:00.88,0:07:03.58,BottomCenter,,0,0,0,,Ừ, bọn tôi đang gặp chút rắc rối\Nvới mấy kẻ địch dưới kia.
+Dialogue: 0,0:07:03.67,0:07:04.63,BottomCenter,,0,0,0,,{\i1}Hở?{\i0}
+Dialogue: 0,0:07:04.71,0:07:06.33,BottomCenter,,0,0,0,,{\i1}Cậu ta đang làm trò gì vậy?{\i0}
+Dialogue: 0,0:07:06.42,0:07:08.75,BottomCenter,,0,0,0,,Ừ, đúng thế. Bọn tôi đang khó xử lắm.
+Dialogue: 0,0:07:08.83,0:07:10.75,BottomCenter,,0,0,0,,{\i1}Người đang gặp rắc rối là bọn tôi mới đúng!{\i0}
+Dialogue: 0,0:07:10.83,0:07:12.17,BottomCenter,,0,0,0,,Hả?! Thật sao?!
+Dialogue: 0,0:07:12.46,0:07:14.50,BottomCenter,,0,0,0,,Cảm ơn nhiều nhé! Giúp được lớn lắm đấy!
+Dialogue: 0,0:07:14.58,0:07:16.04,BottomCenter,,0,0,0,,Vậy thì nhờ cả vào mọi người!
+Dialogue: 0,0:07:17.63,0:07:20.04,BottomCenter,,0,0,0,,{\i1}Cậu ta còn định diễn cái vở kịch{\i0}\N{\i1}vô nghĩa này tới bao giờ nữa đây?{\i0}
+Dialogue: 0,0:07:33.04,0:07:34.96,BottomCenter,,0,0,0,,Ma lực kinh khủng quá.
+Dialogue: 0,0:07:35.04,0:07:36.96,BottomCenter,,0,0,0,,Đây là sức mạnh của tinh linh sao?
+Dialogue: 0,0:07:38.04,0:07:40.08,BottomCenter,,0,0,0,,Saki-chan, cậu có sao không?
+Dialogue: 0,0:07:40.88,0:07:41.88,BottomCenter,,0,0,0,,{\i1}Cái gì?!{\i0}
+Dialogue: 0,0:07:41.96,0:07:43.75,BottomCenter,,0,0,0,,{\i1}Chuyện gì đang xảy ra thế này?!{\i0}
+Dialogue: 0,0:07:45.63,0:07:47.50,BottomCenter,,0,0,0,,{\i1}Ma lực đang mất kiểm soát sao?!{\i0}
+Dialogue: 0,0:07:49.46,0:07:53.00,BottomCenter,,0,0,0,,Đây là lần đầu tiên có nhiều tinh linh\Nkéo tới giúp mình đến vậy.
+Dialogue: 0,0:07:54.33,0:07:58.67,BottomCenter,,0,0,0,,{\i1}Chỉ có mỗi quanh người Takatsuki-kun là êm ả sao?{\i0}
+Dialogue: 0,0:07:59.21,0:08:01.13,BottomCenter,,0,0,0,,Sức mạnh còn lớn hơn mình tưởng nữa.
+Dialogue: 0,0:08:01.21,0:08:03.79,BottomCenter,,0,0,0,,Cơ mà hơi khó điều khiển chút.
+Dialogue: 0,0:08:03.88,0:08:06.33,BottomCenter,,0,0,0,,{\i1}Đ-Điều khiển thứ này á?!{\i0}
+Dialogue: 0,0:08:06.96,0:08:07.96,BottomCenter,,0,0,0,,{\i1}Hoang đường!{\i0}
+Dialogue: 0,0:08:08.04,0:08:09.21,BottomCenter,,0,0,0,,{\i1}Làm sao cậu ta điều khiển nổi chứ!{\i0}
+Dialogue: 0,0:08:09.29,0:08:11.50,BottomCenter,,0,0,0,,Xin nhờ cả vào các bạn đấy, tinh linh.
+Dialogue: 0,0:08:12.63,0:08:15.00,BottomCenter,,0,0,0,,Thủy Ma Pháp: Yamata no Orochi.
+Dialogue: 0,0:08:33.79,0:08:37.63,BottomCenter,,0,0,0,,Các tinh linh ơi, dưới kia có hai con\Nquái vật gớm ghiếc lắm.
+Dialogue: 0,0:08:37.71,0:08:40.04,BottomCenter,,0,0,0,,Mọi người lôi chúng ra ngoài giúp bọn tôi nhé?
+Dialogue: 0,0:08:49.08,0:08:50.04,BottomCenter,,0,0,0,,Tuyệt đỉnh quá!
+Dialogue: 0,0:08:50.13,0:08:51.75,BottomCenter,,0,0,0,,Đó là ma pháp Cấp Vương sao?
+Dialogue: 0,0:08:51.83,0:08:52.83,BottomCenter,,0,0,0,,Đúng rồi.
+Dialogue: 0,0:08:52.92,0:08:54.21,BottomCenter,,0,0,0,,May quá, thành công mỹ mãn rồi.
+Dialogue: 0,0:08:54.29,0:08:56.17,BottomCenter,,0,0,0,,Hả? Không thể nào...
+Dialogue: 0,0:08:56.25,0:08:58.04,BottomCenter,,0,0,0,,C-Cấp Vương á?!
+Dialogue: 0,0:08:58.79,0:09:00.58,BottomCenter,,0,0,0,,Saki-chan, cậu đứng dậy nổi không?
+Dialogue: 0,0:09:00.67,0:09:04.46,BottomCenter,,0,0,0,,Sasan, Yokoyama-san, hai cậu ra ngoài\Nhội quân cùng Lucy và mọi người trước nhé?
+Dialogue: 0,0:09:04.54,0:09:05.96,BottomCenter,,0,0,0,,Còn cậu thì sao?
+Dialogue: 0,0:09:06.04,0:09:11.63,BottomCenter,,0,0,0,,Tớ phải tiếp tục khống chế ma pháp\Ncho tới khi lôi được lũ Ô Uế Long ra ngoài.
+Dialogue: 0,0:09:11.71,0:09:12.75,BottomCenter,,0,0,0,,Hiểu rồi!
+Dialogue: 0,0:09:12.83,0:09:15.25,BottomCenter,,0,0,0,,Hai cậu cẩn thận đấy nhé!
+Dialogue: 0,0:09:15.33,0:09:16.42,BottomCenter,,0,0,0,,Ừ!
+Dialogue: 0,0:09:17.46,0:09:20.38,BottomCenter,,0,0,0,,À nhân tiện, cậu có dùng chiêu đó\Nhạ gục luôn bọn chúng được không?
+Dialogue: 0,0:09:20.46,0:09:23.17,BottomCenter,,0,0,0,,Dẫu là Cấp Vương,\Nnhưng suy cho cùng nó vẫn chỉ là nước thôi.
+Dialogue: 0,0:09:23.25,0:09:26.00,BottomCenter,,0,0,0,,Nhìn thì hoành tráng thật đấy,\Nchứ sát thương tấn công chẳng đáng bao nhiêu đâu.
+Dialogue: 0,0:09:26.08,0:09:27.63,BottomCenter,,0,0,0,,Ra là vậy.
+Dialogue: 0,0:09:27.71,0:09:29.46,BottomCenter,,0,0,0,,Tớ sẽ lôi chúng lên mặt đất,
+Dialogue: 0,0:09:29.54,0:09:30.92,BottomCenter,,0,0,0,,phần còn lại giao hết cho cậu đấy.
+Dialogue: 0,0:09:31.00,0:09:32.08,BottomCenter,,0,0,0,,Rõ rồi.
+Dialogue: 0,0:09:34.83,0:09:35.92,BottomCenter,,0,0,0,,Chúng lên rồi kìa.
+Dialogue: 0,0:09:47.50,0:09:49.75,BottomCenter,,0,0,0,,Hai con cùng lúc trông cũng ra gì phết đấy.
+Dialogue: 0,0:09:49.83,0:09:50.92,BottomCenter,,0,0,0,,Cẩn thận!
+Dialogue: 0,0:09:51.00,0:09:54.50,BottomCenter,,0,0,0,,Ánh mắt và tiếng gầm của chúng\Ncó thể làm rối loạn tâm trí đấy!
+Dialogue: 0,0:09:54.96,0:09:58.17,BottomCenter,,0,0,0,,Phần lớn đồng đội của tớ đã mất khả năng\Nchiến đấu vì dính lời nguyền đó.
+Dialogue: 0,0:09:58.25,0:09:59.75,BottomCenter,,0,0,0,,Vậy à?
+Dialogue: 0,0:10:00.63,0:10:01.58,BottomCenter,,0,0,0,,Ơ?
+Dialogue: 0,0:10:01.67,0:10:02.79,BottomCenter,,0,0,0,,Cậu không sao cả à?
+Dialogue: 0,0:10:02.88,0:10:07.38,BottomCenter,,0,0,0,,À, tớ có kỹ năng Bình Tâm Tuyệt Đối,\Nnên chắc không hề hấn gì đâu.
+Dialogue: 0,0:10:07.46,0:10:09.25,BottomCenter,,0,0,0,,Kỹ năng đó lợi hại thật đấy.
+Dialogue: 0,0:10:09.33,0:10:11.29,BottomCenter,,0,0,0,,Cậu trông cũng hoàn toàn bình thường mà, Sakurai-kun.
+Dialogue: 0,0:10:11.38,0:10:12.46,BottomCenter,,0,0,0,,Ừ.
+Dialogue: 0,0:10:12.54,0:10:17.42,BottomCenter,,0,0,0,,Phước Lành Của Nữ Thần Mặt Trời giúp tớ\Nmiễn nhiễm với mọi trạng thái bất lợi.
+Dialogue: 0,0:10:17.50,0:10:20.75,BottomCenter,,0,0,0,,{\i1}Này, thế mới là bá đạo hơn nhiều chứ.{\i0}
+Dialogue: 0,0:10:21.04,0:10:23.83,BottomCenter,,0,0,0,,Được rồi, tớ quăng hai con Ô Uế Long\Nra ngoài đây!
+Dialogue: 0,0:10:23.92,0:10:25.00,BottomCenter,,0,0,0,,Ừ!
+Dialogue: 0,0:10:26.79,0:10:28.42,BottomCenter,,0,0,0,,Mà cậu định làm thế bằng cách nào?
+Dialogue: 0,0:10:28.50,0:10:30.17,BottomCenter,,0,0,0,,Đi theo con đường thẳng nhất thôi.
+Dialogue: 0,0:10:51.96,0:10:54.46,BottomCenter,,0,0,0,,Các tinh linh ơi, thổi bay bọn tôi lên thật cao nào!
+Dialogue: 0,0:10:54.75,0:10:56.92,BottomCenter,,0,0,0,,Thủy Ma Pháp: Thiên Long!
+Dialogue: 0,0:11:17.50,0:11:21.25,BottomCenter,,0,0,0,,À nhân tiện, ma pháp này mượn sức mạnh\Ncủa các tinh linh trong mê cung,
+Dialogue: 0,0:11:21.33,0:11:23.29,BottomCenter,,0,0,0,,nên vừa ra ngoài là nó sẽ tắt ngóm đấy.
+Dialogue: 0,0:11:30.54,0:11:33.00,BottomCenter,,0,0,0,,Cảm ơn các bạn nhé, tinh linh.
+Dialogue: 0,0:11:35.38,0:11:38.29,BottomCenter,,0,0,0,,Được rồi! Phần còn lại cứ để tớ lo!
+Dialogue: 0,0:11:40.29,0:11:45.63,BottomCenter,,0,0,0,,Nữ Thần Mặt Trời Althena,\Nxin ban cho chúng con phước lành chiến thắng!
+Dialogue: 0,0:12:00.13,0:12:02.79,BottomCenter,,0,0,0,,Quang Kiếm Trảm!
+Dialogue: 0,0:12:14.04,0:12:15.00,BottomCenter,,0,0,0,,Hạ được rồi!
+Dialogue: 0,0:12:15.08,0:12:16.54,BottomCenter,,0,0,0,,Chỉ còn lại một con nữa thôi!
+Dialogue: 0,0:12:21.29,0:12:22.33,BottomCenter,,0,0,0,,Khốn kiếp!
+Dialogue: 0,0:12:24.83,0:12:25.88,BottomCenter,,0,0,0,,Fujiyan!
+Dialogue: 0,0:12:26.79,0:12:29.96,BottomCenter,,0,0,0,,Cứu nguy kịp lúc lắm. Gặp lại sau nhé.
+Dialogue: 0,0:12:33.54,0:12:36.96,BottomCenter,,0,0,0,,Kia là Ô Uế Long sao?!
+Dialogue: 0,0:12:41.92,0:12:43.25,BottomCenter,,0,0,0,,Không kịp mất!
+Dialogue: 0,0:12:50.75,0:12:52.08,BottomCenter,,0,0,0,,Là kết giới.
+Dialogue: 0,0:12:53.21,0:12:56.17,BottomCenter,,0,0,0,,Tận mấy tầng kết giới chồng lên nhau.
+Dialogue: 0,0:12:56.25,0:12:58.29,BottomCenter,,0,0,0,,Người duy nhất làm được chuyện này...
+Dialogue: 0,0:12:59.83,0:13:01.33,BottomCenter,,0,0,0,,chính là Đại Hiền Giả!
+Dialogue: 0,0:13:02.96,0:13:04.21,BottomCenter,,0,0,0,,Nếu vậy thì...
+Dialogue: 0,0:13:08.46,0:13:10.46,BottomCenter,,0,0,0,,Lên đi, Sakurai-kun!
+Dialogue: 0,0:13:23.63,0:13:25.38,BottomCenter,,0,0,0,,Chúc mừng cậu đã\Ntrả được mối thù nhé!
+Dialogue: 0,0:13:25.46,0:13:26.96,BottomCenter,,0,0,0,,Tất cả là nhờ mọi người cả đấy.
+Dialogue: 0,0:13:28.71,0:13:32.79,BottomCenter,,0,0,0,,À nhân tiện, sắp tới cô Sasaki\Ndự định sẽ làm gì thế?
+Dialogue: 0,0:13:32.88,0:13:34.42,BottomCenter,,0,0,0,,Ừm...
+Dialogue: 0,0:13:34.50,0:13:38.00,BottomCenter,,0,0,0,,Cậu sắp quay về thành phố Makkallan\Nđúng không, Takatsuki-kun?
+Dialogue: 0,0:13:38.38,0:13:40.92,BottomCenter,,0,0,0,,Tớ đi cùng với các cậu được không?
+Dialogue: 0,0:13:41.00,0:13:41.92,BottomCenter,,0,0,0,,Ồ, tất nhiên rồi.
+Dialogue: 0,0:13:42.00,0:13:42.88,BottomCenter,,0,0,0,,Đương nhiên là được chứ!
+Dialogue: 0,0:13:42.96,0:13:44.29,BottomCenter,,0,0,0,,Chúng ta là đồng đội chung tổ đội mà!
+Dialogue: 0,0:13:44.38,0:13:45.33,BottomCenter,,0,0,0,,Tackie-dono!
+Dialogue: 0,0:13:45.42,0:13:48.17,BottomCenter,,0,0,0,,Tôi cũng được tính là một thành viên\Ntrong tổ đội đó đúng không?!
+Dialogue: 0,0:13:48.25,0:13:49.92,BottomCenter,,0,0,0,,Thôi nào, Fujiyan.
+Dialogue: 0,0:13:50.00,0:13:52.54,BottomCenter,,0,0,0,,Chúng ta là cộng sự của nhau mà, nhỉ?
+Dialogue: 0,0:13:52.63,0:13:54.13,BottomCenter,,0,0,0,,Ồ! Cộng sự!
+Dialogue: 0,0:13:54.21,0:13:55.58,BottomCenter,,0,0,0,,Nghe câu đó êm tai quá đi mất!
+Dialogue: 0,0:13:55.67,0:13:57.67,BottomCenter,,0,0,0,,Hai cậu vẫn thân thiết như ngày nào nhỉ.
+Dialogue: 0,0:13:57.75,0:13:59.42,BottomCenter,,0,0,0,,À, chủ nhân!
+Dialogue: 0,0:13:59.50,0:14:01.58,BottomCenter,,0,0,0,,Sắp đến giờ họp bàn làm ăn\Ncủa ngài rồi đấy ạ!
+Dialogue: 0,0:14:01.67,0:14:03.38,BottomCenter,,0,0,0,,Ối, đúng thật.
+Dialogue: 0,0:14:03.46,0:14:04.54,BottomCenter,,0,0,0,,Vậy hẹn gặp lại mọi người sau nhé.
+Dialogue: 0,0:14:04.63,0:14:05.71,BottomCenter,,0,0,0,,Ừ.
+Dialogue: 0,0:14:07.00,0:14:09.79,BottomCenter,,0,0,0,,Aya, Makkallan là một thành phố tuyệt lắm đấy!
+Dialogue: 0,0:14:09.88,0:14:12.13,BottomCenter,,0,0,0,,Lúc về tới nơi tớ sẽ dẫn cậu đi dạo một vòng!
+Dialogue: 0,0:14:12.21,0:14:13.67,BottomCenter,,0,0,0,,Hoan hô!
+Dialogue: 0,0:14:13.75,0:14:14.88,BottomCenter,,0,0,0,,Takatsuki-kun.
+Dialogue: 0,0:14:16.00,0:14:18.96,BottomCenter,,0,0,0,,Cậu đã giúp ích rất nhiều trong việc\Ntiêu diệt lũ Ô Uế Long đấy.
+Dialogue: 0,0:14:19.04,0:14:20.96,BottomCenter,,0,0,0,,Cậu cũng đã vất vả rồi.
+Dialogue: 0,0:14:21.54,0:14:23.50,BottomCenter,,0,0,0,,T-Takatsuki-kun...
+Dialogue: 0,0:14:25.38,0:14:30.29,BottomCenter,,0,0,0,,Ừm... C-Cảm ơn cậu vì chuyện hôm nay nhé.
+Dialogue: 0,0:14:30.79,0:14:32.83,BottomCenter,,0,0,0,,Tớ có làm được gì nhiều đâu.
+Dialogue: 0,0:14:32.92,0:14:34.00,BottomCenter,,0,0,0,,Có chứ!
+Dialogue: 0,0:14:34.08,0:14:35.50,BottomCenter,,0,0,0,,Cậu nghĩ thế à?
+Dialogue: 0,0:14:35.58,0:14:38.67,BottomCenter,,0,0,0,,Tớ chỉ lôi hai con Ô Uế Long\Nra khỏi mê cung thôi mà.
+Dialogue: 0,0:14:38.75,0:14:41.46,BottomCenter,,0,0,0,,Người thực sự hạ gục chúng\Nlà Sakurai-kun cơ.
+Dialogue: 0,0:14:41.83,0:14:44.50,BottomCenter,,0,0,0,,Hơn nữa, nếu không nhờ\Nmấy tầng kết giới kia thì...
+Dialogue: 0,0:14:44.58,0:14:47.92,BottomCenter,,0,0,0,,Đúng là thành phố sẽ phải chịu\Nthiệt hại nặng nề lắm
+Dialogue: 0,0:14:48.00,0:14:51.25,BottomCenter,,0,0,0,,nếu không có sự tương trợ\Ncủa Đại Hiền Giả.
+Dialogue: 0,0:14:51.33,0:14:53.54,BottomCenter,,0,0,0,,Đúng là đẳng cấp Đại Hiền Giả!
+Dialogue: 0,0:14:53.63,0:14:55.50,BottomCenter,,0,0,0,,Nữ pháp sư quả cảm từng kề vai cùng Dũng Sĩ
+Dialogue: 0,0:14:55.58,0:14:57.67,BottomCenter,,0,0,0,,chống lại Đại Ma Vương\Nmột nghìn năm trước!
+Dialogue: 0,0:14:57.75,0:15:00.46,BottomCenter,,0,0,0,,Vậy là người đó đã sống\Nhơn một nghìn năm rồi sao?
+Dialogue: 0,0:15:00.54,0:15:01.50,BottomCenter,,0,0,0,,Kinh khủng thật.
+Dialogue: 0,0:15:01.58,0:15:06.17,BottomCenter,,0,0,0,,Nói chính xác hơn thì Đại Hiền Giả đời đầu\Nmới là người chiến đấu chống Đại Ma Vương.
+Dialogue: 0,0:15:06.25,0:15:08.75,BottomCenter,,0,0,0,,Hiện tại đã là đời thứ mười lăm rồi.
+Dialogue: 0,0:15:08.83,0:15:11.96,BottomCenter,,0,0,0,,Nhưng dẫu đời đầu lợi hại thật,\Nmấy đời sau cũng mạnh ngang ngửa thế à?
+Dialogue: 0,0:15:12.04,0:15:14.50,BottomCenter,,0,0,0,,Đại Hiền Giả thì khác hẳn.
+Dialogue: 0,0:15:14.58,0:15:16.88,BottomCenter,,0,0,0,,Ngài ấy sở hữu kỹ năng Kế Thừa,
+Dialogue: 0,0:15:16.96,0:15:21.00,BottomCenter,,0,0,0,,cho phép truyền lại trọn vẹn sức mạnh\Ncủa đời đầu cho các thế hệ kế tiếp.
+Dialogue: 0,0:15:21.08,0:15:22.33,BottomCenter,,0,0,0,,Ra là vậy, thảo nào.
+Dialogue: 0,0:15:22.71,0:15:24.29,BottomCenter,,0,0,0,,À nhân tiện, Takatsuki-kun...
+Dialogue: 0,0:15:25.13,0:15:28.58,BottomCenter,,0,0,0,,Công chúa Noelle nói rằng\Nmuốn gặp mặt cậu đấy.
+Dialogue: 0,0:15:28.67,0:15:30.17,BottomCenter,,0,0,0,,Cậu đi cùng tớ một lát được không?
+Dialogue: 0,0:15:30.25,0:15:31.96,BottomCenter,,0,0,0,,Hả?! Đỉnh thế!
+Dialogue: 0,0:15:32.88,0:15:34.42,BottomCenter,,0,0,0,,Sao lại muốn gặp tớ?
+Dialogue: 0,0:15:34.50,0:15:37.33,BottomCenter,,0,0,0,,Ryousuke có kể về cậu,
+Dialogue: 0,0:15:37.42,0:15:40.00,BottomCenter,,0,0,0,,nên cô ấy bảo muốn đích thân\Nnói lời cảm ơn cậu.
+Dialogue: 0,0:15:44.13,0:15:45.33,BottomCenter,,0,0,0,,Thần đã đưa cậu ấy tới rồi ạ.
+Dialogue: 0,0:15:47.67,0:15:50.50,BottomCenter,,0,0,0,,Hân hạnh được gặp cậu,\NTakatsuki Makoto.
+Dialogue: 0,0:15:51.00,0:15:55.42,BottomCenter,,0,0,0,,Ta là Đại công chúa của Highland,\NNoelle Althena Highland.
+Dialogue: 0,0:15:55.50,0:15:58.13,BottomCenter,,0,0,0,,{\i1}Hóa ra đây chính là Thánh Nữ Mặt Trời.{\i0}
+Dialogue: 0,0:15:58.79,0:16:02.63,BottomCenter,,0,0,0,,Cậu đã lập công lớn trong việc\Ntiêu diệt lũ Ô Uế Long.
+Dialogue: 0,0:16:03.04,0:16:05.58,BottomCenter,,0,0,0,,Xin đa tạ lời khen của điện hạ.
+Dialogue: 0,0:16:05.67,0:16:09.50,BottomCenter,,0,0,0,,Tuy nhiên, người tiêu diệt lũ Ô Uế Long\Nlà một tay Sakurai-kun cả đấy ạ.
+Dialogue: 0,0:16:09.58,0:16:10.88,BottomCenter,,0,0,0,,Không phải đâu.
+Dialogue: 0,0:16:10.96,0:16:14.42,BottomCenter,,0,0,0,,Bọn thần tránh được mọi thương vong\Nđều là nhờ có Takatsuki-kun đấy.
+Dialogue: 0,0:16:15.54,0:16:17.46,BottomCenter,,0,0,0,,Xem ra hai người là bạn rất thân nhỉ.
+Dialogue: 0,0:16:17.54,0:16:20.29,BottomCenter,,0,0,0,,Sau này ta nhất định sẽ chính thức\Ntỏ lòng cảm tạ với cậu.
+Dialogue: 0,0:16:20.67,0:16:24.04,BottomCenter,,0,0,0,,À, tôi thật vinh hạnh quá ạ.
+Dialogue: 0,0:16:24.38,0:16:26.17,BottomCenter,,0,0,0,,{\i1}Mình chẳng biết phải đối đáp thế nào cả!{\i0}
+Dialogue: 0,0:16:26.25,0:16:27.21,BottomCenter,,0,0,0,,{\i1}Cứu tớ với!{\i0}
+Dialogue: 0,0:16:27.29,0:16:30.75,BottomCenter,,0,0,0,,Thưa công chúa Noelle, cậu ấy là người rất tài giỏi.
+Dialogue: 0,0:16:30.83,0:16:33.63,BottomCenter,,0,0,0,,Hay chúng ta mời cậu ấy làm\Nthượng khách tới Highland nhé?
+Dialogue: 0,0:16:33.71,0:16:35.21,BottomCenter,,0,0,0,,{\i1}Đâu có nhờ cậu cứu kiểu đó!{\i0}
+Dialogue: 0,0:16:35.50,0:16:39.63,BottomCenter,,0,0,0,,Hiếm khi thấy ngài Ryousuke\Nđề xuất chuyện như thế đấy.
+Dialogue: 0,0:16:39.71,0:16:42.08,BottomCenter,,0,0,0,,Tuy nhiên, cậu ấy là công dân của Roses.
+Dialogue: 0,0:16:42.17,0:16:44.92,BottomCenter,,0,0,0,,Họ sẽ nổi giận mất nếu ta\Ntự ý đưa cậu ấy về nước mình.
+Dialogue: 0,0:16:45.00,0:16:47.17,BottomCenter,,0,0,0,,Phải không, công chúa Sophia?
+Dialogue: 0,0:16:47.25,0:16:50.50,BottomCenter,,0,0,0,,Đúng vậy. Cậu ta là thần dân nước ta.
+Dialogue: 0,0:16:52.29,0:16:55.04,BottomCenter,,0,0,0,,Hân hạnh lần đầu gặp mặt, Takatsuki Makoto.
+Dialogue: 0,0:16:55.13,0:16:58.25,BottomCenter,,0,0,0,,Trông cậu có vẻ là một pháp sư\Nkhá tài năng đấy.
+Dialogue: 0,0:16:58.79,0:17:00.88,BottomCenter,,0,0,0,,Ghi nhận chiến công hôm nay của cậu,
+Dialogue: 0,0:17:00.96,0:17:04.08,BottomCenter,,0,0,0,,ta muốn ban cho cậu\Nphước lành của Thủy Thần
+Dialogue: 0,0:17:04.17,0:17:07.67,BottomCenter,,0,0,0,,và chào đón cậu gia nhập hàng ngũ\Nkỵ sĩ danh giá của Vương quốc Roses.
+Dialogue: 0,0:17:08.21,0:17:09.17,BottomCenter,,0,0,0,,Tốt lắm!
+Dialogue: 0,0:17:09.25,0:17:11.00,BottomCenter,,0,0,0,,Ta sẽ rèn giũa lại ngươi cho ra hồn!
+Dialogue: 0,0:17:12.75,0:17:14.54,BottomCenter,,0,0,0,,{\i1}Lần đầu gặp mặt á?{\i0}
+Dialogue: 0,0:17:14.63,0:17:16.75,BottomCenter,,0,0,0,,{\i1}Pháp sư tài năng á?{\i0}
+Dialogue: 0,0:17:17.92,0:17:19.21,BottomCenter,,0,0,0,,{\i1}Thế cơ đấy?!{\i0}
+Dialogue: 0,0:17:19.29,0:17:23.29,BottomCenter,,0,0,0,,{\i1}Hóa ra cô còn chẳng thèm nhớ nổi mặt tôi sao?!{\i0}
+Dialogue: 0,0:17:23.83,0:17:25.46,BottomCenter,,0,0,0,,Có chuyện gì thế?
+Dialogue: 0,0:17:26.92,0:17:28.38,BottomCenter,,0,0,0,,Tôi xin phép từ chối.
+Dialogue: 0,0:17:29.21,0:17:30.13,BottomCenter,,0,0,0,,Cái thằng ranh này!
+Dialogue: 0,0:17:30.21,0:17:32.75,BottomCenter,,0,0,0,,Ngươi có biết thân phận mình ở đâu không hả?!
+Dialogue: 0,0:17:33.46,0:17:35.83,BottomCenter,,0,0,0,,Có điều gì khiến cậu không vừa ý sao?
+Dialogue: 0,0:17:36.25,0:17:39.25,BottomCenter,,0,0,0,,Lúc tôi tuyệt vọng khẩn cầu cô
+Dialogue: 0,0:17:39.33,0:17:41.83,BottomCenter,,0,0,0,,ban cho phước lành của Thủy Thần,\Ncô còn chẳng thèm liếc nhìn một cái,
+Dialogue: 0,0:17:43.04,0:17:46.08,BottomCenter,,0,0,0,,giờ đây lại quay sang yêu cầu tôi phục vụ cô sao?
+Dialogue: 0,0:17:49.21,0:17:51.96,BottomCenter,,0,0,0,,Chẳng phải như thế là quá\Ních kỷ rồi hay sao?
+Dialogue: 0,0:17:52.33,0:17:54.75,BottomCenter,,0,0,0,,Chúng ta từng gặp nhau trước đây à?
+Dialogue: 0,0:17:54.83,0:17:56.08,BottomCenter,,0,0,0,,Cái thằng khốn...
+Dialogue: 0,0:17:56.17,0:17:59.63,BottomCenter,,0,0,0,,Đừng hòng yên ổn ở lại Roses\Nsau khi dám xúc phạm công chúa Sophia!
+Dialogue: 0,0:17:59.71,0:18:01.42,BottomCenter,,0,0,0,,Vậy tôi đi chỗ khác là xong!
+Dialogue: 0,0:18:01.50,0:18:04.13,BottomCenter,,0,0,0,,Tôi tuyệt đối không đời nào làm việc cho hai người!
+Dialogue: 0,0:18:04.21,0:18:07.71,BottomCenter,,0,0,0,,Chà chà, nóng tính quá rồi đấy, Makoto.
+Dialogue: 0,0:18:09.96,0:18:11.46,BottomCenter,,0,0,0,,{\i1}Ngài nói phải.{\i0}
+Dialogue: 0,0:18:11.54,0:18:13.67,BottomCenter,,0,0,0,,{\i1}Con cư xử trẻ con quá rồi, nữ thần Noah.{\i0}
+Dialogue: 0,0:18:13.75,0:18:15.33,BottomCenter,,0,0,0,,Cút ra ngoài.
+Dialogue: 0,0:18:16.63,0:18:19.71,BottomCenter,,0,0,0,,Ngươi bị tước tư cách kỵ sĩ rồi.
+Dialogue: 0,0:18:20.33,0:18:21.88,BottomCenter,,0,0,0,,C-Công chúa Sophia?!
+Dialogue: 0,0:18:21.96,0:18:22.88,BottomCenter,,0,0,0,,Hở?
+Dialogue: 0,0:18:22.96,0:18:26.00,BottomCenter,,0,0,0,,Ta không thể nhắm mắt làm ngơ trước sự vô lễ
+Dialogue: 0,0:18:26.08,0:18:27.92,BottomCenter,,0,0,0,,của ngươi đối với người hùng đã cứu thành phố này.
+Dialogue: 0,0:18:28.00,0:18:31.29,BottomCenter,,0,0,0,,Nh-Nhưng hắn chỉ là một pháp sư tập sự thôi mà!
+Dialogue: 0,0:18:31.38,0:18:32.42,BottomCenter,,0,0,0,,Một kẻ như hắn thì chỉ—
+Dialogue: 0,0:18:32.50,0:18:34.88,BottomCenter,,0,0,0,,Sự thật là cậu ấy đã cứu thành phố này.
+Dialogue: 0,0:18:34.96,0:18:36.50,BottomCenter,,0,0,0,,Ta chỉ nhắc lại một lần nữa.
+Dialogue: 0,0:18:36.58,0:18:38.13,BottomCenter,,0,0,0,,Cút ra ngoài.
+Dialogue: 0,0:18:44.50,0:18:45.83,BottomCenter,,0,0,0,,Chúng ta hãy bắt đầu lại từ đầu.
+Dialogue: 0,0:18:48.88,0:18:53.00,BottomCenter,,0,0,0,,Takatsuki Makoto, xin thứ lỗi cho ta\Nvì sự thất lễ của thuộc hạ.
+Dialogue: 0,0:18:54.00,0:18:58.96,BottomCenter,,0,0,0,,Chúng ta rất mong cậu sẽ tiếp tục\Nở lại Vương quốc Roses trong thời gian tới.
+Dialogue: 0,0:19:04.42,0:19:07.17,BottomCenter,,0,0,0,,Bản thân tôi cũng rất thích thành phố Makkallan,
+Dialogue: 0,0:19:07.25,0:19:09.67,BottomCenter,,0,0,0,,nên tôi sẽ tiếp tục làm mạo hiểm giả\Ntại Roses.
+Dialogue: 0,0:19:10.50,0:19:13.38,BottomCenter,,0,0,0,,Thế sao? Ta rất cảm kích.
+Dialogue: 0,0:19:13.46,0:19:16.21,BottomCenter,,0,0,0,,Không biết điều này có đủ thay lời tạ lỗi không,
+Dialogue: 0,0:19:16.29,0:19:19.04,BottomCenter,,0,0,0,,nhưng nếu cậu có mong muốn gì,\Nxin cứ việc nói ra.
+Dialogue: 0,0:19:19.96,0:19:21.08,BottomCenter,,0,0,0,,Mong muốn của tôi là...
+Dialogue: 0,0:19:23.75,0:19:27.75,BottomCenter,,0,0,0,,Những gì tôi làm được đều nhờ\Nngười bạn thân Fujiwara-kun hỗ trợ.
+Dialogue: 0,0:19:27.83,0:19:29.42,BottomCenter,,0,0,0,,Cậu ấy là một thương nhân,
+Dialogue: 0,0:19:29.50,0:19:33.63,BottomCenter,,0,0,0,,nên liệu điện hạ có thể hậu thuẫn\Ngiúp cậu ấy mở rộng việc làm ăn được không?
+Dialogue: 0,0:19:33.71,0:19:36.13,BottomCenter,,0,0,0,,Ra vậy sao? Ta hiểu rồi.
+Dialogue: 0,0:19:36.21,0:19:41.00,BottomCenter,,0,0,0,,Ta xin hứa Vương quốc Roses sẽ hợp tác\Nvới anh Fujiwara kể từ hôm nay.
+Dialogue: 0,0:19:41.08,0:19:42.54,BottomCenter,,0,0,0,,Xin chân thành cảm tạ điện hạ.
+Dialogue: 0,0:19:44.17,0:19:46.67,BottomCenter,,0,0,0,,Nghe danh thành tích hôm nay của cậu,
+Dialogue: 0,0:19:46.75,0:19:52.08,BottomCenter,,0,0,0,,ta có thể hình dung ra cậu đã phải\Ntự rèn luyện khắc nghiệt đến nhường nào.
+Dialogue: 0,0:19:52.71,0:19:55.17,BottomCenter,,0,0,0,,Ta rất mong chờ những chiến công\Nsắp tới của cậu trong tương lai.
+Dialogue: 0,0:19:55.25,0:19:58.08,BottomCenter,,0,0,0,,Một lần nữa, hôm nay cậu đã làm rất tốt.
+Dialogue: 0,0:20:00.08,0:20:02.54,BottomCenter,,0,0,0,,Nếu sau này cậu cần một nơi để nương tựa,
+Dialogue: 0,0:20:02.63,0:20:05.58,BottomCenter,,0,0,0,,Highland lúc nào cũng sẵn lòng chào đón cậu.
+Dialogue: 0,0:20:06.29,0:20:08.50,BottomCenter,,0,0,0,,Xin đa tạ lòng quan tâm của điện hạ.
+Dialogue: 0,0:20:12.25,0:20:14.38,BottomCenter,,0,0,0,,Trông cậu phờ phạc quá đấy, Takatsuki-kun.
+Dialogue: 0,0:20:14.46,0:20:17.42,BottomCenter,,0,0,0,,Tớ kiệt sức rồi,\Ntất cả là tại ai đó đấy.
+Dialogue: 0,0:20:17.50,0:20:24.25,BottomCenter,,0,0,0,,Mà công chúa Sophia có vẻ thực sự\Nrất muốn giữ chân cậu ở lại nước này nhỉ?
+Dialogue: 0,0:20:24.33,0:20:25.29,BottomCenter,,0,0,0,,Cậu thấy thế à?
+Dialogue: 0,0:20:25.38,0:20:28.71,BottomCenter,,0,0,0,,Nghe đồn luật pháp ở Thủy Quốc quá hà khắc
+Dialogue: 0,0:20:28.79,0:20:33.42,BottomCenter,,0,0,0,,đến mức các chiến binh và pháp sư tài giỏi\Nđều đang lũ lượt bỏ nước ra đi.
+Dialogue: 0,0:20:34.17,0:20:35.29,BottomCenter,,0,0,0,,Ừm...
+Dialogue: 0,0:20:36.33,0:20:39.04,BottomCenter,,0,0,0,,Xem ra vị công chúa đó cũng có nỗi khổ riêng nhỉ.
+Dialogue: 0,0:20:41.38,0:20:44.67,BottomCenter,,0,0,0,,Mà chuyện gặp Công chúa Highland\Ndiễn ra thế nào rồi?
+Dialogue: 0,0:20:44.75,0:20:45.92,BottomCenter,,0,0,0,,À, thật ra thì...
+Dialogue: 0,0:20:46.00,0:20:50.17,BottomCenter,,0,0,0,,Công chúa Sophia cũng có mặt\Ncùng với công chúa Noelle nữa.
+Dialogue: 0,0:20:50.25,0:20:53.88,BottomCenter,,0,0,0,,Nhắc mới nhớ, trước đây giữa cậu\Nvà công chúa Sophia từng có chuyện gì à?
+Dialogue: 0,0:20:53.96,0:20:55.54,BottomCenter,,0,0,0,,- Ừ, đại khái thế.\N{\i1}- Ôi! Nguy rồi!{\i0}
+Dialogue: 0,0:20:56.00,0:20:56.88,BottomCenter,,0,0,0,,{\i1}Ma...to!{\i0}
+Dialogue: 0,0:20:56.96,0:20:58.17,BottomCenter,,0,0,0,,{\i1}Cẩn... thận... đấy!{\i0}
+Dialogue: 0,0:20:58.25,0:20:59.63,BottomCenter,,0,0,0,,- Makoto?\N- {\i1}Nữ thần Noah?{\i0}
+Dialogue: 0,0:20:59.71,0:21:01.13,BottomCenter,,0,0,0,,Takatsuki-kun?
+Dialogue: 0,0:21:03.29,0:21:05.42,BottomCenter,,0,0,0,,Hả?! Ch-Chuyện gì thế này?!
+Dialogue: 0,0:21:05.50,0:21:06.54,BottomCenter,,0,0,0,,Hở?!
+Dialogue: 0,0:21:07.75,0:21:09.42,BottomCenter,,0,0,0,,Đây là đâu vậy?!
+Dialogue: 0,0:21:12.04,0:21:13.46,BottomCenter,,0,0,0,,Ai-Ai kia?
+Dialogue: 0,0:21:14.29,0:21:15.75,BottomCenter,,0,0,0,,Ma pháp dịch chuyển sao?
+Dialogue: 0,0:21:16.96,0:21:20.04,BottomCenter,,0,0,0,,Ta ngạc nhiên khi ngươi nhận ra đấy,\NTinh Linh Sư.
+Dialogue: 0,0:21:20.88,0:21:24.38,BottomCenter,,0,0,0,,Nếu có thể dùng ma pháp cao cấp\Nnhư ma pháp dịch chuyển, vậy thì...
+Dialogue: 0,0:21:24.46,0:21:27.25,BottomCenter,,0,0,0,,Ng-Ngài là Đại Hiền Giả sao?!
+Dialogue: 0,0:21:27.92,0:21:29.00,BottomCenter,,0,0,0,,Phải.
+Dialogue: 0,0:21:29.54,0:21:32.46,BottomCenter,,0,0,0,,Hóa ra ngươi là con lai giữa Elf và Ma tộc à?
+Dialogue: 0,0:21:32.54,0:21:33.63,BottomCenter,,0,0,0,,Cái gì?!
+Dialogue: 0,0:21:34.75,0:21:36.42,BottomCenter,,0,0,0,,{\i1}Kỹ năng Giám Định sao?{\i0}
+Dialogue: 0,0:21:37.00,0:21:37.96,BottomCenter,,0,0,0,,Còn nữa?
+Dialogue: 0,0:21:38.04,0:21:39.83,BottomCenter,,0,0,0,,Ngươi là Lamia nhỉ?
+Dialogue: 0,0:21:39.92,0:21:42.29,BottomCenter,,0,0,0,,Lại còn thuộc loại sẽ bị xếp vào\Ncấp Tai Họa nữa chứ.
+Dialogue: 0,0:21:42.38,0:21:43.54,BottomCenter,,0,0,0,,Thú vị thật đấy.
+Dialogue: 0,0:21:43.63,0:21:44.67,BottomCenter,,0,0,0,,Xin chào buổi chiều ạ.
+Dialogue: 0,0:21:44.75,0:21:45.88,BottomCenter,,0,0,0,,{\i1}Sasan!{\i0}
+Dialogue: 0,0:21:45.96,0:21:47.67,BottomCenter,,0,0,0,,{\i1}Cảnh giác lên một chút đi chứ!{\i0}
+Dialogue: 0,0:21:47.75,0:21:50.13,BottomCenter,,0,0,0,,Không cần phải căng thẳng thế đâu.
+Dialogue: 0,0:21:50.21,0:21:54.42,BottomCenter,,0,0,0,,Ta chỉ muốn gặp mặt một Tinh Linh Sư\Nvì thời nay hiếm lắm mới có một người thôi.
+Dialogue: 0,0:21:56.58,0:21:58.08,BottomCenter,,0,0,0,,Nguy rồi.
+Dialogue: 0,0:21:58.17,0:21:59.50,BottomCenter,,0,0,0,,Gay to rồi!
+Dialogue: 0,0:22:01.58,0:22:05.00,BottomCenter,,0,0,0,,Ngươi là sứ đồ của tà thần sao?
+Dialogue: 0,0:23:35.00,0:23:39.92,TopCenter,,0,0,0,,TẬP 9\NTAKATSUKI MAKOTO TIẾT LỘ BÍ MẬT\N{\fs14\i1}Phụ đề Việt ngữ: Amtia(NOFACE){\i0}
+

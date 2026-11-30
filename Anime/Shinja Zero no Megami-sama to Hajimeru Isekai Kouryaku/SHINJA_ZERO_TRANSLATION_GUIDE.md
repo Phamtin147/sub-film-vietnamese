@@ -46,7 +46,14 @@ Cả lớp học của Takatsuki Makoto bị chuyển sinh sang dị giới. Kh�
 11. **Mẹ Lớn tộc Lamia (Lamia Great Mother)**:
    - Người mẹ nuôi nấng Aya và các chị em Lamia trong đại mê cung, hi sinh khi chiến đấu với Nữ hoàng Harpy (`Mẹ / Ta - Con` với Aya; `Ta - Ngươi` với Nữ hoàng Harpy).
 12. **Nữ hoàng Harpy (Harpy Queen)**:
-   - Thủ lĩnh đàn Harpy trong đại mê cung, tàn ác, sử dụng *Khúc Hát Siren (Siren's Song)* mê hoặc nam giới (`Ta - Ngươi / Lũ nhãi ranh`).
+    - Thủ lĩnh đàn Harpy trong đại mê cung, tàn ác, sử dụng *Khúc Hát Siren (Siren's Song)* mê hoặc nam giới (`Ta - Ngươi / Lũ nhãi ranh`).
+13. **Yokoyama Saki (Tập 08)**:
+    - Bạn cùng lớp của Makoto và Aya, đi cùng nhóm Sakurai (`Saki-chan` với Aya; `Yokoyama-san` với Makoto). Sở hữu kỹ năng *Thấu Thị Ma Lực (Mana Vision)*, ban đầu coi thường Makoto nhưng sau khâm phục và biết ơn (`Tôi/Tớ - Takatsuki-kun / Ryousuke`).
+14. **Bạch Đại Hiền Giả — Đời thứ 15 (White Grandsage, Tập 08)**:
+    - Pháp sư mạnh nhất lục địa kế thừa toàn bộ sức mạnh đời đầu qua kỹ năng *Kế Thừa (Inheritance)*. Ngoại hình cô bé trùm mũ trắng tai thỏ, điềm tĩnh, sắc sảo (`Ta - Ngươi / Tinh Linh Sư`).
+15. **Công chúa Noelle Althena Highland & Công chúa Sophia (Roses, Tập 08)**:
+    - *Noelle* (Thánh Nữ Mặt Trời Highland): ôn hòa, trân trọng Makoto (`Ta - Cậu / Ngài Ryousuke`).
+    - *Sophia* (Công chúa Roses): nghiêm khắc, công minh, sẵn sàng tước tư cách kỵ sĩ vô lễ để tạ lỗi với Makoto (`Ta - Cậu / Ngươi`).
 
 ### 3.2. Ma trận xưng hô
 | Người nói | Người nghe | Xưng | Gọi | Sắc thái |
@@ -88,6 +95,11 @@ Cả lớp học của Takatsuki Makoto bị chuyển sinh sang dị giới. Kh�
 * **Action Game Player (Dash / Charge Attack / Double Jump / Extra Lives)**: Người Chơi Game Hành Động (Lướt Nhanh / Đòn Tụ Lực / Nhảy Kép / Mạng Dự Phòng)
 * **Siren's Song**: Khúc Hát Siren
 * **Imbue Flames / Boulder Bullet: Meteor Rain**: Phủ Hỏa / Nham Thạch Đạn: Mưa Thiên Thạch
+* **Mana Vision / Appraisal / Inheritance**: Thấu Thị Ma Lực / Giám Định / Kế Thừa
+* **Sun Goddess Althena / Sun Priestess**: Nữ Thần Mặt Trời Althena / Thánh Nữ Mặt Trời
+* **Water Magic: Yamata no Orochi / Tianlong**: Thủy Ma Pháp: Yamata no Orochi / Thủy Ma Pháp: Thiên Long
+* **Light Sword Slash**: Quang Kiếm Trảm
+* **White Grandsage / Elementalist / Apostle of an Evil God**: Bạch Đại Hiền Giả / Tinh Linh Sư / Sứ Đồ Của Tà Thần
 
 ---
 

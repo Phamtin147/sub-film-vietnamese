@@ -52,6 +52,16 @@
    - **Chris**: Bang chủ Bang Giant tại lãnh địa Federo (nam Vương quốc Eternal), khao khát chiêu mộ thợ rèn hàng đầu sau khi hụt **Panmir** (`Ta / Tôi - Các ngươi`).
    - **Kid**: Thành viên Bang Giant tới lò rèn hăm dọa Grid (`Tao - Mày`).
    - **Zednos**: Pháp sư Phong của Bang Tzedakah.
+11. **Đại Ma Pháp Sư Braham (Tập 10)**:
+   - Huyền thoại ma pháp sáng tạo hầu hết ma pháp trong *Satisfy*, cộng sự cũ của Pagma. Kiêu ngạo, uy áp ngang tầm Malaxus, tìm Hậu duệ Pagma chế tác *Bình Chứa Linh Hồn* từ *Pavranium* (`Ta - Ngươi / Hậu duệ của Pagma`).
+12. **Huyết Phù Thủy Yura (Đời thực & Game, Tập 10)**:
+   - Top 5 bảng xếp hạng *Satisfy*, người đẹp quảng cáo nổi tiếng ngoài đời. Điềm tĩnh, sòng phẳng, chủ động giúp Takumi (Grid) lấy lại thể diện tại buổi họp lớp để trả nợ ân tình (`Tôi - Cậu / Grid`).
+13. **Gia đình & Bạn học cũ của Takumi Nagamine (Tập 10)**:
+   - **Bố / Mẹ Takumi**: Yêu thương, tự hào khi Takumi trả hết nợ nhà (`Bố / Mẹ - Con / Takumi`).
+   - **Otogi**: Kẻ từng bắt nạt Takumi thời trung học (`Tao - Mày`).
+14. **Giáo hoàng Drevigo & Các Thánh Nữ Của Rebecca (Tập 10)**:
+   - **Drevigo**: Giáo hoàng tham lam hiện tại của Giáo hội Rebecca, gần đây hành xử bất thường như dính lời nguyền Yatan.
+   - **Rebecca's Daughters**: Các Thánh Nữ Của Rebecca (đội thánh kỵ sĩ mạnh nhất giáo hội, gồm cả Isabel).
 
 ---
 
@@ -100,6 +110,15 @@
 - **Doran's Ring**: Nhẫn Của Doran
 - **Absolute Double Axe of Laceration**: Song Phủ Xé Xác Tuyệt Đối
 - **Flame Dragon Trauka**: Hỏa Long Trauka
+- **Wrathful Slaughterer**: Sát Nhân Phẫn Nộ (biệt danh truyền thông đặt cho Grid)
+- **Immortality**: Bất Tử (kỹ năng vô hiệu hóa mọi sát thương trong 5 giây)
+- **Red Lightning Summoning Bead**: Ngọc Triệu Hồi Hồng Lôi
+- **Master Key / Legendary Blacksmith Creation**: Chìa Khóa Vạn Năng / Sáng Tạo Của Thợ Rèn Huyền Thoại
+- **Braham's Boots**: Ủng Của Braham
+- **Pavranium / Soul Vessel**: Pavranium / Bình Chứa Linh Hồn
+- **Prove the Legend 2**: Chứng Minh Huyền Thoại 2
+- **Judar / Dominion / Rebecca / Yatan**: Thần Sức Khỏe và Trí Tuệ Judar / Thần Chiến Tranh Dominion / Nữ Thần Ánh Sáng Rebecca / Thần Dịch Bệnh và Bóng Tối Yatan
+- **Rebecca's Daughters / Rebecca Vatican**: Các Thánh Nữ Của Rebecca / Tòa Thánh Rebecca
 
 ---
 
