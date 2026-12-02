@@ -28,7 +28,9 @@
    - **Half**: Mạo hiểm giả giàu nghĩa khí, từng rời công hội Nanh Vuốt Dã Thú cùng nhóm **The THUGs (Băng Du Côn)** sau cái chết của cố Phó hội trưởng **Glenda** (người anh kính trọng như cha ruột).
    - **Cornelius**: Kẻ đứng sau cái chết của Glenda, lỡ miệng tự khai trước mặt Half.
 8. **Barrius** & **CEO (Khiên Đế Quốc)** & **Mia (Thần Cung)**:
-   - Barrius (cựu hội trưởng trọc đầu của Nanh Vuốt Dã Thú, nay chuyển sang mở xe bán đồ ăn **Bếp Barrius** bán xúc xích bắp / corn dog), CEO (Giám đốc/Hội trưởng công hội Khiên Đế Quốc), Mia (Hội trưởng công hội Thần Cung).
+   - Barrius (cựu hội trưởng trọc đầu của Nanh Vuốt Dã Thú, mở xe **Bếp Barrius** bán xúc xích bắp / corn dog; hi sinh ở Tập 09 sau khi bị nhóm Du Côn của Half tập kích, trăn trối khuyên Margaret gia nhập Tinh Thể Xanh), CEO (Giám đốc/Hội trưởng công hội Khiên Đế Quốc), Mia (Hội trưởng công hội Thần Cung).
+9. **Bà chủ Quán Trọ Iwayama (Tập 09)**:
+   - Bà cụ hơi lãng tai nhưng thân thiện, yêu thích không khí náo nhiệt của mạo hiểm giả (`Bà - Các cháu / Quý khách`).
 
 ---
 
@@ -42,6 +44,9 @@
 - **The THUGs**: Nhóm Du Côn / Băng Du Côn (tổ đội của Half)
 - **Bokenman**: Bokenman (Cửa hàng trang bị mạo hiểm giả số 1)
 - **Barrius's Kitchen / Corn Dog**: Bếp Barrius / Xúc xích bắp
+- **Iwayama Guest House**: Quán Trọ Iwayama
+- **Lefaid**: Lefaid (thanh kiếm/vũ khí ma pháp của Rein)
+- **Hotaru no Hikari**: Ánh Đom Đóm (bài hát chia tay quen thuộc)
 - **Rank X**: Hạng X (danh hiệu tự xưng của mẹ Mirabelle)
 - **Radiant Dragon**: Quang Long
 - **Adventurer Guild**: Công hội Mạo hiểm giả

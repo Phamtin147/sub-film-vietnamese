@@ -51,6 +51,7 @@ Biết trước thế giới này sẽ phải đối mặt với vô số thảm
 | **Himemiya Shion** | Phó ban Lễ Nghi, phong thái Yamato Nadeshiko trang nhã | Monica / Benito | Tôi | Hội trưởng / Trưởng ban Benito | Lịch sự nhưng sắc bén |
 | **Mizumori Suzune** | Chị gái quá cố hơn Yukine 2 tuổi, thiên tài kiếm thuật katana lẫn ma pháp sư hạng nhất | Yukine | Chị | Em / Yukine | Dịu dàng, tin tưởng em gái là thiên tài; Yukine gọi `Chị Suzune / Suzune-neesan`, xưng `Em` |
 | **Fran & Hiệu trưởng** | Fran (cao thủ đồng trang lứa ngang hàng Shion/Yukine); Hiệu trưởng (sức mạnh sâu không thấy đáy) | Học sinh | Tôi / Ta | Các em | Nhân vật mạnh đứng đầu Học viện |
+| **Hanamura Marino** | Giáo viên tại Học viện kiêm chị gái thân thiết của Kousuke (`Kou-chan`) | Học sinh / Kousuke | Cô / Chị | Các em / Kou-chan / Yukine-chan | Dịu dàng, thấu hiểu, cùng Nanami ủng hộ Kousuke solo 40 tầng |
 
 ---
 
@@ -85,6 +86,10 @@ Biết trước thế giới này sẽ phải đối mặt với vô số thảm
 | **Magic Knight Corps** | Đội Hiệp Sĩ Ma Pháp | Lực lượng hiệp sĩ danh giá bảo vệ vương quốc |
 | **Eroge** | Game Eroge / Game hẹn hò 18+ | Thể loại game gốc của thế giới này |
 | **Happy Ending** | Kết cục có hậu / Happy Ending | Mục tiêu tối thượng của Kousuke |
+| **Shadow Ruins (Undies Dungeon)** | Tàn Tích Bóng Tối (Hầm Ngục Đồ Lót) | Hầm ngục điều kiện hiến tế đồ lót nữ chiến thần để vào Điện Nhà Vua |
+| **Lotion Mimic** | Rương Quái Chất Nhờn (Lotion Mimic) | Quái vật ngụy trang rương phần thưởng |
+| **Find Traps Ring** | Nhẫn Phát Hiện Bẫy | Chiếc nhẫn Kousuke chọn giữ để chuẩn bị solo 40 tầng hầm ngục |
+| **Donation Magic / Wind Cutter / Storm Hammer** | Ma Pháp Chuyển Giao / Phong Trảm / Búa Bão Tố | Các kỹ năng chiến đấu & tiếp mana trong Tập 10 |
 
 ---
 

@@ -55,6 +55,15 @@
    - *Vai trò*: Thợ rèn lừng danh chế tác nên các thanh ma kiếm của Kiếm Quỷ Asuma Hinoki.
 11. **Pháp sư trị liệu Đấu Trường Hắc Ám**:
    - *Vai trò*: Y sư chuyên trị thương cho đấu sĩ tại Đấu Trường Hắc Ám, dùng ma pháp *Chữa trị* (Guérison) phối hợp với *Khí* của Nia để nối lại cánh tay cho Rinokis.
+12. **Cha mẹ Nia — Ornitt Liston & Allieu Liston (Tập 09)**:
+   - *Vai trò*: Hầu tước và Phu nhân nhà Liston, tự hào khi xem Neal thi đấu và Nia quay chương trình (`Cha / Mẹ - Con / Neal / Nia`).
+13. **Ông Bendelio (Tập 09)**:
+   - *Vai trò*: Nhà sản xuất Truyền hình ma pháp chuyên nhồi lịch quay dồn dập cho Nia (37 buổi quay trong 2 tuần; `Tôi / Chú - Nia`, Nia gọi `Ông Bendelio`).
+14. **Gia tộc Silver — Ông/Bà Silver, Rikelvita Silver (`Rikel`) & Ririmi (Tập 09)**:
+   - **Rikelvita Silver (`Rikel`)**: Chị gái khép kín của Reliared, họa sĩ thiên tài hay tự ti và ngại giao tiếp, từng vẽ sách tranh/kịch tranh giấy cho Relia (`Tôi / Chị - Tiểu thư Nia / Relia`, `Con - Cha`).
+   - **Ông/Bà Silver**: Cha mẹ Reliared và Rikelvita (`Chú/Cô / Ta - Các cháu / Neal / Nia`).
+15. **Ông Kurtlich (Tập 09)**:
+   - *Vai trò*: Mạo hiểm giả kỳ cựu làm khách mời chương trình cắm trại của Reliared và cung cấp tư liệu cho chương trình kịch tranh giấy của Rikelvita (`Tôi - Hai tiểu thư / Các cháu`).
 
 ---
 

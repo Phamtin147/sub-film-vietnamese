@@ -1,0 +1,381 @@
+﻿[Script Info]
+Title: Vietnamese Fansub (VietSub by Amtia(NOFACE))
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 640
+PlayResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,21,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0.6,2,10,10,20,1
+Style: italics,Segoe UI,21,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0.6,2,10,10,18,1
+Style: main,Segoe UI,21,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0.6,2,10,10,18,1
+Style: top,Segoe UI,21,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0.6,8,10,10,18,1
+Style: italicstop,Segoe UI,21,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0.6,8,10,10,18,1
+Style: flashback,Segoe UI,21,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,1.3,0.6,2,10,10,18,1
+Style: flashback italics,Segoe UI,21,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,1.3,0.6,2,10,10,18,1
+Style: flashbacktop,Segoe UI,21,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,1.3,0.6,8,20,20,18,1
+Style: flashbackitalicstop,Segoe UI,21,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,1.3,0.6,8,10,10,18,1
+Style: overlap,Segoe UI,21,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0.6,2,10,10,18,1
+Style: overlaptop,Segoe UI,21,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0.6,8,10,10,18,1
+Style: overlap italics,Segoe UI,21,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0.6,2,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:09.87,0:00:10.65,main,THUG A,0,0,0,,Này.
+Dialogue: 0,0:00:11.70,0:00:15.24,main,BARRIUS,0,0,0,,Ồ, mừng quá được gặp lại mấy đứa.\NDạo này khỏe không?
+Dialogue: 0,0:00:15.24,0:00:17.37,main,BARRIUS,0,0,0,,Ăn chút xúc xích bắp đi nào.
+Dialogue: 0,0:00:20.47,0:00:22.75,main,BARRIUS,0,0,0,,Hả? S-Sao mấy đứa lại làm thế?
+Dialogue: 0,0:00:22.75,0:00:25.13,main,THUG A,0,0,0,,Ông không còn là sếp của bọn này nữa đâu!
+Dialogue: 0,0:00:25.13,0:00:28.05,main,THUG B,0,0,0,,Bọn tao tới đây đâu phải vì tình nghĩa,\Nđồ ngu ạ!
+Dialogue: 0,0:00:30.18,0:00:34.26,main,HALF,0,0,0,,Bọn tôi có vài chuyện cần hỏi ông.
+Dialogue: 0,0:00:38.99,0:00:43.97,main,MARGARET,0,0,0,,Về nhà thôi nhé, Acorn?\NHôm nay mình chạy nhiều quá rồi.
+Dialogue: 0,0:01:11.94,0:01:14.55,top,SIGN,0,0,0,,MA PHÁP SƯ BAN PHƯỚC CHEAT BỊ ĐUỔI VIỆC\NTẬN HƯỞNG CUỘC SỐNG MỚI
+Dialogue: 0,0:02:30.50,0:02:35.02,main,ELSIE,0,0,0,,Chào mừng em gia nhập công hội mạo hiểm giả\NTinh Thể Xanh nhé, Mirabelle.
+Dialogue: 0,0:02:35.02,0:02:37.76,main,MIRABELLE,0,0,0,,C-Cảm ơn mọi người đã thu nhận em ạ.
+Dialogue: 0,0:02:37.76,0:02:43.07,main,ELSIE,0,0,0,,Xin lỗi vì công hội em vừa gia nhập\Nlại đang gánh khoản nợ 500 triệu nhé.
+Dialogue: 0,0:02:43.07,0:02:44.14,main,MIRABELLE,0,0,0,,Không sao đâu ạ.
+Dialogue: 0,0:02:44.51,0:02:46.23,main,MIRABELLE,0,0,0,,Em muốn ở lại đây.
+Dialogue: 0,0:02:46.23,0:02:49.11,main,MIRABELLE,0,0,0,,Không phải để cướp đi sinh mạng,\Nmà là để cứu người.
+Dialogue: 0,0:02:51.36,0:02:52.15,main,LILY,0,0,0,,Vậy thì sao?
+Dialogue: 0,0:02:52.65,0:02:55.05,main,LILY,0,0,0,,Chị tìm được ủy thác có thù lao chưa?
+Dialogue: 0,0:02:55.05,0:02:58.12,main,ELSIE,0,0,0,,Rồi. Cơ mà hơi nguy hiểm đấy.
+Dialogue: 0,0:02:58.59,0:03:00.41,main,ELSIE,0,0,0,,Giờ chị sẽ giải thích cho mấy đứa.
+Dialogue: 0,0:03:00.87,0:03:05.87,top,EPTITLE,0,0,0,,KHI TÔI NÓI ĐÙA NỬA VỜI THÌ LÀ ĐÙA NỬA VỜI, NHƯNG NỬA KIA LẠI NGHIÊM TÚC, VẬY LÀ CHỦ YẾU ĐÙA NHƯNG VẪN NGHIÊM TÚC 50%... LÀM ƠN ĐỪNG ĐUỔI TÔI...
+Dialogue: 0,0:03:06.63,0:03:08.96,main,ELSIE,0,0,0,,Nhiệm vụ chính là cái này.
+Dialogue: 0,0:03:09.19,0:03:11.83,main,ELSIE,0,0,0,,Có lẽ hơi quá sức với ba đứa,
+Dialogue: 0,0:03:11.83,0:03:16.93,main,ELSIE,0,0,0,,nhưng đã có các mạo hiểm giả khác được cử đi trước rồi,\Nnên hãy hợp tác cùng họ nhé.
+Dialogue: 0,0:03:17.55,0:03:23.81,main,NINA,0,0,0,,Hở? Anh Rein, chẳng phải anh bảo còn muốn\Nchiêu mộ thêm một mạo hiểm giả nữa sao?
+Dialogue: 0,0:03:23.81,0:03:28.77,main,REIN,0,0,0,,À đúng rồi. Tôi với Lily định\Nđi chiêu mộ Margaret.
+Dialogue: 0,0:03:28.77,0:03:30.48,main,NINA,0,0,0,,Margaret á?
+Dialogue: 0,0:03:30.48,0:03:34.24,main,REIN,0,0,0,,À, Margaret là kiểu người thế này này.
+Dialogue: 0,0:03:34.24,0:03:35.09,main,MARGARET,0,0,0,,Tôi giết cậu đấy.
+Dialogue: 0,0:03:35.09,0:03:36.32,main,MARGARET,0,0,0,,Gợi cảm ghê!
+Dialogue: 0,0:03:36.32,0:03:38.94,main,MARGARET,0,0,0,,Cậu có khi bị giết thật đấy, Rein.
+Dialogue: 0,0:03:38.94,0:03:39.47,main,ELSIE,0,0,0,,Hả?
+Dialogue: 0,0:03:39.47,0:03:41.62,main,NINA,0,0,0,,Rốt cuộc... cô ấy là kiểu người thế nào vậy?
+Dialogue: 0,0:03:41.62,0:03:45.04,main,REIN,0,0,0,,Bọn tôi tới tận nhà cô ấy rồi,\Nnhưng cô ấy không có ở nhà.
+Dialogue: 0,0:03:45.04,0:03:48.15,main,REIN,0,0,0,,Nên Lily mới bảo bọn tôi\Nbỏ cuộc vụ chiêu mộ cô ấy đi.
+Dialogue: 0,0:03:48.15,0:03:49.84,main,LILY,0,0,0,,Bịa đặt trắng trợn!
+Dialogue: 0,0:03:49.84,0:03:52.93,main,REIN,0,0,0,,Lily đúng là quá tệ, hết thuốc chữa rồi.
+Dialogue: 0,0:03:52.93,0:03:55.21,main,LILY,0,0,0,,Cậu mới là đồ tệ hại hết thuốc chữa ấy!
+Dialogue: 0,0:03:55.51,0:03:59.39,main,NINA,0,0,0,,Hai người không còn người bạn mạo hiểm giả\Nnào khác có thể rủ gia nhập sao?
+Dialogue: 0,0:03:59.39,0:04:03.56,main,REIN,0,0,0,,Lily ở lì trong nhà suốt hai năm trời.\NCó bạn bè gì đâu.
+Dialogue: 0,0:04:03.56,0:04:08.27,main,LILY,0,0,0,,Lúc Rein bị đá khỏi công hội chẳng có ai thèm giúp.\NCậu ta làm gì có bạn bè nào.
+Dialogue: 0,0:04:08.27,0:04:10.35,main,REIN,0,0,0,,Cô muốn gây sự đấy à?!
+Dialogue: 0,0:04:10.35,0:04:12.82,main,LILY,0,0,0,,Cậu bị làm sao thế? Lúc nào cũng giở cái thói đó ra!
+Dialogue: 0,0:04:12.82,0:04:13.86,main,REIN,0,0,0,,Đâu phải lúc nào cũng thế!
+Dialogue: 0,0:04:13.86,0:04:15.61,main,LILY,0,0,0,,Tôi sẽ cho cậu một bài học nhớ đời!
+Dialogue: 0,0:04:15.61,0:04:18.11,main,REIN,0,0,0,,Im đi! Tôi mới là người dạy cô\Nbài học còn nhớ đời hơn ấy!
+Dialogue: 0,0:04:43.03,0:04:44.63,main,LILY,0,0,0,,Mirabelle.
+Dialogue: 0,0:04:44.63,0:04:46.14,main,NINA,0,0,0,,Anh ấy vẫn chưa chịu thả ra kìa.
+Dialogue: 0,0:04:49.18,0:04:50.93,main,ELSIE,0,0,0,,Thôi, đành chịu vậy.
+Dialogue: 0,0:04:50.93,0:04:53.45,main,ELSIE,0,0,0,,Lần này chúng ta đành bỏ qua\Nvụ chiêu mộ Margaret thôi.
+Dialogue: 0,0:04:59.24,0:05:01.24,top,SIGN,0,0,0,,BẾP BARRIUS
+Dialogue: 0,0:05:03.24,0:05:06.62,top,SIGN,0,0,0,,TRONG XÚC XÍCH BẮP CÓ TÓC ĐẤY, LÃO TRỌC
+Dialogue: 0,0:05:06.84,0:05:09.01,main,MARGARET,0,0,0,,Ch-Chuyện gì thế này?
+Dialogue: 0,0:05:11.87,0:05:13.13,main,MARGARET,0,0,0,,Barrius!
+Dialogue: 0,0:05:15.13,0:05:15.88,main,MARGARET,0,0,0,,Barrius!
+Dialogue: 0,0:05:19.39,0:05:21.41,main,MARGARET,0,0,0,,B-Barrius!
+Dialogue: 0,0:05:22.52,0:05:23.93,main,BARRIUS,0,0,0,,Margaret.
+Dialogue: 0,0:05:24.87,0:05:26.47,main,MARGARET,0,0,0,,Ông vẫn còn sống à.
+Dialogue: 0,0:05:28.34,0:05:32.75,main,BARRIUS,0,0,0,,Lúc nãy cô gọi tôi là lão trọc,\Ntôi đau lòng lắm đấy nhé.
+Dialogue: 0,0:05:32.75,0:05:35.31,main,MARGARET,0,0,0,,X-Xin lỗi.
+Dialogue: 0,0:05:35.31,0:05:40.28,main,BARRIUS,0,0,0,,Tôi đau lòng đến mức cho nổ tung\Ncả cái xe bán đồ ăn của mình luôn rồi.
+Dialogue: 0,0:05:40.28,0:05:43.39,main,MARGARET,0,0,0,,Thôi mấy câu đùa nhạt nhẽo đi.
+Dialogue: 0,0:05:43.39,0:05:44.75,main,MARGARET,0,0,0,,Phải mau đi gọi người cứu thôi.
+Dialogue: 0,0:05:44.75,0:05:45.97,main,BARRIUS,0,0,0,,Không cần đâu.
+Dialogue: 0,0:05:46.82,0:05:50.54,main,BARRIUS,0,0,0,,Mấy cậu thanh niên vừa đi ngang qua\Nđã chạy đi gọi người cứu rồi.
+Dialogue: 0,0:05:51.37,0:05:53.20,main,MARGARET,0,0,0,,Ra vậy.
+Dialogue: 0,0:05:53.20,0:05:54.49,main,BARRIUS,0,0,0,,Margaret.
+Dialogue: 0,0:05:55.11,0:05:55.96,main,BARRIUS,0,0,0,,Nhìn kìa.
+Dialogue: 0,0:05:57.69,0:06:00.46,main,BARRIUS,0,0,0,,Bản hợp đồng của cô cháy rụi rồi.
+Dialogue: 0,0:06:00.46,0:06:02.77,main,MARGARET,0,0,0,,Chuyện đó có quan trọng gì đâu.
+Dialogue: 0,0:06:03.09,0:06:06.45,main,MARGARET,0,0,0,,Mà khoan, có kẻ nào làm chuyện này\Nvới ông phải không, Barrius?
+Dialogue: 0,0:06:06.80,0:06:09.01,main,BARRIUS,0,0,0,,M-Margaret.
+Dialogue: 0,0:06:10.52,0:06:13.76,main,BARRIUS,0,0,0,,Cô nhất định phải gia nhập Tinh Thể Xanh đấy.
+Dialogue: 0,0:06:13.76,0:06:14.98,main,MARGARET,0,0,0,,Hả?
+Dialogue: 0,0:06:14.98,0:06:18.94,main,MARGARET,0,0,0,,Thôi ngay đi! Giờ đâu phải lúc nói chuyện đó!
+Dialogue: 0,0:06:18.94,0:06:20.94,main,BARRIUS,0,0,0,,Quan trọng lắm chứ!
+Dialogue: 0,0:06:21.17,0:06:22.82,main,BARRIUS,0,0,0,,Nếu cô cứ ở lại Khiên Đế Quốc,
+Dialogue: 0,0:06:22.82,0:06:26.24,main,BARRIUS,0,0,0,,thì phía trước chỉ toàn là\Nnhững năm tháng nhàm chán thôi.
+Dialogue: 0,0:06:26.24,0:06:29.87,main,BARRIUS,0,0,0,,Cô đã gặp được những người hợp cạ\Nở Tinh Thể Xanh rồi mà.
+Dialogue: 0,0:06:30.15,0:06:33.96,main,BARRIUS,0,0,0,,Cô định vì sự bướng bỉnh của mình\Nmà bỏ lỡ cơ hội sống vui vẻ bên họ sao?
+Dialogue: 0,0:06:34.27,0:06:36.08,main,MARGARET,0,0,0,,I-Im đi!
+Dialogue: 0,0:06:36.32,0:06:39.80,main,MARGARET,0,0,0,,Ông thì biết cái gì hả, Barrius?!\NÔng chẳng hiểu gì cả!
+Dialogue: 0,0:06:39.80,0:06:41.75,main,BARRIUS,0,0,0,,Cô mới là người không hiểu ấy!
+Dialogue: 0,0:06:41.75,0:06:44.17,main,BARRIUS,0,0,0,,Cô đâu biết cảm giác hối hận cay đắng\Nkhi không làm điều lẽ ra phải làm!
+Dialogue: 0,0:06:45.07,0:06:50.93,main,BARRIUS,0,0,0,,Tôi muốn được nhìn thấy cô\Nvui vẻ ở Tinh Thể Xanh!
+Dialogue: 0,0:06:56.21,0:07:00.40,main,MARGARET,0,0,0,,Đ-Đúng là đồ ngốc mà. Ông đang bị thương đấy.
+Dialogue: 0,0:07:00.76,0:07:04.53,main,MARGARET,0,0,0,,Sao ông lại có thể nổi nóng đến thế\Nvì chuyện của người khác chứ?
+Dialogue: 0,0:07:04.53,0:07:10.60,main,BARRIUS,0,0,0,,Tôi sẽ cứ nói mãi cho đến khi\Ncô chịu hiểu mới thôi.
+Dialogue: 0,0:07:12.91,0:07:15.91,main,MARGARET,0,0,0,,Được rồi, được rồi, được rồi!
+Dialogue: 0,0:07:16.13,0:07:20.29,main,MARGARET,0,0,0,,Tôi sẽ gia nhập Tinh Thể Xanh!\NÔng vừa lòng chưa hả?!
+Dialogue: 0,0:07:22.61,0:07:24.68,main,MARGARET,0,0,0,,Ông cứ chống mắt lên mà xem tôi gia nhập họ!
+Dialogue: 0,0:07:24.68,0:07:27.83,main,MARGARET,0,0,0,,Tôi cũng chẳng ham hố gì mấy đâu, nghe rõ chưa?
+Dialogue: 0,0:07:27.83,0:07:30.28,main,MARGARET,0,0,0,,Tôi chỉ làm thế vì ông thôi đấy!
+Dialogue: 0,0:07:31.10,0:07:33.54,main,BARRIUS,0,0,0,,Xin lỗi nhé, Margaret.
+Dialogue: 0,0:07:35.30,0:07:38.86,main,BARRIUS,0,0,0,,Chắc tôi không xem nổi rồi.
+Dialogue: 0,0:07:42.79,0:07:46.33,main,BARRIUS,0,0,0,,Chẳng có ai đi gọi người cứu cả đâu.
+Dialogue: 0,0:07:48.75,0:07:49.50,main,MARGARET,0,0,0,,Hả?
+Dialogue: 0,0:07:50.89,0:07:51.71,main,MARGARET,0,0,0,,Cái gì?
+Dialogue: 0,0:07:52.87,0:07:57.17,main,BARRIUS,0,0,0,,Vết thương của tôi nặng quá rồi.\NĐằng nào cũng chẳng qua khỏi đâu.
+Dialogue: 0,0:07:58.40,0:08:06.31,main,BARRIUS,0,0,0,,Nên ít nhất tôi vẫn muốn dặn cô\Nhãy gia nhập Tinh Thể Xanh...
+Dialogue: 0,0:08:06.76,0:08:09.97,main,MARGARET,0,0,0,,Này, thôi ngay đi! Chẳng vui chút nào đâu!
+Dialogue: 0,0:08:11.15,0:08:12.68,main,MARGARET,0,0,0,,Đừng làm thế mà!
+Dialogue: 0,0:08:13.26,0:08:15.65,main,MARGARET,0,0,0,,Tỉnh dậy đi! Làm ơn tỉnh lại đi!
+Dialogue: 0,0:08:19.65,0:08:25.53,main,MARGARET,0,0,0,,Nếu ông không thôi trò này,\Ntôi sẽ không gia nhập Tinh Thể Xanh đâu đấy!
+Dialogue: 0,0:08:45.31,0:08:49.59,main,MARGARET,0,0,0,,C-Cái này sẽ làm ông cười đấy. Nhìn đi.
+Dialogue: 0,0:08:53.02,0:08:54.89,main,MARGARET,0,0,0,,Buồn cười lắm mà.
+Dialogue: 0,0:08:59.09,0:09:02.65,main,MARGARET,0,0,0,,B-Buồn cười lắm đấy.
+Dialogue: 0,0:09:07.31,0:09:09.24,main,MARGARET,0,0,0,,Nào!
+Dialogue: 0,0:09:09.65,0:09:15.41,main,MARGARET,0,0,0,,Ông đã bảo muốn nhìn thấy tôi\Nvui vẻ cùng Tinh Thể Xanh cơ mà!
+Dialogue: 0,0:09:16.63,0:09:19.96,main,MARGARET,0,0,0,,Ông mà chết bây giờ thì làm sao nhìn thấy được chứ!
+Dialogue: 0,0:09:33.58,0:09:35.18,main,CEO,0,0,0,,Gì đây?
+Dialogue: 0,0:09:35.18,0:09:38.60,main,CEO,0,0,0,,Đừng có đổ tro tàn lên bàn làm việc của tôi nữa.
+Dialogue: 0,0:09:45.63,0:09:48.17,main,MARGARET,0,0,0,,Ở đây đợi nhé, Acorn.
+Dialogue: 0,0:09:52.04,0:09:54.25,main,MARGARET,0,0,0,,Tôi muốn gia nhập Tinh Thể Xanh!
+Dialogue: 0,0:10:01.18,0:10:02.66,main,MARGARET,0,0,0,,Hả?
+Dialogue: 0,0:10:03.88,0:10:06.21,main,ELSIE,0,0,0,,Bọn họ xuất phát mất rồi.
+Dialogue: 0,0:10:08.24,0:10:09.46,main,ELSIE,0,0,0,,Đuổi theo họ đi.
+Dialogue: 0,0:10:09.46,0:10:11.06,main,ELSIE,0,0,0,,Giờ vẫn còn kịp bắt kịp đấy.
+Dialogue: 0,0:10:16.50,0:10:21.27,main,ELSIE,0,0,0,,Nhiệm vụ lần này là giải quyết rắc rối\Nđang xảy ra tại năm ngôi làng.
+Dialogue: 0,0:10:21.27,0:10:23.81,main,ELSIE,0,0,0,,Nếu thấy làm không nổi\Nthì cứ rút lui ngay nhé.
+Dialogue: 0,0:10:23.81,0:10:25.91,main,ELSIE,0,0,0,,Mạng sống của cô quý giá hơn tiền bạc nhiều.
+Dialogue: 0,0:10:26.64,0:10:30.40,main,ELSIE,0,0,0,,Cô cứ mang theo trang bị mạo hiểm giả\Nthường dùng của mình đi.
+Dialogue: 0,0:10:33.71,0:10:36.37,main,ELSIE,0,0,0,,Họ đang đi về hướng tây dọc con đường lớn.
+Dialogue: 0,0:10:36.65,0:10:38.78,main,ELSIE,0,0,0,,Cứ bám theo đường đó là cô sẽ đuổi kịp.
+Dialogue: 0,0:10:46.01,0:10:49.29,main,ELSIE,0,0,0,,Chào mừng đến với Tinh Thể Xanh nhé, Margaret.
+Dialogue: 0,0:10:51.59,0:10:53.47,main,REIN,0,0,0,,Định hướng sắp tới của chúng ta sao?
+Dialogue: 0,0:10:53.47,0:10:58.60,main,ELSIE,0,0,0,,Đúng vậy. Chuyện này liên quan mật thiết\Ntới nhiệm vụ mấy đứa sắp lên đường đấy.
+Dialogue: 0,0:10:58.98,0:11:03.43,main,ELSIE,0,0,0,,Rein, chị muốn cậu tạm ngưng\Nlàm ma pháp sư ban phước.
+Dialogue: 0,0:11:03.71,0:11:04.43,main,REIN,0,0,0,,Hả?
+Dialogue: 0,0:11:04.43,0:11:09.50,main,ELSIE,0,0,0,,Hãy giấu kín mấy phép cường hóa khủng khiếp\Ncủa cậu đi hết mức có thể.
+Dialogue: 0,0:11:09.50,0:11:14.06,main,ELSIE,0,0,0,,Chúng ta cần trì hoãn việc tiếng tăm của nó\Nlan rộng càng lâu càng tốt.
+Dialogue: 0,0:11:14.06,0:11:19.85,main,ELSIE,0,0,0,,Nếu bất đắc dĩ phải cường hóa đồ cho người ngoài,\Nthì chỉ giới hạn ở mức cộng hai thôi.
+Dialogue: 0,0:11:19.85,0:11:24.08,main,ELSIE,0,0,0,,Lefaid và mấy thanh kiếm cường hóa của cậu\Nrất dễ gây chú ý, nên cấm dùng đấy.
+Dialogue: 0,0:11:24.08,0:11:25.88,main,REIN,0,0,0,,Kh-Khoan đã nào!
+Dialogue: 0,0:11:25.88,0:11:29.91,main,REIN,0,0,0,,Không có phép cường hóa của tôi,\Nthì tôi chỉ là một mạo hiểm giả tập sự thôi!
+Dialogue: 0,0:11:29.91,0:11:30.79,main,ELSIE,0,0,0,,Ừ, chị biết chứ.
+Dialogue: 0,0:11:30.79,0:11:31.93,main,REIN,0,0,0,,Đúng không nào?
+Dialogue: 0,0:11:31.93,0:11:38.84,main,ELSIE,0,0,0,,Nhưng cậu vẫn chưa sẵn sàng để\Nkiểm soát thứ sức mạnh khổng lồ như thế.
+Dialogue: 0,0:11:39.19,0:11:42.60,main,ELSIE,0,0,0,,Nên cứ ngoan ngoãn nghe theo quy định của chị\Ncho tới khi chị cho phép đi.
+Dialogue: 0,0:11:45.03,0:11:46.25,main,LILY,0,0,0,,Anh ấy vốn đã ngoan ngoãn sẵn rồi mà.
+Dialogue: 0,0:11:46.96,0:11:49.02,main,LILY,0,0,0,,Nhưng tại sao lại là lúc này?
+Dialogue: 0,0:11:49.28,0:11:53.42,main,ELSIE,0,0,0,,Chị biết. Đáng ra chị phải nói sớm hơn,
+Dialogue: 0,0:11:53.42,0:11:56.97,main,ELSIE,0,0,0,,nhưng tình thế đã thay đổi\Nvà suy nghĩ của chị cũng khác trước rồi.
+Dialogue: 0,0:11:57.31,0:12:01.03,main,ELSIE,0,0,0,,Suy cho cùng thì chị cũng đâu thể\Ntrông chừng mấy đứa mãi được.
+Dialogue: 0,0:12:01.38,0:12:05.90,main,ELSIE,0,0,0,,Rein, từ giờ trở đi cậu hãy sống như một\Nmạo hiểm giả tân thủ
+Dialogue: 0,0:12:05.90,0:12:07.04,main,ELSIE,0,0,0,,chẳng có điểm mạnh nào đi nhé.
+Dialogue: 0,0:12:07.04,0:12:08.83,italics,REIN/ID,0,0,0,,Thế này thì toang rồi!
+Dialogue: 0,0:12:08.83,0:12:12.89,italics,REIN/ID,0,0,0,,Trước giờ mình toàn giúp mọi người bằng cách\Ncường hóa trang bị điên cuồng,
+Dialogue: 0,0:12:12.89,0:12:15.77,italics,REIN/ID,0,0,0,,giờ lại chẳng được làm thế nữa sao?
+Dialogue: 0,0:12:15.77,0:12:16.80,main,LILY,0,0,0,,Gì thế?
+Dialogue: 0,0:12:16.80,0:12:21.30,italics,REIN/ID,0,0,0,,Ánh mắt khinh bỉ y hệt đang nhìn xuống\Nmột thằng ngốc hậu đậu kìa!
+Dialogue: 0,0:12:21.30,0:12:24.09,italics,REIN/ID,0,0,0,,Nếu mình không chứng minh mình là đồng đội đáng tin\Nchứ không phải thằng ngốc vô dụng,
+Dialogue: 0,0:12:24.09,0:12:26.50,italicstop,REIN/ID,0,0,0,,mình sẽ biến thành gánh nặng không thể chịu nổi
+Dialogue: 0,0:12:24.39,0:12:25.33,main,LILY,0,0,0,,Rein?
+Dialogue: 0,0:12:25.78,0:12:27.57,main,LILY,0,0,0,,Rein, cậu có đang nghe không đấy?
+Dialogue: 0,0:12:26.50,0:12:29.95,italicstop,REIN/ID,0,0,0,,chỉ biết phá đám kế hoạch của đồng đội\Ndù bản thân chẳng tích sự gì mất!
+Dialogue: 0,0:12:27.57,0:12:30.53,main,MARGARET,0,0,0,,Biết đâu cậu ấy sẽ tỉnh táo lại\Nnếu mình hát bài "Ánh Đom Đóm" đấy.
+Dialogue: 0,0:12:30.53,0:12:31.79,main,LILY,0,0,0,,"Ánh Đom Đóm" á?
+Dialogue: 0,0:12:31.79,0:12:32.84,main,MIRABELLE,0,0,0,,Em biết bài đó.
+Dialogue: 0,0:12:32.84,0:12:34.95,main,LILY,0,0,0,,Tôi cũng hát được bài đấy.
+Dialogue: 0,0:12:34.95,0:12:40.49,italics,ALL,0,0,0,,Ánh sáng đom đóm
+Dialogue: 0,0:12:40.49,0:12:45.76,italics,MIRABELLE & MARGARET,0,0,0,,Tuyết bên khung cửa
+Dialogue: 0,0:12:45.76,0:12:56.58,italics,MIRABELLE,0,0,0,,Tháng ngày miệt mài đèn sách
+Dialogue: 0,0:12:45.77,0:12:56.58,italicstop,ALL,0,0,0,,La-la la-la la-la
+Dialogue: 0,0:13:00.51,0:13:02.81,main,REIN,0,0,0,,M-Mấy cô vừa hát bài gì thế?
+Dialogue: 0,0:13:02.81,0:13:04.07,main,MIRABELLE,0,0,0,,"Ánh Đom Đóm" ạ.
+Dialogue: 0,0:13:04.07,0:13:07.93,main,REIN,0,0,0,,"Ánh Đom Đóm" á? Sao tự dưng lại hát bài đó?
+Dialogue: 0,0:13:07.93,0:13:09.53,main,LILY,0,0,0,,Bọn tôi vừa giải thích xong đấy.
+Dialogue: 0,0:13:09.53,0:13:11.14,main,MARGARET,0,0,0,,Cậu chẳng chịu nghe gì cả à?
+Dialogue: 0,0:13:11.14,0:13:14.40,main,REIN,0,0,0,,Th-Thôi bỏ qua đi, có món trang bị nào\Ncủa mấy cô mà tôi quên cường hóa không?
+Dialogue: 0,0:13:14.40,0:13:16.07,main,REIN,0,0,0,,Có thì nói ngay đi! Tôi cường hóa liền cho!
+Dialogue: 0,0:13:16.07,0:13:18.06,main,REIN,0,0,0,,Suy cho cùng chỉ có mình tôi làm được chuyện đó mà!
+Dialogue: 0,0:13:18.06,0:13:18.84,main,LILY,0,0,0,,Không có.
+Dialogue: 0,0:13:18.84,0:13:19.65,main,MARGARET,0,0,0,,Không.
+Dialogue: 0,0:13:19.65,0:13:22.16,main,MIRABELLE,0,0,0,,Anh đã cường hóa hết đồ cho em rồi ạ. Cảm ơn anh.
+Dialogue: 0,0:13:22.38,0:13:24.72,main,MARGARET,0,0,0,,À mà cậu có hâm nóng cái bánh bao kia chưa?
+Dialogue: 0,0:13:24.72,0:13:27.14,main,LILY,0,0,0,,Rồi, ngon tuyệt cú mèo luôn.
+Dialogue: 0,0:13:27.14,0:13:28.58,main,MIRABELLE,0,0,0,,Bánh gì thế ạ?
+Dialogue: 0,0:13:28.58,0:13:31.38,main,LILY,0,0,0,,Đó đâu phải bánh bao thường đâu.
+Dialogue: 0,0:13:31.38,0:13:32.10,main,MIRABELLE,0,0,0,,Thật sao ạ?
+Dialogue: 0,0:13:32.10,0:13:35.00,main,LILY,0,0,0,,Em đoán xem bên trong nhân gì?\NCâu đố bánh bao đây!
+Dialogue: 0,0:13:35.28,0:13:37.70,main,REIN,0,0,0,,Kh-Khoan đã, đợi tôi với!
+Dialogue: 0,0:13:40.61,0:13:43.13,top,SIGN,0,0,0,,QUÁN TRỌ IWAYAMA
+Dialogue: 0,0:13:40.94,0:13:43.13,top,SIGN,0,0,0,,HOAN NGHÊNH MẠO HIỂM GIẢ
+Dialogue: 0,0:13:41.73,0:13:43.13,main,LILY,0,0,0,,Xin hỏi có ai không ạ.
+Dialogue: 0,0:13:43.13,0:13:47.26,top,REIN,0,0,0,,Này, mấy cô có nhớ ra món nào tôi quên cường hóa chưa?
+Dialogue: 0,0:13:43.88,0:13:45.53,main,LILY,0,0,0,,Xin hỏi có ai không ạ.
+Dialogue: 0,0:13:46.51,0:13:48.05,main,LILY,0,0,0,,Không có ai ở đây sao?
+Dialogue: 0,0:13:47.47,0:13:48.47,top,MIRABELLE,0,0,0,,Không ạ.
+Dialogue: 0,0:13:48.47,0:13:51.11,main,MARGARET,0,0,0,,Xin hỏi có ai không ạ!
+Dialogue: 0,0:13:53.66,0:13:54.63,main,INNKEEPER,0,0,0,,Hả?
+Dialogue: 0,0:13:54.63,0:13:58.48,main,INNKEEPER,0,0,0,,Khách tới sao? Lẽ ra mấy cháu phải gọi bà chứ.
+Dialogue: 0,0:13:58.91,0:14:01.84,main,INNKEEPER,0,0,0,,Ở đây hoan nghênh mạo hiểm giả lắm nhé.
+Dialogue: 0,0:14:01.84,0:14:03.49,main,INNKEEPER,0,0,0,,Các cháu có thẻ tích điểm chưa?\NCó muốn làm một chiếc không?
+Dialogue: 0,0:14:03.75,0:14:05.59,main,LILY,0,0,0,,Chắc bọn cháu làm một thẻ cũng được ạ.
+Dialogue: 0,0:14:05.59,0:14:09.00,main,INNKEEPER,0,0,0,,Ban đêm các cháu cứ thoải mái\Nquậy tưng bừng bao nhiêu tùy thích nhé.
+Dialogue: 0,0:14:09.00,0:14:13.68,main,INNKEEPER,0,0,0,,Bà thích nghe tiếng mạo hiểm giả\Nồn ào náo nhiệt lắm.
+Dialogue: 0,0:14:14.13,0:14:17.55,main,INNKEEPER,0,0,0,,Nhưng dạo gần đây họ rụt rè quá thể.
+Dialogue: 0,0:14:17.55,0:14:21.21,main,INNKEEPER,0,0,0,,Giờ ai nấy cũng đều lễ phép ngoan ngoãn cả,
+Dialogue: 0,0:14:21.83,0:14:24.30,main,INNKEEPER,0,0,0,,làm bà cứ nhớ mãi ngày xưa.
+Dialogue: 0,0:14:25.36,0:14:27.96,main,MARGARET,0,0,0,,Tôi nghĩ chắc tại tai bà cụ lãng rồi thôi.
+Dialogue: 0,0:14:27.96,0:14:28.66,main,LILY,0,0,0,,Này.
+Dialogue: 0,0:14:30.58,0:14:33.85,main,REIN,0,0,0,,Mirabelle, anh chưa từng thấy con dao đó bao giờ!
+Dialogue: 0,0:14:33.85,0:14:37.15,main,REIN,0,0,0,,Anh chưa cường—ý là chưa làm\Ncái chuyện đó với nó phải không?
+Dialogue: 0,0:14:37.15,0:14:39.86,main,MIRABELLE,0,0,0,,Cây này không cần đâu ạ.
+Dialogue: 0,0:14:39.86,0:14:42.87,main,REIN,0,0,0,,Đừng khách sáo! Chúng ta là đồng đội mà, nhỉ?
+Dialogue: 0,0:14:42.87,0:14:45.11,main,MIRABELLE,0,0,0,,Em sẽ không dùng đến nó đâu.
+Dialogue: 0,0:14:45.11,0:14:46.41,main,REIN,0,0,0,,Không dùng sao?
+Dialogue: 0,0:14:48.58,0:14:51.17,flashback,BROTHER 6,0,0,0,,Là một thành viên trong đại gia đình sát thủ tám người,
+Dialogue: 0,0:14:51.17,0:14:54.41,flashback,BROTHER 6,0,0,0,,em hãy dùng nó giết thật nhiều người\Ncho mẹ vui lòng nhé!
+Dialogue: 0,0:14:56.11,0:15:02.70,main,MIRABELLE,0,0,0,,Em sẽ không giết ai nữa đâu,\Nnên em sẽ không bao giờ dùng đến nó.
+Dialogue: 0,0:15:03.24,0:15:07.73,main,MIRABELLE,0,0,0,,Nhưng đây là quà các anh trai tặng,\Nnên em vẫn giữ bên mình.
+Dialogue: 0,0:15:10.72,0:15:13.22,top,SIGN,0,0,0,,QUÁN TRỌ IWAYAMA
+Dialogue: 0,0:15:13.74,0:15:15.11,main,MIRABELLE,0,0,0,,Ngon quá ạ.
+Dialogue: 0,0:15:15.11,0:15:17.49,main,LILY,0,0,0,,Tôi thích món tempura này ghê.
+Dialogue: 0,0:15:17.49,0:15:19.75,main,MARGARET,0,0,0,,Món sashimi này ngon tuyệt!
+Dialogue: 0,0:15:19.75,0:15:21.49,main,LILY,0,0,0,,Không biết đây là cá gì nhỉ.
+Dialogue: 0,0:15:22.30,0:15:23.53,main,LILY,0,0,0,,À đúng rồi.
+Dialogue: 0,0:15:24.35,0:15:26.73,main,LILY,0,0,0,,Rein, lúc nãy bọn tôi có bàn chuyện với nhau.
+Dialogue: 0,0:15:27.07,0:15:27.74,main,REIN,0,0,0,,Thật à?
+Dialogue: 0,0:15:28.39,0:15:30.43,main,LILY,0,0,0,,Cậu có thể rời đi được rồi đấy.
+Dialogue: 0,0:15:30.43,0:15:31.33,main,REIN,0,0,0,,Hả?
+Dialogue: 0,0:15:31.56,0:15:34.45,main,LILY,0,0,0,,Bọn tôi không cần cậu nữa.
+Dialogue: 0,0:15:34.45,0:15:36.69,main,LILY,0,0,0,,Ý tôi là, tôi là mạo hiểm giả hạng S cơ mà.
+Dialogue: 0,0:15:36.69,0:15:41.96,main,LILY,0,0,0,,Một tên hạng D thảm hại chỉ biết phá hỏng kế hoạch\Ncủa đồng đội như cậu sẽ chỉ ngáng chân tôi thôi.
+Dialogue: 0,0:15:44.15,0:15:48.66,main,MIRABELLE,0,0,0,,Em cũng không cần anh nữa đâu, anh Rein.\NAnh cứ bám theo em mãi phát phiền.
+Dialogue: 0,0:15:48.66,0:15:51.25,main,MARGARET,0,0,0,,Cường hóa cũng chẳng làm được,\Nxương cốt thì vẫn gãy nát.
+Dialogue: 0,0:15:52.28,0:15:54.04,main,LILY,0,0,0,,Thế nên bọn tôi đã quyết định rồi.
+Dialogue: 0,0:15:54.71,0:15:57.19,main,LILY,0,0,0,,Rein, bọn tôi sẽ đuổi cậu đi.
+Dialogue: 0,0:15:58.60,0:16:04.67,main,INNKEEPER,0,0,0,,Thật vinh hạnh khi được tận mắt chứng kiến\Ncảnh ai đó bị đá khỏi tổ đội ngoài đời thực.
+Dialogue: 0,0:16:04.67,0:16:07.74,main,INNKEEPER,0,0,0,,Khi nào chết xuống suối vàng,\Nbà nhất định sẽ khoe chuyện này với ông nhà.
+Dialogue: 0,0:16:24.11,0:16:25.77,main,REIN,0,0,0,,Ch-Chỉ là mơ thôi sao?
+Dialogue: 0,0:16:31.52,0:16:33.30,main,MARGARET,0,0,0,,Nào, bắt đầu nhé.
+Dialogue: 0,0:16:36.11,0:16:38.39,main,LILY,0,0,0,,Giống hệt giọng cậu ta luôn! Ghét quá đi!
+Dialogue: 0,0:16:39.16,0:16:40.90,main,MARGARET,0,0,0,,Làm lại lần nữa nào.
+Dialogue: 0,0:16:50.36,0:16:54.12,main,REIN,0,0,0,,Ch-Chào mấy cô. Đang nói chuyện gì thế?
+Dialogue: 0,0:16:56.88,0:16:59.37,main,REIN,0,0,0,,M-Mọi người vẫn còn thức đúng không?
+Dialogue: 0,0:17:01.87,0:17:04.85,main,REIN,0,0,0,,Hở? Ngủ hết rồi à? Ngủ thật rồi sao?
+Dialogue: 0,0:17:05.57,0:17:07.75,main,REIN,0,0,0,,Th-Thế chúc mọi người ngủ ngon nhé.
+Dialogue: 0,0:17:15.87,0:17:19.05,main,LILY,0,0,0,,Tiếng đó định giả vờ làm tiếng ngáy đấy à?
+Dialogue: 0,0:17:21.32,0:17:24.27,main,REIN,0,0,0,,Này, biết ngay mà! Mọi người {\i1}vẫn thức{\i0}!
+Dialogue: 0,0:17:25.15,0:17:29.90,main,REIN,0,0,0,,Có chuyện gì buồn cười lắm hả?!\NSao lại trốn tôi rồi cười khúc khích thế?!
+Dialogue: 0,0:17:31.95,0:17:33.25,main,MARGARET,0,0,0,,Cậu đúng là đồ ngốc đấy, Rein.
+Dialogue: 0,0:17:34.20,0:17:36.45,main,REIN,0,0,0,,A-Ai vừa gọi tôi là đồ ngốc thế hả?!
+Dialogue: 0,0:17:36.45,0:17:39.81,main,MARGARET,0,0,0,,Ai nói thế? Mau thú nhận đi.\NKhông thấy thương cậu ấy sao?
+Dialogue: 0,0:17:39.81,0:17:40.31,main,MIRABELLE,0,0,0,,Hả?
+Dialogue: 0,0:17:40.31,0:17:40.71,main,LILY,0,0,0,,Gì?
+Dialogue: 0,0:17:40.71,0:17:42.04,main,REIN,0,0,0,,Chính là cô đấy, Margaret!
+Dialogue: 0,0:17:42.28,0:17:45.02,main,MARGARET,0,0,0,,Tôi không bao giờ dám nói xấu\NRein-sama đâu nhé.
+Dialogue: 0,0:17:45.02,0:17:46.15,main,LILY,0,0,0,,"Rein-sama" cơ đấy.
+Dialogue: 0,0:17:46.15,0:17:47.42,main,MIRABELLE,0,0,0,,Rein-sama sao ạ?
+Dialogue: 0,0:17:51.78,0:17:57.61,italics,REIN/ID,0,0,0,,H-Họ sắp đuổi cổ mình đi lần nữa rồi!
+Dialogue: 0,0:18:05.50,0:18:10.54,top,SIGN FX,0,0,0,,CẠP CẠP
+Dialogue: 0,0:18:08.25,0:18:10.54,top,SIGN FX,0,0,0,,CẠP CẠP
+Dialogue: 0,0:18:10.54,0:18:12.49,top,SIGN FX,0,0,0,,Ò Ó O
+Dialogue: 0,0:18:12.79,0:18:13.99,top,SIGN FX,0,0,0,,CHÍP CHÍP CHÍP
+Dialogue: 0,0:18:13.99,0:18:17.99,top,SIGN FX RIGHT,0,0,0,,CẠP CẠP CẠP
+Dialogue: 0,0:18:13.99,0:18:17.99,top,SIGN FX MIDDLE,0,0,0,,Ò Ó O
+Dialogue: 0,0:18:13.99,0:18:17.99,top,SIGN FX LEFT,0,0,0,,CHÍP CHÍP CHÍP
+Dialogue: 0,0:18:17.99,0:18:20.76,main,REIN,0,0,0,,Im hết đi! Tưởng bây giờ là mấy giờ rồi hả?!
+Dialogue: 0,0:18:20.76,0:18:22.00,main,LILY,0,0,0,,Chín giờ sáng rồi đấy.
+Dialogue: 0,0:18:22.00,0:18:23.95,main,REIN,0,0,0,,M-Mấy cô!
+Dialogue: 0,0:18:23.95,0:18:28.67,main,REIN,0,0,0,,Chắc đêm qua mấy cô ngủ ngon lắm nhỉ,\Nkhác hẳn tôi!
+Dialogue: 0,0:18:28.67,0:18:30.98,main,REIN,0,0,0,,Chắc mơ đẹp lắm chứ gì!
+Dialogue: 0,0:18:30.98,0:18:35.16,main,REIN,0,0,0,,Ngủ mà cũng cười ra tiếng được!\NNghe vui vẻ quá trời ha!
+Dialogue: 0,0:18:35.16,0:18:39.31,main,REIN,0,0,0,,Ước gì tôi cũng biết chế giễu người khác\Ntrong lúc ngủ như mấy cô nhỉ!
+Dialogue: 0,0:18:41.47,0:18:43.85,main,REIN,0,0,0,,Tức muốn chết đi được, khốn kiếp!
+Dialogue: 0,0:18:45.10,0:18:45.94,main,LILY,0,0,0,,Đáng sợ quá.
+Dialogue: 0,0:18:45.94,0:18:52.03,main,REIN,0,0,0,,Tôi biết rồi, biết rồi.\NMấy cô muốn đuổi tôi đi đúng không?
+Dialogue: 0,0:18:52.03,0:18:52.75,main,LILY,0,0,0,,Hả?
+Dialogue: 0,0:18:52.75,0:18:53.49,main,MARGARET,0,0,0,,Cái gì?
+Dialogue: 0,0:18:53.49,0:18:57.22,main,REIN,0,0,0,,Nhưng tôi cũng có lời muốn nói.
+Dialogue: 0,0:18:57.62,0:19:00.12,main,REIN,0,0,0,,Làm ơn đừng đuổi tôi đi!
+Dialogue: 0,0:19:02.30,0:19:08.18,main,REIN,0,0,0,,Tôi biết không có phép cường hóa\Nthì tôi chẳng tích sự gì cả.
+Dialogue: 0,0:19:08.18,0:19:11.34,main,REIN,0,0,0,,Nhưng tôi thực sự xem mọi người là bạn bè.
+Dialogue: 0,0:19:12.38,0:19:19.40,main,REIN,0,0,0,,Rồi một ngày nào đó tôi sẽ trở nên có ích như mấy cô,\Nnên làm ơn đừng đuổi tôi đi mà.
+Dialogue: 0,0:19:19.95,0:19:21.37,main,MIRABELLE,0,0,0,,Đuổi anh ấy đi á?
+Dialogue: 0,0:19:21.37,0:19:22.92,main,MARGARET,0,0,0,,Cậu ta đang nói cái gì thế?
+Dialogue: 0,0:19:22.92,0:19:24.29,main,LILY,0,0,0,,Tôi cũng chịu.
+Dialogue: 0,0:19:24.29,0:19:28.04,main,MARGARET,0,0,0,,Mà vụ cậu ta bảo không cường hóa được nữa\Nlà sao vậy?
+Dialogue: 0,0:19:28.04,0:19:31.07,main,LILY,0,0,0,,Trước lúc đi chị Elsie cấm cậu ta đấy.
+Dialogue: 0,0:19:32.27,0:19:35.64,main,LILY,0,0,0,,Vì chuyện đó mà cậu tưởng bọn tôi sẽ đuổi cậu sao?
+Dialogue: 0,0:19:35.64,0:19:38.11,main,LILY,0,0,0,,Chỉ vì cậu không còn giúp ích được\Nnhư trước nữa ấy hả?
+Dialogue: 0,0:19:38.63,0:19:41.58,main,LILY,0,0,0,,Cậu nghĩ bọn tôi là hạng mạo hiểm giả\Nsẵn sàng đá văng một người
+Dialogue: 0,0:19:41.58,0:19:44.16,main,LILY,0,0,0,,vẫn còn là đồng đội với mình mới hôm qua sao?
+Dialogue: 0,0:19:45.03,0:19:46.29,main,LILY,0,0,0,,Trả lời đi.
+Dialogue: 0,0:19:47.42,0:19:51.21,main,REIN,0,0,0,,Nhưng rõ ràng mấy cô cứ chế giễu tôi còn gì!
+Dialogue: 0,0:19:52.30,0:19:54.07,main,MIRABELLE,0,0,0,,E-Em xin lỗi ạ.
+Dialogue: 0,0:19:54.07,0:19:58.11,main,LILY,0,0,0,,Đêm qua bọn tôi chỉ đùa giỡn\Nnhư mọi khi thôi mà.
+Dialogue: 0,0:19:58.11,0:20:00.08,main,MARGARET,0,0,0,,Xin lỗi vì gọi cậu là đồ ngốc nhé.
+Dialogue: 0,0:20:00.08,0:20:02.22,main,REIN,0,0,0,,Quả nhiên {\i1}là cô{\i0} thật mà, Margaret!
+Dialogue: 0,0:20:04.10,0:20:05.04,main,LILY,0,0,0,,Nhưng Rein này...
+Dialogue: 0,0:20:05.04,0:20:07.67,main,REIN,0,0,0,,Im đi. Quên hết đi.
+Dialogue: 0,0:20:07.67,0:20:09.94,main,REIN,0,0,0,,Đằng nào mấy cô cũng chỉ chế nhạo tôi thôi.
+Dialogue: 0,0:20:09.94,0:20:11.71,main,REIN,0,0,0,,Tôi không muốn nhìn mặt mấy cô nữa.
+Dialogue: 0,0:20:11.71,0:20:17.44,main,LILY,0,0,0,,Nhưng Rein à, chính nhờ có cậu mà tôi\Nmới có thể ở đây cười nói cùng mọi người đấy.
+Dialogue: 0,0:20:17.44,0:20:18.19,main,REIN,0,0,0,,Hả?
+Dialogue: 0,0:20:18.19,0:20:21.79,main,MIRABELLE,0,0,0,,Cũng nhờ có anh mà em mới bắt đầu\Nmột cuộc sống mới.
+Dialogue: 0,0:20:21.79,0:20:23.15,main,REIN,0,0,0,,Hả? Cái gì?
+Dialogue: 0,0:20:23.15,0:20:27.54,main,MARGARET,0,0,0,,Tôi thấy rất vui khi được làm thành viên\Ncủa Tinh Thể Xanh cùng cậu.
+Dialogue: 0,0:20:27.54,0:20:28.96,main,REIN,0,0,0,,Hả? Gì cơ? Gì cơ?
+Dialogue: 0,0:20:29.28,0:20:33.93,main,LILY,0,0,0,,Rein, bọn tôi đều coi cậu là người bạn quý giá.\NChuyện đó chẳng phải quá hiển nhiên sao?
+Dialogue: 0,0:20:42.10,0:20:46.18,top,SIGN,0,0,0,,QUÁN TRỌ IWAYAMA
+Dialogue: 0,0:20:42.10,0:20:46.18,top,SIGN,0,0,0,,HOAN NGHÊNH MẠO HIỂM GIẢ
+Dialogue: 0,0:20:43.94,0:20:46.18,main,INNKEEPER,0,0,0,,Nghe có vẻ mấy cháu vui lắm nhỉ.
+Dialogue: 0,0:20:46.66,0:20:50.09,main,INNKEEPER,0,0,0,,Nhớ lại chuyện xưa làm bà thấy\Nvui trong lòng quá.
+Dialogue: 0,0:20:50.09,0:20:51.77,main,INNKEEPER,0,0,0,,Mấy cháu sắp lên đường rồi sao?
+Dialogue: 0,0:20:51.77,0:20:54.94,main,LILY,0,0,0,,Vâng. Bọn cháu có nơi cần phải đến ạ.
+Dialogue: 0,0:20:55.24,0:20:59.07,main,INNKEEPER,0,0,0,,Ra vậy. Chúc các cháu thượng lộ bình an nhé.
+Dialogue: 0,0:21:00.52,0:21:01.70,main,REIN,0,0,0,,Cảm ơn bà nhiều ạ.
+Dialogue: 0,0:21:01.70,0:21:04.26,main,INNKEEPER,0,0,0,,Lúc về nhớ ghé lại chơi nhé.
+Dialogue: 0,0:21:04.26,0:21:06.63,main,INNKEEPER,0,0,0,,Nhất định phải quay về đủ mặt cả nhóm đấy.
+Dialogue: 0,0:21:08.67,0:21:11.29,main,LILY,0,0,0,,Hả? Cậu không dùng được Lefaid á?
+Dialogue: 0,0:21:11.29,0:21:13.04,main,MARGARET,0,0,0,,Là sao cơ?
+Dialogue: 0,0:21:13.45,0:21:15.70,main,REIN,0,0,0,,Để tôi cho xem.
+Dialogue: 0,0:21:16.71,0:21:20.39,main,MARGARET,0,0,0,,Không dùng được thì cậu mang theo làm gì?
+Dialogue: 0,0:21:20.39,0:21:25.00,main,REIN,0,0,0,,Để tiện đường nhờ thợ rèn quen của chị Elsie\Nkiểm tra xem nó bị làm sao.
+Dialogue: 0,0:21:25.00,0:21:26.85,main,REIN,0,0,0,,Nó bị mắc kẹt trong túi rồi.
+Dialogue: 0,0:21:26.85,0:21:29.10,main,MARGARET,0,0,0,,Nhanh cái tay lên nào.
+Dialogue: 0,0:21:29.10,0:21:33.48,italics,LILY/ID,0,0,0,,Chúng ta có ba tháng để kiếm đủ 500 triệu.
+Dialogue: 0,0:21:33.72,0:21:38.50,italics,LILY/ID,0,0,0,,Nhất định phải hoàn thành nhiệm vụ này\Nđể bảo vệ Tinh Thể Xanh.
+Dialogue: 0,0:21:38.88,0:21:42.68,italics,LILY/ID,0,0,0,,Là người giàu kinh nghiệm nhất ở đây,\Nmình phải giữ thật bình tĩnh.
+Dialogue: 0,0:21:43.39,0:21:47.49,italics,LILY/ID,0,0,0,,Mình phải bảo vệ Tinh Thể Xanh\Nvà mái nhà nơi chúng ta thuộc về.
+Dialogue: 0,0:21:50.52,0:21:52.37,main,MIRABELLE,0,0,0,,Lefaid đang phát sáng kìa?
+Dialogue: 0,0:21:53.21,0:21:55.29,main,REIN,0,0,0,,Mấy cô còn chưa thấy hết đâu.
+Dialogue: 0,0:22:03.23,0:22:05.97,top,SIGN FX,0,0,0,,ZÈÈÈ
+Dialogue: 0,0:22:03.27,0:22:05.14,main,MIRABELLE,0,0,0,,Cả anh Rein cũng phát sáng theo luôn kìa!
+Dialogue: 0,0:22:05.97,0:22:08.94,main,REIN,0,0,0,,Mấy cô thấy thế nào?
+Dialogue: 0,0:22:08.94,0:22:09.97,main,LILY,0,0,0,,Chói mắt quá đi mất!
+Dialogue: 0,0:22:47.68,0:22:49.18,top,SIGN,0,0,0,,LILY
+Dialogue: 0,0:22:53.35,0:22:54.52,top,SIGN,0,0,0,,CÔ ẤY NÓI REIN KÌA!!
+Dialogue: 0,0:22:53.35,0:22:54.52,top,SIGN,0,0,0,,LẼ NÀO CÔ ẤY...
+Dialogue: 0,0:22:53.35,0:22:54.52,top,SIGN,0,0,0,,ĐANG NÓI VỀ MÌNH SAO?!
+Dialogue: 0,0:22:54.52,0:23:04.99,top,SIGN,0,0,0,,CUỘC SỐNG NHẬP VAI
+Dialogue: 0,0:23:15.08,0:23:15.75,top,SIGN,0,0,0,,NÀY!
+Dialogue: 0,0:23:15.75,0:23:26.13,top,SIGN,0,0,0,,{\an4}REIN XÔNG LÊN SÂN KHẤU
+Dialogue: 0,0:23:15.75,0:23:18.75,top,SIGN,0,0,0,,CÔ ĐANG NÓI VỀ TÔI ĐÚNG KHÔNG?!
+Dialogue: 0,0:23:15.75,0:23:18.75,top,SIGN,0,0,0,,LILY!!
+Dialogue: 0,0:23:18.75,0:23:19.50,top,SIGN,0,0,0,,ĐÚNG KHÔNG?!
+Dialogue: 0,0:23:19.50,0:23:20.25,top,SIGN,0,0,0,,NÀY!
+Dialogue: 0,0:23:20.25,0:23:21.00,top,SIGN,0,0,0,,LILY!!
+Dialogue: 0,0:23:21.00,0:23:21.75,top,SIGN,0,0,0,,NÀY!
+Dialogue: 0,0:23:21.75,0:23:22.51,top,SIGN,0,0,0,,NÀY!!
+Dialogue: 0,0:23:22.51,0:23:23.26,top,SIGN,0,0,0,,LILY!!
+Dialogue: 0,0:23:23.26,0:23:24.01,top,SIGN,0,0,0,,NÀY!!
+Dialogue: 0,0:23:24.01,0:23:24.76,top,SIGN,0,0,0,,ĐÚNG THẾ CÒN GÌ?!
+Dialogue: 0,0:23:24.76,0:23:25.51,top,SIGN,0,0,0,,NÀY!!
+Dialogue: 0,0:23:25.51,0:23:26.13,top,SIGN,0,0,0,,LILY!!
+Dialogue: 0,0:23:28.05,0:23:30.64,top,SIGN,0,0,0,,CUỘC SỐNG NHẬP VAI
+Dialogue: 0,0:23:28.05,0:23:28.80,top,SIGN,0,0,0,,NÀY!
+Dialogue: 0,0:23:28.80,0:23:29.55,top,SIGN,0,0,0,,LILY!!
+Dialogue: 0,0:23:29.55,0:23:30.30,top,SIGN,0,0,0,,NÀY!
+Dialogue: 0,0:23:30.30,0:23:30.64,top,SIGN,0,0,0,,LILY!!
+Dialogue: 0,0:23:35.39,0:23:40.19,top,SIGN,0,0,0,,LAO TỚI
+Dialogue: 0,0:23:35.39,0:23:40.19,top,SIGN,0,0,0,,{\an7}LILY!!
+Dialogue: 0,0:23:35.39,0:23:40.19,top,SIGN,0,0,0,,{\an9}LILY!!
+Dialogue: 0,0:23:35.39,0:23:40.19,top,SIGN,0,0,0,,{\an5}TINH THỂ XANH XÔNG LÊN SÂN KHẤU!\N{\fs13\i1}Phụ đề Việt ngữ: Amtia(NOFACE){\i0}

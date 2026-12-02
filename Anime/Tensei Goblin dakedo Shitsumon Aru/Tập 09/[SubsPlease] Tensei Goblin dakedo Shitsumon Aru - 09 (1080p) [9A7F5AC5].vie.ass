@@ -1,0 +1,330 @@
+﻿[Script Info]
+Title: Vietnamese Fansub (VietSub by Amtia(NOFACE))
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+ScaledBorderAndShadow: yes
+Video Aspect Ratio: 0
+Video Zoom: 8
+YCbCr Matrix: TV.601
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Main,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Italics,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback_Italics,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Narration,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Main - Top,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Italics - Top,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback - Top,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback_Italics - Top,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Sign_Basic,Segoe UI,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:19.08,0:00:19.99,Sign_Basic,text,0,0,0,,HẮC DIỄM
+Dialogue: 0,0:00:24.35,0:00:25.49,Main,Akira,0,0,0,,Cậu có sao không?!
+Dialogue: 0,0:00:26.46,0:00:27.86,Main,Echigoya VIII,0,0,0,,Thôn trưởng!
+Dialogue: 0,0:00:27.86,0:00:29.07,Main,Akira,0,0,0,,Chuyện gì đã xảy ra?
+Dialogue: 0,0:00:29.42,0:00:35.84,Sign_Basic,text,0,0,0,,ĐẠI TRỊ LIỆU
+Dialogue: 0,0:00:29.41,0:00:30.85,Main,Echigoya VIII,0,0,0,,Em không rõ nữa!
+Dialogue: 0,0:00:30.85,0:00:33.48,Main,Echigoya VIII,0,0,0,,Tự dưng lũ rồng từ trên trời giáng xuống!
+Dialogue: 0,0:00:33.48,0:00:35.85,Main,Akira,0,0,0,,Được rồi. Chắc nhóc sợ lắm nhỉ.
+Dialogue: 0,0:00:35.85,0:00:39.91,Italics,Akira,0,0,0,,Mấy con rồng này đủ sức hạ gục\Nmột cao thủ cỡ Kainas sao?
+Dialogue: 0,0:00:40.31,0:00:42.55,Italics,Akira,0,0,0,,Mà vết thương này đáng lẽ không nên\Nchữa lâu lành đến thế chứ.
+Dialogue: 0,0:00:42.55,0:00:44.65,Italics,Akira,0,0,0,,Hồi ở chỗ Izyz cũng y hệt vậy.
+Dialogue: 0,0:00:44.95,0:00:48.99,Main,Kainas,0,0,0,,Có kẻ nào đó đang điều khiển lũ rồng.
+Dialogue: 0,0:01:01.36,0:01:03.65,Main,Karen,0,0,0,,Nhanh lên! Đi lối này, mau lên!
+Dialogue: 0,0:01:14.59,0:01:16.33,Main,Eunomia,0,0,0,,Chlo!
+Dialogue: 0,0:01:24.82,0:01:26.07,Main,Hanzo VII,0,0,0,,Đừng lo.
+Dialogue: 0,0:01:26.40,0:01:28.25,Main,Hanzo VII,0,0,0,,Sau khi trận chiến này kết thúc...
+Dialogue: 0,0:01:40.75,0:01:42.26,Main,Genesis,0,0,0,,Chà.
+Dialogue: 0,0:01:42.26,0:01:44.91,Main,Genesis,0,0,0,,Ngươi là con goblin mạnh nhất\Nmà ta từng gặp đấy.
+Dialogue: 0,0:02:02.20,0:02:04.72,Main,Genesis,0,0,0,,Nào, Izyz đang ở đâu?
+Dialogue: 0,0:02:15.11,0:02:16.35,Main,Chloe,0,0,0,,Không thể nào.
+Dialogue: 0,0:02:18.36,0:02:19.73,Main,Chloe,0,0,0,,Hanzo?
+Dialogue: 0,0:02:21.99,0:02:32.08,Sign_Basic,title,0,0,0,,CHUYỂN SINH THÀNH GOBLIN\NTHÌ CÓ CÂU HỎI GÌ KHÔNG?
+Dialogue: 0,0:03:54.42,0:04:00.17,Sign_Basic,text,0,0,0,,{\pos(608,305)\an3}TẬP 9: BỊ ĐẤNG SÁNG TẠO TẤN CÔNG\NTHÌ CÓ CÂU HỎI GÌ KHÔNG?
+Dialogue: 0,0:03:54.42,0:03:55.60,Flashback - Top,Chloe,0,0,0,,Hanzo.
+Dialogue: 0,0:03:56.00,0:03:58.08,Flashback - Top,Chloe,0,0,0,,Cảm ơn cậu vì chuyện lúc nãy nhé.
+Dialogue: 0,0:03:58.08,0:04:00.50,Flashback - Top,Hanzo III,0,0,0,,Cô Chloe lúc nãy tuyệt vời lắm ạ!
+Dialogue: 0,0:04:01.07,0:04:02.41,Flashback,Chloe,0,0,0,,Tôi thấy sợ.
+Dialogue: 0,0:04:02.92,0:04:06.22,Flashback,Hanzo III,0,0,0,,Chỉ cần một câu đó thôi là cô đã\Nlàm thay đổi hoàn toàn bầu không khí rồi!
+Dialogue: 0,0:04:07.38,0:04:09.15,Flashback,Chloe,0,0,0,,Cậu nói cũng đúng thật.
+Dialogue: 0,0:04:09.15,0:04:14.48,Flashback,Hanzo III,0,0,0,,Cô đóng vai công chúa, nên tự nhiên em cũng thấy\Nmình giống như một hiệp sĩ vậy.
+Dialogue: 0,0:04:14.48,0:04:16.39,Flashback,Hanzo III,0,0,0,,Ý tưởng của thôn trưởng đỉnh thật!
+Dialogue: 0,0:04:16.39,0:04:20.19,Flashback,Hanzo III,0,0,0,,Ngài ấy nhìn ra ngay là cô\Nhợp vai đó tuyệt đối luôn!
+Dialogue: 0,0:04:20.19,0:04:21.51,Flashback,Chloe,0,0,0,,Cũng đúng.
+Dialogue: 0,0:04:22.09,0:04:25.46,Flashback,Chloe,0,0,0,,Công nhận cậu ta tinh mắt thật\Nkhi nhìn ra được tài năng của tôi.
+Dialogue: 0,0:04:29.31,0:04:33.78,Flashback,Hanzo III,0,0,0,,Em rất sẵn lòng làm hiệp sĩ\Ncủa cô lần nữa đấy, cô Chloe.
+Dialogue: 0,0:04:37.03,0:04:39.31,Flashback,Chloe,0,0,0,,À, tôi nhớ ra rồi! Cậu đứng chờ đấy nhé!
+Dialogue: 0,0:04:39.31,0:04:41.28,Flashback,Hanzo III,0,0,0,,Hả? Cô Chloe?
+Dialogue: 0,0:04:41.28,0:04:44.51,Flashback,Chloe,0,0,0,,Tự dưng tôi nhớ ra công chúa\Nthường tặng gì cho hiệp sĩ của mình rồi!
+Dialogue: 0,0:05:30.98,0:05:33.15,Flashback,Chloe,0,0,0,,Akira!
+Dialogue: 0,0:05:34.01,0:05:37.11,Flashback,Akira,0,0,0,,Chloe! Ba ngày qua cô đi đâu thế?
+Dialogue: 0,0:05:37.84,0:05:39.97,Flashback,Chloe,0,0,0,,Tôi chỉ đi tìm chút đồ thôi.
+Dialogue: 0,0:05:39.97,0:05:42.40,Flashback,Chloe,0,0,0,,Kệ chuyện đó đi. Hanzo đâu rồi?
+Dialogue: 0,0:05:42.40,0:05:43.55,Flashback,Akira,0,0,0,,Hanzo á?
+Dialogue: 0,0:05:43.55,0:05:45.50,Flashback,Chloe,0,0,0,,Tôi có thứ muốn tặng cậu ấy.
+Dialogue: 0,0:05:45.50,0:05:48.55,Flashback,Akira,0,0,0,,Giờ làng có Hanzo đời mới rồi. Đang ở đằng kia kìa.
+Dialogue: 0,0:05:49.49,0:05:50.40,Flashback,Chloe,0,0,0,,Hả?
+Dialogue: 0,0:06:07.03,0:06:11.38,Flashback,Akira,0,0,0,,Đối với loài goblin, ba ngày là khoảng thời gian rất dài.
+Dialogue: 0,0:06:28.61,0:06:30.53,Sign_Basic,text,0,0,0,,HANZO
+Dialogue: 0,0:06:47.16,0:06:49.70,Main,Hanzo III,0,0,0,,Cô Chloe không sao chứ ạ?
+Dialogue: 0,0:06:52.23,0:06:53.24,Main,Chloe,0,0,0,,Ừ, không sao.
+Dialogue: 0,0:06:53.69,0:06:57.09,Main,Hanzo III,0,0,0,,Chỗ này cứ giao cho em, cô mau lánh đến nơi an toàn đi.
+Dialogue: 0,0:06:57.39,0:06:59.27,Main,Chloe,0,0,0,,Tôi cũng sẽ chiến đấu!
+Dialogue: 0,0:06:59.45,0:07:02.94,Main,Hanzo III,0,0,0,,Đây là nhiệm vụ của em, hiệp sĩ của cô mà!
+Dialogue: 0,0:07:05.08,0:07:05.99,Main,Hanzo III,0,0,0,,Được không ạ?
+Dialogue: 0,0:07:08.20,0:07:09.79,Main,Chloe,0,0,0,,Được thôi!
+Dialogue: 0,0:07:10.70,0:07:12.54,Main,Hanzo VII,0,0,0,,Em gọi ngài là "tiền bối" được không?
+Dialogue: 0,0:07:12.54,0:07:14.11,Main,Hanzo III,0,0,0,,Cũng được đấy.
+Dialogue: 0,0:07:14.11,0:07:17.04,Main,Hanzo VII,0,0,0,,Thưa tiền bối, hiện tại thôn trưởng không có ở đây.
+Dialogue: 0,0:07:17.04,0:07:20.95,Main,Hanzo III,0,0,0,,Vậy thì hai anh em ta đành phải\Ndốc toàn lực trong trận này thôi.
+Dialogue: 0,0:07:20.95,0:07:24.00,Main,Hanzo VII,0,0,0,,Vâng! Ít nhất cũng phải\Ncầm chân được ả ta!
+Dialogue: 0,0:07:28.67,0:07:29.88,Sign_Basic,text,0,0,0,,PHÂN THÂN BÓNG TỐI
+Dialogue: 0,0:07:44.01,0:07:45.56,Main,Hanzo III,0,0,0,,Lần này trúng chưa nhỉ?
+Dialogue: 0,0:07:47.73,0:07:49.15,Main,Hanzo VII,0,0,0,,Không ăn thua sao?
+Dialogue: 0,0:07:49.15,0:07:50.56,Main,Hanzo III,0,0,0,,Thế này thì phạm luật quá rồi!
+Dialogue: 0,0:08:03.75,0:08:05.62,Main,Chloe,0,0,0,,Hanzo!
+Dialogue: 0,0:08:09.54,0:08:12.88,Main,Chloe,0,0,0,,Công chúa nay ban tặng\Nthanh kiếm này cho hiệp sĩ của mình!
+Dialogue: 0,0:08:28.56,0:08:30.44,Main,Hanzo VII,0,0,0,,Đỉnh lắm, tiền bối!
+Dialogue: 0,0:08:30.44,0:08:31.77,Main,Hanzo III,0,0,0,,Xong đời ả chưa?!
+Dialogue: 0,0:08:38.09,0:08:39.55,Main,Chloe,0,0,0,,Hanzo!
+Dialogue: 0,0:08:46.49,0:08:48.10,Main,Genesis,0,0,0,,Ngươi mạnh đấy.
+Dialogue: 0,0:08:48.83,0:08:51.65,Main,Genesis,0,0,0,,Ta sẽ tha mạng cho ngươi coi như phần thưởng.
+Dialogue: 0,0:08:52.81,0:08:55.34,Main,Genesis,0,0,0,,Ngươi có thể nhân bản cả người khác\Nbằng Phân Thân Bóng Tối sao?
+Dialogue: 0,0:08:55.34,0:08:57.24,Main,Genesis,0,0,0,,Có khi đó là kỹ năng độc nhất đấy.
+Dialogue: 0,0:08:58.25,0:09:00.65,Italics,Chloe,0,0,0,,Hẳn đây mới là chân thân của ả ta.
+Dialogue: 0,0:09:01.66,0:09:05.07,Main,Genesis,0,0,0,,Ta chỉ nói đúng một lần thôi,\Nnên lắng tai mà nghe cho kỹ.
+Dialogue: 0,0:09:05.79,0:09:07.53,Main,Genesis,0,0,0,,Đứa trẻ kia đang ở đâu?
+Dialogue: 0,0:09:18.28,0:09:21.58,Main,Chloe,0,0,0,,S-Sao mình không cử động được?
+Dialogue: 0,0:09:22.04,0:09:25.49,Main,Genesis,0,0,0,,Thôi kệ, để ta đi hỏi kẻ khác vậy.
+Dialogue: 0,0:09:29.88,0:09:31.08,Main,Genesis,0,0,0,,Tạm biệt nhé.
+Dialogue: 0,0:09:37.12,0:09:39.31,Main,Eirene,0,0,0,,Đưa Hanzo mau rút khỏi đây đi.
+Dialogue: 0,0:09:39.31,0:09:42.33,Main,Eirene,0,0,0,,Tên địch đó có gì đó cực kỳ bất thường!
+Dialogue: 0,0:09:45.56,0:09:47.02,Main,Chloe,0,0,0,,Ả biến trở lại rồi sao?
+Dialogue: 0,0:09:47.02,0:09:49.23,Main,Genesis,0,0,0,,Ngươi hiểu nhanh đấy.
+Dialogue: 0,0:09:49.23,0:09:51.40,Main,Genesis,0,0,0,,Tiếc là các ngươi lại quay về vạch xuất phát rồi.
+Dialogue: 0,0:09:51.70,0:09:54.99,Main,Genesis,0,0,0,,Chà, bắt đầu thấy phiền rồi đây.
+Dialogue: 0,0:09:54.99,0:09:58.10,Main,Genesis,0,0,0,,Ta sẽ dọn sạch các ngươi\Nrồi tự đi tìm thằng nhóc đó vậy.
+Dialogue: 0,0:10:00.77,0:10:02.10,Main,Akira,0,0,0,,Dừng tay lại được rồi đấy!
+Dialogue: 0,0:10:17.24,0:10:20.04,Main,Genesis,0,0,0,,Ngươi lại là... hạng gì đây?
+Dialogue: 0,0:10:21.11,0:10:22.54,Main,Akira,0,0,0,,Tôi là Akira.
+Dialogue: 0,0:10:22.96,0:10:24.79,Main,Akira,0,0,0,,Thôn trưởng của ngôi làng này.
+Dialogue: 0,0:10:31.95,0:10:35.16,Main,Akira,0,0,0,,Đây là làng của chúng tôi.\NMong cô hãy rời khỏi đây.
+Dialogue: 0,0:10:35.52,0:10:37.78,Main,Genesis,0,0,0,,Chỉ là một con goblin mà cũng mạnh miệng gớm nhỉ.
+Dialogue: 0,0:10:37.78,0:10:39.95,Main,Akira,0,0,0,,Đây là yêu cầu chính thức.
+Dialogue: 0,0:10:39.95,0:10:42.50,Main,Akira,0,0,0,,Nếu cô không tuân theo,\Ntôi đành phải dùng vũ lực đấy.
+Dialogue: 0,0:10:42.50,0:10:44.41,Main,Genesis,0,0,0,,Ta cũng muốn xem ngươi làm được gì.
+Dialogue: 0,0:10:44.41,0:10:45.58,Sign_Basic,text,0,0,0,,THÁM THỊ NHÃN
+Dialogue: 0,0:10:47.04,0:10:49.00,Sign_Basic,text,0,0,0,,GENESIS
+Dialogue: 0,0:10:49.00,0:10:51.54,Italics,Akira,0,0,0,,Nghe tên lại giống thêm một kỹ năng\Nphi lý nữa rồi.
+Dialogue: 0,0:10:57.75,0:11:00.41,Italics,Akira,0,0,0,,Nguy hiểm thật. Cô ta cố tình dụ mình vào bẫy.
+Dialogue: 0,0:11:01.56,0:11:04.27,Main,Genesis,0,0,0,,Ngươi còn phiền phức hơn cả Kẻ Cuối Cùng nữa.
+Dialogue: 0,0:11:04.27,0:11:06.05,Main,Akira,0,0,0,,Cô quen con goblin đó sao?
+Dialogue: 0,0:11:06.05,0:11:08.68,Main,Genesis,0,0,0,,Một kẻ yếu ớt như thế? Sao ta phải quen chứ?
+Dialogue: 0,0:11:08.68,0:11:11.49,Italics,Akira,0,0,0,,Nghe cách cô ta nói thì rõ ràng\Ncô ta biết điều gì đó.
+Dialogue: 0,0:11:11.89,0:11:15.06,Italics,Akira,0,0,0,,Nhưng cứ đánh kiểu này,\Nliệu mình có thắng nổi không?
+Dialogue: 0,0:11:15.36,0:11:17.38,Italics,Akira,0,0,0,,Không biết bên kia thế nào rồi nhỉ.
+Dialogue: 0,0:11:22.73,0:11:24.07,Main,Izyz,0,0,0,,Mẹ.
+Dialogue: 0,0:11:24.90,0:11:26.08,Main,Akira,0,0,0,,"Mẹ" á?
+Dialogue: 0,0:11:28.75,0:11:30.75,Main,Izyz,0,0,0,,C-Cậu làm gì {\i1}ở đây{\i0} thế?
+Dialogue: 0,0:11:30.75,0:11:32.79,Main,Akira,0,0,0,,Tôi là phân thân bóng tối.
+Dialogue: 0,0:11:32.79,0:11:35.92,Main,Akira,0,0,0,,Tôi đã để mắt canh chừng anh\Ntừ lúc bản thể chính của tôi xuất hiện rồi.
+Dialogue: 0,0:11:35.92,0:11:40.84,Main,Akira,0,0,0,,Nếu lũ rồng cứ liên tục tấn công,\Ndù muốn hay không tôi vẫn phải nghi anh có liên quan.
+Dialogue: 0,0:11:42.64,0:11:44.89,Main,Izyz,0,0,0,,Chà, cậu cũng lanh lợi phết nhỉ?
+Dialogue: 0,0:11:45.51,0:11:49.55,Main,Akira,0,0,0,,Này! Izyz đang ở ngay đây này!
+Dialogue: 0,0:11:51.52,0:11:53.18,Main,Genesis,0,0,0,,Tìm thấy con rồi.
+Dialogue: 0,0:11:54.48,0:11:59.19,Main,Genesis,0,0,0,,Izyz, con không thấy xấu hổ\Nkhi lấy đám goblin làm lá chắn sao?
+Dialogue: 0,0:11:59.19,0:12:01.31,Main,Izyz,0,0,0,,Mẹ ơi, chuyện đó thì...
+Dialogue: 0,0:12:05.70,0:12:09.28,Main,Genesis,0,0,0,,Đồ không biết xấu hổ! Xấu hổ chưa hả!
+Dialogue: 0,0:12:09.28,0:12:13.11,Main,Akira,0,0,0,,Sức mạnh của cô ta vượt xa mọi giới hạn...
+Dialogue: 0,0:12:14.09,0:12:17.83,Main,Akira,0,0,0,,nhưng cảnh này hóa ra chỉ là một bà mẹ\Nđang mắng con mình thôi sao?
+Dialogue: 0,0:12:24.06,0:12:26.30,Main,Hanzo III/Hanzo VII,0,0,0,,Cạn ly!
+Dialogue: 0,0:12:24.06,0:12:26.30,Main - Top,Hanzo's gf/bg goblins,0,0,0,,Cạn ly!
+Dialogue: 0,0:12:27.60,0:12:29.33,Main,Genesis,0,0,0,,Bọn họ kỳ lạ thật.
+Dialogue: 0,0:12:29.76,0:12:34.72,Main,Genesis,0,0,0,,Vừa mới bị kẻ lạ mặt tấn công xong\Nmà đã bày tiệc ăn mừng ngay được.
+Dialogue: 0,0:12:37.10,0:12:40.94,Main,Akira,0,0,0,,Đối với loài goblin, cơn giận và nỗi buồn\Nchỉ thoáng qua trong chốc lát thôi.
+Dialogue: 0,0:12:42.01,0:12:43.22,Main,Genesis,0,0,0,,Tại sao thế?
+Dialogue: 0,0:12:43.56,0:12:46.49,Main,Akira,0,0,0,,Mấy cảm xúc như giận dữ hay buồn bã\Nsẽ khiến người ta chững lại.
+Dialogue: 0,0:12:46.90,0:12:51.21,Main,Akira,0,0,0,,Trong lúc còn mải đau buồn, họa diệt vong\Nđã ập tới sát lưng giống loài họ rồi.
+Dialogue: 0,0:12:51.66,0:12:54.56,Main,Akira,0,0,0,,Thế nên goblin luôn lạc quan tiến về phía trước,
+Dialogue: 0,0:12:54.86,0:12:58.65,Main,Akira,0,0,0,,vừa ăn uống, tiệc tùng,\Nvừa sinh sôi nảy nở.
+Dialogue: 0,0:12:59.72,0:13:02.35,Main,Genesis,0,0,0,,Và họ vốn được tạo ra như thế.
+Dialogue: 0,0:13:03.36,0:13:06.60,Main,Akira,0,0,0,,Đó là lý do tôi luôn tự nhủ\Nphải thay họ mà nổi giận.
+Dialogue: 0,0:13:07.67,0:13:09.59,Main,Akira,0,0,0,,Cô rốt cuộc là ai?
+Dialogue: 0,0:13:09.59,0:13:11.98,Main,Akira,0,0,0,,Tại sao cô lại gây ra tất cả chuyện này?
+Dialogue: 0,0:13:13.69,0:13:16.18,Main,Genesis,0,0,0,,Ta lần theo dấu của Izyz tới đây.
+Dialogue: 0,0:13:17.11,0:13:20.81,Main,Akira,0,0,0,,Sao lại tìm Izyz? Anh ta gây ra chuyện gì à?
+Dialogue: 0,0:13:21.10,0:13:23.02,Main,Genesis,0,0,0,,Nó chưa kể gì cho cậu nghe sao?
+Dialogue: 0,0:13:23.02,0:13:26.52,Main,Akira,0,0,0,,Suốt từ nãy đến giờ anh ta toàn đánh trống lảng.
+Dialogue: 0,0:13:29.99,0:13:31.54,Main,goblin B,0,0,0,,Thôn trưởng ơi!
+Dialogue: 0,0:13:31.54,0:13:33.47,Main,goblin C,0,0,0,,Izyz có sao không ạ?
+Dialogue: 0,0:13:33.47,0:13:35.71,Main,Akira,0,0,0,,Ừ, không sao đâu.
+Dialogue: 0,0:13:35.71,0:13:38.74,Main,Akira,0,0,0,,Chỉ đang bị mẹ cậu ấy mắng thôi.
+Dialogue: 0,0:13:38.74,0:13:41.26,Italics,Akira,0,0,0,,Khoan đã, gọi cô ta như thế có ổn không nhỉ?
+Dialogue: 0,0:13:41.26,0:13:42.55,Main,goblin B,0,0,0,,Bị mắng á?
+Dialogue: 0,0:13:42.55,0:13:44.02,Main,goblin C,0,0,0,,Izyz làm chuyện gì xấu sao ạ?
+Dialogue: 0,0:13:44.02,0:13:46.29,Main,Akira,0,0,0,,Ờ, đại khái là thế.
+Dialogue: 0,0:13:48.98,0:13:50.40,Main,goblin B,0,0,0,,Rõ rồi ạ!
+Dialogue: 0,0:13:48.98,0:13:50.40,Main - Top,goblin C,0,0,0,,Rõ rồi ạ!
+Dialogue: 0,0:13:50.40,0:13:52.74,Main,goblin B,0,0,0,,Vậy bọn em cũng ra mắng phụ một tay!
+Dialogue: 0,0:13:52.74,0:13:54.57,Main,Akira,0,0,0,,Ấy, khoan hẵng ra!
+Dialogue: 0,0:13:55.17,0:13:57.27,Italics,Akira,0,0,0,,Chúng ta vẫn phải cảnh giác với cô gái đó.
+Dialogue: 0,0:14:04.68,0:14:06.78,Main,Genesis,0,0,0,,Lúc nào thằng bé cũng thế cả.
+Dialogue: 0,0:14:07.20,0:14:10.69,Main,Akira,0,0,0,,Trước hết, cô có thể cho tôi biết\Ncô là ai được không?
+Dialogue: 0,0:14:10.69,0:14:14.38,Main,Genesis,0,0,0,,Ta á? Ta không có tên.
+Dialogue: 0,0:14:14.62,0:14:17.96,Main,Genesis,0,0,0,,Nếu nhất thiết phải gọi bằng gì đó,\Nthì cứ gọi ta là Genesis.
+Dialogue: 0,0:14:18.54,0:14:27.97,Sign_Basic,text,0,0,0,,GENESIS
+Dialogue: 0,0:14:19.12,0:14:20.79,Main,Akira,0,0,0,,Tên kỹ năng của cô sao?
+Dialogue: 0,0:14:20.79,0:14:24.17,Main,Genesis,0,0,0,,Ồ. Cậu nhìn thấy được thì đỡ tốn công giải thích rồi.
+Dialogue: 0,0:14:24.17,0:14:27.96,Main,Genesis,0,0,0,,Genesis là kỹ năng kích hoạt\Nmỗi khi ta chết đi.
+Dialogue: 0,0:14:28.27,0:14:32.55,Main,Genesis,0,0,0,,Mỗi lần chết, ta sẽ chuyển sinh\Nthành một chủng tộc hoàn toàn mới,
+Dialogue: 0,0:14:32.55,0:14:35.40,Main,Genesis,0,0,0,,rồi sinh sôi giống loài đó\Nvới tư cách thủy tổ của chúng.
+Dialogue: 0,0:14:35.67,0:14:37.17,Main,Akira,0,0,0,,Hả?
+Dialogue: 0,0:14:37.40,0:14:40.35,Main,Genesis,0,0,0,,Lần đầu tiên ta chết, ta tạo ra bầu trời,
+Dialogue: 0,0:14:40.35,0:14:43.36,Main,Genesis,0,0,0,,lần chết tiếp theo, ta tạo ra mặt đất.
+Dialogue: 0,0:14:44.11,0:14:48.42,Main,Genesis,0,0,0,,Sau vô số lần chết đi sống lại,\Nthế giới dần thành hình,
+Dialogue: 0,0:14:48.42,0:14:50.56,Main,Genesis,0,0,0,,và ta bắt đầu chuyển sinh thành các sinh vật sống.
+Dialogue: 0,0:14:51.37,0:14:53.75,Main,Akira,0,0,0,,Nghe cứ như Thượng Đế vậy.
+Dialogue: 0,0:14:53.75,0:14:56.16,Main,Genesis,0,0,0,,Nếu phải chọn một từ, có lẽ gọi là "thiên sứ" thì hợp hơn.
+Dialogue: 0,0:14:56.43,0:15:00.12,Main,Akira,0,0,0,,Nghĩa là Thượng Đế chính là đấng\Nđã tạo ra cô sao, Genesis?
+Dialogue: 0,0:15:00.12,0:15:01.32,Main,Genesis,0,0,0,,Đúng vậy.
+Dialogue: 0,0:15:01.54,0:15:04.67,Main,Akira,0,0,0,,Và lần này, cô đã trở thành loài rồng?
+Dialogue: 0,0:15:04.67,0:15:05.88,Main,Genesis,0,0,0,,Phải.
+Dialogue: 0,0:15:06.08,0:15:10.03,Main,Genesis,0,0,0,,Nếu bây giờ ta chết đi, một giống loài mới nữa\Nsẽ lại được khai sinh.
+Dialogue: 0,0:15:10.03,0:15:12.89,Main,Genesis,0,0,0,,Chính ta cũng chẳng biết đó sẽ là loài gì,
+Dialogue: 0,0:15:12.89,0:15:17.04,Main,Genesis,0,0,0,,nhưng nó dường như phản ánh thứ mà ta cảm thấy\N"còn thiếu" trong kiếp trước.
+Dialogue: 0,0:15:22.78,0:15:24.16,Main,Akira,0,0,0,,Giờ thì tôi hiểu rồi.
+Dialogue: 0,0:15:24.16,0:15:25.89,Main,Akira,0,0,0,,Thảo nào Izyz gọi cô là "Mẹ".
+Dialogue: 0,0:15:26.60,0:15:28.91,Main,Akira,0,0,0,,Tôi đã nắm được thân phận của cô.
+Dialogue: 0,0:15:28.91,0:15:32.04,Main,Akira,0,0,0,,Vậy tại sao cô lại đuổi theo Izyz?
+Dialogue: 0,0:15:32.28,0:15:35.94,Main,Genesis,0,0,0,,Chẳng phải nó đã mời cậu\Nlàm Ma Vương sao?
+Dialogue: 0,0:15:35.94,0:15:38.79,Main,Akira,0,0,0,,Đúng, anh ta có mời.
+Dialogue: 0,0:15:39.13,0:15:40.83,Main,Genesis,0,0,0,,Lý do nằm ở đó đấy.
+Dialogue: 0,0:15:42.08,0:15:47.50,Main,Genesis,0,0,0,,Hình như là hai trăm năm trước,\Nkhi nó giao đấu với Kasijas.
+Dialogue: 0,0:15:48.10,0:15:50.12,Main,Akira,0,0,0,,Tôi chưa nghe cái tên đó bao giờ.
+Dialogue: 0,0:15:50.12,0:15:52.91,Main,Genesis,0,0,0,,Cũng phải, một con goblin sao biết được.
+Dialogue: 0,0:15:52.91,0:15:55.70,Main,Genesis,0,0,0,,Nhưng ta cá khối kẻ trong loài người biết đấy.
+Dialogue: 0,0:15:55.70,0:15:58.97,Main,Akira,0,0,0,,Có phải kẻ mà người ta gọi là\NCông Tước Ma Tộc không?
+Dialogue: 0,0:15:58.97,0:16:01.01,Main,Genesis,0,0,0,,Chà, cậu {\i1}biết{\i0} thật đấy chứ.
+Dialogue: 0,0:16:01.01,0:16:06.12,Main,Genesis,0,0,0,,Izyz đã đánh nhau với Công Tước Ma Tộc\Nsuốt nửa năm trời, rồi thua trận.
+Dialogue: 0,0:16:06.12,0:16:07.81,Main,Akira,0,0,0,,Là chiến tranh sao?
+Dialogue: 0,0:16:07.81,0:16:10.26,Main,Genesis,0,0,0,,Không, chỉ là một cuộc cãi vã thôi.
+Dialogue: 0,0:16:10.26,0:16:11.95,Main,Genesis,0,0,0,,Trò đánh lộn trẻ con ấy mà.
+Dialogue: 0,0:16:12.23,0:16:15.31,Main,Genesis,0,0,0,,Có vẻ nó định một ngày nào đó sẽ tái đấu,
+Dialogue: 0,0:16:15.31,0:16:19.21,Main,Genesis,0,0,0,,nên giờ đang đi tìm một con tốt\Nđể phụ giúp khi thời cơ đến.
+Dialogue: 0,0:16:19.71,0:16:21.78,Main,Akira,0,0,0,,Và con tốt đó chính là Ma Vương?
+Dialogue: 0,0:16:21.78,0:16:22.90,Main,Genesis,0,0,0,,Chuẩn luôn.
+Dialogue: 0,0:16:25.00,0:16:27.08,Main,Genesis,0,0,0,,Thật chẳng ra thể thống gì cả.
+Dialogue: 0,0:16:27.36,0:16:32.41,Main,Genesis,0,0,0,,Đi kéo thêm đồng minh chỉ cho một cuộc xô xát\Nđâu phải tác phong của loài rồng kiêu hãnh.
+Dialogue: 0,0:16:34.07,0:16:36.96,Italics,Akira,0,0,0,,Mình nắm được đại khái câu chuyện của cô ta rồi.
+Dialogue: 0,0:16:36.96,0:16:39.42,Italics,Akira,0,0,0,,Nhưng bất kể câu chuyện là gì đi nữa...
+Dialogue: 0,0:16:40.22,0:16:43.21,Main,Akira,0,0,0,,Chẳng có lý do gì để lôi đám goblin\Nvào chuyện này cả.
+Dialogue: 0,0:16:47.64,0:16:50.96,Main,Genesis,0,0,0,,Cậu nói đúng. Lỗi hoàn toàn ở phía chúng ta.
+Dialogue: 0,0:16:51.53,0:16:53.01,Main,Genesis,0,0,0,,Ta nên làm gì đây?
+Dialogue: 0,0:16:53.88,0:16:58.20,Main,Genesis,0,0,0,,Lời xin lỗi mà đối phương không cần\Nthì cũng chỉ là sự tự thỏa mãn ích kỷ.
+Dialogue: 0,0:16:58.45,0:17:00.49,Main,Genesis,0,0,0,,Ta phải làm gì cậu mới chịu tha thứ?
+Dialogue: 0,0:17:01.66,0:17:05.80,Italics,Akira,0,0,0,,Chắc đám goblin cũng chẳng để bụng\Nchuyện hôm nay lâu đâu.
+Dialogue: 0,0:17:05.80,0:17:08.61,Italics,Akira,0,0,0,,Vì vậy thứ họ cần không phải là lời xin lỗi.
+Dialogue: 0,0:17:09.53,0:17:14.52,Main,Akira,0,0,0,,Tôi muốn cô hứa sẽ không bao giờ\Ntấn công đám goblin nữa.
+Dialogue: 0,0:17:14.52,0:17:17.05,Main,Akira,0,0,0,,Chính xác hơn là bất kỳ ai dưới sự bảo hộ của tôi.
+Dialogue: 0,0:17:17.32,0:17:19.93,Main,Genesis,0,0,0,,Được thôi. Ta hứa.
+Dialogue: 0,0:17:20.81,0:17:23.87,Italics,Akira,0,0,0,,Cô ta vừa nhắc đến lòng kiêu hãnh của loài rồng.
+Dialogue: 0,0:17:23.87,0:17:28.14,Italics,Akira,0,0,0,,Với kiểu người đó, nhắc đi nhắc lại bằng lời\Nchỉ tổ dư thừa.
+Dialogue: 0,0:17:28.34,0:17:32.31,Main,Genesis,0,0,0,,Không phải để tạ lỗi đâu,\Nnhưng ta có một lời khuyên cho cậu.
+Dialogue: 0,0:17:33.06,0:17:34.23,Main,Akira,0,0,0,,Cho tôi sao?
+Dialogue: 0,0:17:34.23,0:17:39.16,Main,Genesis,0,0,0,,Ta từng nghe danh Chúa Tể Goblin,\Nvà hôm nay cũng tận mắt thấy năng lực của cậu rồi.
+Dialogue: 0,0:17:39.55,0:17:43.79,Main,Genesis,0,0,0,,Một sinh vật mà không đứng ở vị trí\Ntương xứng với năng lực của bản thân,
+Dialogue: 0,0:17:43.79,0:17:46.39,Main,Genesis,0,0,0,,thì chỉ làm khổ chính mình lẫn những kẻ xung quanh thôi.
+Dialogue: 0,0:17:47.64,0:17:49.08,Main,Akira,0,0,0,,Ý cô là sao cơ—
+Dialogue: 0,0:17:49.08,0:17:50.21,Main,Karen,0,0,0,,Akira.
+Dialogue: 0,0:17:50.21,0:17:51.76,Main,Karen,0,0,0,,Cậu dàn xếp xong xuôi chưa?
+Dialogue: 0,0:17:51.76,0:17:54.39,Main,Akira,0,0,0,,Ừ, mọi chuyện ổn cả rồi.
+Dialogue: 0,0:17:54.39,0:17:55.47,Main,Karen,0,0,0,,Tốt rồi.
+Dialogue: 0,0:17:57.28,0:18:00.17,Main,Karen,0,0,0,,Có sứ giả từ chỗ ngài Phiên hầu vừa tới.
+Dialogue: 0,0:18:00.47,0:18:02.41,Main,Akira,0,0,0,,Được, chúng ta đi thôi.
+Dialogue: 0,0:18:05.31,0:18:06.97,Main,Izyz,0,0,0,,Có chuyện gì thế, mẹ?
+Dialogue: 0,0:18:07.25,0:18:10.28,Main,Genesis,0,0,0,,Chắc cậu ta vẫn chưa hiểu ra đâu.
+Dialogue: 0,0:18:10.61,0:18:14.68,Main,Genesis,0,0,0,,Rằng nơi một sinh vật sống hạnh phúc nhất\Nchính là ở một vị trí
+Dialogue: 0,0:18:14.68,0:18:16.90,Main,Genesis,0,0,0,,nằm ngay dưới ngưỡng năng lực\Ncủa chính mình một bậc.
+Dialogue: 0,0:18:17.32,0:18:19.02,Main,Genesis,0,0,0,,Cao hơn thì không ổn.
+Dialogue: 0,0:18:19.02,0:18:20.93,Main,Genesis,0,0,0,,Nếu địa vị vượt quá năng lực,
+Dialogue: 0,0:18:20.93,0:18:23.08,Main,Genesis,0,0,0,,sẽ có lúc bản thân hụt hơi không gánh nổi.
+Dialogue: 0,0:18:23.08,0:18:26.77,Main,Genesis,0,0,0,,Còn nếu đứng ở vị trí quá thấp,\Nthì sớm muộn cũng rước họa từ những kẻ như con thôi.
+Dialogue: 0,0:18:27.38,0:18:32.02,Main,Genesis,0,0,0,,Nếu cậu ta không vươn lên tầm "Vua Goblin",\Nthì vị trí hiện tại vẫn còn quá thấp.
+Dialogue: 0,0:18:32.90,0:18:37.43,Main,Simon,0,0,0,,Tôi đã soạn xong bản thảo khế ước\Nphong tước quý tộc cho cậu rồi đây.
+Dialogue: 0,0:18:37.43,0:18:39.10,Main,Simon,0,0,0,,Xem qua đi.
+Dialogue: 0,0:18:39.46,0:18:40.75,Main,Akira,0,0,0,,Cuối cùng cũng tới ngày này!
+Dialogue: 0,0:18:41.13,0:18:43.80,Main,Simon,0,0,0,,Hãy nghĩ một cái tên cho khu rừng đi.
+Dialogue: 0,0:18:43.80,0:18:45.26,Main,Akira,0,0,0,,Tên cho khu rừng sao?
+Dialogue: 0,0:18:45.71,0:18:48.18,Main,Simon,0,0,0,,Như đã ghi ngay đầu bản khế ước,
+Dialogue: 0,0:18:48.18,0:18:51.65,Main,Simon,0,0,0,,tôi sẽ ban cho cậu khu rừng này\Ndưới sự bảo hộ của mình,
+Dialogue: 0,0:18:51.65,0:18:55.68,Main,Simon,0,0,0,,và tên khu rừng sẽ trở thành\Ntước hiệu quý tộc của cậu.
+Dialogue: 0,0:18:56.48,0:19:01.15,Main,Simon,0,0,0,,Cậu ký kết trực tiếp với một Phiên hầu,\Nnên tước vị của cậu sẽ là Nam tước.
+Dialogue: 0,0:19:01.15,0:19:02.45,Main,Akira,0,0,0,,Tôi hiểu rồi.
+Dialogue: 0,0:19:03.87,0:19:08.45,Italics,Akira,0,0,0,,Đúng là khớp hoàn toàn với những gì\Nông ấy đã trao đổi trước đây.
+Dialogue: 0,0:19:08.92,0:19:11.15,Italics,Akira,0,0,0,,Khu rừng sẽ trở thành lãnh địa của mình,
+Dialogue: 0,0:19:11.15,0:19:15.04,Italics,Akira,0,0,0,,mình cống nạp một khoản tiền nhỏ và quân goblin,
+Dialogue: 0,0:19:15.04,0:19:17.71,Italics,Akira,0,0,0,,còn Simon sẽ bảo trợ chính trị cho mình.
+Dialogue: 0,0:19:18.38,0:19:21.61,Main,Simon,0,0,0,,Cậu đọc kỹ thật đấy.
+Dialogue: 0,0:19:21.61,0:19:25.76,Main,Akira,0,0,0,,Vâng, trước đây tôi từng một lần\Nmắc sai lầm vì hợp đồng rồi.
+Dialogue: 0,0:19:26.14,0:19:29.18,Main,Simon,0,0,0,,Cậu quả là đáng gờm đấy, người anh em chiến hữu.
+Dialogue: 0,0:19:29.18,0:19:30.11,Main,Akira,0,0,0,,Hả?
+Dialogue: 0,0:19:30.32,0:19:35.33,Main,Simon,0,0,0,,Khối kẻ thấy vẻ hào phóng của tôi
+Dialogue: 0,0:19:35.33,0:19:40.24,Main,Simon,0,0,0,,là cứ đinh ninh tôi sẽ chẳng bao giờ\Ngài bẫy chúng đâu.
+Dialogue: 0,0:19:40.24,0:19:44.26,Italics,Akira,0,0,0,,Cái kiểu sĩ diện rồi ký bừa khế ước\Nmà chẳng buồn kiểm tra kỹ ấy mà.
+Dialogue: 0,0:19:44.78,0:19:47.20,Main,Akira,0,0,0,,Ổn rồi. Không có vấn đề gì cả.
+Dialogue: 0,0:19:47.20,0:19:49.11,Italics,Akira,0,0,0,,Bên trong chẳng hề có mánh khóe nào.
+Dialogue: 0,0:19:49.11,0:19:51.73,Italics,Akira,0,0,0,,Thậm chí xét ra mình còn hời hơn\Nông ấy trong kèo này nữa.
+Dialogue: 0,0:19:53.45,0:19:58.50,Main,Simon,0,0,0,,Vậy chỉ cần hai ta cùng ký tên,\Nbản khế ước sẽ chính thức có hiệu lực.
+Dialogue: 0,0:19:59.01,0:20:03.54,Main,Simon,0,0,0,,Và từ đó cậu sẽ trở thành\Nmột vị Nam tước thực thụ.
+Dialogue: 0,0:20:03.92,0:20:08.19,Main,Simon,0,0,0,,Trừ phi cậu thực sự gây rắc rối lớn với tôi,\Nchứ tôi cũng chẳng thể xen vào đâu.
+Dialogue: 0,0:20:08.60,0:20:09.97,Main,Akira,0,0,0,,Nghe tuyệt đấy.
+Dialogue: 0,0:20:10.33,0:20:12.54,Italics,Akira,0,0,0,,Simon là chú ruột của đức vua.
+Dialogue: 0,0:20:12.54,0:20:14.56,Italics,Akira,0,0,0,,Lại còn mang tước vị Phiên hầu,
+Dialogue: 0,0:20:14.56,0:20:18.00,Italics,Akira,0,0,0,,nên chẳng mấy kẻ trong loài người\Ndám nghiêm túc tính chuyện chọc giận ông ấy.
+Dialogue: 0,0:20:18.85,0:20:21.57,Italics,Akira,0,0,0,,Có lẽ từ giờ mình được thở phào chút rồi.
+Dialogue: 0,0:20:26.81,0:20:31.15,Italics,Akira,0,0,0,,Tôi là một thôn trưởng goblin, và giờ đây\Nđược biết đến với danh xưng Nam tước Rikuzen.
+Dialogue: 0,0:20:31.15,0:20:35.27,Italics,Akira,0,0,0,,Khu rừng dưới quyền cai quản của tôi\Nđã nằm dưới sự bảo trợ của Simon.
+Dialogue: 0,0:20:35.65,0:20:38.16,Italics,Akira,0,0,0,,Những vụ xâm nhập lẻ tẻ của đám mạo hiểm giả
+Dialogue: 0,0:20:38.16,0:20:41.75,Italics,Akira,0,0,0,,đã chấm dứt bặt tăm ngay từ ngày\Nbản khế ước chính thức có hiệu lực.
+Dialogue: 0,0:20:42.63,0:20:44.47,Main,Hanzo VII,0,0,0,,Ôi chán ghê.
+Dialogue: 0,0:20:44.47,0:20:48.27,Main,Hanzo VII,0,0,0,,Đi tuần tra quanh rừng chẳng có chuyện gì xảy ra\Nbuồn ngủ quá đi mất.
+Dialogue: 0,0:20:48.27,0:20:49.84,Main,Akira,0,0,0,,Thế là chuyện tốt mà.
+Dialogue: 0,0:20:49.84,0:20:52.90,Main,Akira,0,0,0,,Mọi thứ có vẻ yên bình hơn hẳn trước kia rồi.
+Dialogue: 0,0:20:52.90,0:20:55.18,Main,Hanzo VII,0,0,0,,Vâng, em cũng hiểu chứ.
+Dialogue: 0,0:20:55.38,0:20:59.99,Main,Akira,0,0,0,,À nhân tiện, kỹ năng mới của cậu\Ncó giới hạn hay ràng buộc gì không?
+Dialogue: 0,0:21:00.73,0:21:02.14,Main,Hanzo VII,0,0,0,,Ràng buộc sao ạ?
+Dialogue: 0,0:21:02.14,0:21:04.81,Main,Akira,0,0,0,,Kiểu như số lần cậu có thể triệu hồi\Ncác Hanzo đời trước ấy.
+Dialogue: 0,0:21:04.81,0:21:06.23,Main,Akira,0,0,0,,Không có giới hạn thời gian à?
+Dialogue: 0,0:21:06.23,0:21:08.75,Main,Hanzo VI,0,0,0,,Về số lần thì có vẻ không giới hạn đâu ạ.
+Dialogue: 0,0:21:08.75,0:21:09.83,Main,Hanzo VI,0,0,0,,Còn về thời gian thì...
+Dialogue: 0,0:21:09.83,0:21:14.45,Main,Hanzo VI,0,0,0,,Nó giống như có lượng nước trữ sẵn trong bình,\Nvà em đang dùng dần lượng nước đó vậy.
+Dialogue: 0,0:21:14.45,0:21:16.65,Main,Akira,0,0,0,,Kiểu như dung lượng pin sạc ấy nhỉ.
+Dialogue: 0,0:21:16.65,0:21:19.21,Main,Akira,0,0,0,,Tất cả các Hanzo dùng chung một bình chứa à?
+Dialogue: 0,0:21:19.21,0:21:20.41,Main,Hanzo VII,0,0,0,,Mỗi người một bình riêng ạ.
+Dialogue: 0,0:21:20.66,0:21:22.61,Main,Hanzo VII,0,0,0,,Ôi trời, thôn trưởng đỉnh quá!
+Dialogue: 0,0:21:22.61,0:21:25.57,Main,Hanzo VII,0,0,0,,Em giải thích lủng củng thế mà\Nngài vẫn hiểu tuốt luôn!
+Dialogue: 0,0:21:25.57,0:21:27.35,Main,Akira,0,0,0,,Thật thế à?
+Dialogue: 0,0:21:28.21,0:21:31.56,Main,Hanzo VII,0,0,0,,Em cũng thấy hơi biết ơn cô gái kia một chút.
+Dialogue: 0,0:21:32.00,0:21:36.01,Main,Hanzo VII,0,0,0,,Nhờ chuyện cô ta gây ra mà giờ em có thể\Nở bên mọi người thật lâu.
+Dialogue: 0,0:21:37.06,0:21:38.36,Main,Akira,0,0,0,,Phải đấy.
+Dialogue: 0,0:21:38.84,0:21:41.57,Italics,Akira,0,0,0,,Cách nhìn nhận lạc quan thật sự.
+Dialogue: 0,0:21:41.94,0:21:45.36,Main,Hanzo VII,0,0,0,,Em sẽ chẳng ngần ngại chiến đấu\Nvì ngài và tất cả mọi người đâu!
+Dialogue: 0,0:21:46.51,0:21:47.26,Main,Akira,0,0,0,,Cảm ơn cậu.
+Dialogue: 0,0:21:48.10,0:21:49.51,Main,Akira,0,0,0,,Trông cậy cả vào cậu đấy.
+Dialogue: 0,0:21:51.79,0:21:56.13,Sign_Basic,Credit,0,0,0,,{\an8}PHỤ ĐỀ VIỆT NGỮ: Amtia(NOFACE)
+Dialogue: 0,0:21:56.30,0:22:00.59,Sign_Basic,Credit,0,0,0,,{\an8}TIMING & BIÊN TẬP: Amtia(NOFACE)
+Dialogue: 0,0:22:05.22,0:22:08.30,Sign_Basic,Credit,0,0,0,,{\an8}KIỂM ĐỊNH CHẤT LƯỢNG (QC): Amtia(NOFACE)
+Dialogue: 0,0:23:25.21,0:23:29.87,Main,Philip,0,0,0,,Vậy là lão già dịch kia đã phong\Nmột con goblin lên làm Nam tước sao?
+Dialogue: 0,0:23:29.87,0:23:32.99,Main,servant,0,0,0,,Bá tước Kignas đang kịch liệt phản đối\Nvà cho tập hợp binh mã rồi ạ.
+Dialogue: 0,0:23:33.41,0:23:34.77,Main,servant,0,0,0,,Chúng ta nên xử trí thế nào đây,
+Dialogue: 0,0:23:35.35,0:23:36.71,Main,servant,0,0,0,,thưa Công tước Philip?
+

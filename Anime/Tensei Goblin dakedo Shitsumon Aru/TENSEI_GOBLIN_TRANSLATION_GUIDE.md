@@ -32,20 +32,23 @@
 7. **Kainas**:
    - *Vai trò*: Vệ sĩ con người hiền lành, hết lòng cưng chiều con cái và hay hiểu nhầm tiếng bi bô của Echigoya VIII.
    - *Xưng hô*: Tôi / Bố - Nhóc / Cậu chủ Echigoya.
-8. **Genesis (ジェネシス)**:
-   - *Vai trò*: Kẻ thù bí ẩn xuất hiện tập kích Kainas và Echigoya VIII cuối tập 8.
-   - *Xưng hô*: Ta - Ngươi / Lũ sâu bọ.
+8. **Genesis (ジェネシス — Đấng Sáng Thế / Mẹ của Izyz, Tập 09)**:
+   - *Vai trò*: Thực thể cổ xưa mang kỹ năng **Genesis** (mỗi lần chết sẽ chuyển sinh thành một chủng tộc mới và trở thành thủy tổ của giống loài đó; hiện tại là rồng — **Mẹ (`Mẹ` / `Momma`)** của Izyz). Tự nhận giống "thiên sứ" do Thượng Đế tạo ra.
+   - *Xưng hô*: Với Izyz: `Mẹ - Con`; với Akira: `Ta - Ngươi / Cậu`; Izyz gọi `Mẹ - Con`.
+9. **Kasijas / Công tước Philip / Bá tước Kignas (Tập 09)**:
+   - **Kasijas**: Công Tước Ma Tộc (*Duke of Fiends*), từng đánh bại Izyz 200 năm trước.
+   - **Công tước Philip & Bá tước Kignas**: Giới đại quý tộc loài người phản đối việc Phiên hầu Simon phong Akira làm **Nam tước Rikuzen**.
 
 ---
 
 ## 3. BẢNG THUẬT NGỮ CHUẨN (LORE)
-- **Goblin**: Yêu tinh Goblin (`Mayor`: Thôn trưởng)
+- **Goblin**: Yêu tinh Goblin (`Mayor`: Thôn trưởng; `Baron Rikuzen`: Nam tước Rikuzen; `Goblin Lord / Goblin King`: Chúa tể Goblin / Vua Goblin)
 - **Archfiend**: Ma Vương (`Duke of Fiends`: Công Tước Ma Tộc)
-- **Margrave / Baron**: Phiên Hầu / Nam tước
+- **Margrave / Count / Baron / Duke**: Phiên Hầu / Bá tước / Nam tước / Công tước
 - **Dragoons**: Long Kỵ Sĩ
 - **Noble Triad**: Tam Đại Quý Tộc *(Dark-Sky Lord / Hắc Thiên Long, Paradise Demon, Spirit Marvel)*
 - **Octogenarian**: Bát Tuần Trường Thọ
-- **Kỹ năng tiêu biểu**: `Quá Tam Bát Bận` (Eighth Time's the Charm), `Khởi động lại` (Restart), `Tửu Thần` (Boozer), `Cưỡi Thú` (Mount), `Giả Kim Thuật` (Alchemy), `Liệt Hỏa` (Fiery Blaze), `Tia Điện` (Sparker), `Lôi Đình` (Thunder), `Thám Thị Nhãn` (Search Eye), `Cảnh Báo` (Alert), `Không Có Kỹ Năng` (No Skills).
+- **Kỹ năng tiêu biểu**: `Quá Tam Bát Bận` (Eighth Time's the Charm), `Khởi động lại` (Restart), `Tửu Thần` (Boozer), `Cưỡi Thú` (Mount), `Giả Kim Thuật` (Alchemy), `Liệt Hỏa` (Fiery Blaze), `Tia Điện` (Sparker), `Lôi Đình` (Thunder), `Thám Thị Nhãn` (Search Eye), `Cảnh Báo` (Alert), `Không Có Kỹ Năng` (No Skills), `Hắc Diễm` (Darkblaze), `Đại Trị Liệu` (Great Heal), `Phân Thân Bóng Tối` (Shadow Clone), `Genesis` (Sáng Thế).
 - **Adventurer**: Mạo hiểm giả / Phiêu lưu giả
 - **Guild**: Công hội Mạo hiểm giả
 - **Magic / Mana**: Ma thuật / Ma lực
