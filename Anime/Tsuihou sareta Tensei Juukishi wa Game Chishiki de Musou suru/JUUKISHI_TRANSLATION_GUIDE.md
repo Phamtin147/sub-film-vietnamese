@@ -31,7 +31,8 @@
 - **The Sea Dragon's Fang**: Bang Nanh Hải Long (Mary dẫn đầu, chuyên câu cá hầm ngục)
 - **Magic World**: Thế Giới Ma Pháp (tựa game MMORPG kiếp trước của Elymas)
 - **Kỹ năng Trọng Kỵ Sĩ (Status Screen Ep 21)**: *Khiên Quỷ Nộ (Daemonsrage Shield)*, *Giáp Hắc Thiết*, *Kẻ Bất Khuất (Unwavering One)*, *Tường Thành Phản Đòn (Rampart Reflection)*, *Tước Vũ Khí (Disarm)*, *Gạt Đòn (Parry)*, *Chém Điểm Yếu (Vital Slice)*, *Ảnh Đạp (Shadow Stomp)*, *Khiên Kích (Shield Bash)*
-- **Quái vật & Vật phẩm Nghĩa Địa Bi Thương (Ep 22)**: *Kỵ Sĩ Xương Nightbone (Skeleton Knight Nightbone — Chúa Tể Mộng Cảnh)*, *Ếch Xác Ướp Raana (Mummy Raana — chiêu Đạn Độc / Poison Spitball)*, *Giải Độc Thuật (Poison Heal)*, *Nấm Xác Sống (Zom Shroom — giá 400.000G)*, *Tử Thần Ba Tay (Three-armed God of Death)*
+- **Quái vật & Vật phẩm Nghĩa Địa Bi Thương (Ep 22–23)**: *Kỵ Sĩ Xương Nightbone (Skeleton Knight Nightbone — Chúa Tể Mộng Cảnh)*, *Ếch Xác Ướp Raana (Mummy Raana — chiêu Đạn Độc / Poison Spitball)*, *Giải Độc Thuật (Poison Heal)*, *Nấm Xác Sống (Zom Shroom — giá 400.000G)*, *Patchworque — Tử Thần Ba Tay (Three-armed God of Death — tuyệt kỹ Tử Kiếm / Death Sword tốn 18 MP)*
+- **Kỹ năng mới (Ep 23)**: *Thỏ Bứt Tốc (Hurried Hare — kỹ năng tăng tốc của Thợ Săn Kelt)*, *Khinh Bộ Nhào Lộn (Acrobatic Amble — kỹ năng né tránh của Pierrot Ruche)*, *Băng Thuật (Ice — phép tấn công của Tu Sĩ Maebel)*, *Tinh Thể Tà Niệm (Crystal of Evil Purpose)*
 
 ## 2. Hệ thống Nhân vật & Ma trận Xưng hô chuẩn Fansub
 - **Elymas Edvaughn** (Nam chính, Trọng Kỵ Sĩ cấp D):
@@ -61,9 +62,9 @@
 - **Mary** (Thủ lĩnh bang *Nanh Hải Long*):
   - Đam mê câu cá hầm ngục, coi Elymas là kỳ phùng địch thủ. Xưng *tôi*, gọi Elymas là *cậu*.
 - **Maebel** (Nữ Tu Sĩ hạng C, nhóm chinh phạt *Nghĩa Địa Bi Thương*):
-  - Điềm tĩnh, khéo léo nhưng biết cách trị mấy tay đồng đội hống hách. Xưng *tôi*, gọi Elymas/Ruche là *hai bạn*.
+  - Điềm tĩnh, khéo léo nhưng biết cách trị mấy tay đồng đội hống hách. Xưng *tôi*, gọi Elymas/Ruche là *cậu / hai bạn*, gọi Kelt là *anh Kelt* (khi phẫn nộ gọi sau lưng là *hắn ta*). Elymas và Ruche gọi là *chị Maebel* (khi chỉ huy khẩn cấp giữa trận Elymas gọi thẳng *Maebel*).
 - **Kelt** (Nam Thợ Săn / Hunter hạng B, nhóm chinh phạt *Nghĩa Địa Bi Thương*):
-  - Hống hách, thích bắt nạt tân binh và giữ đồ rớt. Xưng *tôi*, gọi Elymas là *nhóc / tân binh*. Maebel gọi Kelt là *anh Kelt*.
+  - Hống hách, thực dụng, gặp nguy hiểm bỏ đồng đội chạy trước nhưng vẫn bị bất ngờ trước sự chính trực của Elymas. Xưng *tôi*, gọi Elymas là *cậu / nhóc / tân binh*, gọi nhóm là *mấy người / các cậu*. Bình thường Elymas & Ruche gọi là *anh Kelt*, khi đối đầu/cảnh cáo chuyển sang *tôi - anh* hoặc gọi thẳng *Kelt*.
 - **Giọng Hệ thống (SYSTEM VOICE)**: Trang trọng, chuẩn thông báo RPG.
 
 ## 3. Tiêu chuẩn Kỹ thuật Fansub

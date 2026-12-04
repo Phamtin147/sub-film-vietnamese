@@ -1,0 +1,235 @@
+﻿[Script Info]
+Title: Vietnamese Fansub (VietSub by Amtia(NOFACE))
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[Aegisub Project Garbage]
+Audio File: CR_TheExiledHeavyK_S1.0E23.0_XHKSIM0023_380239_video_ja-jp_J9541526.mp4
+Video File: CR_TheExiledHeavyK_S1.0E23.0_XHKSIM0023_380239_video_ja-jp_J9541526.mp4
+Video AR Mode: 4
+Video AR Value: 1.777778
+Video Zoom Percent: 2.500000
+Scroll Position: 141
+Active Line: 25
+Video Position: 8844
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: top,Segoe UI,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: italics,Segoe UI,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: italicstop,Segoe UI,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: flashback,Segoe UI,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashback italics,Segoe UI,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashbacktop,Segoe UI,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: flashbackitalicstop,Segoe UI,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: overlap,Segoe UI,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: overlaptop,Segoe UI,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: overlap italics,Segoe UI,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: main,Segoe UI,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Narration,Segoe UI,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: sign_generic,Segoe UI,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:17.81,0:00:19.16,italics,ELYMAS/ID,0,0,0,,Nơi này đúng là rùng rợn thật.
+Dialogue: 0,0:00:20.47,0:00:23.42,italics,ELYMAS/ID,0,0,0,,Trong game mình nhìn cảnh này\Nnhiều đến phát ngán rồi,
+Dialogue: 0,0:00:23.42,0:00:27.94,italics,ELYMAS/ID,0,0,0,,nhưng tận mắt chứng kiến ngoài đời thực\Nlại thấy áp bức hơn hẳn.
+Dialogue: 0,0:00:35.35,0:00:39.60,sign_generic,SIGN,0,0,0,,{\b1\blur1.5\bord1\c&HFFFFDE&\3c&HE1E294&\t(730,1059,\c&HFEFBD5&\3c&HDFAF26&)\an7\fade(250,1)\fs15\pos(397.134,52.556)}Quái vật: Ếch Xác Ướp Raana
+Dialogue: 0,0:00:36.33,0:00:39.60,Default,RUCHE,0,0,0,,À, chỉ là lũ Raana thôi mà.
+Dialogue: 0,0:02:53.15,0:02:59.53,sign_generic,EPTITLE,0,0,0,,{\b1\fnSegoe UI\an7\bord1\shad1.25\fade(1107,482)\fs18\alpha&H00&\3c&H000000&\c&HFEFCFD&\4c&H000000&\pos(325.18,286.342)}Tập 23\h\h\h\hTử Thần Ba Tay
+Dialogue: 0,0:03:15.63,0:03:19.46,Default,KELT,0,0,0,,Cái Hội chết tiệt. Làm ăn tắc trách thật.
+Dialogue: 0,0:03:20.30,0:03:22.78,Default,KELT,0,0,0,,Chúng ta quay lại tuyến đường ban đầu thôi.
+Dialogue: 0,0:03:25.13,0:03:30.51,italics,ELYMAS/ID,0,0,0,,Bản đồ sai be bét thế này thì tuyến ban đầu\Nchắc cũng chẳng khá khẩm hơn đâu.
+Dialogue: 0,0:03:30.51,0:03:33.90,italics,ELYMAS/ID,0,0,0,,Nhưng ít nhất chúng ta vẫn có thể\Ntới được điểm hội quân.
+Dialogue: 0,0:03:34.95,0:03:37.24,italics,ELYMAS/ID,0,0,0,,Hoặc ít ra mình mong là vậy.
+Dialogue: 0,0:03:38.24,0:03:42.91,Default,KELT,0,0,0,,Lúc quay về, tôi nhất định phải bắt\Nphía Hội giải thích cho ra nhẽ.
+Dialogue: 0,0:03:42.91,0:03:45.06,Default,ELYMAS,0,0,0,,Anh định đi đầu dẫn đường à?
+Dialogue: 0,0:03:47.18,0:03:51.42,Default,ELYMAS,0,0,0,,Có Thợ Săn cơ động cao đi trước dò đường\Nthì tôi rất mừng, nhưng mà...
+Dialogue: 0,0:03:52.09,0:03:54.38,Default,KELT,0,0,0,,T-Tại cậu đi chậm quá đấy chứ!
+Dialogue: 0,0:03:54.73,0:03:57.97,Default,KELT,0,0,0,,Lên phía trước đi! Ngay lập tức!
+Dialogue: 0,0:03:58.51,0:04:03.72,Default,RUCHE,0,0,0,,Lúc đầu thấy anh Kelt có vẻ đáng sợ,\Nnhưng hóa ra anh ấy cũng hơi hậu đậu nhỉ.
+Dialogue: 0,0:04:03.72,0:04:05.77,Default,RUCHE,0,0,0,,Thấy cũng gần gũi phết đấy chứ.
+Dialogue: 0,0:04:06.67,0:04:08.71,Default,RUCHE,0,0,0,,À, không có gì đâu ạ!
+Dialogue: 0,0:04:19.74,0:04:21.44,Default,KELT,0,0,0,,Khoan đã.
+Dialogue: 0,0:04:24.56,0:04:26.39,Default,KELT,0,0,0,,Có quái vật đang tới.
+Dialogue: 0,0:04:28.31,0:04:29.29,Default,ELYMAS,0,0,0,,Gì cơ?
+Dialogue: 0,0:05:59.63,0:06:02.11,Default,RUCHE,0,0,0,,C-Cái quái gì thế kia?!
+Dialogue: 0,0:06:02.11,0:06:03.48,Default,ELYMAS,0,0,0,,Một con Patchworque.
+Dialogue: 0,0:06:04.76,0:06:08.39,Default,ELYMAS,0,0,0,,Trong Nghĩa Địa Bi Thương luôn xuất hiện\Nduy nhất một con quái này.
+Dialogue: 0,0:06:08.85,0:06:12.29,Default,ELYMAS,0,0,0,,Sức mạnh của nó vượt xa\Ncấp độ hiển thị rất nhiều.
+Dialogue: 0,0:06:09.39,0:06:14.85,sign_generic,SIGN,0,0,0,,{\b1\blur1.5\bord1\c&HFFFFDE&\3c&HE1E294&\t(1605,2231,\c&HFEFBD5&\3c&HDFAF26&)\an7\fade(250,1)\fs15\pos(401.934,198.956)}Quái vật: Patchworque
+Dialogue: 0,0:06:15.71,0:06:20.86,italics,ELYMAS/ID,0,0,0,,Patchworque sở hữu phạm vi cảm nhận cực rộng,\Nchuyên lang thang săn lùng mạo hiểm giả.
+Dialogue: 0,0:06:21.22,0:06:26.57,italics,ELYMAS/ID,0,0,0,,Hầm ngục rộng mênh mông thế này,\Nlại có tới hai mươi mạo hiểm giả cùng tiến vào.
+Dialogue: 0,0:06:26.57,0:06:32.56,italics,ELYMAS/ID,0,0,0,,Ấy vậy mà nó lại nhắm trúng bọn mình,\Nvà ta còn xui xẻo chạm trán nó ngay ngõ cụt.
+Dialogue: 0,0:06:32.56,0:06:34.72,italics,ELYMAS/ID,0,0,0,,Đúng là xui tận mạng.
+Dialogue: 0,0:06:36.08,0:06:43.70,italics,ELYMAS/ID,0,0,0,,Thông thường, gặp Patchworque thì người ta\Nsẽ bỏ chạy chứ không ai đánh trực diện cả.
+Dialogue: 0,0:06:45.81,0:06:48.71,italics,ELYMAS/ID,0,0,0,,Có thể nói việc phải chạy trốn khỏi\Nsinh vật dị dạng đó
+Dialogue: 0,0:06:48.71,0:06:52.50,italics,ELYMAS/ID,0,0,0,,là một cơ chế được tạo ra để khiến\Nhầm ngục này đáng sợ hơn.
+Dialogue: 0,0:07:00.40,0:07:03.90,italics,ELYMAS/ID,0,0,0,,Nhưng Trọng Kỵ Sĩ lẫn Tu Sĩ đều chạy rất chậm.
+Dialogue: 0,0:07:03.90,0:07:05.91,italics,ELYMAS/ID,0,0,0,,Và trong tình huống hiện tại...
+Dialogue: 0,0:07:23.63,0:07:25.63,Default,ELYMAS,0,0,0,,Chúng ta buộc phải hạ gục nó thôi.
+Dialogue: 0,0:07:29.60,0:07:32.10,Default,ELYMAS,0,0,0,,Kelt, lùi ra sau tôi!
+Dialogue: 0,0:07:34.56,0:07:36.60,Default,KELT,0,0,0,,Đ-Đừng có để bụng nhé.
+Dialogue: 0,0:07:36.93,0:07:39.73,Default,KELT,0,0,0,,Tôi không bao giờ đánh mấy trận cầm chắc bất lợi.
+Dialogue: 0,0:07:41.27,0:07:45.24,Default,KELT,0,0,0,,Các cậu phải ở lại đánh chỉ vì\Nmấy người chạy chậm thôi.
+Dialogue: 0,0:07:45.56,0:07:46.61,Default,ELYMAS,0,0,0,,Chẳng lẽ là...
+Dialogue: 0,0:07:48.36,0:07:50.37,italics,ELYMAS/ID,0,0,0,,Kỹ năng tăng tốc độ di chuyển!
+Dialogue: 0,0:07:52.87,0:07:54.83,sign_generic,SIGN,0,0,0,,{\fade(300,1)\b1\fnSegoe UI\blur1.5\bord1.5\c&HFFFFEB&\3c&HF67E0D&\pos(556.8,310.8)}Thỏ Bứt Tốc
+Dialogue: 0,0:07:53.22,0:07:54.83,italics,KELT/ID,0,0,0,,Thỏ Bứt Tốc!
+Dialogue: 0,0:08:00.21,0:08:02.25,Default,ELYMAS,0,0,0,,Kelt, tên khốn này!
+Dialogue: 0,0:08:02.25,0:08:05.13,Default,KELT,0,0,0,,Tôi không đời nào đánh nhau với\Nmột tên Tử Thần Ba Tay đâu!
+Dialogue: 0,0:08:05.13,0:08:09.84,Default,KELT,0,0,0,,Đừng trách tôi. Tự cứu lấy cái mạng mình\Nlà lẽ thường tình thôi.
+Dialogue: 0,0:08:10.19,0:08:12.99,Default,KELT,0,0,0,,Mấy người cũng tự tìm đường mà thoát thân đi.
+Dialogue: 0,0:08:15.85,0:08:16.85,Default,ELYMAS,0,0,0,,Kelt!
+Dialogue: 0,0:08:31.58,0:08:34.15,Default,KELT,0,0,0,,M-Một con nữa sao?!
+Dialogue: 0,0:08:46.17,0:08:47.62,Default,MAEBEL,0,0,0,,Anh Kelt!
+Dialogue: 0,0:09:03.11,0:09:05.86,Default,RUCHE,0,0,0,,Không phải anh bảo chỉ có duy nhất\Nmột con Patchworque xuất hiện thôi sao?!
+Dialogue: 0,0:09:06.21,0:09:08.32,Default,ELYMAS,0,0,0,,Là do hiện tượng Hồ Quái Vật chăng?
+Dialogue: 0,0:09:08.62,0:09:11.15,Default,MAEBEL,0,0,0,,H-Hai con cùng lúc thì nguy to rồi!
+Dialogue: 0,0:09:14.16,0:09:17.38,Default,KELT,0,0,0,,Á, chết tiệt!
+Dialogue: 0,0:09:20.08,0:09:23.68,Default,ELYMAS,0,0,0,,Ruche, em hút chú ý của con\Nđang nhắm vào Kelt được không?
+Dialogue: 0,0:09:23.68,0:09:25.11,Default,RUCHE,0,0,0,,V-Vâng ạ!
+Dialogue: 0,0:09:25.11,0:09:26.88,Default,ELYMAS,0,0,0,,Maebel, mau trị thương cho anh ta đi!
+Dialogue: 0,0:09:27.55,0:09:29.46,Default,MAEBEL,0,0,0,,Nhưng ngay trước mặt ta vẫn còn một con kìa.
+Dialogue: 0,0:09:29.46,0:09:31.53,Default,MAEBEL,0,0,0,,Chúng ta không thể qua cứu hắn được.
+Dialogue: 0,0:09:31.53,0:09:35.22,Default,MAEBEL,0,0,0,,Dù tôi có trị thương thì hắn cũng lại bỏ chạy thôi.
+Dialogue: 0,0:09:35.63,0:09:40.01,Default,MAEBEL,0,0,0,,Tôi không bảo mặc kệ hắn chết\Nchỉ vì tôi ghét hắn đâu.
+Dialogue: 0,0:09:41.83,0:09:43.44,Default,MAEBEL,0,0,0,,Nhưng hắn ta là một tên tham lam ích kỷ.
+Dialogue: 0,0:09:43.93,0:09:46.01,Default,MAEBEL,0,0,0,,Đã dám coi thường đồng đội như thế,
+Dialogue: 0,0:09:46.01,0:09:48.82,Default,MAEBEL,0,0,0,,thì hắn phải tự chuẩn bị tinh thần\Ngánh lấy hậu quả chứ.
+Dialogue: 0,0:09:52.16,0:09:55.16,Default,ELYMAS,0,0,0,,Chuyện anh ta làm không đáng phải trả giá bằng mạng sống.
+Dialogue: 0,0:09:56.70,0:10:01.83,Default,ELYMAS,0,0,0,,Mấy tổ đội ghép tạm như chúng ta\Nchưa bao giờ là bạn thân chí cốt cả.
+Dialogue: 0,0:10:02.60,0:10:06.40,Default,ELYMAS,0,0,0,,Hơn nữa, mất đi một người thì trận này\Nsẽ khó khăn hơn gấp bội.
+Dialogue: 0,0:10:06.84,0:10:12.84,Default,ELYMAS,0,0,0,,Có thể Kelt sẽ lại bỏ chạy,\Nnhưng ta phải tin rằng anh ta không tệ đến vậy.
+Dialogue: 0,0:10:13.49,0:10:16.22,Default,MAEBEL,0,0,0,,Cậu nói nghe cứ như chỉ cần đủ bốn người\Nlà chúng ta sống sót được ấy.
+Dialogue: 0,0:10:16.59,0:10:17.80,Default,ELYMAS,0,0,0,,Chúng ta sẽ sống sót!
+Dialogue: 0,0:10:20.29,0:10:21.87,Default,ELYMAS,0,0,0,,Tôi sẽ nắm quyền chỉ huy!
+Dialogue: 0,0:10:25.04,0:10:27.39,Default,MAEBEL,0,0,0,,Cậu nói thì dễ lắm,
+Dialogue: 0,0:10:27.39,0:10:30.48,Default,MAEBEL,0,0,0,,nhưng ta xử lý con Patchworque\Nngay trước mặt thế nào đây?
+Dialogue: 0,0:10:30.48,0:10:31.49,Default,RUCHE,0,0,0,,Anh Elymas!
+Dialogue: 0,0:10:44.83,0:10:46.08,Default,MAEBEL,0,0,0,,Anh Kelt!
+Dialogue: 0,0:10:46.08,0:10:47.29,italics,ELYMAS/ID,0,0,0,,Khiên Kích!
+Dialogue: 0,0:10:59.47,0:11:03.35,Default,KELT,0,0,0,,Đồ ngốc, sao cậu lại...?! Tôi...
+Dialogue: 0,0:11:03.63,0:11:09.11,Default,RUCHE,0,0,0,,Anh Elymas tuy tốt bụng,\Nnhưng anh ấy không hề ngây thơ đâu.
+Dialogue: 0,0:11:09.11,0:11:14.50,Default,RUCHE,0,0,0,,Anh ấy chưa từng kỳ vọng anh sẽ liều mạng\Nchiến đấu vì bọn tôi.
+Dialogue: 0,0:11:15.61,0:11:21.22,Default,RUCHE,0,0,0,,Anh ấy chỉ đơn giản là cứu người gặp nạn,\Ndù đó có là kẻ phản bội hay không.
+Dialogue: 0,0:11:22.63,0:11:25.76,Default,RUCHE,0,0,0,,Anh ấy vốn là người như thế đấy!
+Dialogue: 0,0:11:32.75,0:11:37.01,Default,RUCHE,0,0,0,,Nhưng tôi không hiền như anh Elymas đâu.
+Dialogue: 0,0:11:37.01,0:11:40.92,Default,RUCHE,0,0,0,,Nếu anh còn dám bỏ chạy lần nữa...
+Dialogue: 0,0:11:43.23,0:11:47.35,Default,RUCHE,0,0,0,,Tôi sẽ tự tay giết anh đấy.
+Dialogue: 0,0:11:48.39,0:11:51.77,Default,KELT,0,0,0,,Nhưng chúng ta không nên đánh nhau\Nvới Tử Thần Ba Tay.
+Dialogue: 0,0:11:54.57,0:11:59.53,Default,KELT,0,0,0,,Những con quái mạnh bất thường thế này\Nhầm ngục nào chẳng có!
+Dialogue: 0,0:11:59.53,0:12:05.54,Default,KELT,0,0,0,,Làm sao cả bốn người sống sót nổi\Nkhi đụng độ tận hai con cùng lúc chứ?!
+Dialogue: 0,0:12:05.54,0:12:07.06,Default,MAEBEL,0,0,0,,Anh ta nói đúng đấy!
+Dialogue: 0,0:12:07.06,0:12:12.27,Default,MAEBEL,0,0,0,,Tổ đội này không thể nào đánh nổi\Nhai con quái đẳng cấp này đâu!
+Dialogue: 0,0:12:13.67,0:12:16.42,Default,MAEBEL,0,0,0,,Cậu Elymas, cậu có kế hoạch gì không?
+Dialogue: 0,0:12:19.50,0:12:21.43,Default,ELYMAS,0,0,0,,Tôi sẽ cầm chân con này!
+Dialogue: 0,0:12:22.85,0:12:26.68,Default,ELYMAS,0,0,0,,Maebel, trị thương cho Kelt đi! Ba người\Nhãy lo đối phó con còn lại!
+Dialogue: 0,0:12:26.68,0:12:29.03,Default,MAEBEL,0,0,0,,Một mình cậu đánh sao? Bất khả thi!
+Dialogue: 0,0:12:29.03,0:12:30.40,Default,ELYMAS,0,0,0,,Trọng Kỵ Sĩ...
+Dialogue: 0,0:12:34.02,0:12:36.96,Default,ELYMAS,0,0,0,,sinh ra là để gánh đòn kẻ địch!
+Dialogue: 0,0:12:40.36,0:12:41.51,Default,MAEBEL,0,0,0,,Nh-Nhưng mà...
+Dialogue: 0,0:12:41.51,0:12:42.90,Default,ELYMAS,0,0,0,,Nhanh lên!
+Dialogue: 0,0:12:43.54,0:12:48.12,Default,ELYMAS,0,0,0,,Để Ruche vừa chiến đấu vừa bảo vệ Kelt\Nđang bị thương còn tệ hơn nhiều!
+Dialogue: 0,0:12:52.37,0:12:53.84,Default,MAEBEL,0,0,0,,Đ-Được rồi.
+Dialogue: 0,0:12:54.12,0:12:57.09,Default,MAEBEL,0,0,0,,Bọn tôi sẽ giải quyết nhanh gọn\Nrồi quay sang giúp cậu.
+Dialogue: 0,0:13:09.11,0:13:10.33,italics,ELYMAS/ID,0,0,0,,Ảnh Đạp!
+Dialogue: 0,0:13:09.18,0:13:10.73,sign_generic,SIGN,0,0,0,,{\b1\fnSegoe UI\blur0.5\c&H1E4AC1&\3c&HD6F9FF&\bord1\fade(250,1)\pos(484.4,22.4)}Ảnh Đạp
+Dialogue: 0,0:13:28.70,0:13:30.68,Default,ELYMAS,0,0,0,,Đối thủ của ngươi...
+Dialogue: 0,0:13:32.53,0:13:33.65,Default,ELYMAS,0,0,0,,là ta!
+Dialogue: 0,0:13:50.27,0:13:53.77,Default,ELYMAS,0,0,0,,Maebel, trị thương cho Kelt đi! Ba người\Nhãy lo đối phó con còn lại!
+Dialogue: 0,0:13:54.10,0:13:56.27,Default,MAEBEL,0,0,0,,Một mình cậu đánh sao? Bất khả thi!
+Dialogue: 0,0:13:56.27,0:13:57.56,Default,ELYMAS,0,0,0,,Trọng Kỵ Sĩ...
+Dialogue: 0,0:13:58.56,0:14:01.40,Default,ELYMAS,0,0,0,,sinh ra là để gánh đòn kẻ địch!
+Dialogue: 0,0:14:01.78,0:14:02.93,Default,MAEBEL,0,0,0,,Nh-Nhưng mà...
+Dialogue: 0,0:14:02.93,0:14:04.28,Default,ELYMAS,0,0,0,,Nhanh lên!
+Dialogue: 0,0:14:04.78,0:14:06.32,Default,MAEBEL,0,0,0,,Đ-Được rồi.
+Dialogue: 0,0:14:06.32,0:14:09.35,Default,MAEBEL,0,0,0,,Bọn tôi sẽ giải quyết nhanh gọn\Nrồi quay sang giúp cậu.
+Dialogue: 0,0:14:17.38,0:14:18.94,italics,ELYMAS/ID,0,0,0,,Ảnh Đạp!
+Dialogue: 0,0:14:17.96,0:14:19.50,sign_generic,SIGN,0,0,0,,{\b1\fnSegoe UI\blur0.5\c&H1E4AC1&\3c&HD6F9FF&\bord1\fade(250,1)\pos(484.4,22.4)}Ảnh Đạp
+Dialogue: 0,0:14:35.51,0:14:37.28,Default,ELYMAS,0,0,0,,Đối thủ của ngươi...
+Dialogue: 0,0:14:38.67,0:14:39.80,Default,ELYMAS,0,0,0,,là ta!
+Dialogue: 0,0:14:50.07,0:14:51.45,italics,ELYMAS/ID,0,0,0,,Một nhát.
+Dialogue: 0,0:14:57.19,0:14:58.41,italics,ELYMAS/ID,0,0,0,,Hai nhát.
+Dialogue: 0,0:15:05.18,0:15:06.30,italics,ELYMAS/ID,0,0,0,,Ba nhát!
+Dialogue: 0,0:15:08.79,0:15:10.26,italics,ELYMAS/ID,0,0,0,,Và giờ là...
+Dialogue: 0,0:15:35.58,0:15:39.28,italics,ELYMAS/ID,0,0,0,,Tử Kiếm, thanh kiếm thứ tư.
+Dialogue: 0,0:15:40.73,0:15:47.40,italics,ELYMAS/ID,0,0,0,,Là kỹ năng tấn công phép tầm gần,\Ntốc độ thi triển cực nhanh và uy lực khủng khiếp.
+Dialogue: 0,0:15:48.20,0:15:52.35,italics,ELYMAS/ID,0,0,0,,Thân hình to lớn cho nó tầm đánh rất dài.\NĐã thế lại còn có tận ba cánh tay.
+Dialogue: 0,0:15:52.85,0:15:56.60,italics,ELYMAS/ID,0,0,0,,Sau khi phá vỡ thế cân bằng của mình\Nbằng liên hoàn ba đòn đánh,
+Dialogue: 0,0:15:56.60,0:15:59.06,italics,ELYMAS/ID,0,0,0,,nó lập tức bồi thêm chiêu\NTử Kiếm kinh hoàng kia.
+Dialogue: 0,0:16:00.69,0:16:04.09,italics,ELYMAS/ID,0,0,0,,Mình buộc phải mạo hiểm một phen thôi.
+Dialogue: 0,0:16:05.47,0:16:09.30,Default,ELYMAS,0,0,0,,Ruche, cứ tiếp tục vòng sang bên trái nó!
+Dialogue: 0,0:16:09.70,0:16:11.15,Default,ELYMAS,0,0,0,,Đứng trực diện nguy hiểm lắm!
+Dialogue: 0,0:16:11.15,0:16:14.70,Default,ELYMAS,0,0,0,,Giữ khoảng cách và tuyệt đối đừng đứng yên\Nmột chỗ quá một giây!
+Dialogue: 0,0:16:14.70,0:16:17.71,Default,ELYMAS,0,0,0,,Em sẽ không né hết được\Nnhững nhát Tử Kiếm của nó đâu!
+Dialogue: 0,0:16:20.11,0:16:20.71,Default,RUCHE,0,0,0,,Em rõ rồi!
+Dialogue: 0,0:16:21.29,0:16:24.71,italics,ELYMAS/ID,0,0,0,,Lượng HP của Ruche không đủ để gánh\Nmột nhát Tử Kiếm đâu
+Dialogue: 0,0:16:24.71,0:16:27.60,italics,ELYMAS/ID,0,0,0,,nếu em ấy trượt nhịp trước\Nloạt chém dồn dập của nó.
+Dialogue: 0,0:16:29.17,0:16:31.72,Default,ELYMAS,0,0,0,,Để Kelt và Maebel lo phần tấn công!
+Dialogue: 0,0:16:31.72,0:16:34.60,Default,ELYMAS,0,0,0,,Em chỉ cần tập trung né tránh và phòng thủ thôi!
+Dialogue: 0,0:16:34.60,0:16:35.73,Default,ELYMAS,0,0,0,,Chạy áp sát vào bức tường đi!
+Dialogue: 0,0:16:40.19,0:16:42.27,italics,RUCHE/ID,0,0,0,,Khinh Bộ Nhào Lộn!
+Dialogue: 0,0:16:44.02,0:16:45.11,Default,ELYMAS,0,0,0,,Chuẩn rồi!
+Dialogue: 0,0:16:45.11,0:16:47.54,Default,ELYMAS,0,0,0,,Ở vị trí đó em có thể dùng Khinh Bộ Nhào Lộn,
+Dialogue: 0,0:16:47.54,0:16:49.82,Default,ELYMAS,0,0,0,,lại còn hạn chế được phạm vi\Nvung kiếm của nó nữa!
+Dialogue: 0,0:16:50.98,0:16:52.00,Default,RUCHE,0,0,0,,Vâng ạ!
+Dialogue: 0,0:16:52.89,0:16:55.37,Default,RUCHE,0,0,0,,Em sẽ cố hết sức!
+Dialogue: 0,0:16:57.53,0:16:59.50,Default,KELT,0,0,0,,Chết tiệt!
+Dialogue: 0,0:16:59.50,0:17:02.00,Default,KELT,0,0,0,,Chết tiệt, chết tiệt, chết tiệt!
+Dialogue: 0,0:17:02.00,0:17:04.67,Default,KELT,0,0,0,,Chết tiệt, chết tiệt, chết tiệt, chết tiệt!
+Dialogue: 0,0:17:05.01,0:17:07.92,Default,MAEBEL,0,0,0,,T-Tôi nữa! Băng Thuật!
+Dialogue: 0,0:17:11.61,0:17:15.23,italics,ELYMAS/ID,0,0,0,,Chiến thuật này tuy chậm, nhưng thế là ổn.
+Dialogue: 0,0:17:15.23,0:17:17.97,italics,ELYMAS/ID,0,0,0,,Patchworque cực kỳ đáng sợ trong cận chiến,
+Dialogue: 0,0:17:18.31,0:17:22.56,italics,ELYMAS/ID,0,0,0,,nhưng tốc độ chậm chạp\Nvà thiếu kỹ năng tầm xa.
+Dialogue: 0,0:17:22.83,0:17:25.23,italics,ELYMAS/ID,0,0,0,,Nó rất kỵ lối đánh cơ động né tránh.
+Dialogue: 0,0:17:25.23,0:17:26.57,italics,ELYMAS/ID,0,0,0,,Khi đối đầu với Patchworque,
+Dialogue: 0,0:17:26.89,0:17:29.94,italics,ELYMAS/ID,0,0,0,,đánh cẩn trọng và tránh sơ sẩy mất mạng\Nmới là đáp án chính xác.
+Dialogue: 0,0:17:29.94,0:17:32.45,italics,ELYMAS/ID,0,0,0,,Chỉ cần nóng vội là sẽ bỏ mạng\Ndưới nhát Tử Kiếm ngay.
+Dialogue: 0,0:17:35.12,0:17:37.20,italics,ELYMAS/ID,0,0,0,,Vấn đề là mình phải làm gì đây?
+Dialogue: 0,0:17:37.54,0:17:40.95,italics,ELYMAS/ID,0,0,0,,Mình chẳng có đồng đội nào\Nđể thu hút sự chú ý của nó hộ cả.
+Dialogue: 0,0:17:42.75,0:17:47.31,italics,ELYMAS/ID,0,0,0,,Cũng không thể chạy vòng ra sau hay\Náp sát mạn sườn trái sơ hở của nó.
+Dialogue: 0,0:17:47.31,0:17:49.88,italics,ELYMAS/ID,0,0,0,,Mình buộc phải gạt đòn trực diện\Ntừ phía trước hết lần này đến lần khác.
+Dialogue: 0,0:17:51.37,0:17:54.09,italics,ELYMAS/ID,0,0,0,,Chuyện này bào mòn tinh thần kinh khủng.
+Dialogue: 0,0:17:54.96,0:17:59.77,italics,ELYMAS/ID,0,0,0,,Nó tấn công liên hồi không nghỉ,\Nđồng nghĩa nó cũng tự để lộ sơ hở.
+Dialogue: 0,0:18:00.06,0:18:00.97,italics,ELYMAS/ID,0,0,0,,Gạt Đòn!
+Dialogue: 0,0:18:29.14,0:18:30.46,Default,RUCHE,0,0,0,,Anh Elymas!
+Dialogue: 0,0:18:49.79,0:18:53.74,italics,ELYMAS/ID,0,0,0,,Nó tưởng mình đã nắm chắc phần thắng.\NNó đang dồn lên ép sân.
+Dialogue: 0,0:18:54.15,0:18:58.72,italics,ELYMAS/ID,0,0,0,,Nhưng mình cũng chắc chắn phần thắng\Nthuộc về mình rồi.
+Dialogue: 0,0:19:03.52,0:19:04.85,Default,RUCHE,0,0,0,,Cẩn thận!
+Dialogue: 0,0:19:07.98,0:19:09.54,italics,ELYMAS/ID,0,0,0,,Khiên Sinh Mệnh!
+Dialogue: 0,0:19:12.49,0:19:14.21,italics,ELYMAS/ID,0,0,0,,Long Nộ Tử Nhãn!
+Dialogue: 0,0:19:22.49,0:19:26.30,Default,ELYMAS,0,0,0,,Ta đã hội đủ mọi điều kiện để hạ gục ngươi rồi!
+Dialogue: 0,0:19:40.03,0:19:42.24,Default,ELYMAS,0,0,0,,Kết thúc chuyện này thôi!
+Dialogue: 0,0:19:50.66,0:19:54.34,italics,ELYMAS/ID,0,0,0,,Mình nhanh hơn hẳn rồi! Sức mạnh cũng ngang ngửa nó!
+Dialogue: 0,0:19:56.60,0:19:57.84,italics,ELYMAS/ID,0,0,0,,Một đòn nữa thôi!
+Dialogue: 0,0:20:06.68,0:20:10.12,italics,ELYMAS/ID,0,0,0,,Nó phá vỡ Khiên Sinh Mệnh của mình rồi,\Nnhưng đúng như dự tính...
+Dialogue: 0,0:20:10.69,0:20:12.32,italics,ELYMAS/ID,0,0,0,,Mình đã có được góc đánh chuẩn xác!
+Dialogue: 0,0:20:25.29,0:20:28.47,italics,ELYMAS/ID,0,0,0,,Điều kiện đầu tiên để\Nhạ gục Patchworque
+Dialogue: 0,0:20:28.47,0:20:31.68,italics,ELYMAS/ID,0,0,0,,là kiểm soát HP vừa đủ để kích hoạt\NLong Nộ Tử Nhãn!
+Dialogue: 0,0:20:35.38,0:20:36.51,italics,ELYMAS/ID,0,0,0,,Và...
+Dialogue: 0,0:20:38.51,0:20:44.51,italics,ELYMAS/ID,0,0,0,,điều kiện còn lại là làm nó\Ncạn sạch MP trong lúc giao chiến!
+Dialogue: 0,0:20:50.73,0:20:54.30,italics,ELYMAS/ID,0,0,0,,Mỗi lần tung Tử Kiếm tiêu tốn 18 MP!
+Dialogue: 0,0:20:51.27,0:20:54.73,sign_generic,SIGN,0,0,0,,{\b1\blur1.5\bord1\c&HFFFFDE&\3c&HE1E294&\t(1605,2231,\c&HFEFBD5&\3c&HDFAF26&)\an7\fade(250,1)\fs15\pos(40.334,202.956)}Quái vật: Patchworque
+Dialogue: 0,0:21:12.00,0:21:14.84,Default,ELYMAS,0,0,0,,Ngươi không còn thanh kiếm thứ tư nữa đâu!
+Dialogue: 0,0:21:26.63,0:21:31.02,italics,SYSTEM VOICE,0,0,0,,Nhận được 4.349 EXP.
+Dialogue: 0,0:21:26.14,0:21:31.02,sign_generic,SIGN,0,0,0,,{\fad(606,2)\b1\fs25\bord1\shad2\blur0.5\c&H2ADDF5&\3c&H292830&\4c&H292830&\pos(455.182,66.564)}Nhận được 4.349 EXP
+Dialogue: 0,0:21:31.75,0:21:34.04,italics,SYSTEM VOICE,0,0,0,,Đã đạt cấp 66.
+Dialogue: 0,0:21:34.04,0:21:36.25,Default,ELYMAS,0,0,0,,Xong một con!
+Dialogue: 0,0:21:49.91,0:21:56.54,sign_generic,credits; sign,0,0,0,,{\an9\fs15\b1\c&HEDEAEB&\3c&H0B1211&\blur1}Dịch thuật:\N{\fs17.5}Amtia(NOFACE)\N\N{\fs15}Canh thời gian:\N{\fs17.5}Amtia(NOFACE)\N\N{\fs15}Biên tập:\N{\fs17.5}Amtia(NOFACE)\N\N{\fs15}Kiểm định chất lượng:\N{\fs17.5}Amtia(NOFACE)\N\N{\fs15}Hoàn thiện phụ đề:\N{\fs17.5}Amtia(NOFACE)
+Dialogue: 0,0:23:12.10,0:23:14.79,italics,ELYMAS/NA,0,0,0,,Mình đã kích hoạt thành công\NLong Nộ Tử Nhãn.
+Dialogue: 0,0:23:14.79,0:23:18.09,italics,ELYMAS/NA,0,0,0,,Mọi thứ đi đúng kế hoạch. Mình sẽ kết liễu nó.
+Dialogue: 0,0:23:18.09,0:23:21.50,italics,ELYMAS/NA,0,0,0,,Nhóm của Ruche phối hợp rất ăn ý\Nvà đang trụ vững.
+Dialogue: 0,0:23:21.81,0:23:23.98,italics,ELYMAS/NA,0,0,0,,Mình biết rất vất vả, nhưng hãy cố gắng lên.
+Dialogue: 0,0:23:23.98,0:23:27.22,italics,ELYMAS/NA,0,0,0,,Chỉ cần cầm cự thêm chút nữa\Ncho tới khi mình qua tới nơi.
+Dialogue: 0,0:23:27.22,0:23:31.51,italics,ELYMAS/NA,0,0,0,,Dù đối thủ là những Tử Thần bất khả chiến bại,\Nbốn người chúng ta vẫn sẽ làm được.
+Dialogue: 0,0:23:32.87,0:23:34.64,italics,ELYMAS/NA,0,0,0,,Tập tiếp theo: "Tinh Thể Tà Niệm".
+Dialogue: 0,0:23:35.37,0:23:38.73,italics,ELYMAS/NA,0,0,0,,Đây là lúc duy nhất mình thấy hận\Nvì Trọng Kỵ Sĩ chạy chậm quá.
+

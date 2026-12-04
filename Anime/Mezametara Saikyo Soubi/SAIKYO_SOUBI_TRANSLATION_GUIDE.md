@@ -47,6 +47,15 @@
 9. **Friedrich Dalenwald & Balthazar Dalenwald**:
    - **Friedrich**: Cố Bá tước nhà Dalenwald, cha của Chris (`Cha - Con / Chris`).
    - **Balthazar**: Chú ruột của Chris, kẻ chủ mưu vụ ám sát đoạt quyền.
+10. **Milo (マイロ)**:
+   - *Vai trò*: Trí tuệ Máy (AI quản lý) điều hành hành tinh nghỉ dưỡng **Cierra III**. Lịch thiệp, am hiểu chiều chuộng khách hàng nhưng rất tinh quái, hợp cạ với Hiro về khoản hầu gái người máy và hay đùa đòi làm "em gái thất lạc" của Hiro.
+   - *Xưng hô*: `Tôi - Mọi người / Ngài / Anh Hiro` (khi trêu đùa nhận làm em gái: `Em - Anh trai`).
+11. **Mei (メイ)**:
+   - *Vai trò*: Hầu gái người máy (Maidroid) do Hiro tự thiết kế và đặt mua trên Cierra III (tóc đen dài kiểu Victoria, đeo kính, tính cách kuudere).
+   - *Xưng hô*: `Tôi / Em - Chủ nhân` (`Chào buổi sáng, thưa Chủ nhân.`).
+12. **Eugen (オイゲン)**:
+   - *Vai trò*: Sĩ quan / Chỉ huy phe địch truy lùng Chris, điều động Hạm đội Hủy diệt tới Cierra III.
+   - *Xưng hô*: Giọng báo cáo quân sự lạnh lùng (`Chúng ta - chúng`).
 
 ---
 
@@ -83,6 +92,11 @@
 - **Shield / Armor**: Khiên năng lượng / Giáp thân tàu
 - **Space Station**: Trạm không gian
 - **Pirates**: Hải tặc không gian / Cướp biển
+- **Machine Intelligence**: Trí tuệ Máy (hệ thống trí tuệ nhân tạo cấp cao được công nhận nhân quyền tại Đế quốc)
+- **Maidroid**: Hầu gái người máy
+- **Mass Driver**: Pháo phóng khối / Máy phóng khối lượng (dùng vận chuyển hàng hóa, lực lượng an ninh và oanh kích kẻ xâm nhập)
+- **Arein**: Arein (nơi có nhà máy thịt nuôi cấy)
+- **Extermination Fleet**: Hạm đội Hủy diệt
 
 ---
 
