@@ -30,8 +30,10 @@
 | **Andromalius (アンドロマリウス)** | Thực thể bí ẩn trong thị kiến của Yuuma | Bình thản, uyên bác, am hiểu cơ chế trò chơi và sự kiện tuyệt chủng. | **Tôi - Cậu** |
 | **Kouki / Nario Wakasa / Chise Tsuda** | Các bạn học lớp 6-1 | Bạn cùng lớp đang mắc kẹt tại các khu vực khác trong Altea (`Gamo`, `Mo-yan`, `Tomochi`). | **Tao - Mày / Tớ - Cậu** |
 | **Yoichi Ohno (Yoi) & Beroshi** | Bạn học / Đội bóng rổ | Ohno nghiêm túc, ban đầu nghi ngờ Yuuma rồi tin tưởng; Beroshi là đội trưởng quá cố hy sinh cứu lớp khỏi Watamaki. | **Tớ / Tôi - Cậu** |
-| **Moro (Mo-yan) / Soga / Shimizu (Tomochi)** | Tu Sĩ (Priest) lớp 6-1 | Ba thành viên chọn hệ Tu Sĩ, dùng phép trị liệu (`Holy Healing`) và thanh tẩy (`Holy Purification`). | **Tớ - Cậu** |
-| **Hokari / Sera / Tada / Aida / Fujikawa / Teragami / Niki / Haizaki** | Bạn học lớp 6-1 | Nhóm ở tiệm tầng 1 (Tada, Aida bị thương) và nhóm bị kẹt ở tầng 3 (Fujikawa, Teragami, Niki, Haizaki). | **Tớ - Cậu** |
+| **Moro (Mo-yan / Takeshi Moro) / Soga / Tomori Shimizu (Tomo)** | Tu Sĩ (Priest) lớp 6-1 | Ba thành viên chọn hệ Tu Sĩ (Moro đã hy sinh ở Tập 4–5). Shimizu thuộc ban thư viện, ít nói nhưng đáng tin cậy, thân thiết với Sawa (gọi nhau `Tomo - Sawa`). | **Tớ / Mình - Cậu** |
+| **Valac (ヴァラク)** | Ác ma (Demon) nhập vào Sawa | Tự xưng là Ác ma, dùng Sawa làm vật chủ, có thể hoán đổi tối đa 10 phút/ngày để dùng quyền năng `Vires`. Ngạo mạn, tinh quái, hay trêu Yuuma (`anh hai`). | **Tôi / Ta - Cậu / Các ngươi** |
+| **Kakeru Niki (二木 カケル) & Shin Haizaki (灰崎 シン)** | Hội trưởng & Phó Hội trưởng Hội học sinh (nam) | Đáng tin cậy, bình tĩnh, lãnh đạo nhóm 15 bạn học đang lánh nạn ở phòng nghỉ nhân viên tầng 4 (tầng 4 phòng chơi 3). | **Tớ - Cậu / Mọi người** |
+| **Hokari / Sera / Tada / Aida / Fujikawa / Teragami / Kenjou / Haruki / Takato / Ruki / Hariya / Miura** | Bạn học lớp 6-1 | Nhóm bạn học cùng lớp (`Miura` là họ thật của Beroshi; `Kenjou` là nữ sinh bênh vực Yuuma trong phiên tòa lớp; `Ruki` là nam). | **Tớ - Cậu** |
 
 ---
 
@@ -54,7 +56,15 @@
 * **Skill / Ability**: Kỹ năng / Năng lực (`Flame Arrow`, `Durendal`, `Aperta`, `Clause`, `Ventus`, `Avis`, `Ignis`, `Sacre`, `Premis`, `Fusione`, `Pluvia`, `Tersus` giữ nguyên câu chú/tên lệnh; `Holy Healing` = `Thánh Trị Liệu`, `Holy Purification` = `Thánh Tẩy`)
 * **QREST / Khoang Caliculus**: Thiết bị đeo tay QREST và khoang VR Caliculus
 * **Tabanus Hellfly (Larva)**: Ruồi Địa Ngục Tabanus (Ấu trùng)
-* **Log Out**: Đăng xuất
+* **Conehead Demolisher**: Kẻ Hủy Diệt Đầu Chóp
+* **Varanian Axebearer / Barbed Wolf**: Chiến Binh Rìu Varanian / Sói Gai
+* **Vires**: Vires (tiếng Latin nghĩa là "Sức mạnh", quyền năng Ác ma của Valac giúp đẩy độ thông thạo phép lên tối đa tạm thời)
+* **Veras / Virtualis**: Veras (thế giới thực) / Virtualis (thế giới ảo *Actual Magic*)
+* **Calcina / Solieu / Aurum**: Thị trấn Calcina / Thị trấn Solieu / đồng tiền Aurum
+* **Awakening / Ratio**: Thức Tỉnh (nâng cấp chức nghiệp) / Tỷ lệ (Ratio)
+* **Nasuru**: Linh vật thú bông Nasuru
+* **Phép thuật & Kỹ năng mới (Ep 5–6)**: `Flamma`, `Infernus`, `Magnus Hasta`, `Lumen, Avis, Volate` (*Chim Ánh Sáng*), `Sacre, Circulus, Circumcludo` (*Vòng Tròn Trị Liệu*), `Tenebris, Capere Febris` (*Bàn Tay Băng Giá*), `Flamma, Premis, Conmoror` (*Tĩnh Hỏa*), `Ventus, Colligo Pulvis` (*Xoáy Bụi*), *Phản Đòn Khiên (Guard Counter)*, *Cú Đập Uy Lực (Power Smash)*
+* **Dive In / Log Out**: Dive in / Đăng xuất
 
 ---
 

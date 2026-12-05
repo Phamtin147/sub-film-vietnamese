@@ -1,0 +1,322 @@
+﻿[Script Info]
+Title: Vietnamese Fansub by Amtia(NOFACE)
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,60,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,3,1.2,2,80,80,48,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:30.53,0:00:31.57,Default,,0,0,0,,TAKESHI MORO
+Dialogue: 0,0:00:31.57,0:00:35.33,Default,,0,0,0,,Ai đó... cứu tôi với...
+Dialogue: 0,0:00:44.80,0:00:48.30,Default,,0,0,0,,Vô ích thôi. HP của cậu ấy không hồi phục.
+Dialogue: 0,0:00:48.30,0:00:49.92,Default,,0,0,0,,Mo-yan...
+Dialogue: 0,0:00:49.92,0:00:51.80,Default,,0,0,0,,Sao cậu lại phải chết chứ?
+Dialogue: 0,0:00:55.14,0:00:58.81,Default,,0,0,0,,{\i1}Shimizu và Soga{\i0}
+Dialogue: 0,0:00:58.81,0:01:01.40,Default,,0,0,0,,{\i1}là hai Tu Sĩ duy nhất còn lại của cả lớp.{\i0}
+Dialogue: 0,0:01:02.86,0:01:05.90,Default,,0,0,0,,{\i1}Mình phải bảo vệ họ bằng mọi giá.{\i0}
+Dialogue: 0,0:02:37.28,0:02:39.03,Default,,0,0,0,,{\an8}DEVILS' CREST
+Dialogue: 0,0:02:39.03,0:02:42.91,Default,,0,0,0,,{\an8}TẬP 5: ÁC MA
+Dialogue: 0,0:02:48.75,0:02:50.92,Default,,0,0,0,,Anh Yu, giờ chúng ta phải làm gì đây?
+Dialogue: 0,0:02:51.42,0:02:55.38,Default,,0,0,0,,Trước hết cần trấn an mọi người lại đã. Nhưng mà...
+Dialogue: 0,0:03:00.35,0:03:02.14,Default,,0,0,0,,Cậu không sao chứ, Shimizu?
+Dialogue: 0,0:03:09.27,0:03:10.15,Default,,0,0,0,,Và tiếp theo là...
+Dialogue: 0,0:03:11.44,0:03:12.28,Default,,0,0,0,,Ashihara.
+Dialogue: 0,0:03:13.74,0:03:15.94,Default,,0,0,0,,Lại được cậu cứu thêm một phen nữa rồi.
+Dialogue: 0,0:03:15.95,0:03:17.07,Default,,0,0,0,,Ohno...
+Dialogue: 0,0:03:17.07,0:03:19.28,Default,,0,0,0,,Dù đã chuyển chức rồi,
+Dialogue: 0,0:03:19.28,0:03:22.04,Default,,0,0,0,,tớ với Haruki vẫn chẳng làm nên trò trống gì.
+Dialogue: 0,0:03:22.04,0:03:25.92,Default,,0,0,0,,Lúc thấy lũ sâu khổng lồ kia,\Ntớ với Takato sợ cứng cả người.
+Dialogue: 0,0:03:26.58,0:03:28.17,Default,,0,0,0,,Chuyện đó cũng đành chịu thôi.
+Dialogue: 0,0:03:28.17,0:03:31.50,Default,,0,0,0,,Đâu ai biết trước được là chúng có độc chứ.
+Dialogue: 0,0:03:31.50,0:03:34.71,Default,,0,0,0,,Nếu có thêm con quái cận chiến khổng lồ nào xuất hiện,
+Dialogue: 0,0:03:34.72,0:03:37.38,Default,,0,0,0,,bọn tớ sẽ giao lại cho các cậu lo đấy.
+Dialogue: 0,0:03:37.38,0:03:38.89,Default,,0,0,0,,Cứ để bọn tớ.
+Dialogue: 0,0:03:39.51,0:03:43.22,Default,,0,0,0,,Dù sao đi nữa, chúng ta vẫn còn khối việc phải làm.
+Dialogue: 0,0:03:44.02,0:03:47.64,Default,,0,0,0,,Trước hết, tớ muốn bịt kín các ống thông gió trên trần nhà.
+Dialogue: 0,0:03:47.64,0:03:50.69,Default,,0,0,0,,Khó mà chắc chắn rằng ta đã diệt sạch\Nlũ sâu trong trận vừa rồi.
+Dialogue: 0,0:03:51.44,0:03:54.90,Default,,0,0,0,,Vậy sao không nhét thứ gì to cồng kềnh vào đó?
+Dialogue: 0,0:03:54.90,0:03:56.82,Default,,0,0,0,,Thứ gì to cồng kềnh á?
+Dialogue: 0,0:03:58.45,0:03:59.66,Default,,0,0,0,,Thứ kia thì sao?
+Dialogue: 0,0:04:01.53,0:04:04.87,Default,,0,0,0,,Chẳng phải đó là linh vật sao?\NNasu hay gì đó phải không?
+Dialogue: 0,0:04:04.87,0:04:06.46,Default,,0,0,0,,Ý cậu là Nasuru ấy hả?
+Dialogue: 0,0:04:07.21,0:04:10.79,Default,,0,0,0,,Nhưng làm sao nhét được thứ to đùng thế kia lên đó?
+Dialogue: 0,0:04:10.79,0:04:12.42,Default,,0,0,0,,Tớ có cách rồi.
+Dialogue: 0,0:04:14.13,0:04:15.09,Default,,0,0,0,,ACTUAL MAGIC
+Dialogue: 0,0:04:15.09,0:04:16.80,Default,,0,0,0,,Konken, mang nó qua đây đi.
+Dialogue: 0,0:04:16.80,0:04:19.72,Default,,0,0,0,,Vỏ Ấu Trùng Tabanus x5\NTuyến Độc Ấu Trùng Tabanus x3
+Dialogue: 0,0:04:21.30,0:04:22.55,Default,,0,0,0,,Thú Bông Nasuru x1
+Dialogue: 0,0:04:22.55,0:04:24.30,Default,,0,0,0,,Đùa chắc! Cậu cất nó vào Kho đồ được luôn á?!
+Dialogue: 0,0:04:24.31,0:04:26.39,Default,,0,0,0,,Lúc nãy tớ vừa thử nghiệm xong.
+Dialogue: 0,0:04:26.39,0:04:30.23,Default,,0,0,0,,Ta có thể cất cả đồ vật ngoài đời thực\Ny hệt như trong game vậy.
+Dialogue: 0,0:04:30.23,0:04:34.19,Default,,0,0,0,,Ashihara, cứ đụng tới game là cậu đỉnh thật đấy.
+Dialogue: 0,0:04:48.87,0:04:50.92,Default,,0,0,0,,Cảm ơn nhé. Giúp được việc lớn rồi.
+Dialogue: 0,0:04:52.08,0:04:54.80,Default,,0,0,0,,Tạm thời như vậy là bịt kín được rồi đấy.
+Dialogue: 0,0:04:57.05,0:05:00.05,Default,,0,0,0,,Xem ra ta không cần nhiều tới mức này.
+Dialogue: 0,0:05:00.05,0:05:03.68,Default,,0,0,0,,Biết đâu lại có ích vào việc khác thì sao.
+Dialogue: 0,0:05:03.68,0:05:05.14,Default,,0,0,0,,Thằng anh sinh đôi kia!
+Dialogue: 0,0:05:07.89,0:05:10.31,Default,,0,0,0,,Gamo. Cậu thấy đỡ hơn chưa?
+Dialogue: 0,0:05:10.31,0:05:13.94,Default,,0,0,0,,Ai cho phép mày tự tiện ra lệnh cho tụi tao thế?
+Dialogue: 0,0:05:13.94,0:05:16.48,Default,,0,0,0,,Tớ đâu có định ra lệnh cho ai đâu.
+Dialogue: 0,0:05:16.48,0:05:20.61,Default,,0,0,0,,Mày cứ vênh váo chỉ đạo như thể\Nchủ cái chỗ này không bằng!
+Dialogue: 0,0:05:20.61,0:05:22.24,Default,,0,0,0,,Nhưng đừng có quên.
+Dialogue: 0,0:05:22.95,0:05:27.37,Default,,0,0,0,,Moro chết là tại mày đấy, thằng anh sinh đôi!
+Dialogue: 0,0:05:28.12,0:05:30.54,Default,,0,0,0,,- Gamo!\N- Quá đáng lắm rồi đấy!
+Dialogue: 0,0:05:34.88,0:05:37.76,Default,,0,0,0,,Tỷ lệ của hắn đang tăng lên rồi.
+Dialogue: 0,0:05:38.42,0:05:40.88,Default,,0,0,0,,Tất cả mọi người, nghe đây!
+Dialogue: 0,0:05:40.88,0:05:45.30,Default,,0,0,0,,Cuộc họp lớp 6-1 Trường Tiểu học Yukihana...
+Dialogue: 0,0:05:45.30,0:05:48.81,Default,,0,0,0,,Không, phiên tòa lớp học chính thức khai mạc!
+Dialogue: 0,0:05:51.14,0:05:53.35,Default,,0,0,0,,Chỉ có duy nhất một vấn đề.
+Dialogue: 0,0:05:53.35,0:05:57.65,Default,,0,0,0,,Đó là làm rõ nguyên nhân chính xác\Nkhiến bạn cùng lớp Moro của chúng ta bỏ mạng.
+Dialogue: 0,0:05:57.65,0:05:59.94,Default,,0,0,0,,Chuyện đó ai chẳng biết rồi, Gamo.
+Dialogue: 0,0:06:01.28,0:06:03.70,Default,,0,0,0,,Phiên tòa đang diễn ra đấy!
+Dialogue: 0,0:06:03.70,0:06:06.41,Default,,0,0,0,,Ai muốn phát biểu thì giơ tay lên!
+Dialogue: 0,0:06:06.41,0:06:08.62,Default,,0,0,0,,Và phải gọi tao là Chủ tọa.
+Dialogue: 0,0:06:10.33,0:06:11.33,Default,,0,0,0,,Chủ tọa.
+Dialogue: 0,0:06:11.96,0:06:15.42,Default,,0,0,0,,Chẳng cần điều tra cũng biết vì sao Moro chết.
+Dialogue: 0,0:06:15.42,0:06:17.59,Default,,0,0,0,,Chính con sâu khổng lồ kia đã giết cậu ấy.
+Dialogue: 0,0:06:18.67,0:06:22.01,Default,,0,0,0,,Đúng là con sâu đã hút cạn máu của Moro.
+Dialogue: 0,0:06:22.67,0:06:23.63,Default,,0,0,0,,Thế nhưng,
+Dialogue: 0,0:06:24.18,0:06:27.55,Default,,0,0,0,,kẻ giết cậu ta chính là thằng anh sinh đôi.
+Dialogue: 0,0:06:29.01,0:06:30.76,Default,,0,0,0,,Vu khống vừa thôi chứ!
+Dialogue: 0,0:06:30.77,0:06:33.81,Default,,0,0,0,,Bây giờ chúng ta còn khối chuyện quan trọng hơn
+Dialogue: 0,0:06:33.81,0:06:36.77,Default,,0,0,0,,là ngồi mở cái phiên tòa lớp học này!
+Dialogue: 0,0:06:36.77,0:06:38.86,Default,,0,0,0,,Kenjou nói đúng đấy.
+Dialogue: 0,0:06:38.86,0:06:40.32,Default,,0,0,0,,Tớ cũng nghĩ vậy.
+Dialogue: 0,0:06:42.57,0:06:44.82,Default,,0,0,0,,Đứa nào cho tụi mày nói leo?!
+Dialogue: 0,0:06:44.82,0:06:46.20,Default,,0,0,0,,Thằng anh sinh đôi!
+Dialogue: 0,0:06:46.20,0:06:48.99,Default,,0,0,0,,Lúc lũ sâu tấn công tụi tao,
+Dialogue: 0,0:06:48.99,0:06:51.16,Default,,0,0,0,,mày cứu Shimizu đầu tiên, đúng không?
+Dialogue: 0,0:06:53.50,0:06:57.25,Default,,0,0,0,,Vì Shimizu là một trong số ít Tu Sĩ của lớp mình.
+Dialogue: 0,0:06:57.25,0:07:00.42,Default,,0,0,0,,Thế sau đó mày làm gì?
+Dialogue: 0,0:07:01.21,0:07:04.22,Default,,0,0,0,,Sau Shimizu, cậu ấy giúp Ohno.
+Dialogue: 0,0:07:04.22,0:07:05.47,Default,,0,0,0,,Rồi sau đó...
+Dialogue: 0,0:07:05.47,0:07:06.80,Default,,0,0,0,,Tớ nhìn thấy rồi đấy.
+Dialogue: 0,0:07:06.80,0:07:09.26,Default,,0,0,0,,Sau đó, cậu ấy giúp Sera và Hokari.
+Dialogue: 0,0:07:09.26,0:07:11.26,Default,,0,0,0,,Ruki là người cuối cùng.
+Dialogue: 0,0:07:11.26,0:07:14.94,Default,,0,0,0,,Tớ đã giục cậu ta mau cứu Ruki đi,\Nnhưng cậu ta lại cố tình chần chừ.
+Dialogue: 0,0:07:15.64,0:07:17.02,Default,,0,0,0,,Ngoài tao ra,
+Dialogue: 0,0:07:17.02,0:07:19.40,Default,,0,0,0,,tất cả những đứa mày cứu đều đứng về phe mày đúng không?
+Dialogue: 0,0:07:19.90,0:07:21.61,Default,,0,0,0,,Nói cách khác, thằng anh sinh đôi,
+Dialogue: 0,0:07:21.61,0:07:24.48,Default,,0,0,0,,mày cố tình chọn lọc người để cứu
+Dialogue: 0,0:07:24.49,0:07:26.65,Default,,0,0,0,,nhằm thâu tóm quyền kiểm soát nơi trú ẩn này.
+Dialogue: 0,0:07:26.66,0:07:28.32,Default,,0,0,0,,Không phải như...
+Dialogue: 0,0:07:28.32,0:07:29.74,Default,,0,0,0,,Tên khốn Sugamo!
+Dialogue: 0,0:07:37.29,0:07:40.17,Default,,0,0,0,,Moro không nằm trong danh sách của mày.
+Dialogue: 0,0:07:40.17,0:07:43.21,Default,,0,0,0,,Nên cậu ta mới phải chạy vào phòng kho sau rồi chết ở đó.
+Dialogue: 0,0:07:43.21,0:07:44.59,Default,,0,0,0,,Chối thế nào được nữa.
+Dialogue: 0,0:07:45.22,0:07:48.13,Default,,0,0,0,,{\i1}Mọi người đang nói cái gì thế này?{\i0}
+Dialogue: 0,0:07:48.14,0:07:49.01,Default,,0,0,0,,Anh Yu.
+Dialogue: 0,0:08:03.94,0:08:05.78,Default,,0,0,0,,Tao nghĩ ta nghe thế là đủ rồi.
+Dialogue: 0,0:08:05.78,0:08:08.86,Default,,0,0,0,,Tất cả khởi động công cụ bỏ phiếu\Ntrên QREST đi.
+Dialogue: 0,0:08:13.16,0:08:14.45,Default,,0,0,0,,BỎ PHIẾU ẨN DANH
+Dialogue: 0,0:08:14.45,0:08:16.83,Default,,0,0,0,,YUUMA ASHIHARA GÂY RA CÁI CHẾT CỦA TAKESHI MORO:\NCÓ — CÓ TỘI
+Dialogue: 0,0:08:21.71,0:08:22.96,Default,,0,0,0,,KHÔNG — VÔ TỘI
+Dialogue: 0,0:08:30.43,0:08:31.72,Default,,0,0,0,,{\i1}Chết tiệt.{\i0}
+Dialogue: 0,0:08:40.69,0:08:44.36,Default,,0,0,0,,KẾT QUẢ BỎ PHIẾU:\NCÓ TỘI
+Dialogue: 0,0:08:45.69,0:08:46.94,Default,,0,0,0,,Đúng là thằng khốn ngu xuẩn.
+Dialogue: 0,0:08:46.94,0:08:49.86,Default,,0,0,0,,Hình phạt dành cho bọn mình là đi tìm đồ ăn á?
+Dialogue: 0,0:08:49.86,0:08:54.28,Default,,0,0,0,,Hóa ra Gamo bày ra cả cái phiên tòa đó\Nchỉ để sai vặt bọn mình làm việc nguy hiểm.
+Dialogue: 0,0:08:54.28,0:08:57.33,Default,,0,0,0,,Đành chịu thôi. Thiểu số phục tùng đa số mà.
+Dialogue: 0,0:08:57.33,0:08:59.37,Default,,0,0,0,,Xin lỗi cậu nhé, Shimizu.
+Dialogue: 0,0:08:59.37,0:09:02.38,Default,,0,0,0,,Tụi mình lại kéo cậu vào rắc rối với Sugamo.
+Dialogue: 0,0:09:02.38,0:09:04.54,Default,,0,0,0,,Đâu ai lôi kéo tớ vào đâu.
+Dialogue: 0,0:09:04.54,0:09:07.26,Default,,0,0,0,,Là tớ tự nguyện đi cùng các cậu mà.
+Dialogue: 0,0:09:07.84,0:09:08.88,Default,,0,0,0,,Với lại...
+Dialogue: 0,0:09:10.97,0:09:13.89,Default,,0,0,0,,đã cùng hội cùng thuyền rồi,\Nđừng gọi tớ là "Shimizu" nữa nhé.
+Dialogue: 0,0:09:15.30,0:09:17.18,Default,,0,0,0,,Vậy gọi là Tomori nhé?
+Dialogue: 0,0:09:17.18,0:09:18.27,Default,,0,0,0,,Gọi thân mật hơn chút nữa đi.
+Dialogue: 0,0:09:19.43,0:09:20.27,Default,,0,0,0,,Tomo.
+Dialogue: 0,0:09:21.98,0:09:23.85,Default,,0,0,0,,Tớ cũng sẽ gọi cậu là Sawa nhé.
+Dialogue: 0,0:09:23.86,0:09:26.11,Default,,0,0,0,,Ừ! Mà này, Tomo,
+Dialogue: 0,0:09:26.11,0:09:29.53,Default,,0,0,0,,tớ bất ngờ đấy, hóa ra cậu giao tiếp khéo thật.
+Dialogue: 0,0:09:30.44,0:09:32.41,Default,,0,0,0,,Nói vậy nghe hơi bất lịch sự nhỉ.
+Dialogue: 0,0:09:33.70,0:09:35.20,Default,,0,0,0,,Không hề đâu.
+Dialogue: 0,0:09:35.20,0:09:36.99,Default,,0,0,0,,Tớ ở trong ban thư viện,
+Dialogue: 0,0:09:36.99,0:09:39.12,Default,,0,0,0,,bình thường toàn ngồi đọc sách một mình thôi mà.
+Dialogue: 0,0:09:40.04,0:09:42.99,Default,,0,0,0,,Cơ mà, nãy giờ tớ vẫn cứ băn khoăn một chuyện.
+Dialogue: 0,0:09:43.00,0:09:44.50,Default,,0,0,0,,Chính là kết quả bỏ phiếu đó.
+Dialogue: 0,0:09:44.50,0:09:45.79,Default,,0,0,0,,Kết quả bỏ phiếu á?
+Dialogue: 0,0:09:45.79,0:09:47.75,Default,,0,0,0,,Tớ không thể nào tha thứ cho họ được.
+Dialogue: 0,0:09:47.75,0:09:51.09,Default,,0,0,0,,Cả Gamo lẫn những người đã bỏ phiếu kết tội cậu.
+Dialogue: 0,0:09:51.09,0:09:54.43,Default,,0,0,0,,Dù xét theo góc độ nào đi nữa,\Ncậu cũng đâu có lỗi.
+Dialogue: 0,0:09:54.43,0:09:55.85,Default,,0,0,0,,Nhưng mà...
+Dialogue: 0,0:09:56.47,0:09:59.43,Default,,0,0,0,,{\i1}Tớ chắc chắn Secchan, Aoi và Mimi{\i0}
+Dialogue: 0,0:09:59.43,0:10:02.14,Default,,0,0,0,,{\i1}đều tin lời cậu mà.{\i0}
+Dialogue: 0,0:10:02.77,0:10:05.02,Default,,0,0,0,,Vậy sao những người khác lại...
+Dialogue: 0,0:10:05.02,0:10:06.86,Default,,0,0,0,,Này, Tomo, khoan đã nào.
+Dialogue: 0,0:10:07.86,0:10:11.86,Default,,0,0,0,,Trong nơi trú ẩn có tổng cộng 22 người đúng không?
+Dialogue: 0,0:10:11.86,0:10:14.61,Default,,0,0,0,,{\i1}Nếu trừ Gamo chắc chắn bỏ phiếu có tội,{\i0}
+Dialogue: 0,0:10:14.61,0:10:17.20,Default,,0,0,0,,{\i1}và anh Yu bỏ phiếu vô tội, thì còn lại 20 người.{\i0}
+Dialogue: 0,0:10:18.12,0:10:22.04,Default,,0,0,0,,Tớ, cậu và Konken đều bỏ phiếu vô tội, đúng không?
+Dialogue: 0,0:10:22.71,0:10:25.08,Default,,0,0,0,,{\i1}Cộng thêm Ohno, Sera, Hokari,{\i0}
+Dialogue: 0,0:10:25.71,0:10:27.88,Default,,0,0,0,,{\i1}Tsuda, Soga, Hariya,{\i0}
+Dialogue: 0,0:10:27.88,0:10:31.55,Default,,0,0,0,,{\i1}và cả Kenjou đã bênh anh Yu trong phiên tòa,{\i0}
+Dialogue: 0,0:10:31.55,0:10:33.67,Default,,0,0,0,,{\i1}thế là đã đủ một nửa nhóm, tức là 10 người rồi.{\i0}
+Dialogue: 0,0:10:33.68,0:10:35.30,Default,,0,0,0,,Cậu có nghĩ thật sự là
+Dialogue: 0,0:10:35.30,0:10:37.85,Default,,0,0,0,,cả 10 người còn lại đều nhất loạt\Nbỏ phiếu có tội không?
+Dialogue: 0,0:10:40.93,0:10:43.10,Default,,0,0,0,,Với lại nếu kết quả hòa nhau,
+Dialogue: 0,0:10:43.10,0:10:45.69,Default,,0,0,0,,công cụ sẽ hiển thị rõ là hòa trên màn hình.
+Dialogue: 0,0:10:45.69,0:10:49.52,Default,,0,0,0,,Tính thêm cả anh Yu nữa là 11 phiếu vô tội.
+Dialogue: 0,0:10:49.52,0:10:52.36,Default,,0,0,0,,Tuyệt đối không thể nào ra kết quả có tội được.
+Dialogue: 0,0:10:52.94,0:10:54.82,Default,,0,0,0,,Vậy sao kết quả lại thành có tội?
+Dialogue: 0,0:10:54.82,0:10:57.62,Default,,0,0,0,,Chẳng lẽ Sugamo đã giở trò với công cụ bỏ phiếu?
+Dialogue: 0,0:10:58.28,0:11:00.28,Default,,0,0,0,,Tớ chưa dám khẳng định chắc chắn.
+Dialogue: 0,0:11:00.28,0:11:03.50,Default,,0,0,0,,Nhưng tốt nhất ta không nên loại trừ khả năng đó.
+Dialogue: 0,0:11:03.50,0:11:05.46,Default,,0,0,0,,Cậu ta làm được chuyện đó thật á?
+Dialogue: 0,0:11:05.46,0:11:06.50,Default,,0,0,0,,Ai mà biết được?
+Dialogue: 0,0:11:08.63,0:11:11.63,Default,,0,0,0,,Trước mắt, cứ tập trung đi tìm đồ ăn đã.
+Dialogue: 0,0:11:13.26,0:11:16.22,Default,,0,0,0,,Thật ra thì, Tomo à, về chuyện đó...
+Dialogue: 0,0:11:17.59,0:11:18.80,Default,,0,0,0,,Cơm nắm, Bánh mì kẹp
+Dialogue: 0,0:11:18.80,0:11:19.84,Default,,0,0,0,,Cơm nắm cá hồi
+Dialogue: 0,0:11:19.85,0:11:21.26,Default,,0,0,0,,Cơm nắm sao?
+Dialogue: 0,0:11:22.72,0:11:25.64,Default,,0,0,0,,Thật ra tụi mình đã tìm thấy kha khá đồ ăn
+Dialogue: 0,0:11:25.64,0:11:27.52,Default,,0,0,0,,trước khi tới nơi trú ẩn của Gamo rồi.
+Dialogue: 0,0:11:27.52,0:11:30.15,Default,,0,0,0,,Nên ta có thể quay về ngay bây giờ,
+Dialogue: 0,0:11:30.82,0:11:33.82,Default,,0,0,0,,nhưng mình nghĩ nên tận dụng khoảng thời gian\Ndư ra này cho một việc khác.
+Dialogue: 0,0:11:34.49,0:11:36.86,Default,,0,0,0,,Nagi đang mất tích. Tớ muốn đi tìm cậu ấy.
+Dialogue: 0,0:11:37.53,0:11:39.45,Default,,0,0,0,,Cậu giúp tụi mình một tay nhé, Tomo?
+Dialogue: 0,0:11:40.28,0:11:41.20,Default,,0,0,0,,Đương nhiên rồi.
+Dialogue: 0,0:11:49.75,0:11:52.63,Default,,0,0,0,,Tầng 2 không có ai cả.\NChúng ta lên tầng trên thôi.
+Dialogue: 0,0:11:55.34,0:11:57.22,Default,,0,0,0,,Dù có gặp quái vật đi nữa,
+Dialogue: 0,0:11:57.22,0:11:59.84,Default,,0,0,0,,nếu bị tấn công thì chiến thuật là chạy chứ không đánh.
+Dialogue: 0,0:11:59.84,0:12:02.68,Default,,0,0,0,,Ý cậu là "ưu tiên giữ mạng" đúng không.
+Dialogue: 0,0:12:09.15,0:12:10.10,Default,,0,0,0,,Flamma.
+Dialogue: 0,0:12:11.06,0:12:12.15,Default,,0,0,0,,Đỉnh thật đấy!
+Dialogue: 0,0:12:16.03,0:12:17.61,Default,,0,0,0,,Ra là vậy.
+Dialogue: 0,0:12:17.61,0:12:21.66,Default,,0,0,0,,Nếu chỉ dừng lại ở từ nguyên tố,\Nta có thể dùng phép để chiếu sáng.
+Dialogue: 0,0:12:21.66,0:12:23.58,Default,,0,0,0,,Cậu giữ nó cháy mãi được không?
+Dialogue: 0,0:12:23.58,0:12:27.08,Default,,0,0,0,,Không, nếu quá 10 giây mà không đọc từ định hình,
+Dialogue: 0,0:12:27.08,0:12:28.66,Default,,0,0,0,,phép sẽ bị tính là thất bại.
+Dialogue: 0,0:12:30.04,0:12:32.38,Default,,0,0,0,,Ngọn lửa tắt ngấm còn mình thì mất MP.
+Dialogue: 0,0:12:36.42,0:12:38.26,Default,,0,0,0,,Đây chính là Phòng Chơi 2 rồi.
+Dialogue: 0,0:12:43.51,0:12:46.02,Default,,0,0,0,,Em thấy cái này làm trượng phép được không?
+Dialogue: 0,0:12:47.64,0:12:49.23,Default,,0,0,0,,Ừ, cầm vừa tay phết đấy.
+Dialogue: 0,0:12:49.77,0:12:52.48,Default,,0,0,0,,Dùng trượng còn tăng tầm thi triển phép nữa mà.
+Dialogue: 0,0:12:53.11,0:12:56.23,Default,,0,0,0,,Đi thám thính hành lang bên ngoài trước nhé.
+Dialogue: 0,0:12:56.23,0:12:58.28,Default,,0,0,0,,Được! Để tớ đi đầu cho!
+Dialogue: 0,0:13:05.08,0:13:06.04,Default,,0,0,0,,Có chuyện gì thế?
+Dialogue: 0,0:13:14.71,0:13:17.84,Default,,0,0,0,,Này, mọi người có sao không?
+Dialogue: 0,0:13:17.84,0:13:18.84,Default,,0,0,0,,Tôi...
+Dialogue: 0,0:13:20.30,0:13:23.30,Default,,0,0,0,,Tôi đói quá...
+Dialogue: 0,0:13:26.18,0:13:28.56,Default,,0,0,0,,Tôi đói quá.
+Dialogue: 0,0:13:29.27,0:13:33.60,Default,,0,0,0,,Bọn cháu có chút đồ ăn nhẹ đây, nhưng trước hết,
+Dialogue: 0,0:13:33.60,0:13:35.44,Default,,0,0,0,,ta ra khỏi chỗ này đã rồi...
+Dialogue: 0,0:13:35.44,0:13:37.65,Default,,0,0,0,,Tôi đói quá.
+Dialogue: 0,0:13:38.28,0:13:47.16,Default,,0,0,0,,- Tôi đói quá.\N- Tôi đói quá.
+Dialogue: 0,0:13:47.16,0:13:50.16,Default,,0,0,0,,Này Yu, chỗ này có gì đó cực kỳ bất ổn rồi đấy!
+Dialogue: 0,0:13:50.16,0:13:51.16,Default,,0,0,0,,Ừ.
+Dialogue: 0,0:13:51.16,0:13:59.21,Default,,0,0,0,,- Tôi đói quá.\N- Tôi đói quá.
+Dialogue: 0,0:13:59.80,0:14:02.68,Default,,0,0,0,,- Tôi đói quá.\N- Tôi đói quá.
+Dialogue: 0,0:14:11.31,0:14:12.23,Default,,0,0,0,,Chạy mau!
+Dialogue: 0,0:14:28.03,0:14:30.45,Default,,0,0,0,,KẺ HỦY DIỆT ĐẦU CHÓP
+Dialogue: 0,0:14:34.79,0:14:36.21,Default,,0,0,0,,Đằng sau ta nữa sao?
+Dialogue: 0,0:14:50.31,0:14:53.27,Default,,0,0,0,,Không áp sát vào được! Giờ phải làm sao đây?
+Dialogue: 0,0:14:53.27,0:14:54.35,Default,,0,0,0,,Làm sao bây giờ?!
+Dialogue: 0,0:15:05.61,0:15:08.36,Default,,0,0,0,,{\i1}Không, khoan đã. Chắc chắn phải có cách.{\i0}
+Dialogue: 0,0:15:08.37,0:15:10.12,Default,,0,0,0,,{\i1}Thứ gì đó mình tận dụng được.{\i0}
+Dialogue: 0,0:15:12.70,0:15:13.54,Default,,0,0,0,,Anh Yu!
+Dialogue: 0,0:15:24.09,0:15:25.26,Default,,0,0,0,,Yu!
+Dialogue: 0,0:15:26.26,0:15:27.38,Default,,0,0,0,,Ăn đòn này đi!
+Dialogue: 0,0:15:40.40,0:15:41.65,Default,,0,0,0,,Konken, ngay bây giờ!
+Dialogue: 0,0:15:56.25,0:15:57.75,Default,,0,0,0,,{\an8}ALTEA - TẦNG 3\NPHÒNG CHƠI 2
+Dialogue: 0,0:15:57.75,0:15:59.75,Default,,0,0,0,,KENJI KONDO
+Dialogue: 0,0:15:59.75,0:16:00.96,Default,,0,0,0,,Konken?!
+Dialogue: 0,0:16:13.64,0:16:14.89,Default,,0,0,0,,Anh hai!
+Dialogue: 0,0:16:14.89,0:16:18.35,Default,,0,0,0,,{\i1}Chạy đi mọi người. Mau thoát khỏi đây đi.{\i0}
+Dialogue: 0,0:16:21.65,0:16:23.40,Default,,0,0,0,,Valac, hãy ra đây đi!
+Dialogue: 0,0:16:37.99,0:16:39.92,Default,,0,0,0,,{\i1}Sawa...{\i0}
+Dialogue: 0,0:16:48.13,0:16:49.43,Default,,0,0,0,,Infernus.
+Dialogue: 0,0:16:53.26,0:16:54.93,Default,,0,0,0,,Magnus Hasta.
+Dialogue: 0,0:16:59.52,0:17:01.06,Default,,0,0,0,,Ignis!
+Dialogue: 0,0:17:28.17,0:17:30.68,Default,,0,0,0,,Ác ma...
+Dialogue: 0,0:17:38.31,0:17:39.52,Default,,0,0,0,,{\i1}Anh Yu...{\i0}
+Dialogue: 0,0:17:39.52,0:17:40.68,Default,,0,0,0,,Ai đó...
+Dialogue: 0,0:17:40.68,0:17:43.10,Default,,0,0,0,,{\i1}Tỉnh dậy đi, anh Yu!{\i0}
+Dialogue: 0,0:17:47.57,0:17:48.65,Default,,0,0,0,,Anh...
+Dialogue: 0,0:17:50.49,0:17:51.86,Default,,0,0,0,,Uống cái này đi.
+Dialogue: 0,0:17:51.86,0:17:53.95,Default,,0,0,0,,Cảm ơn cậu, Shimizu.
+Dialogue: 0,0:17:57.28,0:18:00.50,Default,,0,0,0,,Hai cậu mới hồi phục xong thôi,\Nđừng có cử động vội.
+Dialogue: 0,0:18:00.50,0:18:01.62,Default,,0,0,0,,Cả hai người luôn đấy.
+Dialogue: 0,0:18:04.79,0:18:07.04,Default,,0,0,0,,Cảm ơn em, Sawa.
+Dialogue: 0,0:18:07.67,0:18:10.38,Default,,0,0,0,,Nhưng hình dạng ban nãy của em là sao thế?
+Dialogue: 0,0:18:10.38,0:18:13.09,Default,,0,0,0,,Và làm thế nào em dùng được phép thuật cấp cao đến vậy?
+Dialogue: 0,0:18:13.09,0:18:14.59,Default,,0,0,0,,Thật ra thì em...
+Dialogue: 0,0:18:16.35,0:18:17.76,Default,,0,0,0,,Rồi, được rồi.
+Dialogue: 0,0:18:18.35,0:18:20.60,Default,,0,0,0,,Cô ấy bảo sẽ tự mình giải thích.
+Dialogue: 0,0:18:20.60,0:18:25.52,Default,,0,0,0,,Cô ấy? Em đang nói ai vậy?\NỞ đây chỉ có mỗi mấy người chúng ta thôi mà.
+Dialogue: 0,0:18:27.61,0:18:29.11,Default,,0,0,0,,Sawa?
+Dialogue: 0,0:18:29.11,0:18:31.74,Default,,0,0,0,,Rất vui được gặp anh, anh hai.
+Dialogue: 0,0:18:33.20,0:18:34.74,Default,,0,0,0,,Cô... Cô là ai?
+Dialogue: 0,0:18:34.74,0:18:36.45,Default,,0,0,0,,Tôi là Valac.
+Dialogue: 0,0:18:37.16,0:18:41.29,Default,,0,0,0,,Là thứ mà các cậu gọi là Ác ma đấy.
+Dialogue: 0,0:18:42.12,0:18:43.29,Default,,0,0,0,,Ác ma sao?
+Dialogue: 0,0:18:43.29,0:18:46.96,Default,,0,0,0,,Ý cô là giống lũ quái vật trong Actual Magic ấy hả?
+Dialogue: 0,0:18:46.96,0:18:49.04,Default,,0,0,0,,Cô bước ra từ thế giới game
+Dialogue: 0,0:18:49.04,0:18:50.46,Default,,0,0,0,,rồi nhập vào Sawa sao?
+Dialogue: 0,0:18:52.88,0:18:55.34,Default,,0,0,0,,Bị gọi là quái vật thì hơi xúc phạm đấy,
+Dialogue: 0,0:18:55.34,0:18:56.76,Default,,0,0,0,,nhưng đại khái là đúng như vậy.
+Dialogue: 0,0:18:57.43,0:18:59.43,Default,,0,0,0,,Tôi đã chọn Sawa làm vật chủ.
+Dialogue: 0,0:19:00.76,0:19:03.14,Default,,0,0,0,,Bình thường tôi ở trong tâm trí con bé,
+Dialogue: 0,0:19:03.14,0:19:05.02,Default,,0,0,0,,trong trạng thái nửa tỉnh nửa mơ.
+Dialogue: 0,0:19:05.02,0:19:08.56,Default,,0,0,0,,Nhưng hễ Sawa gọi,\Nchúng tôi có thể hoán đổi cho nhau thế này,
+Dialogue: 0,0:19:08.56,0:19:10.90,Default,,0,0,0,,và lúc đó tôi có thể vận dụng Vires.
+Dialogue: 0,0:19:10.90,0:19:13.65,Default,,0,0,0,,Vires là cái gì?
+Dialogue: 0,0:19:13.65,0:19:16.61,Default,,0,0,0,,Là tiếng Latin, nghĩa là "Sức mạnh".
+Dialogue: 0,0:19:16.61,0:19:18.70,Default,,0,0,0,,Đó là quyền năng ác ma của tôi.
+Dialogue: 0,0:19:18.70,0:19:22.66,Default,,0,0,0,,Nói nôm na thì là cường hóa kỹ năng phép thuật.
+Dialogue: 0,0:19:22.66,0:19:23.95,Default,,0,0,0,,Cường hóa sao?
+Dialogue: 0,0:19:23.96,0:19:26.83,Default,,0,0,0,,Tôi có thể tạm thời đẩy độ thông thạo lên mức tối đa
+Dialogue: 0,0:19:26.83,0:19:29.67,Default,,0,0,0,,cho bất kỳ kỹ năng phép thuật nào mà Sawa đã học.
+Dialogue: 0,0:19:29.67,0:19:31.63,Default,,0,0,0,,Độ thông thạo tối đa á?!
+Dialogue: 0,0:19:31.63,0:19:34.09,Default,,0,0,0,,Muốn cày tới mức đó phải mất hàng trăm giờ chơi.
+Dialogue: 0,0:19:34.09,0:19:35.05,Default,,0,0,0,,Sao cô làm được thế?
+Dialogue: 0,0:19:35.05,0:19:38.22,Default,,0,0,0,,Chẳng phải cậu nên hỏi mấy câu\Nquan trọng hơn sao?
+Dialogue: 0,0:19:41.51,0:19:44.31,Default,,0,0,0,,Cảm ơn cô đã cứu chúng tôi.
+Dialogue: 0,0:19:44.31,0:19:47.69,Default,,0,0,0,,Nhưng việc cô nhập vào Sawa\Ncó gây nguy hiểm gì cho em ấy không?
+Dialogue: 0,0:19:47.69,0:19:51.56,Default,,0,0,0,,Nếu ý cậu là tổn hại đến sức khỏe con bé,
+Dialogue: 0,0:19:51.57,0:19:53.03,Default,,0,0,0,,thì không cần phải lo đâu.
+Dialogue: 0,0:19:53.53,0:19:55.11,Default,,0,0,0,,Ít nhất là trong ngắn hạn.
+Dialogue: 0,0:19:55.70,0:19:57.45,Default,,0,0,0,,Thế còn về lâu dài thì sao?
+Dialogue: 0,0:19:57.45,0:20:00.87,Default,,0,0,0,,Bây giờ có ích gì mà đi lo chuyện\Nmột năm nữa chứ?
+Dialogue: 0,0:20:03.74,0:20:06.75,Default,,0,0,0,,Valac, rốt cuộc chuyện gì đang xảy ra ở Altea vậy?
+Dialogue: 0,0:20:06.75,0:20:08.83,Default,,0,0,0,,Cô có biết không?
+Dialogue: 0,0:20:08.83,0:20:11.25,Default,,0,0,0,,Chúng tôi phải làm gì để thoát khỏi đây?
+Dialogue: 0,0:20:11.84,0:20:14.50,Default,,0,0,0,,Đừng có quên tôi là một Ác ma đấy.
+Dialogue: 0,0:20:15.09,0:20:18.18,Default,,0,0,0,,Tôi vừa cứu mạng các cậu,\Nvà các cậu còn chưa trả cái giá tương xứng đâu.
+Dialogue: 0,0:20:18.18,0:20:19.64,Default,,0,0,0,,Đòi hỏi hơi quá rồi đấy nhé.
+Dialogue: 0,0:20:20.97,0:20:23.22,Default,,0,0,0,,Nhưng chúng tôi có gì mà trả cho cô chứ?
+Dialogue: 0,0:20:23.22,0:20:26.22,Default,,0,0,0,,Có một việc tôi muốn các cậu làm.
+Dialogue: 0,0:20:26.22,0:20:29.06,Default,,0,0,0,,Và nó cũng trùng khớp với mục tiêu của các cậu luôn.
+Dialogue: 0,0:20:29.06,0:20:30.98,Default,,0,0,0,,Tôi muốn các cậu đưa Nagi trở về.
+Dialogue: 0,0:20:32.23,0:20:34.28,Default,,0,0,0,,Cô muốn gì ở Sano?
+Dialogue: 0,0:20:35.36,0:20:37.69,Default,,0,0,0,,Hết giờ hỏi đáp rồi.
+Dialogue: 0,0:20:37.70,0:20:41.32,Default,,0,0,0,,Nếu muốn có câu trả lời,\Nthì hãy hoàn thành công việc trước đi đã.
+Dialogue: 0,0:20:41.32,0:20:45.33,Default,,0,0,0,,Được rồi. Vậy Nagi đang ở đâu trong Altea?
+Dialogue: 0,0:20:45.33,0:20:47.29,Default,,0,0,0,,Con bé chẳng ở chỗ nào trong Altea cả.
+Dialogue: 0,0:20:47.29,0:20:48.66,Default,,0,0,0,,Nagi không ở trong Veras.
+Dialogue: 0,0:20:48.66,0:20:51.08,Default,,0,0,0,,Nó đang ở thế giới Virtualis,
+Dialogue: 0,0:20:51.83,0:20:55.84,Default,,0,0,0,,trong cái hộp cát nhỏ bé mà các ngươi\Ngọi là Actual Magic ấy.
+Dialogue: 0,0:20:57.34,0:21:00.76,Default,,0,0,0,,Nagi đang ở bên đó sao? Nghĩa là thế nào?
+Dialogue: 0,0:21:03.60,0:21:05.89,Default,,0,0,0,,Thật tình, cái bà đó...
+Dialogue: 0,0:21:05.89,0:21:09.14,Default,,0,0,0,,Nghe cô ta nói rồi đấy.\NTa chẳng còn lựa chọn nào khác ngoài đi thôi, anh Yu.
+Dialogue: 0,0:21:13.23,0:21:15.07,Default,,0,0,0,,Ừ, em nói đúng.
+Dialogue: 0,0:21:17.65,0:21:19.03,Default,,0,0,0,,- Dive in!\N- Dive in!
+Dialogue: 0,0:21:23.87,0:21:25.83,Default,,0,0,0,,{\i1}Hãy cẩn thận đấy, Yuuma.{\i0}
+Dialogue: 0,0:21:26.58,0:21:29.12,Default,,0,0,0,,{\i1}Valac sẽ không bao giờ là...{\i0}
+Dialogue: 0,0:21:38.92,0:21:41.68,Default,,0,0,0,,{\an8}CHÀO MỪNG ĐẾN VỚI ACTUAL MAGIC
+Dialogue: 0,0:21:41.68,0:21:43.01,Default,,0,0,0,,DIVE IN
+Dialogue: 0,0:21:51.27,0:21:52.90,Default,,0,0,0,,Mình chưa từng ngờ rằng...
+Dialogue: 0,0:21:53.69,0:21:56.02,Default,,0,0,0,,thế giới này lại đẹp đến nhường này.
+Dialogue: 0,0:23:27.99,0:23:28.99,Default,,0,0,0,,HỘI NGỘ
+Dialogue: 0,0:23:28.99,0:23:32.49,Default,,0,0,0,,{\i1}- Nếu cậu chỉ được chọn cứu tớ hoặc Sawa...\N- Có giới hạn thời gian mỗi lần hoán đổi đấy.{\i0}
+Dialogue: 0,0:23:32.50,0:23:35.70,Default,,0,0,0,,{\i1}- Niki giỏi thật đấy.\N- "Solieu" là tên một thị trấn à?{\i0}
+Dialogue: 0,0:23:35.71,0:23:39.67,Default,,0,0,0,,{\i1}- Chúng ta phải tìm cách thoát ra...\N- Cảm ơn cậu đã đi cùng bọn tớ.{\i0}
+Dialogue: 0,0:23:39.67,0:23:43.00,Default,,0,0,0,,{\i1}Không, không phải đánh cược.\NMà là tự tay giành lấy!{\i0}
+Dialogue: 0,0:23:43.00,0:23:44.09,Default,,0,0,0,,Phụ đề Việt ngữ: Amtia(NOFACE)
+Dialogue: 0,0:23:44.09,0:23:45.09,Default,,0,0,0,,Kiểm định chất lượng (QC): Amtia(NOFACE)
