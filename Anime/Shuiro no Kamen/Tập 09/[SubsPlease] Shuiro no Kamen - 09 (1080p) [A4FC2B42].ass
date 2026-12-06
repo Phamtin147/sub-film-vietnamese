@@ -1,0 +1,297 @@
+﻿[Script Info]
+Title: Vietnamese Fansub (VietSub by Amtia(NOFACE))
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+ScaledBorderAndShadow: yes
+Video Aspect Ratio: 0
+Video Zoom: 8
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: top,Segoe UI,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: italics,Segoe UI,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: italicstop,Segoe UI,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: flashback,Segoe UI,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashback italics,Segoe UI,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashbacktop,Segoe UI,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: flashbackitalicstop,Segoe UI,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: overlap,Segoe UI,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: overlaptop,Segoe UI,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: overlap italics,Segoe UI,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.93,0:00:07.95,flashback,TOWNSFOLK A,0,0,0,,Tìm thấy thằng nhóc đó chưa?
+Dialogue: 0,0:00:07.95,0:00:10.46,flashback,TOWNSFOLK B,0,0,0,,Chết tiệt! Ta để mất dấu nó rồi!
+Dialogue: 0,0:00:10.46,0:00:13.39,flashback,TOWNSFOLK C,0,0,0,,Không thể tin được mặt nạ của\Nông Gaston lại bị đánh cắp!
+Dialogue: 0,0:00:17.07,0:00:19.00,flashback,TOWNSFOLK D,0,0,0,,Nghe bảo là một thằng nhóc đã lấy trộm!
+Dialogue: 0,0:00:19.00,0:00:22.37,flashback,TOWNSFOLK E,0,0,0,,Thằng ranh đó! Bắt được là tao giết không tha!
+Dialogue: 0,0:00:22.37,0:00:24.14,flashback,TOWNSFOLK F,0,0,0,,Đừng để nó chạy thoát!
+Dialogue: 0,0:01:00.68,0:01:01.91,flashback,YOUNG PERU,0,0,0,,Tránh ra!
+Dialogue: 0,0:01:02.15,0:01:03.66,flashback,YOUNG PERU,0,0,0,,Cút đi!
+Dialogue: 0,0:03:14.54,0:03:17.96,top,sign,0,0,0,,TẬP 9\NLỰA CHỌN CẤM KỴ
+Dialogue: 0,0:03:21.55,0:03:23.06,Default,PERU,0,0,0,,Chắc chắn là chỗ này rồi.
+Dialogue: 0,0:03:24.60,0:03:26.20,Default,SONA,0,0,0,,Đi thôi, Peru.
+Dialogue: 0,0:03:26.20,0:03:27.30,Default,PERU,0,0,0,,Làm đi.
+Dialogue: 0,0:03:27.30,0:03:28.85,Default,SONA,0,0,0,,Coi chừng dưới chân đấy.
+Dialogue: 0,0:03:36.52,0:03:37.85,italics,PERU/ID,0,0,0,,Là hắn ta.
+Dialogue: 0,0:03:41.29,0:03:43.41,italics,PERU/ID,0,0,0,,Chính là gã đàn ông mình đã gặp trong giấc mơ.
+Dialogue: 0,0:03:43.83,0:03:45.54,italics,PERU/ID,0,0,0,,Chuyện gì đang diễn ra thế này?
+Dialogue: 0,0:03:46.28,0:03:49.65,Default,RAYEN,0,0,0,,Thưa Ngài Rinne, chúng tôi đã sẵn sàng\Nbắt đầu nghi thức.
+Dialogue: 0,0:03:50.14,0:03:51.25,Default,RINNE,0,0,0,,Tốt.
+Dialogue: 0,0:04:03.42,0:04:04.91,Default,PERU,0,0,0,,Mok!
+Dialogue: 0,0:04:06.91,0:04:09.82,Default,RINNE,0,0,0,,Ta biết ngay ngươi sẽ tới mà.
+Dialogue: 0,0:04:11.30,0:04:13.34,Default,PERU,0,0,0,,Ngươi đang làm cái trò gì thế?!
+Dialogue: 0,0:04:14.87,0:04:16.57,Default,RINNE,0,0,0,,Ta thích vẻ mặt đó của ngươi đấy.
+Dialogue: 0,0:04:17.37,0:04:19.28,Default,PERU,0,0,0,,Mặt Nạ Chuột Chũi!
+Dialogue: 0,0:04:22.49,0:04:25.45,Default,RINNE,0,0,0,,Để ta xem bản lĩnh ngươi tới đâu.
+Dialogue: 0,0:04:28.00,0:04:29.46,Default,RAYEN,0,0,0,,Peru, thằng khốn!
+Dialogue: 0,0:04:32.46,0:04:34.38,Default,RINNE,0,0,0,,Lùi sang một bên, Rayen.
+Dialogue: 0,0:04:34.38,0:04:37.28,Default,RAYEN,0,0,0,,Không, hãy để tôi xử lý tên này.
+Dialogue: 0,0:04:37.28,0:04:39.30,Default,RAYEN,0,0,0,,Hắn không xứng để ngài phải bận tâm.
+Dialogue: 0,0:04:39.30,0:04:40.22,Default,RINNE,0,0,0,,Rayen.
+Dialogue: 0,0:04:40.45,0:04:41.77,Default,RAYEN,0,0,0,,Mặt Nạ Chuột Chũi
+Dialogue: 0,0:04:41.77,0:04:44.52,Default,RAYEN,0,0,0,,cho phép kẻ đeo bơi xuyên qua lòng đất\Nnhư cá bơi trong nước,
+Dialogue: 0,0:04:44.52,0:04:48.26,Default,RAYEN,0,0,0,,nhưng mặt đất sẽ hơi trồi lên\Ntrước khi hắn chui ra.
+Dialogue: 0,0:04:48.26,0:04:50.65,Default,RAYEN,0,0,0,,Chỉ cần tao để mắt xuống dưới chân—
+Dialogue: 0,0:04:50.65,0:04:54.14,Default,RINNE,0,0,0,,Rayen, ngươi không...
+Dialogue: 0,0:04:55.13,0:04:56.97,Default,RINNE,0,0,0,,nghe thấy lời ta nói sao?
+Dialogue: 0,0:05:02.59,0:05:06.49,Default,RINNE,0,0,0,,Cổng số 28.
+Dialogue: 0,0:05:08.65,0:05:09.57,Default,SONA,0,0,0,,Peru!
+Dialogue: 0,0:05:09.57,0:05:11.94,Default,RINNE,0,0,0,,Cổng số 52.
+Dialogue: 0,0:05:19.17,0:05:20.34,Default,RINNE,0,0,0,,Ồ?
+Dialogue: 0,0:05:20.72,0:05:23.59,Default,RAYEN,0,0,0,,Mày bơi xuyên qua cả tường được nữa sao?
+Dialogue: 0,0:05:24.13,0:05:26.41,Default,RAYEN,0,0,0,,Kỹ năng của mày khá lên rồi đấy, Peru.
+Dialogue: 0,0:05:27.26,0:05:29.50,Default,RINNE,0,0,0,,Ngươi chỉ định bỏ chạy khỏi ta thôi sao?
+Dialogue: 0,0:05:30.27,0:05:35.86,Default,RINNE,0,0,0,,Gã đàn ông này tuy yếu đuối,\Nnhưng đã chiến đấu đầy quả cảm,
+Dialogue: 0,0:05:35.86,0:05:38.65,Default,RINNE,0,0,0,,kiên cường và hết sức mình.
+Dialogue: 0,0:05:39.32,0:05:40.96,Default,RINNE,0,0,0,,Còn ngươi thì sao?
+Dialogue: 0,0:05:44.70,0:05:47.60,Default,RINNE,0,0,0,,Cổng số 66.
+Dialogue: 0,0:05:53.68,0:05:57.06,flashback,YOUNG PERU,0,0,0,,Mình thật sự rất muốn có...
+Dialogue: 0,0:05:57.90,0:06:01.31,flashback,YOUNG PERU,0,0,0,,Mình thật sự rất muốn có bạn bè.
+Dialogue: 0,0:06:03.67,0:06:05.42,Default,PERU,0,0,0,,Ngươi sẽ phải trả giá cho chuyện này.
+Dialogue: 0,0:06:05.90,0:06:08.25,Default,PERU,0,0,0,,Ta thề sẽ bắt ngươi trả giá đắt!
+Dialogue: 0,0:06:12.67,0:06:15.77,Default,PERU,0,0,0,,Sao ngươi dám làm thế với bạn của ta?!
+Dialogue: 0,0:06:28.20,0:06:30.05,Default,RINNE,0,0,0,,Cổng số 4.
+Dialogue: 0,0:06:30.60,0:06:33.82,Default,RINNE,0,0,0,,Cổng số 35.
+Dialogue: 0,0:06:36.87,0:06:39.25,Default,RINNE,0,0,0,,Cổng số 47.
+Dialogue: 0,0:06:54.31,0:06:59.77,Default,RINNE,0,0,0,,Song Cổng số 72, 73.
+Dialogue: 0,0:07:02.39,0:07:03.36,Default,SONA,0,0,0,,Peru!
+Dialogue: 0,0:07:07.49,0:07:09.24,Default,RAYEN,0,0,0,,Bỏ cuộc đi thôi!
+Dialogue: 0,0:07:09.24,0:07:12.57,Default,RAYEN,0,0,0,,Mày không đời nào đánh bại nổi Ngài Rinne đâu!
+Dialogue: 0,0:07:12.57,0:07:14.31,Default,RAYEN,0,0,0,,Cứ quỳ rạp xuống đó đi!
+Dialogue: 0,0:07:18.55,0:07:20.02,Default,RINNE,0,0,0,,Cứng đầu thật đấy.
+Dialogue: 0,0:07:20.82,0:07:22.38,Default,PERU,0,0,0,,Noakyard.
+Dialogue: 0,0:07:24.17,0:07:27.93,Default,PERU,0,0,0,,Tôi nhớ ra rồi.\NTôi từng nghe về chuyện đó từ rất lâu trước đây.
+Dialogue: 0,0:07:28.66,0:07:33.02,Default,PERU,0,0,0,,Vài năm trước, người dân ở một thành phố\Ntên là Noakyard đã đột ngột biến mất.
+Dialogue: 0,0:07:33.58,0:07:38.25,Default,PERU,0,0,0,,Vài nghìn cư dân biến mất cùng một lúc.
+Dialogue: 0,0:07:39.84,0:07:43.68,Default,PERU,0,0,0,,Kể từ dạo đó, rộ lên lời đồn về thành phố ấy.
+Dialogue: 0,0:07:44.08,0:07:46.69,Default,PERU,0,0,0,,Người ta nói xác chết đi lại\Ntrên đường phố vào ban đêm.
+Dialogue: 0,0:07:47.45,0:07:51.24,Default,PERU,0,0,0,,Những kẻ mang dấu ấn kỳ dị trên mặt
+Dialogue: 0,0:07:51.24,0:07:55.66,Default,PERU,0,0,0,,cứ lang thang vô định như thể\Nlinh hồn đã bị rút cạn.
+Dialogue: 0,0:07:57.61,0:08:01.59,Default,PERU,0,0,0,,Ngươi đã từng nói chuyện với ta\Ntrong thế giới giấc mơ.
+Dialogue: 0,0:08:02.53,0:08:05.58,flashback,RINNE,0,0,0,,Điều quan trọng là đừng tự chất gánh nặng lên mình.
+Dialogue: 0,0:08:05.85,0:08:06.83,flashback,PERU,0,0,0,,Gì cơ?
+Dialogue: 0,0:08:06.83,0:08:10.53,flashback,RINNE,0,0,0,,Cậu không nên cố gánh vác\Nnỗi đau đó một mình.
+Dialogue: 0,0:08:11.05,0:08:14.81,flashback,RINNE,0,0,0,,Cậu không cần phải mãi ôm khư khư\Nnỗi ân hận ấy nữa.
+Dialogue: 0,0:08:14.81,0:08:18.34,flashback,RINNE,0,0,0,,Cứ bỏ lại nó ở quá khứ đi.
+Dialogue: 0,0:08:18.87,0:08:22.14,Default,PERU,0,0,0,,Ngươi đang tự nói về chính mình,\Nđúng không?
+Dialogue: 0,0:08:22.14,0:08:28.46,Default,PERU,0,0,0,,Ngươi không hề hối hận khi hủy diệt Noakyard\Nvà biến tất cả mọi người thành xác sống sao?!
+Dialogue: 0,0:08:32.04,0:08:36.13,Default,RINNE,0,0,0,,Ngươi tưởng mình đọc thấu tâm can ta à?\NThật nực cười.
+Dialogue: 0,0:08:36.13,0:08:40.67,Default,RINNE,0,0,0,,Ngươi chiến đấu vì tên Masquerader Khói
+Dialogue: 0,0:08:40.67,0:08:43.91,Default,RINNE,0,0,0,,và đi khắp nơi tiêu hủy mặt nạ,
+Dialogue: 0,0:08:43.91,0:08:46.59,Default,RINNE,0,0,0,,nhưng rốt cuộc, ngươi làm thế cũng chỉ
+Dialogue: 0,0:08:46.59,0:08:50.88,Default,RINNE,0,0,0,,để xoa dịu cảm giác tội lỗi vì đã\Ngiết chết sư phụ và bạn bè mình.
+Dialogue: 0,0:08:51.50,0:08:53.50,Default,RINNE,0,0,0,,Ngươi chỉ làm vì bản thân ngươi thôi.
+Dialogue: 0,0:08:53.50,0:08:54.72,Default,PERU,0,0,0,,Ngươi sai rồi!
+Dialogue: 0,0:08:54.72,0:08:58.98,Default,PERU,0,0,0,,Ta... Ta đã quyết tâm đối diện với quá khứ của mình!
+Dialogue: 0,0:08:59.68,0:09:05.54,Default,RINNE,0,0,0,,Ta không sao hiểu nổi cái lý lẽ của\Nlũ cặn bã tự lừa dối chính mình như ngươi.
+Dialogue: 0,0:09:05.94,0:09:10.70,Default,PERU,0,0,0,,Ngươi thực sự định biến thị trấn này\Nthành giống như Noakyard sao?!
+Dialogue: 0,0:09:10.70,0:09:13.02,Default,RINNE,0,0,0,,Cổng số 13.
+Dialogue: 0,0:09:21.67,0:09:23.29,Default,PERU,0,0,0,,Mok!
+Dialogue: 0,0:09:23.29,0:09:25.95,Default,RINNE,0,0,0,,Cổng số 34.
+Dialogue: 0,0:09:36.34,0:09:37.69,Default,RAYEN,0,0,0,,Hắn biến mất rồi.
+Dialogue: 0,0:09:38.17,0:09:40.54,Default,RAYEN,0,0,0,,Chắc chúng đã dùng mặt nạ tàng hình để tẩu thoát.
+Dialogue: 0,0:09:40.81,0:09:42.10,Default,RAYEN,0,0,0,,Tôi sẽ đuổi theo chúng.
+Dialogue: 0,0:09:42.10,0:09:45.42,Default,RINNE,0,0,0,,Khỏi cần bận tâm. Ta đã nhìn thấu hắn rồi.
+Dialogue: 0,0:09:45.74,0:09:49.81,Default,RINNE,0,0,0,,Vả lại, ta đã sẵn sàng tiến hành kế hoạch.
+Dialogue: 0,0:09:50.42,0:09:52.32,Default,RINNE,0,0,0,,Hắn không còn đường trốn thoát nữa đâu.
+Dialogue: 0,0:09:57.77,0:09:59.47,Default,SONA,0,0,0,,Cậu liều mạng điên rồ quá rồi đấy.
+Dialogue: 0,0:09:59.47,0:10:02.75,Default,SONA,0,0,0,,Không có tớ dùng Mặt Nạ Tắc Kè Hoa thì\Nchuyện gì đã xảy ra rồi hả?
+Dialogue: 0,0:10:10.72,0:10:13.64,Default,SONA,0,0,0,,Peru, Mok đã...
+Dialogue: 0,0:10:20.17,0:10:21.66,Default,RINNE,0,0,0,,Cuối cùng cũng tới lúc.
+Dialogue: 0,0:10:22.17,0:10:27.60,Default,RINNE,0,0,0,,Sau ngần ấy năm trời,\Nmọi thứ cuối cùng cũng sẵn sàng.
+Dialogue: 0,0:10:28.09,0:10:33.03,Default,RINNE,0,0,0,,Kẻ đáng sống lại chết,\Ncòn kẻ đáng chết lại sống nhăn răng.
+Dialogue: 0,0:10:33.66,0:10:35.56,Default,RINNE,0,0,0,,Ta sẽ sửa chữa lại thực tại này.
+Dialogue: 0,0:10:36.38,0:10:41.05,Default,RINNE,0,0,0,,Ta sẽ thay thế quy luật tự nhiên\Nvà trở thành một vị thần mới.
+Dialogue: 0,0:10:43.15,0:10:46.09,Default,RINNE,0,0,0,,Cả mặt trời lẫn cái chết\Nđều chẳng ai dám nhìn thẳng vào.
+Dialogue: 0,0:10:49.65,0:10:54.21,Default,RINNE,0,0,0,,Nhưng ta sẽ ép bọn chúng phải\Nđối diện với cái chết của chính mình.
+Dialogue: 0,0:10:54.76,0:10:58.38,Default,RINNE,0,0,0,,Nào. Hãy bắt đầu hồi kết thôi.
+Dialogue: 0,0:11:07.33,0:11:09.45,Default,TOWNSFOLK A,0,0,0,,C-Cái quái gì thế này?!
+Dialogue: 0,0:11:09.78,0:11:12.60,Default,TOWNSFOLK B,0,0,0,,Mặt đất đang nứt toác ra!
+Dialogue: 0,0:11:13.01,0:11:14.24,Default,TOWNSFOLK C,0,0,0,,Chuyện gì đang xảy ra vậy?!
+Dialogue: 0,0:11:17.82,0:11:19.02,Default,TOWNSFOLK D,0,0,0,,Chạy mau!
+Dialogue: 0,0:11:23.61,0:11:25.84,Default,SONA,0,0,0,,Âm thanh gì thế kia?
+Dialogue: 0,0:11:27.26,0:11:28.51,Default,SONA,0,0,0,,Động đất sao?
+Dialogue: 0,0:11:28.51,0:11:32.39,Default,PERU,0,0,0,,Không! Hắn đang mở vết nứt khắp cả vùng
+Dialogue: 0,0:11:32.39,0:11:35.47,Default,PERU,0,0,0,,để đưa toàn bộ dân thị trấn\Nsang một không gian khác!
+Dialogue: 0,0:11:36.21,0:11:37.42,Default,PERU,0,0,0,,Không thể tin nổi!
+Dialogue: 0,0:11:37.42,0:11:39.10,Default,TOWNSFOLK E,0,0,0,,Mặt đất sụp đổ rồi!
+Dialogue: 0,0:11:48.66,0:11:49.77,Default,PERU,0,0,0,,Sona!
+Dialogue: 0,0:11:50.25,0:11:51.95,Default,PERU,0,0,0,,Sona!
+Dialogue: 0,0:11:54.77,0:11:57.35,italics,PERU/ID,0,0,0,,Chuyện này đang xảy ra trên khắp cả thị trấn.
+Dialogue: 0,0:11:57.64,0:11:59.43,italics,PERU/ID,0,0,0,,Sức mạnh của nó ở một đẳng cấp hoàn toàn khác.
+Dialogue: 0,0:12:00.80,0:12:02.00,italics,PERU/ID,0,0,0,,Đây...
+Dialogue: 0,0:12:05.90,0:12:07.36,italics,PERU/ID,0,0,0,,Đây chính là...
+Dialogue: 0,0:12:12.24,0:12:14.37,Default,RINNE,0,0,0,,Sự mất mát sinh mạng.
+Dialogue: 0,0:12:15.35,0:12:18.93,Default,RINNE,0,0,0,,Trí tưởng tượng chẳng thể nào tái hiện\Nnổi nỗi kinh hoàng ấy.
+Dialogue: 0,0:12:19.72,0:12:21.94,Default,RINNE,0,0,0,,Vậy nên ta sẽ bắt chúng tận mắt đối diện.
+Dialogue: 0,0:12:22.67,0:12:26.16,Default,RINNE,0,0,0,,Giờ thì... hãy chiêm nghiệm cái chết đi.
+Dialogue: 0,0:12:26.62,0:12:29.56,italics,PERU/ID,0,0,0,,Đây chính là cấp độ 4!
+Dialogue: 0,0:12:34.35,0:12:36.98,top,sign,0,0,0,,MẶT NẠ TẮC KÈ HOA
+Dialogue: 0,0:12:39.61,0:12:41.98,top,sign,0,0,0,,MẶT NẠ CHUỘT CHŨI
+Dialogue: 0,0:12:47.10,0:12:49.23,Default,TOWNSFOLK H,0,0,0,,Chuyện quái gì đang xảy ra thế?
+Dialogue: 0,0:12:49.23,0:12:50.56,Default,RINNE,0,0,0,,Các ngươi muốn biết ư?
+Dialogue: 0,0:12:52.36,0:12:53.63,Default,RINNE,0,0,0,,Đây là một nghĩa địa.
+Dialogue: 0,0:12:56.66,0:12:58.63,Default,RINNE,0,0,0,,Dành cho tất cả các ngươi.
+Dialogue: 0,0:12:59.42,0:13:01.05,Default,TOWNSFOLK J,0,0,0,,Là bọn chúng.
+Dialogue: 0,0:13:01.05,0:13:03.61,Default,TOWNSFOLK K,0,0,0,,Mấy kẻ mới dọn tới thị trấn gần đây.
+Dialogue: 0,0:13:10.05,0:13:11.39,Default,PERU,0,0,0,,Cậu có sao không?
+Dialogue: 0,0:13:11.39,0:13:13.58,Default,SONA,0,0,0,,Ừ, tôi không sao.
+Dialogue: 0,0:13:21.36,0:13:23.02,Default,RINNE,0,0,0,,Để ta nói cho rõ ràng.
+Dialogue: 0,0:13:23.02,0:13:28.66,Default,RINNE,0,0,0,,Các ngươi là thứ rác rưởi không được số phận lựa chọn,\Nnên ta quyết định vứt bỏ các ngươi.
+Dialogue: 0,0:13:29.23,0:13:34.08,Default,RINNE,0,0,0,,Các ngươi không xứng được sống.\NMạng sống các ngươi vô giá trị.
+Dialogue: 0,0:13:34.08,0:13:36.01,Default,RINNE,0,0,0,,Nói chính xác hơn thì,
+Dialogue: 0,0:13:36.55,0:13:39.23,Default,RINNE,0,0,0,,các ngươi vốn không nên được sinh ra.
+Dialogue: 0,0:13:39.72,0:13:43.55,Default,TOWNSFOLK L,0,0,0,,Mày tưởng một mình chấp hết tụi tao nổi à,\Nthằng oắt yếu nhớt kia?
+Dialogue: 0,0:13:43.55,0:13:49.43,Default,RINNE,0,0,0,,Đừng có tự đề cao bản thân.\NTa chẳng cần tự tay xử lý các ngươi.
+Dialogue: 0,0:13:50.07,0:13:55.42,Default,RINNE,0,0,0,,Đây là Khoảng Không Giữa Sinh Và Tử.\NỞ đây không hề có thức ăn.
+Dialogue: 0,0:13:55.42,0:13:59.37,Default,RINNE,0,0,0,,Ta chỉ việc ngồi chờ các ngươi\Nchết đói hết mà thôi.
+Dialogue: 0,0:14:02.10,0:14:05.40,Default,RINNE,0,0,0,,Ít ra lúc các ngươi hấp hối,\Nta sẽ cầu nguyện cho.
+Dialogue: 0,0:14:09.00,0:14:11.94,Default,RINNE,0,0,0,,Ngủ ngon nhé.
+Dialogue: 0,0:14:15.09,0:14:16.61,Default,TOWNSFOLK N,0,0,0,,Chuyện gì đang xảy ra thế này?
+Dialogue: 0,0:14:16.61,0:14:18.86,Default,TOWNSFOLK O,0,0,0,,Không ai làm gì được sao?!
+Dialogue: 0,0:14:18.86,0:14:21.26,Default,TOWNSFOLK P,0,0,0,,Im miệng lại mà động não đi!
+Dialogue: 0,0:14:21.26,0:14:23.46,Default,TOWNSFOLK Q,0,0,0,,Con người sao làm nổi chuyện này chứ!
+Dialogue: 0,0:14:24.69,0:14:27.47,Default,TOWNSFOLK R,0,0,0,,Làm ơn! Không cứu ai cũng được, hãy tha cho tôi!
+Dialogue: 0,0:14:27.67,0:14:31.05,Default,SONA,0,0,0,,Ta phải làm sao đây?\NCứ thế này thì người dân thị trấn...
+Dialogue: 0,0:14:31.05,0:14:35.33,italics,PERU/ID,0,0,0,,Chết tiệt. Ta không có cửa nào thắng nổi\NMặt Nạ Vong Linh cả.
+Dialogue: 0,0:14:35.33,0:14:38.94,italics,PERU/ID,0,0,0,,Tạm thời mình nên đưa một mình Sona\Nrút lui trước, rồi...
+Dialogue: 0,0:14:40.76,0:14:41.94,Default,RAYEN,0,0,0,,Thật đáng xấu hổ.
+Dialogue: 0,0:14:42.98,0:14:47.94,Default,RAYEN,0,0,0,,Lại mất thêm một người bạn nữa nên\Nmày quay về làm thằng hèn rồi à?
+Dialogue: 0,0:14:49.19,0:14:50.81,Default,RAYEN,0,0,0,,Hắn chưa chết đâu.
+Dialogue: 0,0:14:51.31,0:14:54.82,Default,RAYEN,0,0,0,,Tên Masquerader Khói vẫn chưa chết.
+Dialogue: 0,0:14:56.00,0:14:57.57,Default,SONA,0,0,0,,Th-Thật sao?!
+Dialogue: 0,0:14:58.03,0:15:00.91,Default,RAYEN,0,0,0,,Mày vẫn còn cứu được hắn đấy.
+Dialogue: 0,0:15:01.20,0:15:05.27,Default,RAYEN,0,0,0,,Hay mày định làm thằng mít ướt\Ncả đời hả, Peru?
+Dialogue: 0,0:15:05.80,0:15:07.79,Default,SONA,0,0,0,,Sao anh lại nói cho tụi tôi biết chuyện đó?
+Dialogue: 0,0:15:07.79,0:15:10.71,Default,SONA,0,0,0,,Tôi tưởng anh phục vụ cho\Ngã nhìn đáng ghét kia chứ!
+Dialogue: 0,0:15:12.05,0:15:13.31,Default,PERU,0,0,0,,Anh Zent.
+Dialogue: 0,0:15:14.47,0:15:17.37,Default,PERU,0,0,0,,Anh là anh Zent, đúng không?
+Dialogue: 0,0:15:19.44,0:15:21.56,Default,PERU,0,0,0,,Anh không căm hận em sao?
+Dialogue: 0,0:15:27.25,0:15:28.78,Default,SONA,0,0,0,,Mok vẫn còn sống.
+Dialogue: 0,0:15:31.24,0:15:35.53,Default,PERU,0,0,0,,Ừ, nhưng điều đó không thay đổi được tình thế.
+Dialogue: 0,0:15:35.53,0:15:39.83,Default,PERU,0,0,0,,Ta không có lối thoát khỏi đây,\Nmà kể cả thoát được ra ngoài...
+Dialogue: 0,0:15:40.63,0:15:45.39,italics,PERU/ID,0,0,0,,Hắn nhìn chúng ta như nhìn lũ sâu bọ.
+Dialogue: 0,0:15:45.39,0:15:49.95,italics,PERU/ID,0,0,0,,Hắn thật sự chẳng mảy may bận tâm\Nkhi giết ngần ấy con người.
+Dialogue: 0,0:15:50.39,0:15:53.29,italics,PERU/ID,0,0,0,,Mình có ngăn được hắn không? Không, bất khả thi.
+Dialogue: 0,0:15:53.29,0:15:54.96,italics,PERU/ID,0,0,0,,Hắn sở hữu mặt nạ cấp độ 4.
+Dialogue: 0,0:15:54.96,0:15:57.48,italics,PERU/ID,0,0,0,,Dù mình có vận dụng khéo léo thế nào\Nnhững chiếc mặt nạ mình đang có...
+Dialogue: 0,0:15:59.02,0:16:00.39,italics,PERU/ID,0,0,0,,Những chiếc mặt nạ mình đang có...
+Dialogue: 0,0:16:03.22,0:16:04.56,Default,PERU,0,0,0,,Cấp độ 4.
+Dialogue: 0,0:16:05.94,0:16:06.96,Default,SONA,0,0,0,,Peru!
+Dialogue: 0,0:16:08.81,0:16:10.15,Default,SONA,0,0,0,,Ta-da!
+Dialogue: 0,0:16:10.15,0:16:11.31,Default,PERU,0,0,0,,Cậu chôm được thứ đó à?
+Dialogue: 0,0:16:11.31,0:16:12.19,Default,SONA,0,0,0,,Ừ.
+Dialogue: 0,0:16:12.71,0:16:16.70,Default,SONA,0,0,0,,Tôi dùng Mặt Nạ Tắc Kè Hoa để\Ncuỗm nó từ tên xác sống kia đấy.
+Dialogue: 0,0:16:16.70,0:16:20.20,Default,SONA,0,0,0,,Mà gã đó sơ hở tới mức khéo tôi chẳng cần\Ndùng mặt nạ cũng lấy ngon ơ.
+Dialogue: 0,0:16:20.20,0:16:21.52,Default,PERU,0,0,0,,Làm tốt lắm.
+Dialogue: 0,0:16:22.01,0:16:25.04,Default,SONA,0,0,0,,Để tôi nhận hết lời khen của cậu sau nhé.
+Dialogue: 0,0:16:25.26,0:16:25.89,Default,SONA,0,0,0,,Còn bây giờ thì ta hãy—
+Dialogue: 0,0:16:25.89,0:16:27.00,Default,PERU,0,0,0,,Không, khoan đã.
+Dialogue: 0,0:16:27.34,0:16:30.83,Default,PERU,0,0,0,,Ta phải giải quyết Mặt Nạ Vong Linh\Ntrước đã.
+Dialogue: 0,0:16:32.23,0:16:36.33,Default,SONA,0,0,0,,Ừ, nhưng bằng cách nào chứ?
+Dialogue: 0,0:16:39.44,0:16:42.78,Default,SONA,0,0,0,,Sao cậu lại nhìn tôi bằng ánh mắt đó, Peru?
+Dialogue: 0,0:16:44.05,0:16:45.63,Default,SONA,0,0,0,,Cậu định làm gì thế?
+Dialogue: 0,0:16:50.85,0:16:54.42,Default,RINNE,0,0,0,,Thế giới không có con người thật yên tĩnh biết bao.
+Dialogue: 0,0:16:57.62,0:17:01.33,Default,RINNE,0,0,0,,Sự tĩnh lặng chính là màn trình diễn tối thượng.
+Dialogue: 0,0:17:02.00,0:17:05.00,Default,RINNE,0,0,0,,Giờ ta sẽ tiến hành Nghi thức Khai dẫn.
+Dialogue: 0,0:17:05.22,0:17:07.93,Default,RINNE,0,0,0,,Linh hồn của chúng sẽ bị rút ra.
+Dialogue: 0,0:17:08.71,0:17:12.79,Default,RINNE,0,0,0,,Chúng sẽ từ bỏ sự sống và gia nhập cùng ta.
+Dialogue: 0,0:17:13.06,0:17:18.04,Default,RINNE,0,0,0,,Hỡi những linh hồn mỹ lệ, hãy thầm cầu nguyện\Ncho những làn gió êm dịu
+Dialogue: 0,0:17:18.04,0:17:24.77,Default,RINNE,0,0,0,,thổi qua mọi thứ đã dựng nên niềm tin,\Ntư tưởng của các ngươi...
+Dialogue: 0,0:17:25.94,0:17:27.12,Default,RINNE,0,0,0,,và cả xác thịt nữa.
+Dialogue: 0,0:17:34.35,0:17:35.93,Default,BLACK ROBE A,0,0,0,,Đồng bọn của ta biến mất rồi sao?
+Dialogue: 0,0:17:35.93,0:17:37.31,Default,BLACK ROBE B,0,0,0,,Chúng bị lôi đi rồi!
+Dialogue: 0,0:17:37.61,0:17:39.06,Default,NECRO,0,0,0,,Thưa Ngài Rinne!
+Dialogue: 0,0:17:40.12,0:17:44.17,Default,NECRO,0,0,0,,Xin hãy tha tội! Tôi đã làm mất con dao đen!
+Dialogue: 0,0:17:44.17,0:17:47.08,Default,NECRO,0,0,0,,Chắc chắn chúng đã dùng nó để thoát ra!
+Dialogue: 0,0:17:47.08,0:17:50.35,Default,RINNE,0,0,0,,Cổng số 12.
+Dialogue: 0,0:17:53.60,0:17:55.51,Default,RINNE,0,0,0,,Ta đổi ý rồi.
+Dialogue: 0,0:17:56.17,0:17:59.43,Default,RINNE,0,0,0,,Ta sẽ tự tay xử lý lũ cặn bã đó
+Dialogue: 0,0:17:59.43,0:18:03.25,Default,RINNE,0,0,0,,để ngăn chúng làm vấy bẩn thêm\Ncảnh quan của thế giới này.
+Dialogue: 0,0:18:09.29,0:18:11.29,Default,RINNE,0,0,0,,Lại là ngươi nữa à?
+Dialogue: 0,0:18:12.12,0:18:15.31,Default,PERU,0,0,0,,Dừng nghi thức lại đi, Rinne.
+Dialogue: 0,0:18:15.31,0:18:21.16,Default,RINNE,0,0,0,,Chính ngươi đã giải phóng mặt nạ của Gaston.\NHãy nhìn kết quả đi.
+Dialogue: 0,0:18:21.55,0:18:24.51,Default,RINNE,0,0,0,,Con người đã lộ rõ bản chất thật của chúng.
+Dialogue: 0,0:18:24.90,0:18:30.39,Default,RINNE,0,0,0,,Con người chỉ là lũ sâu bọ giả vờ\Nnhư mình có đạo đức.
+Dialogue: 0,0:18:31.06,0:18:34.00,Default,RINNE,0,0,0,,Tại sao ngươi cứ phủ nhận hành động của chính mình?
+Dialogue: 0,0:18:34.00,0:18:38.70,Default,RINNE,0,0,0,,Tại sao ngươi cứ từ chối nhìn nhận rằng\Nbảo vệ con người là chuyện vô nghĩa?
+Dialogue: 0,0:18:39.06,0:18:42.89,Default,RINNE,0,0,0,,Đối diện với quá khứ ư?\NĐừng làm ta buồn cười.
+Dialogue: 0,0:18:43.39,0:18:47.09,Default,RINNE,0,0,0,,Suy cho cùng, ngươi cũng chỉ đang\Nđặt cái tôi của bản thân lên hàng đầu.
+Dialogue: 0,0:18:47.58,0:18:50.37,Default,RINNE,0,0,0,,Và trên đời chẳng có thứ gì\Nta ghê tởm hơn điều đó.
+Dialogue: 0,0:18:50.60,0:18:55.02,Default,PERU,0,0,0,,Ra vậy. Nghĩa là ngươi sẽ không dừng lại.
+Dialogue: 0,0:18:55.79,0:19:01.79,Default,RINNE,0,0,0,,Ta sẽ bắt đầu bằng việc xé xác đầu ngươi\Nvì tội bỏ chạy giữa chừng, đồ cặn bã.
+Dialogue: 0,0:19:03.48,0:19:04.41,Default,RAYEN,0,0,0,,Peru.
+Dialogue: 0,0:19:06.28,0:19:10.48,Default,NECROMANCY MASK,0,0,0,,Hắn tỏa ra mùi của kẻ đã sẵn sàng chịu chết.
+Dialogue: 0,0:19:18.06,0:19:21.96,Default,PERU,0,0,0,,Đúng vậy.\NTôi là hạng người tệ hại nhất.
+Dialogue: 0,0:19:22.35,0:19:24.35,Default,PERU,0,0,0,,Tôi không thể quay đầu lại được nữa.
+Dialogue: 0,0:19:25.45,0:19:29.46,Default,PERU,0,0,0,,Nhưng chính vì thế mà có một việc\Ntôi nhất định phải làm.
+Dialogue: 0,0:19:30.06,0:19:32.21,Default,PERU,0,0,0,,Dù có phải phá vỡ điều cấm kỵ,
+Dialogue: 0,0:19:33.47,0:19:37.11,Default,PERU,0,0,0,,ta cũng sẽ ngăn chặn ngươi!
+Dialogue: 0,0:19:38.39,0:19:42.32,Default,WAR GOD MASK,0,0,0,,Con người đúng là sinh vật ngu xuẩn.
+Dialogue: 0,0:19:43.92,0:19:45.76,Default,WAR GOD MASK,0,0,0,,Rất tốt.
+Dialogue: 0,0:19:46.20,0:19:49.02,Default,NECROMANCY MASK,0,0,0,,Ồ, lâu rồi mới gặp lại.
+Dialogue: 0,0:19:49.02,0:19:51.86,Default,NECROMANCY MASK,0,0,0,,Tôi biết ngay là có lý do khiến mình\Nthấy bất an kỳ lạ nãy giờ mà.
+Dialogue: 0,0:19:52.17,0:19:55.69,Default,NECROMANCY MASK,0,0,0,,Hóa ra ngươi ở ngay gần đây, Bornarte.
+Dialogue: 0,0:19:56.35,0:19:57.98,Default,WAR GOD MASK,0,0,0,,Aries.
+Dialogue: 0,0:19:59.47,0:20:01.87,Default,RINNE,0,0,0,,Chuyện này là sao, Aries?
+Dialogue: 0,0:20:01.87,0:20:04.43,Default,RINNE,0,0,0,,Cậu quen chiếc mặt nạ đó à?
+Dialogue: 0,0:20:04.43,0:20:06.33,Default,NECROMANCY MASK,0,0,0,,Đó là Mặt Nạ Võ Thần.
+Dialogue: 0,0:20:06.67,0:20:07.69,Default,RINNE,0,0,0,,Ra vậy.
+Dialogue: 0,0:20:15.93,0:20:20.41,Default,RINNE,0,0,0,,C-Cái quái gì... thế này?!
+Dialogue: 0,0:20:26.53,0:20:29.37,Default,PERU,0,0,0,,Tôi sẽ bảo vệ anh ấy, vì anh ấy là bạn của tôi.
+Dialogue: 0,0:20:38.95,0:20:42.34,Default,RINNE,0,0,0,,Aries, chuẩn bị đi.
+Dialogue: 0,0:20:42.34,0:20:44.41,Default,NECROMANCY MASK,0,0,0,,Đừng có đánh giá thấp hắn.
+Dialogue: 0,0:20:44.81,0:20:51.73,Default,NECROMANCY MASK,0,0,0,,Hắn chắc chắn là kẻ chiến đấu mạnh nhất\Ntrong số các anh em của chúng ta.
+Dialogue: 0,0:20:52.08,0:20:54.50,Default,NECROMANCY MASK,0,0,0,,Không có kế hoạch thì cậu không thể thắng nổi hắn đâu.
+Dialogue: 0,0:20:58.97,0:21:00.45,flashback,PERU,0,0,0,,Ngay khi ra được bên ngoài,
+Dialogue: 0,0:21:00.45,0:21:04.47,flashback,PERU,0,0,0,,ta sẽ dùng Mặt Nạ Tắc Kè Hoa để\Ncứu Mok và chị Akane.
+Dialogue: 0,0:21:04.47,0:21:06.21,flashback,PERU,0,0,0,,Phần còn lại cứ để tôi lo.
+Dialogue: 0,0:21:07.18,0:21:10.32,flashback,PERU,0,0,0,,Đừng có lộ diện cho tới khi tôi ra hiệu đấy.
+Dialogue: 0,0:21:10.62,0:21:11.65,Default,SONA,0,0,0,,Peru...
+Dialogue: 0,0:21:28.72,0:21:29.93,Default,NECROMANCY MASK,0,0,0,,Tôi sẵn sàng rồi.
+Dialogue: 0,0:21:31.56,0:21:34.26,Default,NECROMANCY MASK,0,0,0,,Nếu nương tay là cậu sẽ chết đấy.
+Dialogue: 0,0:21:34.62,0:21:36.05,Default,RINNE,0,0,0,,Tôi biết.
+Dialogue: 0,0:21:41.31,0:21:45.77,Default,WAR GOD MASK,0,0,0,,Ta được bắt đầu ngay ở hình thái này luôn sao?\NThật thú vị làm sao!
+Dialogue: 0,0:21:46.12,0:21:48.33,Default,WAR GOD MASK,0,0,0,,Thật sự quá đỗi thú vị!
+Dialogue: 0,0:21:52.95,0:21:56.67,top,credits,0,0,0,,Phụ đề Việt ngữ: Amtia(NOFACE)
+Dialogue: 0,0:21:59.25,0:22:04.17,top,credits,0,0,0,,Timing & Kỹ thuật: Amtia(NOFACE)
+Dialogue: 0,0:22:06.51,0:22:09.68,top,credits,0,0,0,,Dịch thuật & Biên tập: Amtia(NOFACE)
+Dialogue: 0,0:22:09.68,0:22:12.77,top,credits,0,0,0,,Kiểm định chất lượng (QC): Amtia(NOFACE)
+Dialogue: 0,0:22:13.02,0:22:16.02,top,credits,0,0,0,,Hoàn thiện phụ đề: Amtia(NOFACE)
+Dialogue: 0,0:23:20.88,0:23:23.39,italics,PERU/NA,0,0,0,,Hai kiệt tác vĩ đại nhất của sư phụ,
+Dialogue: 0,0:23:23.39,0:23:26.28,italics,PERU/NA,0,0,0,,Mặt Nạ Võ Thần và Mặt Nạ Vong Linh,\Nchính thức đối đầu trực diện.
+Dialogue: 0,0:23:26.28,0:23:28.94,italics,PERU/NA,0,0,0,,Trận chiến giữa chúng tàn phá cả thị trấn Iris.
+Dialogue: 0,0:23:28.94,0:23:32.20,italics,PERU/NA,0,0,0,,Mình phải tìm cách khống chế\NMặt Nạ Võ Thần,
+Dialogue: 0,0:23:32.20,0:23:34.39,italics,PERU/NA,0,0,0,,nếu không cả thế giới sẽ rơi vào hỗn loạn.
+Dialogue: 0,0:23:34.81,0:23:37.83,italics,PERU/NA,0,0,0,,Giữa chiến trường ác liệt,\Nmình nghe thấy một giọng nói mơ hồ.
+Dialogue: 0,0:23:38.14,0:23:40.43,italics,PERU/NA,0,0,0,,Điều gì đang chờ đợi phía sau\Nbàn tay vươn ra của mình?
+Dialogue: 0,0:23:41.37,0:23:46.10,italics,PERU/NA,0,0,0,,Tập tiếp theo của {\i0}Mặt Nạ Chu Sa{\i1}, Tập 10:\N"Mạnh Nhất Và Tà Ác Nhất".
+Dialogue: 0,0:23:46.10,0:23:48.45,italics,PERU/NA,0,0,0,,Và hành trình của những chiếc mặt nạ bắt đầu!
+Dialogue: 0,0:23:46.61,0:23:50.06,top,sign,0,0,0,,TẬP 10\NMẠNH NHẤT VÀ TÀ ÁC NHẤT
+

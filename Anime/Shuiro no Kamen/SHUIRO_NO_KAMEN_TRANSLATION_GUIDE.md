@@ -83,11 +83,13 @@
 * **Rinne (リンネ)**: Nhân vật nam bí ẩn xuất hiện trên đoàn tàu trong giấc mơ của Peru, điềm đạm nhưng mang tư tưởng diệt thế (*"Nhân loại nên bị hủy diệt đi"*). Là **Người sử dụng Mặt Nạ Vong Linh** (*Aries*) đã hoàn toàn đồng điệu ý chí với mặt nạ nên không biến thành Masquerader.
 * **Mặt Nạ Vong Linh (*Aries* - Cấp độ nguy hiểm 4)**: Kiệt tác của Gaston Roux có tri giác và khả năng nói chuyện như **Mặt Nạ Võ Thần**, cho phép điều khiển người chết; gọi Rinne là *"người bạn thân mến"*.
 * **Necro**: Thành viên giáo phái hồi sinh người chết đi cùng Akane tại Iris, khuôn mặt có dấu ấn kỳ lạ giống xác sống, tôn kính Rinne (*"Ngài Rinne"*).
-* **Rayen**: Thanh niên bí ẩn chạm mặt Peru trước mộ Gaston, biết rõ thân thế *Peru d'Arrest* và căm hận cậu, thực chất thuộc phe Rinne/Necro.
+* **Rayen (Zent - Tiết lộ ở Tập 9)**: Thanh niên bí ẩn chạm mặt Peru trước mộ Gaston, thực chất chính là đàn anh **Zent** (sống sót và thâm nhập hàng ngũ Rinne/Necro); vẫn âm thầm báo tin Mok còn sống và khích lệ Peru (*"Hay mày định làm thằng mít ướt cả đời hả, Peru?"*). Peru nhận ra và gọi *anh Zent - em*.
 * **Chủ tiệm ở Iris (*Shopkeeper*)**: Người chú/bác lớn tuổi hiền lành bán hàng ở thị trấn Iris, quen biết Peru từ nhỏ và tôn kính sư phụ Gaston; Peru gọi *chú / bác*, chú gọi Peru là *cháu*.
 * **Taki (Tập 8)**: Cậu bé kém Mok 2 tuổi thời thơ ấu, hậu đậu nhưng luôn cố gắng hết mình; Peru khiến Mok nhớ tới Taki nên quyết sống chết bảo vệ cậu.
 * **Kẻ bí ẩn (*Villain* - Tập 8)**: Đồng minh ngầm ngang hàng với Rinne và Clown, chuyên "gieo hạt giống" tạo Masquerader suốt hai năm qua (coi Mok — *Kẻ Đeo Mặt Nạ Khói* — là "mầm cây" quan trọng trong kế hoạch, còn Tina là hạt giống đã héo úa). Xưng hô với Rinne: `Tôi - Cậu / Bạn hiền`; Rinne gọi `Ngươi`.
-* **Khoảng Không Giữa Sinh Và Tử / Các Cánh Cổng (`Gate 17`, `Gate 34`, `Gate 107`)**: Dòng sông phân cách cõi sống và cõi chết nơi Rinne cùng *Aries* săn tìm vong linh và triệu hồi các Cánh Cổng.
+* **Bornarte (Mặt Nạ Võ Thần - Tiết lộ tên thật ở Tập 9)**: Tên thật của **Mặt Nạ Võ Thần** do Aries gọi (*"Bornarte"*), được Aries khẳng định là kẻ chiến đấu mạnh nhất trong số các anh em mặt nạ cấp độ 4 do Gaston Roux chế tác.
+* **Noakyard (Tập 9)**: Thành phố nơi vài nghìn cư dân đột ngột mất tích vài năm trước do bàn tay Rinne, để lại tin đồn người chết có dấu ấn kỳ lạ trên mặt lang thang mỗi đêm như thây ma không hồn.
+* **Khoảng Không Giữa Sinh Và Tử / Các Cánh Cổng (`Cổng số 4`, `12`, `13`, `17`, `28`, `34`, `35`, `47`, `52`, `66`, `107`, `Song Cổng số 72, 73`)**: Không gian cõi chết không có thức ăn nơi Rinne giam hãm dân thị trấn Iris và thực hiện *Nghi thức Khai dẫn (Ritual of Induction)*.
 
 ---
 

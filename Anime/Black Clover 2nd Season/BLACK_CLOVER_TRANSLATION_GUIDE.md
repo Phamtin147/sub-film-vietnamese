@@ -37,6 +37,8 @@
 | **Lotus Whomalt** | Pháp sư Diamond | Dùng Khói Ma Pháp, phản lại Morris để bảo vệ gia đình (`Tôi - Ông / Ngươi`). |
 | **Dorothy Unsworth** | Đoàn trưởng Khổng Tước San Hô | Chủ nhân *Mộng Ma Pháp (Dream Magic)*, bị Morris đánh bại trước khi Hắc Bộc tới cứu viện. |
 | **Hắc Bộc (Grey, Gordon, Gauche, Vanessa, Henry, Charmy)** | Đồng đội Hắc Bộc | Đánh sập tường thành Spade bằng căn cứ di động để cứu Đoàn trưởng Yami. Grey thức tỉnh *Biến Chất Ma Pháp*, Gordon trở lại với *Độc Chú Biến Đổi Ma Pháp*. |
+| **Morgen Faust / Licita / Patry** | Hồi ức & Đồng minh | Morgen (em trai song sinh quá cố của Nacht, đồng đội cũ của Yami); Licita (người mẹ nuôi đã khuất của Liebe bị Lucifero sát hại); Patry (thủ lĩnh tộc Elf, bạn thân William). |
+| **Lucifero & Adrammelech (Tập 10)** | Ma Vương & Ác Ma Tối Thượng tầng 2 | **Lucifero** (Ma Vương Địa Ngục, Trọng Lực Ma Pháp, bán giáng lâm sau khi rút cạn sinh mệnh Morris, tàn bạo ngạo mạn: `Ta - Ngươi / Lũ rác rưởi`). **Adrammelech** (Ác Ma Tối Thượng tầng 2, điềm nhiên đứng quan sát: `Ta - Các ngươi`). |
 
 ---
 
@@ -102,4 +104,10 @@
 * **Dream Magic / Transmutation Magic**: Mộng Ma Pháp / Biến Chất Ma Pháp *(Tập 09)*
 * **Mirror Magic: Mirrors Brigade**: Kính Ma Pháp: Kính Binh Đoàn *(Tập 09)*
 * **Modified Poison Curse Magic: Curse-Worker's Neighbor**: Độc Chú Biến Đổi Ma Pháp: Bạn Hiền Chú Thuật Sư *(Tập 09)*
+* **Hellfire Incarnate**: Hóa Thân Địa Ngục Hỏa *(Mereoleona — Tập 10)*
+* **Dark Magic / World Tree / Underworld**: Ám Ma Pháp / Cây Thế Giới / Địa Ngục *(Tập 10)*
+* **Fate Manipulation: Absolute Evasion / Matter Conversion / Curse Diversion / Magic Absorption / Recombination**: Thao Túng Vận Mệnh: Tuyệt Đối Né Tránh / Biến Đổi Vật Chất / Chuyển Hướng Lời Nguyền / Hấp Thụ Ma Pháp / Tái Tổ Hợp *(Tập 10)*
+* **Ultra Giant Black Bull**: Siêu Cự Đại Hắc Bộc *(Tập 10)*
+* **Devil Union: Fourth Sword, Demon-Slasher — Infinite Slash Equinox**: Hợp Thể Ác Ma: Thanh Kiếm Thứ Tư — Trảm Ma Katana · Vô Hạn Trảm · Bỉ Ngạn *(Tập 10)*
+* **King of Devils / Devils' King**: Ma Vương của các Ác Ma / Ma Vương Địa Ngục *(Lucifero — Tập 10)*
 * **Translator / Timer / QC**: **Amtia(NOFACE)**
