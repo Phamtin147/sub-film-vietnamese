@@ -34,27 +34,35 @@ Câu chuyện xoay quanh các thành viên hội học sinh trường trung họ
 8. **Yoka Hojo (北条 ようか)**: Nữ tiền bối Ủy ban Kỷ luật (cao 193cm, mặt nghiêm nghị nhưng mê đồ dễ thương).
 9. **Thầy Tanaka**: Giáo viên Thể dục có cảm tình với cô Hiratsuka (`Tôi - Cô Hiratsuka`).
 10. **Yoshino Saegusa (三枝 よしの)**: Nhân viên Văn phòng Hành chính trường.
+11. **Kurisu Terui (Tập 9)**: Mẹ của Arisu Terui (42 tuổi), tính cách hơi đãng trí nhưng rất yêu thương con gái (`Mẹ - Con / Arisu`, với người giúp việc: `Tôi - Cô`).
+12. **Taka / Taka-chan (Tập 9)**: Bạn cùng lớp của Arisu, vòng một đầy đặn, nhiệt tình nhưng hay hiểu nhầm đáng yêu (`Tớ - Cậu / Arisu`).
+13. **Janome & Zaizen (Tập 9)**: Janome là bạn học cùng lớp Thể dục của Arisu; Zaizen là bạn thích thỏ thuộc nhóm nghiên cứu robot.
 
 ### 3.2. Ma trận xưng hô
 | Người nói | Người nghe | Xưng | Gọi | Sắc thái |
 | :--- | :--- | :--- | :--- | :--- |
 | **Hisako (Hội trưởng)** | Ume / Komaro / Tan | Chị / Tôi | Mizunoe / Michinoku / Em | Đàn chị ân cần, hay ngại khi nhắc Ume |
 | **Ume / Komaro** | Hisako / Arisu | Em | Chị Hội trưởng / Chị Terui | Tôn trọng đàn chị khóa trên |
+| **Ume / Komaro** | Komaro / Ume | Tớ | Cậu / Michinoku / Ume | Bạn cùng lớp thân thiết, ấm áp |
 | **Arisu** | Ume / Komaro / Tan | Chị / Tôi | Mizunoe / Michinoku / Tan | Tiền bối điềm tĩnh, thích chọc ghẹo |
 | **Tan** | Arisu / Ume / Hisako | Tôi / Tớ / Em | Arisu / Ume / Hội trưởng | Láu cá, tự luyến nhưng tốt bụng |
 | **Cô Hiratsuka / Cô Kozuka** | Học sinh | Cô | Em / Các em / Mizunoe | Cô trò thân thiện nhưng giữ vai vế |
 | **Học sinh** | Cô Hiratsuka / Cô Kozuka | Em | Cô Hiratsuka / Cô Kozuka | Lễ phép, đôi khi cà khịa cô Hiratsuka |
 | **Taiga** | Hisako / Ume | Em / Tao-Tôi | Chị / Anh-Gã kia | Thương chị thái quá, dễ hiểu nhầm |
 | **Mayuki (Mẹ Hisako)** | Ume / Hội HS | Cô / Mẹ | Cháu / Ume / Con | Nhiệt tình thái quá, thích nhận cháu |
+| **Kurisu (Mẹ Arisu)** | Arisu | Mẹ | Con / Arisu | Dịu dàng, hơi đãng trí |
+| **Taka** | Arisu | Tớ | Cậu / Arisu | Bạn cùng lớp thân thiện, vô tư |
 | **Saegusa (Giáo vụ)** | Hội HS | Tôi | Các em | Giả lả lúc đầu, sau bị nắm thóp |
 
-> 💡 **Quy tắc dự phòng (Zero-Knowledge Fallback)**:
+> **Quy tắc dự phòng (Zero-Knowledge Fallback)**:
 > Học đường / Đồng trang lứa: **`Tôi - Cậu`** (hoặc `Tớ - Cậu`). Giáo viên - Học sinh: **`Thầy/Cô - Em`**.
 
 ---
 
 ## 4. THUẬT NGỮ CHUẨN
 
+* **Tosei Academy (Fujinari Academy)**: Học viện Tosei (tên trường theo bản phát hành ADN).
+* **Doukanyama Zoo**: Sở thú Doukanyama.
 * **Student Council**: Hội học sinh
 * **President**: Hội trưởng
 * **Vice President**: Phó hội trưởng

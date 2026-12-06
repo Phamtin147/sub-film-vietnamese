@@ -27,7 +27,8 @@
 | **Destra & Sinistra / Rory / Celica / Shannon** | Tổ đội `Sói Bạc Hai Đầu` (*Two-Headed Silver Wolves*) | Destra & Sinistra (anh em song sinh nam, Song Kiếm Sĩ hạng S), Rory (Trinh Sát A), Celica (Trị Liệu B), Shannon (Pháp Sư A) | Khinh bỉ Skypiercers, thân thiện và nể phục Lent (`Tôi/Bọn tôi - Cậu Lent`). |
 | **Kina (Tập 09)** | Cô bé thú nhân tai mèo chăm hoa ở Melva | Nữ (~10–12) | Dễ thương, thân thiện, quen Suzu (`Em - Chị` với Linka). |
 | **Suzu (Tập 09)** | Con gái chủ tiệm *Yagyu-do* | Nữ (~8–10, bé xíu mặc kimono hồng tạp dề xanh) | Tinh ranh, chèo kéo khách cực gắt bán hàng Viễn Đông (`Bố - Con` với Rindou; gọi khách `Quý cô / Anh trai`, Lent gọi `em / nhóc`). |
-| **Rindou (Tập 09)** | Nghệ nhân / Chủ tiệm *Yagyu-do* | Nam (~55–65, tóc bạc râu ngắn) | Lão nghệ nhân Viễn Đông khó tính, tự tôn nghề may kimono phòng ngự (`Bố - Con` với Suzu; `Ta - Cô bé / Cậu` với Linka/Lent). |
+| **Rindou (Tập 09–10)** | Nghệ nhân / Chủ tiệm đời thứ 21 của *Yagyu-do* | Nam (~55–65, tóc bạc râu ngắn) | Lão nghệ nhân Viễn Đông khó tính nhưng kiếm thuật rất cao, sở hữu Thiên phú Hỏa ma pháp (`Bố - Con` với Suzu; `Ta - Cháu / Cô bé / Cậu` với Linka/Lent). |
+| **Duke & Salulu (Tập 10)** | Gã côn đồ / Sát thủ ngầm ở quán rượu | Nam | Khước từ hợp đồng ám sát Lent của Guy & Misa vì không dám đắc tội *Meteor Shower*, lột sạch 100.000 gol tiền cọc và bêu riếu Skypiercers (`Bọn tao / Tao - Mày / Bọn mày`). |
 
 ---
 
@@ -68,6 +69,10 @@
 * **Great Plains**: Đại Thảo Nguyên (Tầng 1 Mê cung)
 * **Goblinoid Forest**: Khu Rừng Goblin (Tầng 2 Mê cung)
 * **Wyvern Mountains**: Dãy Núi Wyvern (Tầng 8 Mê cung)
+* **Castle of Sorrow (Tầng 4 Mê cung Melva)**: Lâu Đài Bi Thương *(Tập 10)*
+* **Rite of Adulthood**: Lễ Thành Nhân *(Tập 10)*
+* **All Boost / Wind Cutter / Water Flow**: Toàn Diện Cường Hóa / Phong Trảm / Thủy Lưu *(Kỹ năng mới của Lent — Tập 10)*
+* **Raging Bull**: Cuồng Ngưu *(Tập 10)*
 * **Long-Eared Jumping Rat**: Chuột nhảy tai dài
 * **Magic Stone**: Ma thạch
 * **Gol**: Đơn vị tiền tệ (gol)
