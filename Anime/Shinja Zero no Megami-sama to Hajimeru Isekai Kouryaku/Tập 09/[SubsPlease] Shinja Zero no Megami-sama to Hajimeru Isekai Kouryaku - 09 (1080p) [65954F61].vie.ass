@@ -1,0 +1,455 @@
+﻿[Script Info]
+Title: Vietnamese Fansub (VietSub by Amtia(NOFACE))
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 640
+PlayResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: top,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: italics,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: italicstop,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: flashback,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashback italics,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashbacktop,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: flashbackitalicstop,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: overlap,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: overlaptop,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: overlap italics,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: main,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.80,0:00:03.85,Default,Grandsage,0,0,0,,Ta bất ngờ khi ngươi nhận ra đấy, Tinh Linh Sư.
+Dialogue: 0,0:00:04.61,0:00:08.22,Default,Makoto,0,0,0,,Nếu ngài dùng được ma pháp cao cấp\Nnhư ma pháp dịch chuyển thì...
+Dialogue: 0,0:00:08.22,0:00:11.06,Default,Lucy,0,0,0,,Ng-Ng-Ngài là Bạch Đại Hiền Giả sao?!
+Dialogue: 0,0:00:11.76,0:00:12.49,Default,Grandsage,0,0,0,,Phải.
+Dialogue: 0,0:00:13.36,0:00:16.37,Default,Grandsage,0,0,0,,Hóa ra ngươi là con lai giữa Elf và Ma tộc à?
+Dialogue: 0,0:00:16.37,0:00:17.13,Default,Lucy,0,0,0,,Hả?!
+Dialogue: 0,0:00:18.53,0:00:20.22,Default,Makoto,0,0,0,,Kỹ năng Giám Định sao?
+Dialogue: 0,0:00:20.79,0:00:21.54,Default,Grandsage,0,0,0,,Còn nữa...
+Dialogue: 0,0:00:21.54,0:00:23.71,Default,Grandsage,0,0,0,,Ngươi là Lamia nhỉ?
+Dialogue: 0,0:00:23.71,0:00:26.19,Default,Grandsage,0,0,0,,Hơn nữa còn thuộc dạng\Nđược xếp vào cấp Tai Họa.
+Dialogue: 0,0:00:26.19,0:00:27.44,Default,Grandsage,0,0,0,,Thú vị thật đấy.
+Dialogue: 0,0:00:27.44,0:00:28.54,Default,Aya,0,0,0,,Chào buổi chiều ạ.
+Dialogue: 0,0:00:28.54,0:00:29.82,italics,Makoto,0,0,0,,Sasan!
+Dialogue: 0,0:00:29.82,0:00:31.55,italics,Makoto,0,0,0,,Cảnh giác hơn một chút đi chứ!
+Dialogue: 0,0:00:31.55,0:00:34.00,Default,Grandsage,0,0,0,,Không cần phải căng thẳng thế đâu.
+Dialogue: 0,0:00:34.00,0:00:38.27,Default,Grandsage,0,0,0,,Ta chỉ muốn gặp mặt một Tinh Linh Sư thôi,\Nvì thời nay họ hiếm gặp lắm.
+Dialogue: 0,0:00:40.40,0:00:41.98,Default,Grandsage,0,0,0,,Nguy rồi.
+Dialogue: 0,0:00:41.98,0:00:43.31,Default,Grandsage,0,0,0,,Nguy to thật rồi!
+Dialogue: 0,0:00:45.44,0:00:48.76,Default,Grandsage,0,0,0,,Ngươi là sứ đồ của tà thần sao?
+Dialogue: 0,0:00:51.30,0:00:54.45,italics,MakotoM,0,0,0,,Hóa ra đây chính là điều\NNữ thần Noah đã cố cảnh báo mình!
+Dialogue: 0,0:00:55.10,0:00:58.45,italics,MakotoM,0,0,0,,Mình sẽ bị hành quyết mất\Nnếu bà ấy khăng khăng mình là sứ đồ của tà thần!
+Dialogue: 0,0:00:59.18,0:01:01.20,italics,MakotoM,0,0,0,,Phải tìm cách qua mặt bà ấy mới được!
+Dialogue: 0,0:01:01.99,0:01:04.71,Default,Makoto,0,0,0,,À, không, tôi không phải đâu ạ.
+Dialogue: 0,0:01:11.20,0:01:12.56,Default,Grandsage,0,0,0,,Thôi được rồi, cứ ngồi xuống đã.
+Dialogue: 0,0:02:43.80,0:02:47.18,top,Sign,0,0,0,,TẬP 9\NTAKATSUKI MAKOTO TIẾT LỘ BÍ MẬT
+Dialogue: 0,0:02:53.27,0:02:54.95,Default,Grandsage,0,0,0,,Ngồi đi.
+Dialogue: 0,0:02:58.37,0:03:00.88,Default,Grandsage,0,0,0,,Cô pháp sư tóc đỏ kia.
+Dialogue: 0,0:03:00.88,0:03:02.36,Default,Lucy,0,0,0,,V-Vâng ạ?
+Dialogue: 0,0:03:02.95,0:03:07.62,Default,Grandsage,0,0,0,,Ngươi có nhận ra chính ma lực của mình\Nđang thiêu đốt cơ thể ngươi không?
+Dialogue: 0,0:03:07.62,0:03:08.49,Default,Lucy,0,0,0,,Hả?
+Dialogue: 0,0:03:09.13,0:03:12.44,Default,Grandsage,0,0,0,,Thân nhiệt cao của ngươi\Nkhông phải thể chất bẩm sinh đâu.
+Dialogue: 0,0:03:12.44,0:03:15.01,Default,Grandsage,0,0,0,,Mà là do ma lực của ngươi đang mất kiểm soát đấy.
+Dialogue: 0,0:03:15.01,0:03:16.38,Default,Lucy,0,0,0,,Thật vậy sao?!
+Dialogue: 0,0:03:18.64,0:03:19.72,Default,Grandsage,0,0,0,,Ta cho ngươi thứ này.
+Dialogue: 0,0:03:19.72,0:03:20.88,Default,Grandsage,0,0,0,,Đeo lên cánh tay đi.
+Dialogue: 0,0:03:21.36,0:03:23.26,Default,Lucy,0,0,0,,Ch-Cho em thật sao ạ?
+Dialogue: 0,0:03:26.58,0:03:29.68,Default,Grandsage,0,0,0,,Đó là vật phẩm giúp điều hòa dòng chảy ma lực.
+Dialogue: 0,0:03:29.68,0:03:32.76,Default,Grandsage,0,0,0,,Nó rất quý giá,\Nnên hãy giữ gìn cẩn thận đấy.
+Dialogue: 0,0:03:32.76,0:03:34.30,Default,Lucy,0,0,0,,Em xin cảm ơn ngài nhiều lắm ạ!
+Dialogue: 0,0:03:42.04,0:03:43.28,Default,Lucy,0,0,0,,Ủa? Đúng thật này.
+Dialogue: 0,0:03:43.28,0:03:44.78,Default,Lucy,0,0,0,,Người mình hết nóng bức như trước rồi.
+Dialogue: 0,0:03:45.37,0:03:47.12,Default,Lucy,0,0,0,,Đúng y như lời ngài nói!
+Dialogue: 0,0:03:48.15,0:03:51.73,Default,Grandsage,0,0,0,,Này, cô bé Lamia đang ăn ngấu nghiến kia.
+Dialogue: 0,0:03:51.73,0:03:52.54,Default,Aya,0,0,0,,Vâng ạ?
+Dialogue: 0,0:03:53.24,0:03:57.18,Default,Grandsage,0,0,0,,Kỹ năng Biến Hình ngươi đang sở hữu\Nkhá là xuất chúng đấy.
+Dialogue: 0,0:03:57.18,0:04:01.05,Default,Grandsage,0,0,0,,Ngươi có biết mình có thể biến thành\Nbất cứ thứ gì, chứ không chỉ dáng người không?
+Dialogue: 0,0:04:01.36,0:04:03.96,Default,Aya,0,0,0,,Hả? Bất cứ thứ gì á?
+Dialogue: 0,0:04:03.96,0:04:05.08,Default,Aya,0,0,0,,Chà.
+Dialogue: 0,0:04:05.08,0:04:07.00,Default,Aya,0,0,0,,Em làm được thế thật sao ạ?
+Dialogue: 0,0:04:07.00,0:04:10.06,Default,Grandsage,0,0,0,,Ngoài ra, ngươi đã từng chết một lần rồi,\Nđúng không?
+Dialogue: 0,0:04:10.35,0:04:11.70,Default,Aya,0,0,0,,Vậy hóa ra là thật sao?
+Dialogue: 0,0:04:11.70,0:04:15.56,Default,Aya,0,0,0,,Em cứ tưởng mình bị con Harpy giết rồi,\Nnhưng chẳng hiểu sao lại vẫn còn sống.
+Dialogue: 0,0:04:15.56,0:04:16.74,Default,Grandsage,0,0,0,,Phải.
+Dialogue: 0,0:04:16.74,0:04:20.14,Default,Grandsage,0,0,0,,Đó là hiệu ứng từ kỹ năng "Mạng Dự Phòng"\Nthuộc bộ Người Chơi Game Hành Động của ngươi.
+Dialogue: 0,0:04:20.14,0:04:23.57,Default,Grandsage,0,0,0,,Nói cách khác, ngươi chỉ còn lại\Nbốn mạng sống nữa thôi.
+Dialogue: 0,0:04:23.93,0:04:25.63,italics,MakotoM,0,0,0,,Hệ thống Mạng Dự Phòng của cậu ấy...
+Dialogue: 0,0:04:26.24,0:04:28.83,italics,MakotoM,0,0,0,,Ra là vậy. Hóa ra ý nghĩa của nó là thế.
+Dialogue: 0,0:04:29.49,0:04:31.02,Default,Aya,0,0,0,,Ừm...
+Dialogue: 0,0:04:31.02,0:04:34.26,Default,Aya,0,0,0,,Vậy nghĩa là em còn chết thêm được bốn lần nữa ạ?
+Dialogue: 0,0:04:34.26,0:04:37.74,Default,Lucy,0,0,0,,Không, cậu còn bốn mạng,\Ntức là chỉ chết được ba lần thôi chứ?
+Dialogue: 0,0:04:37.74,0:04:40.28,Default,Makoto,0,0,0,,Cố gắng đừng để bị chết đi nhé?
+Dialogue: 0,0:04:40.28,0:04:41.98,Default,Aya,0,0,0,,À, cũng đúng ha.
+Dialogue: 0,0:04:43.92,0:04:44.97,Default,Grandsage,0,0,0,,Dù sao thì...
+Dialogue: 0,0:04:45.52,0:04:47.52,Default,Grandsage,0,0,0,,Sứ đồ của tà thần Noah à?
+Dialogue: 0,0:04:47.52,0:04:49.16,Default,Grandsage,0,0,0,,Đây là lần thứ hai ta gặp một kẻ như vậy.
+Dialogue: 0,0:04:49.16,0:04:51.14,Default,Makoto,0,0,0,,Tôi đã bảo tôi không phải mà.
+Dialogue: 0,0:04:51.64,0:04:56.81,Default,Grandsage,0,0,0,,Người đầu tiên là một trong Cửu Ma Vương\Ncủa Đại Ma Vương một nghìn năm trước.
+Dialogue: 0,0:04:56.81,0:04:59.28,Default,Grandsage,0,0,0,,Người đời gọi hắn là Cuồng Anh Hùng.
+Dialogue: 0,0:04:59.28,0:05:01.39,Default,Makoto,0,0,0,,Hả? Cuồng Anh Hùng sao?
+Dialogue: 0,0:05:01.39,0:05:04.78,Default,Lucy,0,0,0,,Đó là kẻ thù của nhân loại\Ntrong truyền thuyết về Đấng Cứu Thế.
+Dialogue: 0,0:05:05.51,0:05:09.87,Default,Lucy,0,0,0,,Hắn là tên cuồng tín huyền thoại\Nđã sát hại toàn bộ các anh hùng
+Dialogue: 0,0:05:09.87,0:05:11.79,Default,Lucy,0,0,0,,ngoại trừ Anh Hùng Ánh Sáng\Nvào một nghìn năm trước.
+Dialogue: 0,0:05:12.45,0:05:15.54,italics,MakotoM,0,0,0,,Nữ thần Noah, ngài chưa bao giờ kể với con chuyện này cả.
+Dialogue: 0,0:05:15.98,0:05:20.74,Default,Grandsage,0,0,0,,Tuy nhiên, tên sứ đồ tà thần mà ta biết\Nđiên loạn hơn ngươi nhiều.
+Dialogue: 0,0:05:20.74,0:05:23.67,Default,Grandsage,0,0,0,,Ít nhất thì hắn hoàn toàn không thể\Nnói chuyện bình thường như người được.
+Dialogue: 0,0:05:24.11,0:05:26.39,italics,MakotoM,0,0,0,,Bà ấy nói cứ như từng trực tiếp gặp hắn vậy.
+Dialogue: 0,0:05:27.48,0:05:28.98,italics,MakotoM,0,0,0,,À, mình hiểu rồi.
+Dialogue: 0,0:05:28.98,0:05:32.30,italics,MakotoM,0,0,0,,Bà ấy kế thừa cả ký ức nữa,\Nchứ không chỉ mỗi kỹ năng.
+Dialogue: 0,0:05:32.91,0:05:33.93,Default,Grandsage,0,0,0,,Vậy...
+Dialogue: 0,0:05:34.57,0:05:37.69,Default,Grandsage,0,0,0,,ngươi định tiếp tục làm sứ đồ của tà thần\Ntới bao giờ nữa?
+Dialogue: 0,0:05:38.17,0:05:41.12,Default,Makoto,0,0,0,,Không, tôi đã nói tôi không phải—
+Dialogue: 0,0:05:42.91,0:05:45.32,Default,Grandsage,0,0,0,,Thôi được, tạm gác chuyện đó lại đã.
+Dialogue: 0,0:05:45.84,0:05:49.32,Default,Grandsage,0,0,0,,Chắc hẳn các ngươi cũng đã\Nnghe tin đồn rồi nhỉ,
+Dialogue: 0,0:05:49.68,0:05:51.99,Default,Grandsage,0,0,0,,Đại Ma Vương sắp sửa hồi sinh.
+Dialogue: 0,0:05:55.35,0:05:57.25,Default,Grandsage,0,0,0,,Các ngươi có muốn đi cùng ta không?
+Dialogue: 0,0:06:01.44,0:06:02.50,Default,Makoto,0,0,0,,Tôi rất xin lỗi.
+Dialogue: 0,0:06:03.04,0:06:08.47,Default,Makoto,0,0,0,,Cả tôi lẫn hai người này đều không có ý định\Nchiến đấu với Đại Ma Vương đâu, thưa Đại Hiền Giả.
+Dialogue: 0,0:06:08.47,0:06:12.26,Default,Makoto,0,0,0,,Ngay từ đầu,\Ntôi chẳng phải anh hùng mà cũng chẳng mạnh mẽ gì.
+Dialogue: 0,0:06:12.70,0:06:14.94,Default,Grandsage,0,0,0,,Khi Đại Ma Vương hồi sinh,
+Dialogue: 0,0:06:14.94,0:06:18.00,Default,Grandsage,0,0,0,,chiến tranh giữa Ma tộc và toàn thể nhân loại sẽ nổ ra.
+Dialogue: 0,0:06:18.00,0:06:22.03,Default,Grandsage,0,0,0,,Nếu thua cuộc chiến đó, tất cả chúng ta\Nsẽ đều trở thành gia súc cho lũ ma quỷ.
+Dialogue: 0,0:06:22.53,0:06:26.79,Default,Grandsage,0,0,0,,Sau khi hình dung ra tương lai đó,\Nngươi vẫn nói vậy được sao?
+Dialogue: 0,0:06:33.89,0:06:36.79,Default,Grandsage,0,0,0,,Thôi, hôm nay ta tạm dừng tại đây vậy.
+Dialogue: 0,0:06:37.31,0:06:38.74,Default,Grandsage,0,0,0,,Các ngươi có thể đi rồi.
+Dialogue: 0,0:06:40.75,0:06:42.68,Default,Makoto,0,0,0,,Xin phép cáo từ ạ.
+Dialogue: 0,0:06:44.89,0:06:46.54,Default,Grandsage,0,0,0,,Tinh Linh Sư.
+Dialogue: 0,0:06:48.25,0:06:52.18,Default,Grandsage,0,0,0,,Ta khuyên ngươi nên ngừng tôn thờ vị tà thần đó\Ntrước lần gặp tiếp theo của chúng ta.
+Dialogue: 0,0:06:52.89,0:06:56.18,Default,Grandsage,0,0,0,,Đi theo ả ta sẽ chỉ\Ndẫn tới bất hạnh mà thôi.
+Dialogue: 0,0:06:56.93,0:06:58.31,Default,Makoto,0,0,0,,Xin phép cáo từ.
+Dialogue: 0,0:07:03.88,0:07:05.44,Default,Grandsage,0,0,0,,Ta biết ngay mà.
+Dialogue: 0,0:07:11.20,0:07:12.49,italics,MakotoM,0,0,0,,Suy cho cùng thì,
+Dialogue: 0,0:07:12.49,0:07:17.04,italics,MakotoM,0,0,0,,bà ấy cũng là người tốt khi đã cho\NLucy và Sasan lời khuyên lẫn vật phẩm.
+Dialogue: 0,0:07:17.04,0:07:20.65,italics,MakotoM,0,0,0,,Chỉ có điều bà ấy đánh trúng tim đen mình đau quá.
+Dialogue: 0,0:07:20.65,0:07:21.57,Default,Lucy,0,0,0,,Makoto.
+Dialogue: 0,0:07:24.90,0:07:26.82,Default,Lucy,0,0,0,,Dù cậu có là sứ đồ của tà thần đi nữa,
+Dialogue: 0,0:07:26.82,0:07:28.37,Default,Lucy,0,0,0,,cậu vẫn mãi là cậu thôi.
+Dialogue: 0,0:07:28.37,0:07:29.47,Default,Aya,0,0,0,,Đúng đấy!
+Dialogue: 0,0:07:29.47,0:07:31.47,Default,Aya,0,0,0,,Cậu vẫn là Takatsuki-kun mà!
+Dialogue: 0,0:07:34.19,0:07:35.22,Default,Makoto,0,0,0,,Cảm ơn hai cậu.
+Dialogue: 0,0:07:35.60,0:07:37.57,Default,Lucy,0,0,0,,Nào, bọn mình đi thôi!
+Dialogue: 0,0:07:37.57,0:07:39.65,Default,Aya,0,0,0,,Đi thôi, đi thôi!
+Dialogue: 0,0:07:40.01,0:07:42.14,italics,MakotoM,0,0,0,,Nhưng mình vẫn thấy tò mò quá.
+Dialogue: 0,0:07:39.65,0:07:42.14,top,Aya,0,0,0,,Mấy chiếc bánh quy lúc nãy ngon ghê.
+Dialogue: 0,0:07:42.14,0:07:44.16,top,Lucy,0,0,0,,Tớ thấy cậu ăn hơi bị nhiều rồi đấy.
+Dialogue: 0,0:07:42.64,0:07:45.59,italics,MakotoM,0,0,0,,Cuồng Anh Hùng, kẻ đồ sát anh hùng...
+Dialogue: 0,0:07:45.59,0:07:48.21,italics,MakotoM,0,0,0,,Sứ đồ của Nữ thần Noah từ\Nmột nghìn năm trước...
+Dialogue: 0,0:07:48.77,0:07:50.74,italics,MakotoM,0,0,0,,Mình cần phải nói chuyện với ngài ấy.
+Dialogue: 0,0:07:53.50,0:07:58.49,italics,MakotoM,0,0,0,,Chà, mình đã đoán trước ngài ấy sẽ triệu hồi mình mà.
+Dialogue: 0,0:07:59.60,0:08:02.07,Default,Makoto,0,0,0,,Ngài đang làm gì thế, Nữ thần Noah?
+Dialogue: 0,0:08:02.07,0:08:05.60,Default,Noah,0,0,0,,Ngươi định bỏ không thờ phụng ta nữa\Nđúng không?
+Dialogue: 0,0:08:05.60,0:08:07.78,Default,Makoto,0,0,0,,Con còn chưa kịp nói gì mà.
+Dialogue: 0,0:08:07.78,0:08:11.71,Default,Noah,0,0,0,,Ngươi đang bận tâm lời con mụ áo trắng kia nói\Nchứ gì?
+Dialogue: 0,0:08:14.04,0:08:17.96,Default,Noah,0,0,0,,Một nghìn năm trước, ngài từng là đồng minh\Ncủa các Ma Vương sao, Nữ thần Noah?
+Dialogue: 0,0:08:17.96,0:08:19.43,Default,Noah,0,0,0,,Ai mà biết được.
+Dialogue: 0,0:08:19.43,0:08:22.00,Default,Noah,0,0,0,,Thế ngươi định sao? Ngừng tin tưởng ta à?
+Dialogue: 0,0:08:22.00,0:08:24.14,Default,Makoto,0,0,0,,Sao ngài lại nói thế ạ?
+Dialogue: 0,0:08:26.49,0:08:30.29,Default,Noah,0,0,0,,Tại ngươi đang nghi ngờ ta chứ còn gì nữa?
+Dialogue: 0,0:08:30.29,0:08:32.40,Default,Makoto,0,0,0,,Ngài lại đọc suy nghĩ của con nữa rồi.
+Dialogue: 0,0:08:34.72,0:08:35.78,Default,Makoto,0,0,0,,Chà...
+Dialogue: 0,0:08:35.78,0:08:38.81,Default,Makoto,0,0,0,,Ngài giấu tên thật của mình, lại còn\Ngiấu chuyện mình là tà thần nữa,
+Dialogue: 0,0:08:38.81,0:08:42.19,Default,Makoto,0,0,0,,nên đâu phải lần đầu tiên ngài\Nlàm chuyện mờ ám đâu.
+Dialogue: 0,0:08:43.29,0:08:44.31,Default,Noah,0,0,0,,Này!
+Dialogue: 0,0:08:44.31,0:08:45.71,Default,Noah,0,0,0,,Mờ ám là ý gì hả?!
+Dialogue: 0,0:08:45.71,0:08:46.94,Default,Noah,0,0,0,,Quá đáng vừa thôi nhé!
+Dialogue: 0,0:08:49.01,0:08:53.17,Default,Makoto,0,0,0,,Ngài là người đầu tiên nói rằng\Ncần đến con, Nữ thần Noah ạ.
+Dialogue: 0,0:08:55.44,0:08:58.08,Default,Makoto,0,0,0,,Con sẽ không ngừng làm tín đồ của ngài đâu.
+Dialogue: 0,0:08:58.08,0:09:02.56,Default,Makoto,0,0,0,,Vậy nên xin hãy nói cho con biết\Nđiều ngài thực sự mong muốn.
+Dialogue: 0,0:09:04.80,0:09:06.99,Default,Noah,0,0,0,,Bình thường phải ngược lại chứ nhỉ.
+Dialogue: 0,0:09:06.99,0:09:09.82,Default,Noah,0,0,0,,Đời thuở nào lại có tín đồ đi hỏi\Nnữ thần của mình ước muốn điều gì.
+Dialogue: 0,0:09:11.63,0:09:13.25,Default,Noah,0,0,0,,Được thôi.
+Dialogue: 0,0:09:13.25,0:09:15.32,Default,Noah,0,0,0,,Ta sẽ kể hết cho ngươi nghe.
+Dialogue: 0,0:09:15.62,0:09:17.86,Default,Noah,0,0,0,,Sau khi bọn ta thua cuộc trong Thần Chiến,
+Dialogue: 0,0:09:17.86,0:09:22.58,Default,Noah,0,0,0,,toàn bộ các Cựu Thần khác đều đã bị\Nđám Thánh Thần phong ấn hết.
+Dialogue: 0,0:09:23.51,0:09:27.37,Default,Noah,0,0,0,,Ta rơi vào cảnh trơ trọi một mình\Nkhi còn rất nhỏ.
+Dialogue: 0,0:09:28.00,0:09:31.54,Default,Noah,0,0,0,,Kể từ đó, suốt mười lăm triệu năm qua,
+Dialogue: 0,0:09:31.54,0:09:33.84,Default,Noah,0,0,0,,ta đã đơn độc tìm cách giải cứu bạn bè mình.
+Dialogue: 0,0:09:34.44,0:09:38.82,Default,Noah,0,0,0,,Cuối cùng thì chính ta cũng bị nhốt chặt\Nbên trong Thủy Đền Đáy Biển.
+Dialogue: 0,0:09:38.82,0:09:41.08,Default,Noah,0,0,0,,Và giờ ta đã hết sạch cách rồi.
+Dialogue: 0,0:09:42.66,0:09:46.85,Default,Noah,0,0,0,,Nhưng ta vẫn muốn cứu các bạn của mình.
+Dialogue: 0,0:09:47.78,0:09:50.11,italics,MakotoM,0,0,0,,Hóa ra đó là tâm nguyện của Nữ thần Noah sao?
+Dialogue: 0,0:09:51.03,0:09:53.19,Default,Makoto,0,0,0,,Nữ thần Noah, con hỏi ngài một chuyện được không?
+Dialogue: 0,0:09:53.19,0:09:54.06,Default,Noah,0,0,0,,Chuyện gì?
+Dialogue: 0,0:09:54.75,0:09:59.11,Default,Makoto,0,0,0,,Tại sao sứ đồ của ngài lại sát hại\Ncác anh hùng một nghìn năm trước ạ?
+Dialogue: 0,0:09:59.91,0:10:04.37,Default,Noah,0,0,0,,Bên phe Đại Ma Vương có một vị ác thần\Nkẻ đã tạo ra ma tộc và quái vật.
+Dialogue: 0,0:10:04.37,0:10:06.40,Default,Noah,0,0,0,,Tên ác thần đó đã nói với hắn rằng,
+Dialogue: 0,0:10:06.40,0:10:09.66,Default,Noah,0,0,0,,nếu hắn giúp sức cho các Ma Vương\Nvà tiêu diệt đám anh hùng,
+Dialogue: 0,0:10:09.66,0:10:12.38,Default,Noah,0,0,0,,thì chúng sẽ giúp tộc Titan bọn ta.
+Dialogue: 0,0:10:13.96,0:10:17.12,Default,Noah,0,0,0,,Dù cuối cùng chúng chẳng hề giữ lời.
+Dialogue: 0,0:10:17.66,0:10:19.13,Default,Makoto,0,0,0,,Ra là vì thế.
+Dialogue: 0,0:10:19.72,0:10:22.96,Default,Makoto,0,0,0,,Nhắc mới nhớ, con nghe nói vị sứ đồ\Ncủa ngài một nghìn năm trước
+Dialogue: 0,0:10:22.96,0:10:26.39,Default,Makoto,0,0,0,,điên cuồng tới mức chẳng thể\Ngiao tiếp bình thường được.
+Dialogue: 0,0:10:26.39,0:10:27.42,Default,Noah,0,0,0,,Hả?!
+Dialogue: 0,0:10:27.42,0:10:31.69,Default,Noah,0,0,0,,Ch-Chuyện đó là do mụ áo trắng kia\Ncố tình nói xấu ta thôi!
+Dialogue: 0,0:10:31.69,0:10:35.71,Default,Noah,0,0,0,,S-Sứ đồ của ta chỉ là mê mẩn\Nsức quyến rũ của ta quá thôi mà.
+Dialogue: 0,0:10:35.71,0:10:38.53,italics,MakotoM,0,0,0,,À, hóa ra hắn dính ma pháp Mê Hoặc của ngài ấy.
+Dialogue: 0,0:10:39.12,0:10:41.09,Default,Noah,0,0,0,,Dù sao thứ đó cũng chẳng có tác dụng với ngươi,
+Dialogue: 0,0:10:41.09,0:10:42.45,Default,Noah,0,0,0,,nên ngươi chẳng cần bận tâm đâu.
+Dialogue: 0,0:10:42.45,0:10:44.28,Default,Makoto,0,0,0,,Cũng đúng thật,
+Dialogue: 0,0:10:44.28,0:10:45.91,Default,Makoto,0,0,0,,nhưng vấn đề chính đâu có nằm ở chỗ đó?
+Dialogue: 0,0:10:46.47,0:10:47.52,Default,Noah,0,0,0,,Dù sao đi nữa,
+Dialogue: 0,0:10:47.52,0:10:50.43,Default,Noah,0,0,0,,mục tiêu của ta là giải cứu đồng bào Titan của mình.
+Dialogue: 0,0:10:50.43,0:10:51.92,Default,Noah,0,0,0,,Chuyện đó là thật trăm phần trăm!
+Dialogue: 0,0:10:58.14,0:11:01.10,italics,MakotoM,0,0,0,,Giờ mình đã hiểu mục tiêu của Nữ thần Noah rồi, nhưng...
+Dialogue: 0,0:11:01.10,0:11:04.17,italics,MakotoM,0,0,0,,Cụ thể thì phải làm những gì\Nmới thực hiện được điều đó đây?
+Dialogue: 0,0:11:14.29,0:11:17.85,Default,Aya,0,0,0,,Vậy đây là thành phố nơi\Ncác cậu đã sống bấy lâu nay sao?!
+Dialogue: 0,0:11:17.85,0:11:20.80,Default,Aya,0,0,0,,Chà! Đẹp quá đi mất!
+Dialogue: 0,0:11:20.80,0:11:22.74,Default,Aya,0,0,0,,Nhiều kênh đào ghê luôn!
+Dialogue: 0,0:11:22.74,0:11:25.36,Default,Lucy,0,0,0,,Aya, đừng nhìn chằm chằm thế chứ.
+Dialogue: 0,0:11:25.36,0:11:28.94,Default,Aya,0,0,0,,Nhưng đây là lần đầu tiên tớ được tới\Nmột thành phố lớn thế này mà!
+Dialogue: 0,0:11:28.94,0:11:31.55,Default,Lucy,0,0,0,,Thật tình, Aya cứ như con nít ấy.
+Dialogue: 0,0:11:31.55,0:11:34.25,Default,Makoto,0,0,0,,Cậu ấy sống trong Đại Mê Cung suốt thời gian qua mà.
+Dialogue: 0,0:11:34.92,0:11:37.58,Default,Makoto,0,0,0,,Thôi, chắc bọn mình nên ghé qua\NCông hội trước đã nhỉ.
+Dialogue: 0,0:11:37.58,0:11:40.26,Default,Fujiyan,0,0,0,,Tôi xin phép quay về cửa tiệm của mình đây.
+Dialogue: 0,0:11:40.26,0:11:42.76,Default,Makoto,0,0,0,,Fujiyan, cảm ơn cậu vì tất cả nhé.
+Dialogue: 0,0:11:43.04,0:11:44.47,Default,Fujiyan,0,0,0,,Có đáng gì đâu.
+Dialogue: 0,0:11:44.47,0:11:46.09,Default,Nina,0,0,0,,Ông chủ, đừng quên chuyện kia.
+Dialogue: 0,0:11:46.09,0:11:47.26,Default,Fujiyan,0,0,0,,À phải rồi!
+Dialogue: 0,0:11:47.67,0:11:49.83,Default,Fujiyan,0,0,0,,Cô Sasaki, của cô đây.
+Dialogue: 0,0:11:49.83,0:11:50.52,Default,Aya,0,0,0,,Hả?
+Dialogue: 0,0:11:51.34,0:11:52.52,Default,Fujiyan,0,0,0,,Đó là Thẻ Công Hội.
+Dialogue: 0,0:11:53.20,0:11:55.74,Default,Fujiyan,0,0,0,,Tôi đã nhờ làm nó cho cô ở Labyrinthos.
+Dialogue: 0,0:11:57.20,0:11:59.34,Default,Fujiyan,0,0,0,,Vì cô là một Lamia,
+Dialogue: 0,0:11:59.34,0:12:02.17,Default,Fujiyan,0,0,0,,nên bình thường sẽ không thể\Nđăng ký với Công hội được.
+Dialogue: 0,0:12:02.17,0:12:02.76,Default,Aya,0,0,0,,Hả?
+Dialogue: 0,0:12:02.76,0:12:03.86,Default,Fujiyan,0,0,0,,Và thêm nữa...
+Dialogue: 0,0:12:06.37,0:12:07.28,Default,Aya,0,0,0,,Đây là...
+Dialogue: 0,0:12:07.28,0:12:09.28,Default,Fujiyan,0,0,0,,Sổ Linh Hồn của cô.
+Dialogue: 0,0:12:09.28,0:12:13.57,Default,Fujiyan,0,0,0,,Tôi nghĩ Thẻ Công Hội và Sổ Linh Hồn\Nsẽ rất cần thiết cho cô sau này.
+Dialogue: 0,0:12:14.54,0:12:16.29,Default,Aya,0,0,0,,Nhưng bằng cách nào chứ?
+Dialogue: 0,0:12:17.61,0:12:20.00,Default,Fujiya,0,0,0,,Với tôi thì chỉ là chuyện nhỏ thôi.
+Dialogue: 0,0:12:20.00,0:12:23.80,Default,Nina,0,0,0,,Ông chủ có quen biết khắp nơi,\Nkể cả trong thế giới ngầm đấy.
+Dialogue: 0,0:12:23.80,0:12:26.80,Default,Aya,0,0,0,,Thật á? Nhưng làm lúc nào cơ...
+Dialogue: 0,0:12:27.26,0:12:31.45,Default,Makoto,0,0,0,,Cậu đã cho người làm trong lúc bọn tôi\Nđi diệt bầy Harpy đúng không?
+Dialogue: 0,0:12:32.23,0:12:35.12,flashback,Fujiyan,0,0,0,,Tôi sẽ xúc tiến công việc\Nmà chúng ta đã bàn.
+Dialogue: 0,0:12:35.12,0:12:38.32,flashback,Fujiyan,0,0,0,,Hai ta hãy làm thật tốt phần việc\Ncủa mỗi người như kế hoạch nhé!
+Dialogue: 0,0:12:38.80,0:12:40.15,Default,Aya,0,0,0,,Ra thế.
+Dialogue: 0,0:12:40.15,0:12:42.82,Default,Aya,0,0,0,,Hóa ra công việc đó là để giúp tớ.
+Dialogue: 0,0:12:42.82,0:12:45.72,Default,Fujiyan,0,0,0,,Không, không, dù gì chúng ta cũng là bạn bè mà!
+Dialogue: 0,0:12:45.72,0:12:47.18,Default,Fujiyan,0,0,0,,Đó là chuyện đương nhiên thôi!
+Dialogue: 0,0:12:47.18,0:12:49.18,Default,Aya,0,0,0,,Cảm ơn cậu nhiều lắm, Fujiwara-kun!
+Dialogue: 0,0:13:12.60,0:13:14.22,Default,Mary,0,0,0,,Makoto!
+Dialogue: 0,0:13:14.97,0:13:16.10,Default,Makoto,0,0,0,,Chị Mary!
+Dialogue: 0,0:13:16.42,0:13:18.09,Default,Mary,0,0,0,,Em về bình an rồi!
+Dialogue: 0,0:13:18.09,0:13:19.11,Default,Mary,0,0,0,,Chị mừng quá đi mất!
+Dialogue: 0,0:13:19.49,0:13:21.86,Default,Makoto,0,0,0,,E-Em xin lỗi vì đã để chị phải lo lắng.
+Dialogue: 0,0:13:21.86,0:13:23.09,Default,Mary,0,0,0,,Em có bị thương ở đâu không?
+Dialogue: 0,0:13:23.09,0:13:24.59,Default,Makoto,0,0,0,,Không, em hoàn toàn bình an ạ.
+Dialogue: 0,0:13:24.59,0:13:26.92,top,Mary,0,0,0,,Mọi người ai cũng lo cho em lắm đấy.
+Dialogue: 0,0:13:26.92,0:13:28.10,top,Makoto,0,0,0,,Em xin lỗi ạ.
+Dialogue: 0,0:13:28.10,0:13:29.60,top,Mary,0,0,0,,Thấy em bình an chị mừng quá.
+Dialogue: 0,0:13:31.52,0:13:33.90,top,Mary,0,0,0,,Nhìn thấy em thế này chị mới nhẹ cả lòng.
+Dialogue: 0,0:13:25.13,0:13:26.92,Default,Aya,0,0,0,,Này Lucy, chị gái kia là ai thế?
+Dialogue: 0,0:13:26.92,0:13:29.12,Default,Lucy,0,0,0,,Chị Mary, nhân viên tiếp tân đấy.
+Dialogue: 0,0:13:29.60,0:13:30.83,Default,Aya,0,0,0,,Chị ấy lúc nào cũng như vậy à?
+Dialogue: 0,0:13:30.83,0:13:31.52,Default,Lucy,0,0,0,,Ừ.
+Dialogue: 0,0:13:31.52,0:13:35.12,Default,Lucy,0,0,0,,Chị ấy cưng Makoto nhất,\Nlại còn hay ôm ấp thân mật lắm.
+Dialogue: 0,0:13:35.49,0:13:36.33,Default,Mary,0,0,0,,Ôi chà?
+Dialogue: 0,0:13:36.33,0:13:38.12,Default,Mary,0,0,0,,Cô bé dễ thương này là ai đây?
+Dialogue: 0,0:13:38.12,0:13:39.72,Default,Aya,0,0,0,,Em là Sasaki Aya ạ!
+Dialogue: 0,0:13:39.72,0:13:40.88,Default,Aya,0,0,0,,Rất vui được gặp chị!
+Dialogue: 0,0:13:40.88,0:13:41.88,Default,Lucy,0,0,0,,Hả?!
+Dialogue: 0,0:13:42.22,0:13:45.28,Default,Mary,0,0,0,,Chị là Mary Gold, nhân viên\Ncủa Công hội Mạo hiểm giả ở đây.
+Dialogue: 0,0:13:45.28,0:13:46.40,Default,Mary,0,0,0,,Rất mong chúng ta sẽ thân thiết với nhau.
+Dialogue: 0,0:13:46.40,0:13:49.08,Default,Mary,0,0,0,,Không lẽ em đã làm xong thủ tục\Nđăng ký rồi sao?
+Dialogue: 0,0:13:49.08,0:13:49.80,Default,Aya,0,0,0,,Vâng ạ!
+Dialogue: 0,0:13:49.80,0:13:51.64,Default,Aya,0,0,0,,Em cũng mong được thân thiết với chị ạ!
+Dialogue: 0,0:13:54.79,0:13:58.65,Default,Mary,0,0,0,,Ôi trời, hóa ra em cũng đến từ\Ncùng thế giới với Makoto à.
+Dialogue: 0,0:13:58.65,0:14:01.65,Default,Mary,0,0,0,,Chị sẽ xếp em bắt đầu từ\NHạng Đá... Ồ!
+Dialogue: 0,0:14:02.10,0:14:03.07,Default,Mary,0,0,0,,Em...
+Dialogue: 0,0:14:03.07,0:14:05.65,italics,Aya,0,0,0,,Thôi chết! Chị ấy phát hiện mình là Lamia rồi sao?
+Dialogue: 0,0:14:06.15,0:14:08.54,Default,Makoto,0,0,0,,Chỉ số của Sasan khủng khiếp lắm đúng không chị?
+Dialogue: 0,0:14:08.54,0:14:09.41,Default,Mary,0,0,0,,Đúng thật.
+Dialogue: 0,0:14:09.41,0:14:12.73,Default,Mary,0,0,0,,Em ấy dễ dàng vượt xa rất nhiều\Nmạo hiểm giả Hạng Vàng đấy.
+Dialogue: 0,0:14:12.73,0:14:13.79,Default,Lucy,0,0,0,,Đúng không?!
+Dialogue: 0,0:14:14.23,0:14:16.32,Default,Mary,0,0,0,,Em tìm được đồng đội tuyệt vời quá đấy!
+Dialogue: 0,0:14:16.32,0:14:17.04,Default,Makoto,0,0,0,,Vâng ạ!
+Dialogue: 0,0:14:17.34,0:14:19.29,Default,Mary,0,0,0,,À mà này, Makoto...
+Dialogue: 0,0:14:19.63,0:14:21.70,Default,Mary,0,0,0,,Em dẫn theo cả một cô gái xinh xắn về thế này.
+Dialogue: 0,0:14:21.70,0:14:24.30,Default,Mary,0,0,0,,Phải báo cáo lại đầu đuôi cho chị nghe\Nthật đàng hoàng đấy, nhớ chưa?
+Dialogue: 0,0:14:25.20,0:14:27.52,Default,Adventurer,0,0,0,,Mới về đã lại diễn trò này nữa rồi à?
+Dialogue: 0,0:14:27.52,0:14:29.73,Default,Adventurer,0,0,0,,Dám chiếm trọn chị Mary của bọn tao!
+Dialogue: 0,0:14:29.73,0:14:34.31,italics,MakotoM,0,0,0,,Công nhận, mình cũng hơi nhớ cái cảm giác\Nbị người khác lườm rát cả lưng này rồi.
+Dialogue: 0,0:14:35.28,0:14:36.56,Default,Mary,0,0,0,,Ra là vậy.
+Dialogue: 0,0:14:36.56,0:14:40.69,Default,Mary,0,0,0,,Các em đã đánh bại cả Nữ hoàng Harpy\Nlẫn bầy Ô Uế Long sao.
+Dialogue: 0,0:14:40.69,0:14:42.06,Default,Mary,0,0,0,,Chiến công ấn tượng thật đấy.
+Dialogue: 0,0:14:42.34,0:14:45.54,Default,Makoto,0,0,0,,Không, không, em chẳng làm được gì nhiều đâu ạ.
+Dialogue: 0,0:14:45.54,0:14:46.67,Default,Lucy,0,0,0,,Makoto.
+Dialogue: 0,0:14:46.67,0:14:48.68,Default,Lucy,0,0,0,,Khiêm tốn quá đà nghe cứ như\Nđang cà khịa người khác đấy.
+Dialogue: 0,0:14:48.68,0:14:50.22,Default,Makoto,0,0,0,,Tớ biết rồi, nhưng mà...
+Dialogue: 0,0:14:50.67,0:14:52.29,Default,Mary,0,0,0,,Takatsuki Makoto.
+Dialogue: 0,0:14:52.29,0:14:55.67,Default,Mary,0,0,0,,Xét trên những thành tích của em\Ntại Đại Mê Cung,
+Dialogue: 0,0:14:55.67,0:14:57.83,Default,Mary,0,0,0,,em chính thức được thăng lên Hạng Bạc!
+Dialogue: 0,0:14:58.16,0:14:59.04,Default,Makoto,0,0,0,,Hả?!
+Dialogue: 0,0:14:59.37,0:15:00.86,Default,Lucy,0,0,0,,Làm được rồi!
+Dialogue: 0,0:15:00.86,0:15:04.48,Default,Makoto,0,0,0,,Dù em vẫn thấy mình chưa đủ mạnh\Nđể xứng với hạng đó đâu.
+Dialogue: 0,0:15:04.48,0:15:06.19,Default,Lucy,0,0,0,,Này, lại nữa rồi đấy.
+Dialogue: 0,0:15:06.19,0:15:07.74,Default,Mary,0,0,0,,Em nói linh tinh gì thế?
+Dialogue: 0,0:15:07.74,0:15:09.30,Default,Mary,0,0,0,,Phải tự tin vào bản thân hơn nữa chứ.
+Dialogue: 0,0:15:09.63,0:15:11.66,Default,Makoto,0,0,0,,Chà...
+Dialogue: 0,0:15:16.36,0:15:19.14,Default,Makoto,0,0,0,,Lâu rồi không gặp, anh Lucas, ông chủ!
+Dialogue: 0,0:15:20.14,0:15:22.32,Default,Boss,0,0,0,,Ồ! Makoto! Lucy!
+Dialogue: 0,0:15:22.32,0:15:24.05,Default,Lucas,0,0,0,,Về rồi đấy à?!
+Dialogue: 0,0:15:24.05,0:15:25.07,Default,Lucy,0,0,0,,Bọn em về rồi đây!
+Dialogue: 0,0:15:25.64,0:15:26.57,Default,Jean,0,0,0,,Chết tiệt!
+Dialogue: 0,0:15:27.02,0:15:31.07,Default,Jean,0,0,0,,Mày phá luôn kỷ lục thăng lên Hạng Bạc\Nnhanh nhất rồi đấy!
+Dialogue: 0,0:15:31.07,0:15:32.72,Default,Makoto,0,0,0,,Jean! Emily!
+Dialogue: 0,0:15:32.72,0:15:33.83,Default,Makoto,0,0,0,,Lâu quá không gặp!
+Dialogue: 0,0:15:33.83,0:15:35.28,Default,Emily,0,0,0,,Mừng cậu đã về.
+Dialogue: 0,0:15:35.28,0:15:38.35,Default,Jean,0,0,0,,Này, kể hết chuyện ở Labyrinthos cho bọn tao nghe đi.
+Dialogue: 0,0:15:39.08,0:15:44.31,Default,Emily,0,0,0,,Ngày nào Jean cũng lẩm bẩm\N"Không biết Makoto có sao không nhỉ?" đấy!
+Dialogue: 0,0:15:44.31,0:15:46.21,Default,Jean,0,0,0,,N-Này! Cô nói linh tinh cái gì thế?!
+Dialogue: 0,0:15:46.21,0:15:47.93,Default,Emily,0,0,0,,Thì đúng là sự thật mà.
+Dialogue: 0,0:15:47.93,0:15:49.42,Default,Jean,0,0,0,,Làm gì có!
+Dialogue: 0,0:15:49.42,0:15:50.73,Default,Emily,0,0,0,,Có rõ ràng!
+Dialogue: 0,0:15:52.22,0:15:53.64,Default,Jean,0,0,0,,Th-Thôi được rồi,
+Dialogue: 0,0:15:53.64,0:15:56.12,Default,Jean,0,0,0,,tối nay chúng ta hãy ăn mừng Makoto\Nđược thăng lên Hạng Bạc,
+Dialogue: 0,0:15:56.12,0:15:58.22,Default,Jean,0,0,0,,và mừng tổ đội của cậu ấy trở về Makkallan!
+Dialogue: 0,0:15:58.62,0:16:00.24,Default,Lucas,0,0,0,,Cho ba cốc bia đi ông chủ!
+Dialogue: 0,0:16:00.24,0:16:01.34,Default,Boss,0,0,0,,Có ngay đây!
+Dialogue: 0,0:16:01.34,0:16:03.73,Default,Mary,0,0,0,,Chúc mừng em nhé!
+Dialogue: 0,0:16:03.73,0:16:05.30,Default,Makoto,0,0,0,,Chị Mary...
+Dialogue: 0,0:16:05.30,0:16:07.88,Default,Mary,0,0,0,,Tối nay tụi mình uống tới bến luôn!
+Dialogue: 0,0:16:07.88,0:16:09.99,Default,Lucy,0,0,0,,Chị Mary, chị không được uống rượu đâu!
+Dialogue: 0,0:16:09.99,0:16:12.40,Default,Aya,0,0,0,,Chị Mary không được uống rượu á?
+Dialogue: 0,0:16:12.40,0:16:15.03,Default,Lucy,0,0,0,,Hễ uống vào là chị ấy còn\Nbám người {\i1}dữ hơn nữa{\i0} cơ.
+Dialogue: 0,0:16:15.03,0:16:15.99,Default,Aya,0,0,0,,Hả?
+Dialogue: 0,0:16:15.99,0:16:17.94,Default,Aya,0,0,0,,Còn quá hơn cả lúc nãy nữa sao?
+Dialogue: 0,0:16:17.94,0:16:19.49,Default,Lucy,0,0,0,,Chính xác.
+Dialogue: 0,0:16:15.99,0:16:19.49,top,Makoto,0,0,0,,K-Khoan đã chị Mary, chị dính sát quá rồi.
+Dialogue: 0,0:16:19.49,0:16:21.75,top,Mary,0,0,0,,Makoto dễ thương quá đi mất!
+Dialogue: 0,0:16:21.75,0:16:23.15,top,Makoto,0,0,0,,Em biết rồi, nên là...
+Dialogue: 0,0:16:19.88,0:16:20.88,Default,Lucy,0,0,0,,Aya...
+Dialogue: 0,0:16:20.88,0:16:23.15,Default,Lucy,0,0,0,,Hai đứa mình cùng bảo vệ Makoto thôi!
+Dialogue: 0,0:16:23.69,0:16:24.30,Default,Aya,0,0,0,,Ừ!
+Dialogue: 0,0:16:24.30,0:16:28.61,Default,Mary,0,0,0,,Em đã mạnh lên rất nhiều rồi đấy,\Nđúng không Makoto?!
+Dialogue: 0,0:16:28.61,0:16:30.88,Default,Aya; Lucy,0,0,0,,Chị Mary! Không được đâu!
+Dialogue: 0,0:16:30.88,0:16:33.00,Default,Aya; Lucy,0,0,0,,Buông cậu ấy ra mau!
+Dialogue: 0,0:16:40.45,0:16:41.27,Default,Makoto,0,0,0,,Hửm?
+Dialogue: 0,0:16:41.95,0:16:43.08,Default,Makoto,0,0,0,,Nữ thần Noah?
+Dialogue: 0,0:16:44.14,0:16:46.80,Default,Makoto,0,0,0,,Bộ trang phục đó là sao vậy ạ?
+Dialogue: 0,0:16:46.80,0:16:48.65,Default,Noah,0,0,0,,Trông ta giống phụ nữ thành đạt lắm đúng không?
+Dialogue: 0,0:16:49.57,0:16:51.96,italics,MakotoM,0,0,0,,Con chỉ thấy giống ngài đang cosplay thôi.
+Dialogue: 0,0:16:51.96,0:16:53.40,Default,Noah,0,0,0,,Vô lễ quá đấy!
+Dialogue: 0,0:16:53.81,0:16:55.28,Default,Noah,0,0,0,,Thôi, kệ đi.
+Dialogue: 0,0:16:55.28,0:17:00.66,Default,Noah,0,0,0,,Sau cuộc trò chuyện lần trước, ta đã suy nghĩ\Nxem chúng ta cần làm gì để đạt được mục tiêu.
+Dialogue: 0,0:17:01.03,0:17:02.72,italics,MakotoM,0,0,0,,Ngài ấy nhập vai thật sự luôn rồi.
+Dialogue: 0,0:17:02.72,0:17:06.42,italics,MakotoM,0,0,0,,Khoan đã, chuyện đó một mình mình\Nliệu có làm nên trò trống gì không?
+Dialogue: 0,0:17:06.87,0:17:08.46,Default,Makoto,0,0,0,,Xin phép cho hỏi, thưa Cô giáo.
+Dialogue: 0,0:17:08.46,0:17:10.96,Default,Makoto,0,0,0,,Cụ thể thì con cần phải làm gì\Nđể hướng tới mục tiêu đó ạ?
+Dialogue: 0,0:17:10.96,0:17:12.10,Default,Noah,0,0,0,,Vào thẳng vấn đề luôn nhé!
+Dialogue: 0,0:17:12.10,0:17:15.92,Default,Noah,0,0,0,,Ta sẽ giúp ngươi lập được nhiều chiến công hơn cả\Nvị anh hùng do đám Thánh Thần chọn!
+Dialogue: 0,0:17:15.92,0:17:18.82,Default,Noah,0,0,0,,Khi đó mọi người sẽ nghĩ,\N"Không thể trông cậy vào đám Thánh Thần được!"
+Dialogue: 0,0:17:18.82,0:17:22.68,Default,Noah,0,0,0,,"Vị thần mà Makoto thờ phụng\Nchắc chắn tuyệt vời hơn nhiều!", đúng không?
+Dialogue: 0,0:17:24.43,0:17:26.21,Default,Noah,0,0,0,,Như ta đã từng nói với ngươi,
+Dialogue: 0,0:17:26.21,0:17:29.18,Default,Noah,0,0,0,,khi mọi người ngừng thờ phụng đám Thánh Thần,
+Dialogue: 0,0:17:29.18,0:17:31.57,Default,Noah,0,0,0,,chúng sẽ dần suy yếu đi.
+Dialogue: 0,0:17:32.07,0:17:34.51,Default,Noah,0,0,0,,Tới lúc đó thì cả lũ đều là cá nằm trên thớt của ta!
+Dialogue: 0,0:17:34.51,0:17:36.35,Default,Makoto,0,0,0,,Ngài nói nghe thì đơn giản đấy,
+Dialogue: 0,0:17:36.35,0:17:38.54,Default,Makoto,0,0,0,,nhưng con không nghĩ chuyện đó dễ thành công đâu.
+Dialogue: 0,0:17:38.54,0:17:41.45,Default,Makoto,0,0,0,,Anh hùng của đám Thánh Thần là Sakurai-kun đấy.
+Dialogue: 0,0:17:44.27,0:17:46.96,flashback,Sakurai,0,0,0,,Quang Kiếm Trảm!
+Dialogue: 0,0:17:50.85,0:17:52.34,italics,MakotoM,0,0,0,,Chuyện đó chắc chắn bất khả thi rồi.
+Dialogue: 0,0:17:52.61,0:17:54.59,Default,Noah,0,0,0,,Vậy ngươi có ý tưởng nào khác không?
+Dialogue: 0,0:17:56.19,0:17:58.59,Default,Makoto,0,0,0,,Hay là tìm thêm đồng minh mạnh hơn ạ?
+Dialogue: 0,0:17:58.59,0:18:00.39,Default,Noah,0,0,0,,Câu trả lời hay đấy.
+Dialogue: 0,0:18:00.39,0:18:03.22,Default,Noah,0,0,0,,Vậy theo ngươi thì ai sẽ là\Nmột đồng minh tốt nào?
+Dialogue: 0,0:18:04.23,0:18:08.73,Default,Makoto,0,0,0,,Người mạnh nhất mà con biết\Nchính là Sakurai-kun.
+Dialogue: 0,0:18:08.73,0:18:10.96,Default,Makoto,0,0,0,,Dù cậu ấy hoàn toàn đứng\Nvề phía phe địch.
+Dialogue: 0,0:18:11.70,0:18:13.59,Default,Makoto,0,0,0,,Cậu ấy còn nhận được gia hộ từ nữ thần bên họ,
+Dialogue: 0,0:18:13.59,0:18:15.74,Default,Makoto,0,0,0,,nên chắc chắn không thể nào\Nlôi kéo cậu ấy đổi đạo được.
+Dialogue: 0,0:18:16.61,0:18:18.24,Default,Noah,0,0,0,,Vì thế nên mục tiêu chúng ta nhắm tới là...
+Dialogue: 0,0:18:21.24,0:18:24.99,top,Sign,0,0,0,,CHINH PHỤC CÁC THÁNH NỮ CỦA HỌ,\NCÔNG CHÚA NOELLE VÀ CÔNG CHÚA SOPHIA!
+Dialogue: 0,0:18:26.06,0:18:29.60,Default,Makoto,0,0,0,,"Chinh phục các Thánh Nữ của họ,\NCông chúa Noelle và Công chúa Sophia"?!
+Dialogue: 0,0:18:30.25,0:18:32.50,Default,Makoto,0,0,0,,Hả? Ý ngài là sao thế ạ?
+Dialogue: 0,0:18:33.12,0:18:34.99,Default,Noah,0,0,0,,Hãy biến hai cô nàng đó thành người yêu của ngươi!
+Dialogue: 0,0:18:34.99,0:18:36.40,Default,Makoto,0,0,0,,Không, không, không!
+Dialogue: 0,0:18:36.40,0:18:38.05,Default,Makoto,0,0,0,,Chuyện đó tuyệt đối bất khả thi!
+Dialogue: 0,0:18:38.05,0:18:41.51,Default,Makoto,0,0,0,,Công chúa Noelle đã đính hôn với Sakurai-kun rồi đấy!
+Dialogue: 0,0:18:42.30,0:18:44.01,Default,Noah,0,0,0,,Thì cướp vợ cậu ta luôn đi.
+Dialogue: 0,0:18:44.01,0:18:45.24,Default,Makoto,0,0,0,,Hả?!
+Dialogue: 0,0:18:45.24,0:18:47.02,Default,Makoto,0,0,0,,Sao ngài lại có thể đề xuất chuyện đó chứ?!
+Dialogue: 0,0:18:47.02,0:18:50.98,Default,Makoto,0,0,0,,Hơn nữa, Công chúa Sophia\Nchắc chắn đang ghét cay ghét đắng con!
+Dialogue: 0,0:18:50.98,0:18:53.08,Default,Makoto,0,0,0,,Con cũng chẳng biết ứng xử với cô ấy thế nào đâu!
+Dialogue: 0,0:18:53.08,0:18:54.77,Default,Noah,0,0,0,,Thế càng tốt chứ sao?
+Dialogue: 0,0:18:54.77,0:18:56.73,Default,Noah,0,0,0,,Đối nghịch của tình yêu là sự thờ ơ.
+Dialogue: 0,0:18:56.73,0:18:59.16,Default,Noah,0,0,0,,Ghét nhau rất dễ chuyển hóa thành yêu đấy.
+Dialogue: 0,0:18:59.16,0:19:02.41,Default,Makoto,0,0,0,,Đây đâu phải game hẹn hò mà\Nmọi chuyện suôn sẻ được như thế.
+Dialogue: 0,0:19:02.94,0:19:06.56,italics,MakotoM,0,0,0,,Mình biết trong game hay có\Nmấy tình tiết yêu đương kiểu đó.
+Dialogue: 0,0:19:06.56,0:19:08.97,italics,MakotoM,0,0,0,,Nhưng dựa theo kinh nghiệm sống của mình từ trước tới nay,
+Dialogue: 0,0:19:08.97,0:19:10.63,italics,MakotoM,0,0,0,,một khi phụ nữ đã ghét bạn,
+Dialogue: 0,0:19:10.63,0:19:12.92,italics,MakotoM,0,0,0,,họ sẽ ghét bạn suốt cả đời.
+Dialogue: 0,0:19:14.15,0:19:16.08,Default,Noah,0,0,0,,Thôi được rồi.
+Dialogue: 0,0:19:16.08,0:19:19.52,Default,Noah,0,0,0,,Nhưng tầm ảnh hưởng của một Thánh Nữ\Nlà vô cùng phi thường.
+Dialogue: 0,0:19:19.52,0:19:22.50,Default,Noah,0,0,0,,Ngươi nên suy nghĩ cách\Nhợp tác với cô ta đi.
+Dialogue: 0,0:19:22.50,0:19:24.18,Default,Makoto,0,0,0,,Ngài nói thì dễ lắm.
+Dialogue: 0,0:19:24.18,0:19:30.19,top,Sign,0,0,0,,PHƯƠNG CHÂM SẮP TỚI CỦA CHÚNG TA LÀ GÌ?
+Dialogue: 0,0:19:24.18,0:19:29.00,Default,Noah,0,0,0,,Ít nhất thì cái thái độ lần trước\Nlà không ổn chút nào đâu.
+Dialogue: 0,0:19:29.00,0:19:30.19,Default,Makoto,0,0,0,,Con hiểu rồi ạ.
+Dialogue: 0,0:19:31.15,0:19:32.88,Default,Makoto,0,0,0,,Con cũng hỏi một chuyện được không?
+Dialogue: 0,0:19:32.88,0:19:34.69,Default,Noah,0,0,0,,Gì thế? Cứ hỏi đi.
+Dialogue: 0,0:19:35.92,0:19:39.19,Default,Makoto,0,0,0,,Bao giờ thì con mới có thể\Nchinh phục Thủy Đền Đáy Biển ạ?
+Dialogue: 0,0:19:43.03,0:19:46.03,Default,Noah,0,0,0,,Makoto, ngươi biết về\NLeviathan đúng không?
+Dialogue: 0,0:19:46.03,0:19:46.96,Default,Makoto,0,0,0,,Vâng ạ.
+Dialogue: 0,0:19:46.96,0:19:49.73,Default,Makoto,0,0,0,,Đó là Thần Thú đứng đầu\Nmọi sinh vật dưới đại dương
+Dialogue: 0,0:19:49.73,0:19:51.96,Default,Makoto,0,0,0,,canh giữ lối vào Thủy Đền,\Nđúng không ạ?
+Dialogue: 0,0:19:52.39,0:19:56.02,Default,Noah,0,0,0,,Con Leviathan đó còn mạnh hơn cả\NĐại Ma Vương nữa đấy.
+Dialogue: 0,0:19:56.02,0:19:57.21,Default,Noah,0,0,0,,Ngươi có biết chuyện đó luôn không?
+Dialogue: 0,0:19:57.71,0:19:58.71,Default,Makoto,0,0,0,,Hả?
+Dialogue: 0,0:19:59.15,0:20:02.77,Default,Noah,0,0,0,,Đại Ma Vương mới chỉ thống trị\Nmặt đất vỏn vẹn có một nghìn năm.
+Dialogue: 0,0:20:02.77,0:20:06.48,Default,Noah,0,0,0,,Còn vị Thần Thú đó đã liên tục thống trị\Nđại dương hàng triệu năm nay rồi.
+Dialogue: 0,0:20:06.48,0:20:08.22,Default,Noah,0,0,0,,Không thể nào đem ra so sánh được đâu.
+Dialogue: 0,0:20:10.99,0:20:12.48,Default,Makoto,0,0,0,,Con hiểu rồi ạ.
+Dialogue: 0,0:20:12.48,0:20:15.94,Default,Makoto,0,0,0,,Con sẽ bắt đầu suy nghĩ cách thực hiện\Nchiến lược chúng ta vừa bàn hôm nay.
+Dialogue: 0,0:20:12.73,0:20:17.86,top,Sign,0,0,0,,CHINH PHỤC CÁC THÁNH NỮ CỦA HỌ,\NCÔNG CHÚA NOELLE VÀ CÔNG CHÚA SOPHIA!
+Dialogue: 0,0:20:15.94,0:20:17.86,Default,Noah,0,0,0,,Thế mới khôn ngoan chứ.
+Dialogue: 0,0:20:18.32,0:20:20.16,Default,Noah,0,0,0,,Sắp hết thời gian rồi.
+Dialogue: 0,0:20:17.86,0:20:22.36,top,Sign,0,0,0,,PHƯƠNG CHÂM SẮP TỚI CỦA CHÚNG TA LÀ GÌ?
+Dialogue: 0,0:20:21.18,0:20:22.36,Default,Noah,0,0,0,,Gặp lại sau nhé!
+Dialogue: 0,0:20:22.88,0:20:26.25,italics,MakotoM,0,0,0,,Thôi nào, hòa thuận với\NCông chúa Sophia sao?
+Dialogue: 0,0:20:26.25,0:20:28.49,italics,MakotoM,0,0,0,,Mình cực kỳ nghi ngờ chuyện đó có khả thi không đấy.
+Dialogue: 0,0:20:30.28,0:20:31.72,italics,MakotoM,0,0,0,,Ghét thật đấy.
+Dialogue: 0,0:20:34.74,0:20:36.00,Default,Mary,0,0,0,,Makoto!
+Dialogue: 0,0:20:36.48,0:20:38.40,Default,Mary,0,0,0,,Em có Lệnh Triệu Tập này!
+Dialogue: 0,0:20:38.40,0:20:40.26,Default,Mary,0,0,0,,Là từ Công chúa Sophia gửi tới đấy!
+Dialogue: 0,0:20:40.26,0:20:41.07,Default,Makoto,0,0,0,,Hả?
+Dialogue: 0,0:20:41.59,0:20:42.51,Default,Makoto,0,0,0,,Lệnh Triệu Tập sao?!
+Dialogue: 0,0:20:42.51,0:20:45.35,Default,Mary,0,0,0,,Thư yêu cầu em tới\NVương đô Horn.
+Dialogue: 0,0:20:45.35,0:20:48.08,Default,Makoto,0,0,0,,Cô ấy đang giận em sao?
+Dialogue: 0,0:20:48.08,0:20:50.19,Default,Mary,0,0,0,,Em đã làm gì chọc giận công chúa à?
+Dialogue: 0,0:20:50.19,0:20:51.77,Default,Makoto,0,0,0,,À... Ừm...
+Dialogue: 0,0:20:52.14,0:20:54.39,Default,Mary,0,0,0,,Xét theo tình hình của em từ trước tới giờ,
+Dialogue: 0,0:20:54.39,0:20:58.49,Default,Mary,0,0,0,,chị nghĩ công chúa mời em đến vương đô\Nlà để bày tỏ lòng cảm kích
+Dialogue: 0,0:20:58.49,0:21:00.02,Default,Mary,0,0,0,,vì tất cả những chiến công em đã lập được đấy.
+Dialogue: 0,0:21:01.36,0:21:02.80,Default,Makoto,0,0,0,,Ra là vậy.
+Dialogue: 0,0:21:02.80,0:21:04.02,Default,Noah,0,0,0,,Ta đã bảo rồi mà, đúng không?
+Dialogue: 0,0:21:04.02,0:21:06.24,Default,Noah,0,0,0,,Hãy hòa thuận với công chúa đi nhé.
+Dialogue: 0,0:21:07.83,0:21:09.78,Default,Makoto,0,0,0,,Lại phải lên đường nữa rồi à?
+Dialogue: 0,0:21:10.56,0:21:12.79,Default,Makoto,0,0,0,,Mình vừa mới quay về xong mà.
+Dialogue: 0,0:21:13.19,0:21:14.97,Default,Mary,0,0,0,,Ôi, Makoto,
+Dialogue: 0,0:21:14.97,0:21:17.00,Default,Mary,0,0,0,,em thấy buồn vì sắp không được\Nở gần chị sao?
+Dialogue: 0,0:21:17.00,0:21:18.79,Default,Mary,0,0,0,,Xa chị em sẽ thấy cô đơn lắm hả?
+Dialogue: 0,0:21:19.16,0:21:20.62,Default,Makoto,0,0,0,,Có chứ ạ.
+Dialogue: 0,0:21:20.62,0:21:21.55,Default,Mary,0,0,0,,Hả?
+Dialogue: 0,0:21:21.55,0:21:23.74,Default,Mary,0,0,0,,Hả?! Makoto?!
+Dialogue: 0,0:21:23.74,0:21:26.06,Default,Aya,0,0,0,,Takatsuki-kun sắp thành sát thủ tình trường rồi đấy.
+Dialogue: 0,0:21:26.93,0:21:28.30,Default,Lucy,0,0,0,,Tớ cũng muốn cậu nói câu đó với tớ cơ.
+Dialogue: 0,0:21:28.96,0:21:30.34,Default,Makoto,0,0,0,,Hả? Sao cơ?
+Dialogue: 0,0:21:32.91,0:21:36.31,italics,MakotoM,0,0,0,,Và thế là chúng tôi lại một lần nữa\Nrời khỏi Makkallan,
+Dialogue: 0,0:21:36.99,0:21:40.32,italics,MakotoM,0,0,0,,lên đường tiến tới Horn,\Nvương đô của Vương quốc Roses.
+Dialogue: 0,0:21:42.80,0:21:44.32,Default,Makoto,0,0,0,,Chẳng hào hứng chút nào.
+Dialogue: 0,0:21:44.62,0:21:47.22,Default,Fujiyan,0,0,0,,Nào nào, rồi sẽ vui thôi mà.
+Dialogue: 0,0:21:47.22,0:21:51.08,Default,Fujiyan,0,0,0,,Dù sao thì thường dân hiếm khi nào\Ncó cơ hội đặt chân vào hoàng cung lắm!
+Dialogue: 0,0:21:51.08,0:21:52.46,Default,Makoto,0,0,0,,Nhắc mới nhớ,
+Dialogue: 0,0:21:52.46,0:21:54.95,Default,Makoto,0,0,0,,đây cũng là lần đầu tiên kể từ khi\Nmình đặt chân đến thế giới này.
+Dialogue: 0,0:21:54.95,0:21:56.96,Default,Lucy,0,0,0,,A! Nhìn thấy rồi kìa!
+Dialogue: 0,0:21:56.96,0:21:58.80,Default,Aya,0,0,0,,Đó là vương đô sao?
+Dialogue: 0,0:21:58.80,0:22:00.71,Default,Aya,0,0,0,,Không biết nơi đó sẽ thế nào nhỉ!
+Dialogue: 0,0:23:34.97,0:23:39.98,top,Sign,0,0,0,,TẬP 10\NTAKATSUKI MAKOTO BỊ TRIỆU TẬP\NĐẾN VƯƠNG ĐÔ\N{\fs14\i1}Phụ đề Việt ngữ: Amtia(NOFACE){\i0}
+
