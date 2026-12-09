@@ -9,18 +9,18 @@
 
 ## 2. HỒ SƠ NHÂN VẬT & TÍNH CÁCH
 1. **Rein (レイン)**:
-   - *Vai trò*: Nhân vật chính. Ma pháp sư ban phước (Granting Mage) sở hữu năng lực buff chỉ số siêu cấp. Điềm đạm, khiêm tốn, tốt bụng và quan tâm đồng đội.
-   - *Xưng hô*: Tôi - Cô / Cậu (với bạn bè/đồng đội), Anh - Em (với thiếu nữ thân thiết).
+   - *Vai trò*: Nhân vật chính. Ma pháp sư ban phước (Granting Mage) sở hữu năng lực buff chỉ số siêu cấp; ma pháp của anh khác biệt hoàn toàn nên các mạo hiểm giả khác không cảm nhận được và anh cũng không cảm nhận được ma pháp của họ. Điềm đạm, khiêm tốn, tốt bụng.
+   - *Xưng hô*: `Tôi - Cô / Cậu` với Lily & Margaret; `Anh / Tôi - Em / Mirabelle` với Mirabelle; `Cháu / Tôi - Chú / Ông` với Matsukawa.
 2. **Lily Flambert (リリィ・フランベール)**:
-   - *Vai trò*: Nữ chính, kiếm sĩ mạo hiểm giả hạng S dũng cảm, thuộc Tinh Thể Xanh.
-   - *Xưng hô*: Em - Anh Rein / Rein-san; Tôi - Cô/Anh (với người ngoài).
+   - *Vai trò*: Nữ chính, kiếm sĩ mạo hiểm giả hạng S dũng cảm, thuộc Tinh Thể Xanh. Sở hữu chiêu *Hào Quang Đồ Long (Dragon Slaying Flash)*.
+   - *Xưng hô*: `Tôi - Cậu / Rein` (đấu khẩu ngang hàng với Rein); `Tôi - Cô / Margaret`; `Chị - Em / Mirabelle`; `Em - Chị Elsie`.
 3. **Margaret Else (マーガレット・エルゼ)**:
    - *Vai trò*: Nữ pháp sư / mạo hiểm giả tinh nhuệ (từng ký hợp đồng độc quyền 3 năm với Khiên Đế Quốc), tính tình ấm áp và chín chắn.
-   - *Xưng hô*: Tôi / Em - Rein-san; Chị - Em (với Mirabelle).
+   - *Xưng hô*: `Tôi - Cậu / Rein`, `Tôi - Cô / Lily`, `Chị - Em / Mirabelle`.
 4. **Elsie (エルシー)** & **Nina (ニーナ)**:
-   - Hội trưởng công hội Tinh Thể Xanh (Elsie, chị cả cựu mạo hiểm giả hạng S, `Tôi / Chị - Hai đứa / Em`) và Nina (`Em - Anh Rein / Chị Elsie`).
+   - Hội trưởng công hội Tinh Thể Xanh (Elsie, chị cả cựu mạo hiểm giả hạng S, `Chị - Mấy đứa / Em`; `Tôi - Anh` với CEO Khiên Đế Quốc) và Nina (`Em - Anh Rein / Chị Elsie`).
 5. **Mirabelle (ミラベル)** & **Acorn**:
-   - Mirabelle (xuất thân từ gia tộc sát thủ, được Rein & Tinh Thể Xanh cảm hóa, `Em - Anh Rein / Chị Margaret`). Acorn là chú chó của chị gái Margaret đang sống cùng Margaret.
+   - Mirabelle (xuất thân từ gia tộc sát thủ, gia nhập Tinh Thể Xanh, đang nỗ lực vượt qua bóng ma quá khứ để trở thành người tốt, `Em - Anh Rein / Chị Lily / Chị Margaret`). Acorn là chú chó của chị gái Margaret đang sống cùng Margaret.
 6. **Gia đình sát thủ của Mirabelle (Mẹ & 6 người anh trai)**:
    - Đại gia đình sát thủ 8 người điên cuồng nhưng cực kỳ đoàn kết, yêu thích món *Cơm trứng cuộn (Omurice)*. Người mẹ tự xưng là **Sát thủ hạng X**, sở hữu tuyệt kỹ *Dịch chuyển Siêu Lôi Điện* và *Búa Lôi Điện Siêu Cấp*.
    - *Xưng hô*: Mẹ xưng `Mẹ / Ta - Con / Ngươi / Bọn mi`; 6 anh trai gọi `Em gái / Mirabelle - Các anh / Bọn anh`.
@@ -31,6 +31,12 @@
    - Barrius (cựu hội trưởng trọc đầu của Nanh Vuốt Dã Thú, mở xe **Bếp Barrius** bán xúc xích bắp / corn dog; hi sinh ở Tập 09 sau khi bị nhóm Du Côn của Half tập kích, trăn trối khuyên Margaret gia nhập Tinh Thể Xanh), CEO (Giám đốc/Hội trưởng công hội Khiên Đế Quốc), Mia (Hội trưởng công hội Thần Cung).
 9. **Bà chủ Quán Trọ Iwayama (Tập 09)**:
    - Bà cụ hơi lãng tai nhưng thân thiện, yêu thích không khí náo nhiệt của mạo hiểm giả (`Bà - Các cháu / Quý khách`).
+10. **Martina Jeera (Tập 10)**:
+   - *Vai trò*: **Mạo hiểm giả Hoàng gia** (*Crown Adventurer*) xuất thân từ **Gia tộc Jeera** danh giá ở **Vương quốc Uralis** (em gái của **Melissa Jeera**), từng được công hội **Tinh Thể Xanh** (từ **Vương quốc Zeluge**) cưu mang vực dậy. Thực lực thực tế là **Hạng C** nhưng vì mặc cảm và lời hứa với người cha quá cố đã nói dối dân làng mình là **Hạng A**.
+   - *Xưng hô*: Lễ phép với Lily & Margaret (`Tôi - Cô Lily / Cô Margaret`), thân thiện với Rein & Mirabelle (`Tôi - Anh / Cô`), lễ phép với bà cụ nông dân (`Cháu - Bà`), với cha quá cố (`Con - Cha`).
+11. **Ông Matsukawa & Dân làng (Tập 10)**:
+   - **Matsukawa**: Người quản lý làng, từng có thời tuổi trẻ bồng bột ở Tokyo rồi hoàn lương được dân làng bao dung (`Tôi / Chú - Các cháu / Cậu`).
+   - **Câu lạc bộ Săn bắn (Thợ săn A, B)**, **Bà cụ nông dân** (gọi Martina là `Mar`, nuôi chú chó **Pochi**) và **Chàng trai trẻ** (cháu trai bà cụ).
 
 ---
 
@@ -42,6 +48,10 @@
 - **The Emperor's Shields**: Công hội Khiên Đế Quốc
 - **The Spirit's Bow**: Công hội Thần Cung
 - **The THUGs**: Nhóm Du Côn / Băng Du Côn (tổ đội của Half)
+- **Crown Adventurer**: Mạo hiểm giả Hoàng gia (làm việc trực tiếp cho Quốc vương như công chức)
+- **House Jeera / Uralis Kingdom / Kingdom of Zeluge**: Gia tộc Jeera / Vương quốc Uralis / Vương quốc Zeluge
+- **Cyclops / One-Eyed Giant**: Quái vật Một Mắt (Cyclops) / Người Khổng Lồ Một Mắt
+- **Dragon Slaying Flash**: Hào Quang Đồ Long (tuyệt kỹ của Lily)
 - **Bokenman**: Bokenman (Cửa hàng trang bị mạo hiểm giả số 1)
 - **Barrius's Kitchen / Corn Dog**: Bếp Barrius / Xúc xích bắp
 - **Iwayama Guest House**: Quán Trọ Iwayama
@@ -50,7 +60,7 @@
 - **Rank X**: Hạng X (danh hiệu tự xưng của mẹ Mirabelle)
 - **Radiant Dragon**: Quang Long
 - **Adventurer Guild**: Công hội Mạo hiểm giả
-- **Quest / Rank**: Nhiệm vụ / Cấp bậc
+- **Quest / Rank**: Nhiệm vụ / Hạng (Cấp bậc)
 
 ---
 
