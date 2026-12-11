@@ -33,6 +33,12 @@
 - **Kỹ năng Trọng Kỵ Sĩ (Status Screen Ep 21)**: *Khiên Quỷ Nộ (Daemonsrage Shield)*, *Giáp Hắc Thiết*, *Kẻ Bất Khuất (Unwavering One)*, *Tường Thành Phản Đòn (Rampart Reflection)*, *Tước Vũ Khí (Disarm)*, *Gạt Đòn (Parry)*, *Chém Điểm Yếu (Vital Slice)*, *Ảnh Đạp (Shadow Stomp)*, *Khiên Kích (Shield Bash)*
 - **Quái vật & Vật phẩm Nghĩa Địa Bi Thương (Ep 22–23)**: *Kỵ Sĩ Xương Nightbone (Skeleton Knight Nightbone — Chúa Tể Mộng Cảnh)*, *Ếch Xác Ướp Raana (Mummy Raana — chiêu Đạn Độc / Poison Spitball)*, *Giải Độc Thuật (Poison Heal)*, *Nấm Xác Sống (Zom Shroom — giá 400.000G)*, *Patchworque — Tử Thần Ba Tay (Three-armed God of Death — tuyệt kỹ Tử Kiếm / Death Sword tốn 18 MP)*
 - **Kỹ năng mới (Ep 23)**: *Thỏ Bứt Tốc (Hurried Hare — kỹ năng tăng tốc của Thợ Săn Kelt)*, *Khinh Bộ Nhào Lộn (Acrobatic Amble — kỹ năng né tránh của Pierrot Ruche)*, *Băng Thuật (Ice — phép tấn công của Tu Sĩ Maebel)*, *Tinh Thể Tà Niệm (Crystal of Evil Purpose)*
+- **Kỹ năng, Vật phẩm & Cơ chế mới (Ep 24)**:
+  - *Giả Chết (Playing Possum — Kỹ Năng Thông Dụng của Thợ Săn: khi chịu sát thương chí mạng sẽ giả chết và ngã gục để đánh lạc hướng quái)*
+  - *Tăng Cường Thính Giác (Hearing Booster)*, *Giác Quan Thứ Sáu (Sixth Sense)*, *Bước Chân Lặng Lẽ (Stealthy Steps)* — bộ kỹ năng trinh sát của Kelt
+  - *Breaker* — Trường kiếm gỉ sét cấp độ đề xuất 60, Tấn công +30, giá thị trường 14.000.000G (đồ rớt từ Patchworque)
+  - *Khối Đa Diện Bi Ai (Lamenting Trapezohedron)* — Giá thị trường 25.000.000G, kết hợp ma lực hắc ám tinh khiết cao và linh hồn quái vật kết tinh bằng tử linh thuật, nguyên nhân gây dị biến hầm ngục
+  - *Lang Thang (Wandering / Chúa Tể Mộng Cảnh Lang Thang)* — Trạng thái Boss rời phòng truy đuổi ma lực con người khắp hầm ngục (Kỵ Sĩ Xương Nightbone Tiến Hóa Hiện Sinh cấp 85)
 
 ## 2. Hệ thống Nhân vật & Ma trận Xưng hô chuẩn Fansub
 - **Elymas Edvaughn** (Nam chính, Trọng Kỵ Sĩ cấp D):
