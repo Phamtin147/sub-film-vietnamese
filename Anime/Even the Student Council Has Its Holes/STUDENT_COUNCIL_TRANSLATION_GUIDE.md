@@ -37,6 +37,10 @@ Câu chuyện xoay quanh các thành viên hội học sinh trường trung họ
 11. **Kurisu Terui (Tập 9)**: Mẹ của Arisu Terui (42 tuổi), tính cách hơi đãng trí nhưng rất yêu thương con gái (`Mẹ - Con / Arisu`, với người giúp việc: `Tôi - Cô`).
 12. **Taka / Taka-chan (Tập 9)**: Bạn cùng lớp của Arisu, vòng một đầy đặn, nhiệt tình nhưng hay hiểu nhầm đáng yêu (`Tớ - Cậu / Arisu`).
 13. **Janome & Zaizen (Tập 9)**: Janome là bạn học cùng lớp Thể dục của Arisu; Zaizen là bạn thích thỏ thuộc nhóm nghiên cứu robot.
+14. **Erii Nekoshita (寝子下 英里依, Tập 10)**: Nữ sinh năm 2 cấp ba, thành viên CLB Trà đạo kiểu Anh. Tiểu thư nhà giàu nhưng đi làm thêm nghề chuyển nhà, có "lưỡi mèo" (chỉ ăn mì ramen âm ấm) (`Tôi - Cậu / Mọi người`).
+15. **Trưởng ca Cửa hàng tiện lợi (Tập 10)**: Phụ nữ 26 tuổi tomboy tóc ngắn, gần như chưa có kinh nghiệm yêu đương, làm trưởng ca tại cửa hàng tiện lợi nơi Komaro đi làm thêm (hay bị Komaro gọi nhầm là Quản lý) (`Chị - Em / Michinoku`).
+16. **Bố & Em gái út của Hisako (Tập 10)**: Bố Hisako từng là thầy giáo cũ của Mayuki (tính trầm, ngày trẻ hay ngại); em gái út nhỏ nhắn (`Bố - Con`).
+17. **Mẹ của Komaro (Tập 10)**: Nhà nghiên cứu tự nhiên, ấm áp và hay ủng hộ con gái (`Mẹ - Con`).
 
 ### 3.2. Ma trận xưng hô
 | Người nói | Người nghe | Xưng | Gọi | Sắc thái |
@@ -53,6 +57,9 @@ Câu chuyện xoay quanh các thành viên hội học sinh trường trung họ
 | **Kurisu (Mẹ Arisu)** | Arisu | Mẹ | Con / Arisu | Dịu dàng, hơi đãng trí |
 | **Taka** | Arisu | Tớ | Cậu / Arisu | Bạn cùng lớp thân thiện, vô tư |
 | **Saegusa (Giáo vụ)** | Hội HS | Tôi | Các em | Giả lả lúc đầu, sau bị nắm thóp |
+| **Erii Nekoshita** | Hội HS | Tôi | Cậu / Mọi người | Tiểu thư lịch sự nhưng đời thường |
+| **Trưởng ca (26 tuổi)** | Komaro | Chị | Em / Michinoku | Dễ thương, tận tâm hướng dẫn |
+| **Bố / Mẹ Komaro & Hisako** | Con cái | Bố / Mẹ | Con | Gia đình ấm áp, đời thường |
 
 > **Quy tắc dự phòng (Zero-Knowledge Fallback)**:
 > Học đường / Đồng trang lứa: **`Tôi - Cậu`** (hoặc `Tớ - Cậu`). Giáo viên - Học sinh: **`Thầy/Cô - Em`**.
@@ -63,6 +70,8 @@ Câu chuyện xoay quanh các thành viên hội học sinh trường trung họ
 
 * **Tosei Academy (Fujinari Academy)**: Học viện Tosei (tên trường theo bản phát hành ADN).
 * **Doukanyama Zoo**: Sở thú Doukanyama.
+* **Rentoken, Ramen (Tập 10)**: Quán Mì Ramen Rentoken.
+* **Ono Bookstore (Tập 10)**: Hiệu Sách Ono.
 * **Student Council**: Hội học sinh
 * **President**: Hội trưởng
 * **Vice President**: Phó hội trưởng
