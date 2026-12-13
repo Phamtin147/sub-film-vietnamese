@@ -90,6 +90,11 @@ Biết trước thế giới này sẽ phải đối mặt với vô số thảm
 | **Lotion Mimic** | Rương Quái Chất Nhờn (Lotion Mimic) | Quái vật ngụy trang rương phần thưởng |
 | **Find Traps Ring** | Nhẫn Phát Hiện Bẫy | Chiếc nhẫn Kousuke chọn giữ để chuẩn bị solo 40 tầng hầm ngục |
 | **Donation Magic / Wind Cutter / Storm Hammer** | Ma Pháp Chuyển Giao / Phong Trảm / Búa Bão Tố | Các kỹ năng chiến đấu & tiếp mana trong Tập 10 |
+| **Tsukuyomi Academy Dungeon** | Hầm Ngục Học Viện Tsukuyomi | Hầm ngục 40 tầng mở cho năm nhất từ ngày đầu kỳ thi; tính điểm thành tích cùng điểm thi |
+| **Magic Sigil Stone (Sound / Medium Grade Fire)** | Phù thạch ma pháp (hệ Âm / hệ Hỏa trung cấp) | Vật phẩm tiêu hao khắc ma pháp để né giao tranh hoặc công kích uy lực cao |
+| **Magic Particles** | Hạt ma lực | Tàn dư ma pháp quái vật rơi ra (tương đương điểm kinh nghiệm / EXP) |
+| **Knocker / Clammbon / Bloody Bat / Harpyia** | Knocker / Clammbon / Dơi Huyết / Harpyia | Quái vật & trùm nổi bật tại tầng 13, 27, 30 và 31+ của Hầm Ngục Học Viện Tsukuyomi |
+| **Icarus** | Icarus | Trùm ẩn mang hình dáng thiên thần ở Tầng 40, chỉ xuất hiện khi solo không dịch chuyển về lần nào |
 
 ---
 
