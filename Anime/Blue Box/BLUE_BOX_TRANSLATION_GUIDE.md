@@ -51,6 +51,10 @@
 11. **Kazuma Matsuoka (松岡 — Tập 34 / S02E09)**:
    - *Vai trò*: Học sinh năm hai CLB Bóng rổ nam, đào hoa, thầm thích Chinatsu (gọi là `Natsu`), từng đối đầu/cạnh tranh ngầm với Taiki.
    - *Xưng hô*: Với Taiki: `Tôi - Cậu` (lạnh lùng, đàn anh – tình địch); Taiki gọi Matsuoka: `Em - Anh / Anh Matsuoka` (kính ngữ đàn em).
+12. **Dì Misaki (美咲おばちゃん — Tập 35 / S02E10)**:
+   - *Vai trò*: Người thân/họ hàng nhà Taiki, chuyển dạ sinh con đúng ngày sinh nhật 16 tuổi của Taiki (15/1), khiến gia đình Taiki về muộn và tạo nên buổi tối riêng tư đầu tiên giữa Taiki và Chinatsu.
+   - *Xưng hô*: Gia đình Taiki gọi là **dì Misaki**.
+   - *Ghi chú tập 35*: Ayame Moriya gọi Taiki bằng biệt danh **`Inota`** (`いのた`); Chinatsu bắt đầu tập gọi thẳng tên **`Taiki`** (đôi lúc quen miệng gọi lại `Taiki-kun`) và trêu Taiki tập bỏ dần tiếng `"senpai"` (gọi `Chii` / `Chinatsu`).
 
 ---
 
