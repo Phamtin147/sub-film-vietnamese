@@ -90,6 +90,9 @@ Biết trước thế giới này sẽ phải đối mặt với vô số thảm
 | **Lotion Mimic** | Rương Quái Chất Nhờn (Lotion Mimic) | Quái vật ngụy trang rương phần thưởng |
 | **Find Traps Ring** | Nhẫn Phát Hiện Bẫy | Chiếc nhẫn Kousuke chọn giữ để chuẩn bị solo 40 tầng hầm ngục |
 | **Donation Magic / Wind Cutter / Storm Hammer** | Ma Pháp Chuyển Giao / Phong Trảm / Búa Bão Tố | Các kỹ năng chiến đấu & tiếp mana trong Tập 10 |
+| **Abyss of the Emerald Sea** | Vực Sâu Biển Ngọc | Hầm ngục giới hạn 2 người chứa ma thạch cường hóa trang bị và tầng ẩn tàu ma hải tặc (Tập 11) |
+| **Wakoku / Tréfle Empire** | Hòa Quốc / Đế quốc Tréfle | Hòa Quốc (nơi có tục làm bùa bình an gửi gắm tâm ý); Đế quốc Tréfle (quê hương Ludie, gia huy cỏ bốn lá) |
+| **Extra Floor** | Tầng ẩn | Tầng đặc biệt bị ép dịch chuyển vào khi kích hoạt điều kiện ẩn trong hầm ngục (Tập 11) |
 | **Tsukuyomi Academy Dungeon** | Hầm Ngục Học Viện Tsukuyomi | Hầm ngục 40 tầng mở cho năm nhất từ ngày đầu kỳ thi; tính điểm thành tích cùng điểm thi |
 | **Magic Sigil Stone (Sound / Medium Grade Fire)** | Phù thạch ma pháp (hệ Âm / hệ Hỏa trung cấp) | Vật phẩm tiêu hao khắc ma pháp để né giao tranh hoặc công kích uy lực cao |
 | **Magic Particles** | Hạt ma lực | Tàn dư ma pháp quái vật rơi ra (tương đương điểm kinh nghiệm / EXP) |
