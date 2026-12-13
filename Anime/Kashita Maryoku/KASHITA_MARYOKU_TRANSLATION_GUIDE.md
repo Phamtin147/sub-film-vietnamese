@@ -72,6 +72,10 @@
 * **Castle of Sorrow (Tầng 4 Mê cung Melva)**: Lâu Đài Bi Thương *(Tập 10)*
 * **Rite of Adulthood**: Lễ Thành Nhân *(Tập 10)*
 * **All Boost / Wind Cutter / Water Flow**: Toàn Diện Cường Hóa / Phong Trảm / Thủy Lưu *(Kỹ năng mới của Lent — Tập 10)*
+* **Taunt (Willpower Enhancement Lv.1) / Earth Wall (Earth Magic Lv.1)**: Khiêu Khích (Cường Hóa Ý Chí Cấp 1 — 5.000 MP) / Thổ Bích (Thổ Ma Pháp Cấp 1 — 1.000 MP) *(Kỹ năng mới của Lent — Tập 11)*
+* **Stigma of Seven Sins (SSS-rank Gifts)**: Dấu Ấn Của Thất Đại Tội *(Tập 11 — Bản chất thật của Thiên phú cấp SSS: Tham Lam/Lent, Phẫn Nộ/Linka, Phàm Ăn, Lười Biếng, Dục Vọng, Đố Kỵ, Kiêu Ngạo)*
+* **Creator God / Yggdrasil**: Đấng Sáng Thế / Yggdrasil *(Tập 11)*
+* **Unique Gift**: Thiên phú Độc nhất
 * **Raging Bull**: Cuồng Ngưu *(Tập 10)*
 * **Long-Eared Jumping Rat**: Chuột nhảy tai dài
 * **Magic Stone**: Ma thạch

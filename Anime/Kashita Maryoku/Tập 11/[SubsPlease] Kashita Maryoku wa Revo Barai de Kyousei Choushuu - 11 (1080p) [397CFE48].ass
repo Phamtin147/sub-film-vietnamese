@@ -1,0 +1,278 @@
+﻿[Script Info]
+Title: Vietnamese Fansub (VietSub by Amtia(NOFACE))
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+ScaledBorderAndShadow: yes
+Video Aspect Ratio: 0
+Video Zoom: 8
+YCbCr Matrix: TV.601
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Top,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Italic,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Signs,Segoe UI,16,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,10,10,20,1
+Style: Italics Top,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback Top,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback Italics,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:07.10,0:00:07.93,Default,LENT,0,0,0,,Linka!
+Dialogue: 0,0:00:11.07,0:00:12.73,Default,LINKA,0,0,0,,Em không sao.
+Dialogue: 0,0:00:47.81,0:00:48.91,Default,LENT,0,0,0,,Không sao đâu.
+Dialogue: 0,0:00:49.74,0:00:52.55,Default,LENT,0,0,0,,Không sao rồi. Có anh ở ngay đây.
+Dialogue: 0,0:00:53.02,0:00:54.57,Default,LINKA,0,0,0,,Anh Lent.
+Dialogue: 0,0:00:58.53,0:01:00.76,Default,LINKA,0,0,0,,Bức tường khiên quanh nó phiền phức thật.
+Dialogue: 0,0:01:01.19,0:01:02.91,Default,LENT,0,0,0,,Cứ để anh xử lý bọn chúng.
+Dialogue: 0,0:01:04.19,0:01:05.33,Default,LENT,0,0,0,,Khiêu Khích!
+Dialogue: 0,0:01:05.08,0:01:07.54,Signs,SIGN,0,0,0,,{\fad(400,000)\shad1\bord2\p1\alpha&H50&\c&HFFFFFF&\3c&H000000&\4c&HB7B7B7&\fscx138\fscy32\pos(318.86,247.721)}m 0 0 l 268 0 268 88 0 88
+Dialogue: 0,0:01:05.08,0:01:07.54,Signs,SIGN,0,0,0,,{\fad(400,000)\bord0\fs14\c&H151515&\fnSegoe UI\pos(318.359,255.164)}Cường Hóa Ý Chí Cấp 1 - Khiêu Khích - Giá: 5.000 MP
+Dialogue: 0,0:01:13.74,0:01:15.17,Default,LENT,0,0,0,,Thổ Bích!
+Dialogue: 0,0:01:16.47,0:01:19.18,Signs,SIGN,0,0,0,,{\fad(400,000)\shad1\bord2\p1\alpha&H50&\c&HFFFFFF&\3c&H000000&\4c&HB7B7B7&\fscx66\fscy39\pos(318.86,198.721)}m 0 0 l 268 0 268 88 0 88
+Dialogue: 0,0:01:16.47,0:01:19.18,Signs,SIGN,0,0,0,,{\fad(400,000)\bord0\fs14\c&H151515&\fnSegoe UI\pos(320.359,202.164)}Thổ Ma Pháp Cấp 1\NThổ Bích - Giá: 1.000 MP
+Dialogue: 0,0:01:24.98,0:01:27.64,Default,LENT,0,0,0,,Linka, hôm nay em là nhân vật chính đấy.
+Dialogue: 0,0:01:27.64,0:01:28.69,Default,LENT,0,0,0,,Phần còn lại giao cho em nhé.
+Dialogue: 0,0:01:29.26,0:01:30.20,Default,LINKA,0,0,0,,Vâng ạ.
+Dialogue: 0,0:01:47.60,0:01:48.95,Italic,LINKA/ID,0,0,0,,Để chuẩn bị cho ngày hôm nay...
+Dialogue: 0,0:01:50.45,0:01:53.71,Italic,LINKA/ID,0,0,0,,Mình đã khổ luyện không ngừng cùng anh Lent.
+Dialogue: 0,0:01:54.19,0:01:57.47,Italic,LINKA/ID,0,0,0,,Mình không còn là mình của ngày xưa nữa!
+Dialogue: 0,0:02:00.48,0:02:01.56,Default,LENT,0,0,0,,Tuyệt lắm!
+Dialogue: 0,0:02:07.52,0:02:08.98,Italic,LINKA/ID,0,0,0,,Nó vứt khiên đi rồi sao?
+Dialogue: 0,0:02:22.12,0:02:23.47,Italic,LINKA/ID,0,0,0,,Nó nổi điên rồi!
+Dialogue: 0,0:02:23.78,0:02:24.86,Default,LENT,0,0,0,,Linka!
+Dialogue: 0,0:02:26.23,0:02:30.01,Default,LINKA,0,0,0,,Em không sao. Bộ kimono đã bảo vệ em rồi.
+Dialogue: 0,0:02:31.76,0:02:34.24,Default,LINKA,0,0,0,,Anh Lent, hãy dõi theo em nhé.
+Dialogue: 0,0:02:34.64,0:02:36.76,Default,LINKA,0,0,0,,Em sẽ không thua đâu.
+Dialogue: 0,0:03:08.72,0:03:10.04,Default,LINKA,0,0,0,,Làm được rồi.
+Dialogue: 0,0:03:13.05,0:03:15.67,Default,LENT,0,0,0,,Chưa xong đâu, Linka!\NEm vẫn phải phá hủy lõi của nó nữa!
+Dialogue: 0,0:03:32.78,0:03:34.45,Default,LENT,0,0,0,,Chuyện gì đang xảy ra vậy?
+Dialogue: 0,0:03:45.34,0:03:47.95,Default,LENT,0,0,0,,Chẳng lẽ nào... Không thể nào.
+Dialogue: 0,0:04:14.35,0:04:15.38,Signs,,0,0,0,,{\fad(500,200)\fnSegoe UI\bord2\blur5\pos(108.445,114.222)\c&H98905C&\3c&HFFED6A&}Cho Vay\NMa Lực
+Dialogue: 0,0:04:14.35,0:04:15.38,Signs,,0,0,0,,{\fad(500,200)\fnSegoe UI\bord2\blur5\c&H98905C&\3c&HFFED6A&\pos(343.445,112.222)}Bị Tổ Đội Ruồng Bỏ, Tôi Thu Nợ Cùng Bé Tinh Linh\NHỗ Trợ Dễ Thương Để Trở Thành Kẻ Mạnh Nhất!
+Dialogue: 0,0:04:15.38,0:04:16.98,Signs,,0,0,0,,{\fad(200,000)\fnSegoe UI\pos(108.445,114.222)}Cho Vay\N{\c&H1D1EFF&}Ma Lực {\c&HFFFFFF&}Trả Góp
+Dialogue: 0,0:04:15.38,0:04:16.98,Signs,,0,0,0,,{\fad(200,000)\fnSegoe UI\c&H1D1EFF&\pos(356.132,115.838)}Bị Tổ Đội {\c&HFFFFFF&}Ruồng Bỏ, Tôi Thu Nợ {\c&H1D1EFF&}Cùng\NBé Tinh Linh {\c&HFFFFFF&}Hỗ Trợ Dễ Thương Để Thành {\c&H1D1EFF&}Mạnh Nhất!
+Dialogue: 0,0:05:33.77,0:05:36.82,Default,LENT,0,0,0,,Linka, một mình em không hạ nổi nó đâu.
+Dialogue: 0,0:05:34.18,0:05:38.73,Signs,,0,0,0,,{\fad(700,500)\blur1\3c&H2E2E2E&\4c&H848487&\fnSegoe UI\alpha20\bord1\pos(553,275)}"Giằng Xé"
+Dialogue: 0,0:05:36.82,0:05:37.77,Default,LENT,0,0,0,,Cùng nhau hợp sức—
+Dialogue: 0,0:05:37.77,0:05:38.63,Default,LINKA,0,0,0,,Anh Lent.
+Dialogue: 0,0:05:40.45,0:05:42.32,Default,LINKA,0,0,0,,Xin hãy để em lo chuyện này.
+Dialogue: 0,0:05:42.77,0:05:43.86,Default,LENT,0,0,0,,Nhưng mà...
+Dialogue: 0,0:05:43.86,0:05:49.99,Default,LINKA,0,0,0,,Làm ơn đi anh. Em phải tự tay làm điều này\Nđể vượt qua quá khứ của mình.
+Dialogue: 0,0:05:51.60,0:05:55.75,Default,LENT,0,0,0,,Được rồi, nhưng nếu em gặp nguy hiểm,\Nanh sẽ không ngần ngại ra tay giúp đâu.
+Dialogue: 0,0:05:56.87,0:05:58.36,Default,LINKA,0,0,0,,Em cảm ơn anh.
+Dialogue: 0,0:06:21.03,0:06:22.23,Default,LINKA,0,0,0,,Tránh xa ra!
+Dialogue: 0,0:06:24.38,0:06:29.11,Default,LINKA,0,0,0,,Em sẽ định đoạt trận này bằng Thiên phú Độc nhất.
+Dialogue: 0,0:06:35.16,0:06:37.88,Default,LINKA,0,0,0,,Đòn khởi đầu cũng là đòn kết thúc.
+Dialogue: 0,0:06:40.72,0:06:43.85,Default,LINKA,0,0,0,,Những nhát chém của ta sẽ là địa ngục của ngươi.
+Dialogue: 0,0:06:48.46,0:06:49.88,Default,LINKA,0,0,0,,Bước một chân...
+Dialogue: 0,0:06:50.37,0:06:51.61,Default,LINKA,0,0,0,,vào Tu La Đạo đi!
+Dialogue: 0,0:06:55.18,0:06:58.54,Flashback,CHILD A,0,0,0,,Này Linka, cậu nhận được Thiên phú gì thế?
+Dialogue: 0,0:06:58.54,0:07:00.57,Flashback,CHILD B,0,0,0,,Oa, Tu La Đạo cơ à?
+Dialogue: 0,0:07:00.57,0:07:02.61,Flashback,CHILD C,0,0,0,,Tận cấp SSS luôn kìa!
+Dialogue: 0,0:07:02.61,0:07:04.48,Flashback,CHILD D,0,0,0,,Ngầu quá đi mất!
+Dialogue: 0,0:07:04.48,0:07:08.49,Italic,LINKA/ID,0,0,0,,Làm ơn dừng lại đi. Mình không hề muốn thứ này.
+Dialogue: 0,0:07:08.68,0:07:11.27,Flashback,ADVENTURER A,0,0,0,,Thiên phú Độc nhất á? Đúng là thất vọng tràn trề.
+Dialogue: 0,0:07:11.27,0:07:13.17,Flashback,ADVENTURER B,0,0,0,,Cô có thực sự cố gắng không đấy?
+Dialogue: 0,0:07:13.17,0:07:14.37,Flashback,ADVENTURER C,0,0,0,,Nghỉ quách đi cho rồi!
+Dialogue: 0,0:07:14.67,0:07:16.28,Italic,LINKA/ID,0,0,0,,Mấy người đó bị làm sao vậy chứ?
+Dialogue: 0,0:07:16.28,0:07:19.49,Italic,LINKA/ID,0,0,0,,Có ai mượn họ tự đặt kỳ vọng\Nrồi lại quay sang thất vọng đâu.
+Dialogue: 0,0:07:19.49,0:07:23.26,Flashback,WILLOW,0,0,0,,Nếu không tại mày thì bọn tao đã mạnh hơn nhiều rồi!
+Dialogue: 0,0:07:23.26,0:07:26.10,Italic,LINKA/ID,0,0,0,,Các người yếu kém là tại lỗi của mình sao?
+Dialogue: 0,0:07:26.59,0:07:29.01,Italic,LINKA/ID,0,0,0,,Chính các người đã lấy mình làm mồi nhử rồi bỏ chạy cơ mà.
+Dialogue: 0,0:07:34.42,0:07:36.63,Italic,LINKA/ID,0,0,0,,Mình không chịu đựng nổi nữa rồi.
+Dialogue: 0,0:07:38.54,0:07:41.57,Italic,LINKA/ID,0,0,0,,Mình sẽ giết sạch bọn chúng.
+Dialogue: 0,0:07:42.26,0:07:43.75,Italic,LINKA/ID,0,0,0,,Tất cả bọn chúng.
+Dialogue: 0,0:07:52.19,0:07:54.07,Italic,LENT/ID,0,0,0,,Bộ giáp mới của em ấy.
+Dialogue: 0,0:07:55.40,0:07:59.18,Italic,LENT/ID,0,0,0,,Phép cường hóa của mình. Đòn Đánh Khởi Đầu.
+Dialogue: 0,0:08:01.78,0:08:03.66,Italic,LENT/ID,0,0,0,,Tất cả đang cộng hưởng cùng nhau.
+Dialogue: 0,0:08:15.51,0:08:18.00,Default,LENT,0,0,0,,Linka đang áp đảo nó hoàn toàn!
+Dialogue: 0,0:08:38.58,0:08:41.04,Signs,,0,0,0,,{\fnSegoe UI\fs18\bord0\4c&H000000&\c&H383B43&\fscx153\fscy121\3c&H1F1F20&\frx8\fry336\frz15.01\pos(319,188)}Yagyu-do
+Dialogue: 0,0:08:40.21,0:08:43.82,Flashback,RINDOU,0,0,0,,Này cậu trai, cô bé đó là ai vậy?
+Dialogue: 0,0:08:43.82,0:08:44.55,Flashback,LENT,0,0,0,,Dạ?
+Dialogue: 0,0:08:44.75,0:08:47.15,Flashback,RINDOU,0,0,0,,Thiên phú của nó, Tu La Đạo ấy.
+Dialogue: 0,0:08:47.15,0:08:50.00,Flashback,RINDOU,0,0,0,,Luồng sát khí sâu không thấy đáy\Nmà con bé bộc lộ khi đấu tập với ta.
+Dialogue: 0,0:08:52.37,0:08:55.30,Flashback,RINDOU,0,0,0,,Ta không rõ con bé có tự nhận ra không,
+Dialogue: 0,0:08:55.30,0:08:59.74,Flashback,RINDOU,0,0,0,,nhưng ta có linh cảm con bé rất dễ\Nđánh mất nhân tính đấy.
+Dialogue: 0,0:08:59.74,0:09:03.37,Flashback,RINDOU,0,0,0,,Tương lai của nó tùy thuộc vào cậu cả đấy.
+Dialogue: 0,0:09:03.79,0:09:04.70,Flashback,LENT,0,0,0,,Vâng.
+Dialogue: 0,0:09:12.48,0:09:13.72,Default,LINKA,0,0,0,,Chết đi.
+Dialogue: 0,0:09:15.24,0:09:16.52,Default,LINKA,0,0,0,,Chết đi.
+Dialogue: 0,0:09:17.03,0:09:19.29,Default,LINKA,0,0,0,,Chết đi, chết đi!
+Dialogue: 0,0:09:22.47,0:09:25.23,Default,LINKA,0,0,0,,Chết đi!
+Dialogue: 0,0:09:29.18,0:09:30.80,Default,LENT,0,0,0,,Linka!
+Dialogue: 0,0:09:33.29,0:09:35.05,Default,LENT,0,0,0,,Xong rồi đấy.
+Dialogue: 0,0:09:35.05,0:09:38.92,Default,LINKA,0,0,0,,Anh Lent... sao anh lại...?
+Dialogue: 0,0:09:38.92,0:09:43.93,Default,LENT,0,0,0,,Hôm trước em đã cứu anh,\Nnên giờ anh trả ơn lại thôi.
+Dialogue: 0,0:09:46.04,0:09:50.95,Default,LINKA,0,0,0,,Em sợ lắm. Em cứ ngỡ mình\Nsắp đánh mất bản thân mất rồi.
+Dialogue: 0,0:09:51.95,0:09:56.58,Default,LINKA,0,0,0,,Cuối cùng em đã vượt qua được\Ncon người trước đây của mình chưa anh?
+Dialogue: 0,0:09:56.96,0:09:59.76,Default,LENT,0,0,0,,Ừ. Anh đã dõi theo suốt từ đầu tới cuối.
+Dialogue: 0,0:10:00.07,0:10:02.95,Default,LENT,0,0,0,,Em chắc chắn đã tự mình làm được rồi.
+Dialogue: 0,0:10:03.26,0:10:04.29,Default,LENT,0,0,0,,Và hơn nữa...
+Dialogue: 0,0:10:05.11,0:10:09.46,Default,LENT,0,0,0,,Dù em phải đối đầu với ai đi nữa,\Nanh cũng sẽ không để chúng cướp mất em đâu.
+Dialogue: 0,0:10:10.98,0:10:11.97,Default,LINKA,0,0,0,,Em cảm ơn anh.
+Dialogue: 0,0:10:11.97,0:10:14.71,Default,EMPEE,0,0,0,,Chúc mừng nhé!
+Dialogue: 0,0:10:14.89,0:10:20.21,Default,EMPEE,0,0,0,,Cuối cùng cũng cho cái bộ xương kia\Nbiết mùi lợi hại rồi nhé!
+Dialogue: 0,0:10:20.92,0:10:25.49,Default,EMPEE,0,0,0,,Sao thế? Đáng lẽ phải ăn mừng lên chứ.
+Dialogue: 0,0:10:25.49,0:10:28.09,Default,EMPEE,0,0,0,,Nào! Nào!
+Dialogue: 0,0:10:28.62,0:10:33.47,Default,LINKA,0,0,0,,Giờ em đã hiểu luồng ác ý\Nmà anh từng nhắc tới rồi.
+Dialogue: 0,0:10:35.74,0:10:40.12,Default,LINKA,0,0,0,,Cho đến tận lúc nãy, em vẫn bị\Nmột cơn phẫn nộ khủng khiếp nuốt chửng.
+Dialogue: 0,0:10:40.53,0:10:44.99,Default,LENT,0,0,0,,Một cơn phẫn nộ khủng khiếp sao? Hồi quyết đấu...
+Dialogue: 0,0:10:47.24,0:10:48.96,Default,LENT,0,0,0,,Anh cũng bị chi phối bởi dục vọng
+Dialogue: 0,0:10:48.96,0:10:52.85,Default,LENT,0,0,0,,muốn tước đoạt sạch mọi thứ của bọn con nợ,\Nchứ không chỉ mỗi MP.
+Dialogue: 0,0:10:52.85,0:10:54.36,Default,LENT,0,0,0,,Chuyện gì đang xảy ra với bọn tôi vậy?
+Dialogue: 0,0:10:55.00,0:11:01.38,Default,EMPEE,0,0,0,,Điểm chung của hai người là đều\Nsở hữu Thiên phú cấp SSS.
+Dialogue: 0,0:11:02.31,0:11:03.96,Default,EMPEE,0,0,0,,Cũng đã đến lúc rồi
+Dialogue: 0,0:11:03.96,0:11:09.48,Default,EMPEE,0,0,0,,em phải cho hai người biết ý nghĩa\Nthực sự của Thiên phú cấp SSS.
+Dialogue: 0,0:11:09.48,0:11:11.60,Default,LINKA,0,0,0,,Ý nghĩa thực sự sao?
+Dialogue: 0,0:11:11.60,0:11:14.94,Default,LENT,0,0,0,,Không phải nghĩa là chúng\Nhiếm hơn cả cấp S à?
+Dialogue: 0,0:11:14.94,0:11:16.95,Default,EMPEE,0,0,0,,Không, không, không hề nhé.
+Dialogue: 0,0:11:18.07,0:11:23.08,Default,EMPEE,0,0,0,,Đúng là chúng là những Thiên phú cực hiếm\Nban cho các kỹ năng vô cùng mạnh mẽ.
+Dialogue: 0,0:11:24.24,0:11:27.71,Default,EMPEE,0,0,0,,Nhưng đâu chỉ dừng lại ở đó.
+Dialogue: 0,0:11:29.74,0:11:34.87,Default,EMPEE,0,0,0,,SSS là viết tắt của "Stigma of Seven Sins".
+Dialogue: 0,0:11:35.62,0:11:37.93,Default,EMPEE,0,0,0,,Dấu Ấn Của Thất Đại Tội.
+Dialogue: 0,0:11:37.93,0:11:41.80,Default,EMPEE,0,0,0,,Tham Lam. Phẫn Nộ. Phàm Ăn.
+Dialogue: 0,0:11:41.80,0:11:47.24,Default,EMPEE,0,0,0,,Lười Biếng. Dục Vọng. Đố Kỵ. Kiêu Ngạo.
+Dialogue: 0,0:11:47.62,0:11:51.64,Default,EMPEE,0,0,0,,Đó là những Thiên phú hiện thân cho\Nbảy đại tội của nhân loại.
+Dialogue: 0,0:11:51.98,0:11:56.50,Default,EMPEE,0,0,0,,Đó mới là bản chất thật của Thiên phú cấp SSS.
+Dialogue: 0,0:12:00.58,0:12:01.96,Default,LENT,0,0,0,,Thất Đại Tội sao?
+Dialogue: 0,0:12:02.28,0:12:04.41,Default,LINKA,0,0,0,,Chúng là gì vậy?
+Dialogue: 0,0:12:05.41,0:12:07.78,Default,EMPEE,0,0,0,,Tội lỗi của Chủ nhân là Tham Lam.
+Dialogue: 0,0:12:07.78,0:12:10.66,Default,EMPEE,0,0,0,,Dục vọng muốn chiếm đoạt tất cả mọi thứ.
+Dialogue: 0,0:12:11.96,0:12:14.09,Default,EMPEE,0,0,0,,Còn tội lỗi của cô Linka là Phẫn Nộ.
+Dialogue: 0,0:12:14.09,0:12:17.92,Default,EMPEE,0,0,0,,Dục vọng muốn hủy diệt mọi thứ\Ntrong cơn thịnh nộ điên cuồng.
+Dialogue: 0,0:12:19.44,0:12:23.55,Default,EMPEE,0,0,0,,Đó chính là luồng ác ý mà hai người đã cảm nhận được.
+Dialogue: 0,0:12:23.55,0:12:27.43,Default,LENT,0,0,0,,Empee, sao cậu không nói cho bọn tôi biết sớm hơn?
+Dialogue: 0,0:12:27.43,0:12:30.42,Default,EMPEE,0,0,0,,Em nghĩ để hai người tự mình trải nghiệm
+Dialogue: 0,0:12:30.42,0:12:34.26,Default,EMPEE,0,0,0,,thì sẽ dễ thấu hiểu hơn là nghe\Nem ngồi giải thích suông ấy mà.
+Dialogue: 0,0:12:34.26,0:12:39.19,Default,EMPEE,0,0,0,,Hãy cẩn thận đừng để ác ý nuốt chửng\Nkhi sử dụng sức mạnh đấy nhé.
+Dialogue: 0,0:12:39.42,0:12:44.11,Default,LINKA,0,0,0,,Tại sao Đấng Sáng Thế lại ban cho\Nchúng ta những Thiên phú như thế chứ?
+Dialogue: 0,0:12:44.72,0:12:45.87,Default,EMPEE,0,0,0,,Ai mà biết được?
+Dialogue: 0,0:12:45.87,0:12:50.75,Default,EMPEE,0,0,0,,Một tiểu tinh linh Thiên phú bé nhỏ như em\Nsao hiểu thấu suy nghĩ của Yggdrasil được.
+Dialogue: 0,0:12:51.07,0:12:53.01,Italic,LENT/ID,0,0,0,,Yggdrasil sao?
+Dialogue: 0,0:12:55.07,0:12:57.88,Default,EMPEE,0,0,0,,Hôm nay tới đây là đủ rồi đấy.
+Dialogue: 0,0:12:57.88,0:13:02.45,Default,EMPEE,0,0,0,,Hẳn hai người cũng mệt rã rời cả thể xác lẫn tinh thần\Nsau khi đánh nhau với kẻ địch mạnh rồi.
+Dialogue: 0,0:13:02.45,0:13:04.42,Default,EMPEE,0,0,0,,Mình quay về thôi nào.
+Dialogue: 0,0:13:04.42,0:13:05.48,Default,LENT,0,0,0,,Empee.
+Dialogue: 0,0:13:07.00,0:13:11.89,Default,LENT,0,0,0,,Cậu đứng về phía bọn tôi, đúng không?
+Dialogue: 0,0:13:13.82,0:13:16.14,Default,EMPEE,0,0,0,,Chủ nhân đang nói gì lạ vậy?
+Dialogue: 0,0:13:16.14,0:13:20.45,Default,EMPEE,0,0,0,,Em là tinh linh hỗ trợ luôn ở đây dẫn lối cho ngài mà.
+Dialogue: 0,0:13:20.45,0:13:22.66,Default,LENT,0,0,0,,Ừ, nếu cậu đã nói thế...
+Dialogue: 0,0:13:32.96,0:13:35.66,Default,PANNA,0,0,0,,Vất vả cho mọi người tiêu diệt đám goblin rồi.
+Dialogue: 0,0:13:35.66,0:13:38.41,Default,PANNA,0,0,0,,Thù lao của các vị là 50.000 gol ạ.
+Dialogue: 0,0:13:40.46,0:13:43.05,Signs,SIGN,0,0,0,,{\fad(400,000)\shad1\bord2\p1\alpha&H50&\c&HFFFFFF&\3c&H000000&\4c&HB7B7B7&\fscx109\fscy26\pos(319.527,242.165)}m 0 0 l 268 0 268 88 0 88
+Dialogue: 0,0:13:40.46,0:13:43.05,Signs,SIGN,0,0,0,,{\fad(400,000)\bord0\fs13\c&H151515&\fnSegoe UI\pos(319.138,247.275)}Còn 5 ngày tới hạn trả nợ của Skypiercers
+Dialogue: 0,0:13:43.04,0:13:45.46,Default,MISA,0,0,0,,Cuối cùng cũng xoay xở đủ tiền rồi.
+Dialogue: 0,0:13:45.46,0:13:49.79,Default,GUY,0,0,0,,Khốn kiếp. Cày goblin liên tục mấy ngày trời\Nlàm tụi mình kiệt quệ hết cả rồi.
+Dialogue: 0,0:13:50.12,0:13:56.87,Default,MISA,0,0,0,,Nghe này, tụi mình phải uống tận 77 bình thuốc\Nmới bù đủ phần chênh lệch.
+Dialogue: 0,0:13:56.87,0:14:00.05,Default,MISA,0,0,0,,Tính từ hôm nay, mỗi người\Nphải uống năm bình.
+Dialogue: 0,0:14:01.31,0:14:06.44,Default,MISA,0,0,0,,Ba đứa cộng lại mới được 75 bình.\NVẫn còn thiếu hai bình nữa.
+Dialogue: 0,0:14:06.79,0:14:08.69,Default,ELLE,0,0,0,,Tôi không uống nổi đâu.
+Dialogue: 0,0:14:09.07,0:14:12.62,Default,MISA,0,0,0,,Hồi quyết đấu cô vẫn nốc được đấy thôi!
+Dialogue: 0,0:14:12.62,0:14:15.58,Default,ELLE,0,0,0,,Lúc đó là ngoại lệ.
+Dialogue: 0,0:14:16.86,0:14:20.47,Default,MISA,0,0,0,,Hôm nay cô không uống thì\Nngày mai phải nốc tận mười bình đấy.
+Dialogue: 0,0:14:20.47,0:14:21.70,Default,ELLE,0,0,0,,M-Mười bình á?!
+Dialogue: 0,0:14:21.94,0:14:26.93,Default,MISA,0,0,0,,Nói trước cho mà biết, cả hai tụi tôi\Nđều chẳng gánh nổi phần của cô đâu.
+Dialogue: 0,0:14:26.93,0:14:30.77,Default,GUY,0,0,0,,Thôi càm ràm đi, uống mau lên! Nhanh!
+Dialogue: 0,0:14:33.22,0:14:35.92,Default,ELLE,0,0,0,,Tôi không muốn uống!
+Dialogue: 0,0:14:34.72,0:14:35.60,Top,MISA,0,0,0,,Elle!
+Dialogue: 0,0:14:35.60,0:14:36.98,Top,GUY,0,0,0,,Con nhỏ bỏ chạy rồi!
+Dialogue: 0,0:14:40.98,0:14:42.55,Default,GUY,0,0,0,,Đứng lại, khốn kiếp!
+Dialogue: 0,0:14:42.55,0:14:44.35,Default,MISA,0,0,0,,Đừng có cứng đầu như thế chứ!
+Dialogue: 0,0:14:44.80,0:14:46.35,Default,PANNA,0,0,0,,Chào mừng đến với Hội Mạo Hiểm Giả.
+Dialogue: 0,0:14:46.81,0:14:50.89,Default,ELLE,0,0,0,,Tôi rút! Tôi rút khỏi\Ntổ đội Skypiercers!
+Dialogue: 0,0:14:52.02,0:14:58.12,Default,ELLE,0,0,0,,Nếu tôi vay MP thông qua Skypiercers,\Nthì rời đội rồi tôi sẽ chẳng còn nợ gì nữa.
+Dialogue: 0,0:14:58.12,0:15:01.18,Default,GUY,0,0,0,,Cô định bỏ mặc tụi này sao?!
+Dialogue: 0,0:15:01.18,0:15:02.83,Default,MISA,0,0,0,,Tôi cũng rút luôn.
+Dialogue: 0,0:15:02.83,0:15:04.00,Default,GUY,0,0,0,,Cái gì?!
+Dialogue: 0,0:15:04.20,0:15:07.63,Default,PANNA,0,0,0,,Hai vị có chắc chắn muốn\Nrời khỏi Skypiercers không?
+Dialogue: 0,0:15:07.63,0:15:08.87,Default,MISA & ELLE,0,0,0,,Chắc chắn!
+Dialogue: 0,0:15:09.17,0:15:13.47,Default,PANNA,0,0,0,,Nếu hai vị rời đi, tổ đội sẽ\Ntự động bị giải tán đấy ạ.
+Dialogue: 0,0:15:13.47,0:15:14.76,Default,PANNA,0,0,0,,Các vị có chắc không?
+Dialogue: 0,0:15:14.76,0:15:17.29,Default,MISA & ELLE,0,0,0,,Vâng, hoàn toàn không vấn đề gì.
+Dialogue: 0,0:15:17.29,0:15:18.26,Default,GUY,0,0,0,,Khoan đã nào!
+Dialogue: 0,0:15:18.51,0:15:19.89,Default,ELLE,0,0,0,,Gì nữa?
+Dialogue: 0,0:15:19.89,0:15:23.75,Default,GUY,0,0,0,,Bọn mình đã đưa tổ đội lên tới tận hạng B cơ mà!\NMấy người không thể cứ thế—
+Dialogue: 0,0:15:23.75,0:15:25.04,Default,MISA,0,0,0,,Sao lại không chứ?
+Dialogue: 0,0:15:25.83,0:15:30.72,Default,MISA,0,0,0,,Nếu tổ đội giải tán,\Nanh cũng chẳng còn mắc nợ nữa đâu.
+Dialogue: 0,0:15:31.26,0:15:35.98,Default,GUY,0,0,0,,Nhưng... năm năm qua của tụi mình...
+Dialogue: 0,0:15:36.47,0:15:38.22,Flashback Italics,GUY,0,0,0,,Tuyệt vời!
+Dialogue: 0,0:15:39.16,0:15:40.35,Signs,SIGN,0,0,0,,{\fad(000,200)\bord0\fs19\c&H151515&\fnSegoe UI\frz17.79\frx14\fry356\pos(130.138,292.275)}Tổ đội: Skypiercers
+Dialogue: 0,0:15:42.78,0:15:45.84,Default,PANNA,0,0,0,,Tổ đội của quý vị đã chính thức giải tán.
+Dialogue: 0,0:15:46.95,0:15:49.09,Default,MISA,0,0,0,,Thế là món nợ của tụi mình chắc chắn sẽ...
+Dialogue: 0,0:15:49.46,0:15:52.95,Default,GUY,0,0,0,,Này, cô tiếp tân! Bọn tôi rút lại yêu cầu!
+Dialogue: 0,0:15:52.95,0:15:57.21,Default,PANNA,0,0,0,,Thủ tục đã hoàn tất rồi ạ.\NTổ đội Skypiercers không còn tồn tại nữa.
+Dialogue: 0,0:15:57.21,0:16:01.29,Default,PANNA,0,0,0,,Nếu quý vị muốn lập tổ đội mới\Nthì cứ báo cho tôi biết nhé.
+Dialogue: 0,0:16:01.29,0:16:03.34,Default,GUY,0,0,0,,Cô nói thật đấy à?
+Dialogue: 0,0:16:14.61,0:16:20.62,Signs,SIGN,0,0,0,,{\fnSegoe UI\bord0\fs16\c&H000000&\frz345.2\frx44\fry354\move(203,104,175,83,30,5994)}MP Đã Vay
+Dialogue: 0,0:16:14.61,0:16:20.62,Signs,SIGN,0,0,0,,{\fnSegoe UI\bord0\fs15\c&H000000&\frz345.2\frx44\fry354\move(153,117,120,99,30,5994)}Gốc vay:
+Dialogue: 0,0:16:14.61,0:16:20.62,Signs,SIGN,0,0,0,,{\fnSegoe UI\bord0\fs16\c&H000000&\frz345.2\frx44\fry354\move(143,142,109,125,30,5994)}Tiền lãi:
+Dialogue: 0,0:16:14.61,0:16:20.62,Signs,SIGN,0,0,0,,{\fnSegoe UI\bord0\fs16\c&H000000&\frz345.2\frx44\fry354\move(181,173,149,162,30,5994)}Thiếu:
+Dialogue: 0,0:16:14.61,0:16:20.62,Signs,SIGN,0,0,0,,{\fnSegoe UI\bord0\fs16\c&H000000&\frx44\fry354\frz343.5\move(377,249,372,245,30,5994)}Hạn chót: Ngày 9 tháng 7
+Dialogue: 0,0:16:20.61,0:16:24.18,Default,MISA,0,0,0,,Vô ích rồi. Chúng ta bị\Ntính nợ riêng từng người luôn.
+Dialogue: 0,0:16:25.75,0:16:29.75,Default,MISA,0,0,0,,Không thể nào trốn nợ được nữa rồi.
+Dialogue: 0,0:16:30.00,0:16:33.29,Default,ELLE,0,0,0,,Xong đời rồi.
+Dialogue: 0,0:16:39.60,0:16:43.89,Signs,,0,0,0,,{\fad(800,000)\shad1\bord2\p1\alpha&H50&\c&HFCFCFC&\3c&H000000&\4c&HB7B7B7&\pos(319.527,247.165)\fscx110\fscy25}m 0 0 l 268 0 268 88 0 88
+Dialogue: 0,0:16:39.60,0:16:43.89,Signs,,0,0,0,,{\fad(400,000)\bord0\fs13\c&H151515&\fnSegoe UI\pos(322,251)}Còn 4 ngày tới hạn trả nợ của Skypiercers
+Dialogue: 0,0:16:57.57,0:17:03.91,Signs,SIGN,0,0,0,,{\fad(800,000)\shad1\bord2\p1\alpha&H50&\c&HFFFFFF&\3c&H000000&\4c&HB7B7B7&\pos(319.527,247.165)\fscx110\fscy25}m 0 0 l 268 0 268 88 0 88
+Dialogue: 0,0:16:57.57,0:17:03.91,Signs,SIGN,0,0,0,,{\fad(400,000)\bord0\fs13\c&H151515&\fnSegoe UI\pos(322,251)}Còn 3 ngày tới hạn trả nợ của Skypiercers
+Dialogue: 0,0:17:03.91,0:17:09.91,Default,ELLE,0,0,0,,Không muốn uống đâu. Không muốn\Nuống đâu. Không muốn uống đâu...
+Dialogue: 0,0:17:11.34,0:17:13.92,Signs,SIGN,0,0,0,,{\fad(800,800)\shad1\bord2\p1\alpha&H50&\c&HFFFFFF&\3c&H000000&\4c&HB7B7B7&\pos(319.527,247.165)\fscx110\fscy25}m 0 0 l 268 0 268 88 0 88
+Dialogue: 0,0:17:11.34,0:17:13.92,Signs,SIGN,0,0,0,,{\fad(800,800)\bord0\fs13\c&H151515&\fnSegoe UI\pos(322,251)}Còn 2 ngày tới hạn trả nợ của Skypiercers
+Dialogue: 0,0:17:20.99,0:17:27.69,Default,MAN A,0,0,0,,Tao nghĩ bữa ăn cuối đời của mình\Nsẽ là Xúc Xích Chiên Melva.
+Dialogue: 0,0:17:27.69,0:17:31.42,Default,MAN B,0,0,0,,Hôm trước mày mới bảo muốn ăn\Ncơm mẹ nấu cơ mà.
+Dialogue: 0,0:17:31.42,0:17:34.86,Default,MAN A,0,0,0,,Ối dào, im đi. Từ hôm đó tới giờ\Ntao suy nghĩ kỹ lại rồi.
+Dialogue: 0,0:17:34.86,0:17:39.33,Default,MAN C,0,0,0,,Sao mày không bảo mẹ mày\Nlàm Xúc Xích Chiên Melva luôn đi?
+Dialogue: 0,0:17:39.33,0:17:40.19,Default,MAN A,0,0,0,,Chuẩn bài luôn!
+Dialogue: 0,0:17:41.89,0:17:42.96,Default,MAN A,0,0,0,,Ê, thằng kia!
+Dialogue: 0,0:17:43.21,0:17:44.51,Default,MAN A,0,0,0,,Này!
+Dialogue: 0,0:17:44.51,0:17:48.43,Default,MAN B,0,0,0,,Hở? Kia là cựu kiếm sĩ của\Ntổ đội Skypiercers mà.
+Dialogue: 0,0:17:48.43,0:17:49.69,Default,MAN C,0,0,0,,Cựu á?
+Dialogue: 0,0:17:49.69,0:17:52.55,Default,MAN B,0,0,0,,Nghe bảo tụi nó lục đục nội bộ\Nrồi giải tán mất tiêu rồi.
+Dialogue: 0,0:17:53.35,0:17:57.02,Default,MAN B,0,0,0,,Bọn chúng bị đánh cho tan tác trong\Ntrận quyết đấu có anh Roger làm chứng đấy.
+Dialogue: 0,0:17:57.02,0:17:59.12,Default,MAN B,0,0,0,,Đời thằng đó coi như tàn rồi.
+Dialogue: 0,0:18:05.34,0:18:07.79,Default,GUY,0,0,0,,Chưa hề chấm dứt.
+Dialogue: 0,0:18:07.79,0:18:11.57,Default,GUY,0,0,0,,Sự nghiệp của tao vẫn chưa kết thúc đâu.
+Dialogue: 0,0:18:11.83,0:18:15.32,Default,MAN A,0,0,0,,Mày bị làm sao thế hả?\NMuốn gây sự đánh nhau à?
+Dialogue: 0,0:18:21.62,0:18:23.32,Default,MAN A,0,0,0,,Đập nó đi!
+Dialogue: 0,0:18:25.02,0:18:28.38,Default,MAN B,0,0,0,,Chưa kết thúc cái nỗi gì? Bỏ cuộc đi, đồ ngu!
+Dialogue: 0,0:18:39.36,0:18:40.43,Default,LENT,0,0,0,,Linka.
+Dialogue: 0,0:18:41.46,0:18:44.63,Default,LENT,0,0,0,,Thực ra có một nơi\Nanh rất muốn dẫn em tới.
+Dialogue: 0,0:18:45.68,0:18:47.97,Default,LINKA,0,0,0,,Em ấy ạ?
+Dialogue: 0,0:18:47.97,0:18:48.73,Default,LENT,0,0,0,,Ừ.
+Dialogue: 0,0:18:49.19,0:18:50.94,Default,LINKA,0,0,0,,Mình sẽ đi đâu thế anh?
+Dialogue: 0,0:18:50.94,0:18:54.13,Default,LENT,0,0,0,,Anh chưa tiết lộ đâu,\Nnhưng mong là em sẽ háo hức đấy.
+Dialogue: 0,0:18:54.49,0:18:58.19,Default,LENT,0,0,0,,Chờ anh giải quyết xong xuôi mọi chuyện\Nvới nhóm Skypiercers rồi mình cùng đi nhé.
+Dialogue: 0,0:18:59.85,0:19:00.95,Default,LINKA,0,0,0,,Vâng ạ.
+Dialogue: 0,0:19:01.49,0:19:06.07,Default,EMPEE,0,0,0,,Nghĩ lại thì ngày mai là hạn chót\Ncủa đám ngốc đó rồi đấy.
+Dialogue: 0,0:19:06.58,0:19:08.33,Default,LENT,0,0,0,,Ừ...
+Dialogue: 0,0:19:09.69,0:19:12.74,Default,LENT,0,0,0,,nhưng xem ra bọn họ sẽ không\Nthể nào trả nổi nợ rồi.
+Dialogue: 0,0:19:13.09,0:19:14.95,Default,EMPEE,0,0,0,,Chắc chắn là thế luôn.
+Dialogue: 0,0:19:19.81,0:19:24.49,Default,LINKA,0,0,0,,À, chuyện gì sẽ xảy ra nếu họ\Nkhông trả được nợ ạ?
+Dialogue: 0,0:19:25.00,0:19:27.46,Default,LINKA,0,0,0,,Anh có thực sự giết họ không?
+Dialogue: 0,0:19:27.98,0:19:29.87,Default,LENT,0,0,0,,Anh không làm chuyện đó với họ đâu.
+Dialogue: 0,0:19:29.87,0:19:31.45,Default,EMPEE,0,0,0,,Đúng vậy đấy.
+Dialogue: 0,0:19:31.45,0:19:35.36,Default,EMPEE,0,0,0,,Họ mà chết queo thì lấy đâu ra người\Ntrả nợ MP kèm tiền lãi nữa chứ.
+Dialogue: 0,0:19:36.42,0:19:38.71,Default,LENT,0,0,0,,Đừng lo lắng, Linka.
+Dialogue: 0,0:19:39.85,0:19:42.63,Default,LENT,0,0,0,,Dù Thiên phú của anh có\Nẩn chứa mặt trái đi nữa,
+Dialogue: 0,0:19:42.63,0:19:46.93,Default,LENT,0,0,0,,Trữ Lượng Ma Lực Vô Hạn vẫn là\Nđể hỗ trợ cho đồng đội của mình.
+Dialogue: 0,0:19:48.24,0:19:52.71,Default,LENT,0,0,0,,Giúp em trưởng thành,\Nanh cũng sẽ mạnh lên theo.
+Dialogue: 0,0:19:52.71,0:19:56.35,Default,LENT,0,0,0,,Anh sẽ không biến thành kẻ tham lam\Nvơ vét tới mức tự hủy diệt bản thân đâu.
+Dialogue: 0,0:20:02.72,0:20:05.62,Default,LENT,0,0,0,,Xin lỗi, hình như anh hơi quá chén rồi.
+Dialogue: 0,0:20:05.62,0:20:07.92,Default,LENT,0,0,0,,Anh ra ngoài hóng gió một chút đây.
+Dialogue: 0,0:20:12.29,0:20:17.55,Italic,LINKA/ID,0,0,0,,Cảm giác từ hôm đó tới giờ,\Nanh Lent uống rượu nhiều hơn hẳn.
+Dialogue: 0,0:20:18.22,0:20:22.02,Italic,LINKA/ID,0,0,0,,Chắc anh ấy đang lo lắng lắm. Mình cũng vậy.
+Dialogue: 0,0:20:32.46,0:20:34.15,Default,LENT,0,0,0,,Đau quá...
+Dialogue: 0,0:20:39.88,0:20:42.52,Italic,LENT/ID,0,0,0,,Dấu ấn của Thất Đại Tội sao?
+Dialogue: 0,0:20:42.93,0:20:49.09,Italic,LENT/ID,0,0,0,,Liệu ngoài kia có năm người khác\Ncũng sở hữu Thiên phú cấp SSS không nhỉ?
+Dialogue: 0,0:20:51.83,0:20:57.73,Italic,LENT/ID,0,0,0,,Họ cũng đang phải vật lộn với\NThiên phú của mình giống bọn mình sao?
+Dialogue: 0,0:20:58.54,0:21:00.01,Default,MISA,0,0,0,,Chào buổi tối.
+Dialogue: 0,0:21:06.96,0:21:10.07,Default,MISA,0,0,0,,Lâu rồi không gặp kể từ trận quyết đấu nhỉ, Lent.
+Dialogue: 0,0:21:12.75,0:21:13.96,Default,LENT,0,0,0,,Misa?
+
