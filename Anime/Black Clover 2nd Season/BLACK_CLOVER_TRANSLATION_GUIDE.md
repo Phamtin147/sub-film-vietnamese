@@ -38,7 +38,9 @@
 | **Dorothy Unsworth** | Đoàn trưởng Khổng Tước San Hô | Chủ nhân *Mộng Ma Pháp (Dream Magic)*, bị Morris đánh bại trước khi Hắc Bộc tới cứu viện. |
 | **Hắc Bộc (Grey, Gordon, Gauche, Vanessa, Henry, Charmy)** | Đồng đội Hắc Bộc | Đánh sập tường thành Spade bằng căn cứ di động để cứu Đoàn trưởng Yami. Grey thức tỉnh *Biến Chất Ma Pháp*, Gordon trở lại với *Độc Chú Biến Đổi Ma Pháp*. |
 | **Morgen Faust / Licita / Patry** | Hồi ức & Đồng minh | Morgen (em trai song sinh quá cố của Nacht, đồng đội cũ của Yami); Licita (người mẹ nuôi đã khuất của Liebe bị Lucifero sát hại); Patry (thủ lĩnh tộc Elf, bạn thân William). |
-| **Lucifero & Adrammelech (Tập 10)** | Ma Vương & Ác Ma Tối Thượng tầng 2 | **Lucifero** (Ma Vương Địa Ngục, Trọng Lực Ma Pháp, bán giáng lâm sau khi rút cạn sinh mệnh Morris, tàn bạo ngạo mạn: `Ta - Ngươi / Lũ rác rưởi`). **Adrammelech** (Ác Ma Tối Thượng tầng 2, điềm nhiên đứng quan sát: `Ta - Các ngươi`). |
+| **Lucifero & Adrammelech (Tập 10–11)** | Ma Vương & Ác Ma Tối Thượng tầng 2 | **Lucifero** (Ma Vương Địa Ngục, Trọng Lực Ma Pháp, bán giáng lâm sau khi rút cạn sinh mệnh Morris, tàn bạo ngạo mạn: `Ta - Ngươi / Lũ rác rưởi / Thằng nhãi bẩn thỉu`). **Adrammelech** (Ác Ma Tối Thượng tầng 2, điềm nhiên quan sát và cà khịa Lucifero: `Ta - Ngươi / Các ngươi`). |
+| **Sekke Bronzazza (セッケ)** | Hiệp sĩ Lục Bọ Ngựa *(Tập 11)* | Nhút nhát, thích khoác lác (`Bah-ha!`), được Đức Vua ưu ái; nhưng trải qua chuyển biến nội tâm chân thành, tự vấn bản thân sâu sắc trước ý chí bất khuất của Asta. |
+| **Fuegoleon / William Vangeance / Secré (Nero)** | Đoàn trưởng & Hắc Bộc *(Tập 11)* | **Fuegoleon** (Đoàn trưởng Hồng Sư Vương, chính trực hào sảng); **William Vangeance** (Đoàn trưởng Kim Sắc Nhật Xuất, rèn *Kiếm Mistilteinn* gửi gắm cho Yami); **Secré** (lính mới Hắc Bộc, Phong Ấn Ma Pháp, phối hợp cùng Zora). |
 
 ---
 
@@ -57,6 +59,12 @@
 | **Zora** | Magna | **Tao - Mày** | Cà khịa ngoài miệng nhưng ủng hộ hết lòng |
 | **Dante** | Magna / Jack | **Ta - Ngươi / Lũ rác rưởi** | Thượng đẳng, ngạo nghễ, lúc cùng đường thì điên loạn |
 | **Jack** | Dante / Magna | **Tao - Mày** | Ngổ ngáo, cộc cằn |
+| **Yami** | Nacht | **Tao - Mày** / **Phó đoàn** | Bỗ bã, chí cốt thời bất hảo, thẳng thắn nhưng cực kỳ trân trọng bạn |
+| **Nacht** | Yami | **Tôi - Cậu** *(lúc mặc cảm)* ➔ **bỗ bã ngang hàng** | Từ nén tội lỗi chân thành ("người bạn trân quý") mở lòng lại thành cặp cộng sự ăn ý |
+| **Nacht ↔ Morgen** | Anh em song sinh | **Anh - Em** *(Nacht là anh trai, Morgen là em trai)* | Sâu nặng, day dứt; Morgen gọi Yami là **Tôi - Cậu** |
+| **Yami** | William / Patry | **Tôi - Cậu** | Ngang hàng đồng nghiệp Đoàn trưởng, thẳng thắn rạch ròi |
+| **Lucifero ↔ Adrammelech** | Ác Ma Địa Ngục | **Ta - Ngươi** | Lucifero ra lệnh bề trên; Adrammelech nhàn nhã phớt lờ, gọi thẳng tên `Lucifero` |
+| **Sekke** | Asta / Mimosa | **Tôi - Cậu** *(Asta)* / **Tôi - Cô** *(Mimosa)* | Từ hèn nhát khoác lác (`Bah-ha!`) chuyển sang chân thành tự vấn |
 
 ---
 
@@ -110,4 +118,12 @@
 * **Ultra Giant Black Bull**: Siêu Cự Đại Hắc Bộc *(Tập 10)*
 * **Devil Union: Fourth Sword, Demon-Slasher — Infinite Slash Equinox**: Hợp Thể Ác Ma: Thanh Kiếm Thứ Tư — Trảm Ma Katana · Vô Hạn Trảm · Bỉ Ngạn *(Tập 10)*
 * **King of Devils / Devils' King**: Ma Vương của các Ác Ma / Ma Vương Địa Ngục *(Lucifero — Tập 10)*
+* **Partner (Tập 11)**: Cộng Sự *(tiêu đề tập & lời Morgen về tình cộng sự Yami – Nacht)*
+* **Devil Union — Mode: Canis x Equus**: Hợp Thể Ác Ma — Trạng thái: Canis x Equus *(Nacht — Tập 11)*
+* **Dark Magic: Black Moon**: Ám Ma Pháp: Hắc Nguyệt *(Yami — Tập 11)*
+* **World Tree Creation Magic: Mistilteinn Blade**: Thế Giới Thụ Sáng Thành Ma Pháp: Kiếm Mistilteinn *(William Vangeance — Tập 11)*
+* **Secret Counter Trap Magic x Mana Method: Sealing Magic**: Bí Thuật Phản Bẫy Ma Pháp x Thuật Thức Mana: Phong Ấn Ma Pháp *(Zora & Secré — Tập 11)*
+* **Team Angry Eyes**: Đội Mắt Hung Dữ *(biệt danh Yami đặt cho cặp Zora & Secré — Tập 11)*
+* **Royal Knights Selection Exam**: Kỳ Tuyển Chọn Hiệp Sĩ Hoàng Gia *(Tập 11)*
+* **Brat Number Two**: Nhóc Con Số Hai *(cách Mereoleona gọi Yuno — Tập 11)*
 * **Translator / Timer / QC**: **Amtia(NOFACE)**
