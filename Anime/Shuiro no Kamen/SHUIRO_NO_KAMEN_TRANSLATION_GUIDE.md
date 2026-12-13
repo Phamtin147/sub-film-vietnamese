@@ -89,7 +89,10 @@
 * **Kẻ bí ẩn (*Villain* - Tập 8)**: Đồng minh ngầm ngang hàng với Rinne và Clown, chuyên "gieo hạt giống" tạo Masquerader suốt hai năm qua (coi Mok — *Kẻ Đeo Mặt Nạ Khói* — là "mầm cây" quan trọng trong kế hoạch, còn Tina là hạt giống đã héo úa). Xưng hô với Rinne: `Tôi - Cậu / Bạn hiền`; Rinne gọi `Ngươi`.
 * **Bornarte (Mặt Nạ Võ Thần - Tiết lộ tên thật ở Tập 9)**: Tên thật của **Mặt Nạ Võ Thần** do Aries gọi (*"Bornarte"*), được Aries khẳng định là kẻ chiến đấu mạnh nhất trong số các anh em mặt nạ cấp độ 4 do Gaston Roux chế tác.
 * **Noakyard (Tập 9)**: Thành phố nơi vài nghìn cư dân đột ngột mất tích vài năm trước do bàn tay Rinne, để lại tin đồn người chết có dấu ấn kỳ lạ trên mặt lang thang mỗi đêm như thây ma không hồn.
-* **Khoảng Không Giữa Sinh Và Tử / Các Cánh Cổng (`Cổng số 4`, `12`, `13`, `17`, `28`, `34`, `35`, `47`, `52`, `66`, `107`, `Song Cổng số 72, 73`)**: Không gian cõi chết không có thức ăn nơi Rinne giam hãm dân thị trấn Iris và thực hiện *Nghi thức Khai dẫn (Ritual of Induction)*.
+* **Khoảng Không Giữa Sinh Và Tử / Các Cánh Cổng (`Cổng số 4`, `12`, `13`, `17`, `28`, `34`, `35`, `47`, `52`, `66`, `107`, `Song Cổng số 72, 73`, `312`, `517`, `618`, `726`, `1.012`, `1.219`, `3.021`, `3.121`, `4.171`)**: Không gian cõi chết không có thức ăn nơi Rinne giam hãm dân thị trấn Iris và thực hiện *Nghi thức Khai dẫn (Ritual of Induction)*.
+* **Cổng Số 0 (*Gate Zero*) & Tử Thần (Tập 10)**: Lá bài tẩy tối hậu của Rinne & Aries, nằm bên kia *Khoảng Không Giữa Sinh Và Tử* (nơi không tồn tại khoảng cách hay thời gian), đổi một vật hiến tế lấy cái chết tuyệt đối của kẻ khác bằng "thứ ánh sáng mang tên cái chết" đưa mục tiêu quy về hư vô; tuy nhiên **Mặt Nạ Võ Thần (*Bornarte*)** sau khi tiến hóa sang hình thái mới (chiến giáp đỏ, tuyệt kỹ *Bạt Đao*) đã đủ sức phá vỡ cả Tử Thần Số 0.
+* **Cha của Rinne (*Rinne Dad* - Tập 10)**: Xuất hiện trong hồi ức tuổi thơ của Rinne (*"Lớn lên con muốn trở thành người thế nào?"*).
+* **Kết cục của Zent / Rayen (Tập 10)**: Tiết lộ **Mặt Nạ Nhện** (*Mask of the Spider*) từng là kiệt tác thời học việc của Zent được sư phụ Gaston khen ngợi. Zent thực chất đã chết đau đớn sau thảm sát của Võ Thần và sống lại từ cõi chết (*"Kẻ đã chết thì không sợ cái chết đâu!"*) vì lòng căm hận Peru, nhưng hận thù dần nguội lạnh theo thời gian; Zent liều mình ghì chặt Võ Thần gọi tỉnh Peru, tha thứ cho em và tan biến thanh thản.
 
 ---
 
@@ -132,7 +135,11 @@
 | **Peru (nhỏ) / Kanna** | **Zent / Tannan / Nhóm bạn** | Tớ | Cậu / Zent / Tannan | Bạn đồng môn cùng xưởng. |
 | **Akane** | **Peru / Kanna** | Chị | Em / Hai đứa | Người chị dịu dàng chăm sóc lũ trẻ; Peru trưởng thành vẫn gọi **chị Akane - em**. |
 | **Akane** | **Necro / Khách lạ (Mok, Sona)** | Tôi | Anh Necro / Hai người | Lịch sự, kính trọng trong giáo phái (*"À ừm, tôi có chồng rồi ạ"*). |
-| **Rinne** | **Peru (trong mơ)** | Tôi | Cậu | Điềm đạm, từng trải, tỏ ra thấu hiểu nỗi ân hận của Peru. |
+| **Rinne** | **Peru (trong mơ / yếu lòng)** | Tôi | Cậu | Điềm đạm, từng trải, tỏ ra thấu hiểu nỗi ân hận của Peru (khi giao chiến dùng `Ta - Ngươi`). |
+| **Peru** | **Rinne** | Tôi / Ta | Anh / Ngươi | Trong mơ & lúc đưa tay cứu Rinne: `Tôi - Anh`; khi đối đầu phẫn nộ: `Ta - Ngươi`. |
+| **Cha của Rinne** | **Rinne** | Cha | Con / Rinne à | Tình phụ tử dịu dàng trong hồi ức tuổi thơ. |
+| **Rayen -> Zent** | **Peru** | Tao -> Anh | Mày / Peru / Đồ mít ướt | Khi mang oán hận dưới danh phận Rayen: `Tao - Mày`; khi buông bỏ hận thù trở lại là Zent: `Anh - Mày`. |
+| **Peru** | **Zent (Rayen)** | Em | Anh / Anh Zent | Tôn kính, ân hận sâu sắc với sư huynh từ thuở nhỏ tại xưởng Gaston. |
 | **Rinne** | **Lũ côn đồ (Punk A/B/C)** | Ta | Các ngươi | Lạnh lùng, khinh miệt đám cặn bã. |
 | **Rayen / Necro** | **Rinne** | Tôi / Chúng tôi | Ngài Rinne | Tôn kính thủ lĩnh giáo phái. |
 | **Mặt Nạ Vong Linh (*Aries*)** | **Rinne** | Tôi | Rinne / Bạn thân | Đồng điệu tư tưởng hủy diệt nhân loại, xưng hô bình đẳng đầy thân thiết. |
