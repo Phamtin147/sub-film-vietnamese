@@ -53,9 +53,11 @@
 11. **Mei (メイ)**:
    - *Vai trò*: Hầu gái người máy (Maidroid) do Hiro tự thiết kế và đặt mua trên Cierra III (tóc đen dài kiểu Victoria, đeo kính, tính cách kuudere).
    - *Xưng hô*: `Tôi / Em - Chủ nhân` (`Chào buổi sáng, thưa Chủ nhân.`).
-12. **Eugen (オイゲン)**:
-   - *Vai trò*: Sĩ quan / Chỉ huy phe địch truy lùng Chris, điều động Hạm đội Hủy diệt tới Cierra III.
-   - *Xưng hô*: Giọng báo cáo quân sự lạnh lùng (`Chúng ta - chúng`).
+12. **Đại tá Eugen Herasmus & Thiếu tá Romando Kestrel (Tập 09, 11)**:
+   - **Eugen Herasmus**: Đại tá phe địch trung thành với Balthazar Dalenwald, chỉ huy Thiết giáp hạm **Vestall**, tự sát sau khi bại trận (`Ta - Các ngươi`).
+   - **Romando Kestrel**: Hạm phó (Thiếu tá) Thiết giáp hạm **Vestall**, tiếp quản chỉ huy và đầu hàng Thiếu tá Serena (`Tôi / Chúng tôi - Ngài`).
+13. **Lễ tân xưởng Tập đoàn Công nghiệp Orient (Tập 11)**:
+   - Người máy lễ tân tại chi nhánh trực thuộc của **Orient Industry** trên Cierra Prime, thực dụng và thẳng thắn (`Tôi - Quý khách / Anh`).
 
 ---
 
@@ -97,6 +99,10 @@
 - **Mass Driver**: Pháo phóng khối / Máy phóng khối lượng (dùng vận chuyển hàng hóa, lực lượng an ninh và oanh kích kẻ xâm nhập)
 - **Arein**: Arein (nơi có nhà máy thịt nuôi cấy)
 - **Extermination Fleet**: Hạm đội Hủy diệt
+- **Pelican IV / Lestarius / Vestall**: Tàu mồi *Pelican IV* / Chiến hạm *Lestarius* (của Thiếu tá Serena) / Thiết giáp hạm *Vestall* (của Đại tá Eugen)
+- **Orient Industry / Belbellum Federation**: Tập đoàn Công nghiệp Orient / Liên Bang Belbellum
+- **Gold Star (First-Class Cross-Star Medal) / Platinum Rank**: Sao Vàng (Huân chương Thập Tự Tinh Hạng Nhất) / Hạng Bạch Kim
+- **Power Armor / Beam Weapons / ECM / Torpedoes**: Giáp Chiến Đấu / Vũ Khí Chùm Tia / Gây Nhiễu Điện Tử (ECM) / Ngư Lôi
 
 ---
 

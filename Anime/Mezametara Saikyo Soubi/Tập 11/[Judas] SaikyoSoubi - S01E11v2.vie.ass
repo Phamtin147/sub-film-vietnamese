@@ -1,0 +1,379 @@
+﻿[Script Info]
+Title: Vietnamese Fansub by Amtia(NOFACE)
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+ScaledBorderAndShadow: yes
+Video Aspect Ratio: 0
+Video Zoom: 8
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,21,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0.6,2,10,10,18,1
+Style: DefaultItalics,Segoe UI,21,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0.6,2,10,10,18,1
+Style: DefaultTop,Segoe UI,21,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0.6,8,10,10,18,1
+Style: DefaultItalicsTop,Segoe UI,21,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0.6,8,10,10,18,1
+Style: DefaultOverlap,Segoe UI,21,&H00FFFFFF,&H000000FF,&H004E4E4F,&H004E4E4F,0,0,0,0,100,100,0,0,1,1.3,0.6,2,10,10,18,1
+Style: Flashback,Segoe UI,21,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,1.3,0.6,2,10,10,18,1
+Style: FlashbackItalics,Segoe UI,21,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,1.3,0.6,2,10,10,18,1
+Style: FlashbackTop,Segoe UI,21,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,1.3,0.6,8,20,20,18,1
+Style: FlashbackItalicsTop,Segoe UI,21,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,1.3,0.6,8,10,10,18,1
+Style: Narration,Segoe UI,21,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,1.3,0.6,2,10,10,18,1
+Style: Signs,Segoe UI,17,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,30,30,10,1
+Style: Credits,Segoe UI,21,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0.6,8,30,30,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.72,0:00:05.40,Default,HIRO,0,0,0,,Không phát hiện bất thường nào với mồi nhử—\Nà không, tàu hộ tống Pelican IV.
+Dialogue: 0,0:00:05.86,0:00:10.22,Default,HIRO,0,0,0,,Với tiến độ này, chúng ta sẽ nâng cấp cho Mei\Nsớm hơn dự kiến đấy.
+Dialogue: 0,0:00:10.61,0:00:15.86,Default,MEI,0,0,0,,Vâng. Một khi hoàn tất nâng cấp,\Nngoài việc chăm lo sinh hoạt hằng ngày,
+Dialogue: 0,0:00:15.86,0:00:18.91,Default,MEI,0,0,0,,tôi còn có thể phục vụ ngài trên mọi phương diện,\Nkể cả tình huống khẩn cấp,
+Dialogue: 0,0:00:18.91,0:00:21.50,Default,MEI,0,0,0,,bảo vệ hộ vệ và chiến tranh thông tin.
+Dialogue: 0,0:00:21.50,0:00:23.03,Default,HIRO,0,0,0,,Nghe yên tâm đấy.
+Dialogue: 0,0:00:23.03,0:00:26.72,Default,HIRO,0,0,0,,Dù vậy, tôi không nghĩ chúng ta sẽ phải\Nlo chuyện chiến đấu trong một thời gian đâu.
+Dialogue: 0,0:00:28.16,0:00:32.88,Default,HIRO,0,0,0,,Chúng ta đang có cả một đội vệ sĩ đáng tin cậy\Nlặng lẽ bám theo phía sau mà.
+Dialogue: 0,0:00:33.35,0:00:37.72,Default,MEI,0,0,0,,Thưa Chủ nhân, tôi nghe nói ngài đã đề xuất\Nchiến lược cải trang tàu quân sự Đế quốc
+Dialogue: 0,0:00:37.72,0:00:43.12,Default,MEI,0,0,0,,thành tàu buôn làm mồi nhử để\Ntiêu diệt hải tặc không gian.
+Dialogue: 0,0:00:43.63,0:00:48.05,Default,MEI,0,0,0,,Ngài có mối quan hệ với quân đội Đế quốc phải không ạ?
+Dialogue: 0,0:00:48.05,0:00:50.74,Default,HIRO,0,0,0,,Ừ, do một sự trùng hợp kỳ lạ thôi.
+Dialogue: 0,0:00:50.74,0:00:54.20,Default,MEI,0,0,0,,Và tôi cũng chưa từng thấy con tàu nào như Krishna trước đây.
+Dialogue: 0,0:00:54.36,0:00:57.89,Default,HIRO,0,0,0,,Phải, chuyện đó cũng có lý do cả.
+Dialogue: 0,0:00:57.89,0:00:58.97,Default,HIRO,0,0,0,,Ừm, Mei?
+Dialogue: 0,0:00:58.97,0:01:01.91,Default,MEI,0,0,0,,Dù bị mất trí nhớ, chỉ trong một thời gian ngắn\Nngài đã có thể
+Dialogue: 0,0:01:01.91,0:01:04.65,Default,MEI,0,0,0,,xây dựng mối quan hệ tốt đẹp với\Nquân đội Đế quốc,
+Dialogue: 0,0:01:04.65,0:01:06.87,Default,MEI,0,0,0,,nghĩ ra một chiến lược hiệu quả,
+Dialogue: 0,0:01:06.87,0:01:10.61,Default,MEI,0,0,0,,và sở hữu một con tàu hoàn toàn không tồn tại\Ntrong kho dữ liệu Trí tuệ Máy của tôi.
+Dialogue: 0,0:01:10.61,0:01:12.85,Default,HIRO,0,0,0,,M-Mei? Này, cô Mei?
+Dialogue: 0,0:01:12.85,0:01:15.47,Default,MEI,0,0,0,,Tôi muốn biết thêm về ngài, thưa Chủ nhân.
+Dialogue: 0,0:01:15.47,0:01:19.31,DefaultItalics,HIRO/ID,0,0,0,,Đúng là tò mò y hệt những gì người ta\Nvẫn nghĩ về một AI.
+Dialogue: 0,0:01:19.31,0:01:20.89,Default,MEI,0,0,0,,Thưa Chủ nhân.
+Dialogue: 0,0:01:21.58,0:01:25.38,Default,MEI,0,0,0,,Tôi nắm toàn quyền kiểm soát đối với\Nmọi dữ liệu trong bộ nhớ của mình.
+Dialogue: 0,0:01:25.38,0:01:29.28,Default,MEI,0,0,0,,Tôi tuyệt đối sẽ không bao giờ tiết lộ bí mật của ngài.
+Dialogue: 0,0:01:29.91,0:01:35.57,DefaultItalics,HIRO/ID,0,0,0,,Nếu muốn phát huy tối đa năng lực của Mei,\Ncô ấy nên biết rõ tình cảnh của mình.
+Dialogue: 0,0:01:37.46,0:01:39.68,Default,HIRO,0,0,0,,Chuyện tôi sắp kể chỉ là bí mật giữa hai ta thôi đấy.
+Dialogue: 0,0:01:43.08,0:01:49.03,Default,MEI,0,0,0,,Tôi đã hiểu. Với ngài,\Nđây là thế giới bước ra từ một trò chơi.
+Dialogue: 0,0:01:49.03,0:01:51.26,Default,HIRO,0,0,0,,Theo góc nhìn của tôi thì đúng là vậy.
+Dialogue: 0,0:01:51.70,0:01:55.11,Default,MEI,0,0,0,,Liệu có thể giải thích chuyện này bằng Giả thuyết Mô phỏng không?
+Dialogue: 0,0:01:55.11,0:01:56.36,Default,MEI,0,0,0,,Để làm được điều đó cần...
+Dialogue: 0,0:01:56.36,0:01:57.06,Default,HIRO,0,0,0,,Mei?
+Dialogue: 0,0:01:57.32,0:02:00.35,Default,MEI,0,0,0,,Năng lực tính toán đủ sức kiến tạo cả một thế giới—
+Dialogue: 0,0:02:00.35,0:02:04.13,Default,MEI,0,0,0,,một xác suất thiên văn vượt xa\Nkhả năng của Trí tuệ Máy.
+Dialogue: 0,0:02:04.13,0:02:08.78,Default,MEI,0,0,0,,Thực tế ảo, vật chất hóa,\Nthế giới song song, hư cấu và hiện thực...
+Dialogue: 0,0:02:07.88,0:02:09.65,DefaultTop,HIRO,0,0,0,,Mei, dừng lại.
+Dialogue: 0,0:02:10.04,0:02:11.76,Default,MEI,0,0,0,,Xin thứ lỗi.
+Dialogue: 0,0:02:11.76,0:02:15.24,Default,MEI,0,0,0,,Đó là một luận đề quá đỗi thú vị\Nđối với một Trí tuệ Máy.
+Dialogue: 0,0:02:15.24,0:02:16.70,Default,HIRO,0,0,0,,Ừ, chắc vậy.
+Dialogue: 0,0:02:16.70,0:02:18.87,Default,MEI,0,0,0,,Ngài không thấy tò mò sao ạ?
+Dialogue: 0,0:02:18.87,0:02:23.54,Default,HIRO,0,0,0,,Đúng hơn là tôi thấy nghĩ về nó cũng chẳng ích gì.
+Dialogue: 0,0:02:23.54,0:02:25.67,Default,HIRO,0,0,0,,Đằng nào cũng đâu có tìm ra câu trả lời.
+Dialogue: 0,0:02:25.67,0:02:27.84,Default,HIRO,0,0,0,,May mắn là tôi cũng chẳng ngại sống ở thế giới này.
+Dialogue: 0,0:02:27.84,0:02:32.34,Default,HIRO,0,0,0,,Tôi còn có Mimi và Elma nữa,\Nnên tôi sẽ sống thật tự do với tư cách Thuyền trưởng Hiro.
+Dialogue: 0,0:02:32.89,0:02:34.54,Default,HIRO,0,0,0,,Nói chung kế hoạch là như vậy.
+Dialogue: 0,0:02:34.93,0:02:37.45,Default,MEI,0,0,0,,Xin tuân mệnh, thưa Chủ nhân.
+Dialogue: 1,0:04:03.72,0:04:05.72,Signs,TITLE,0,0,0,,{\an7\fad(1359,308)\bord2\fnSegoe UI\b1\c&HFFFF91&\3c&HF8C034&\blur1\pos(200,262)\frz14.71\4c&HFFFC65&\shad2}Chuyển sinh thành Lính Đánh Thuê Vũ Trụ:\NThức Tỉnh Cùng Chiến Hạm Tối Thượng!
+Dialogue: 0,0:04:05.35,0:04:07.97,Signs,TITLE,0,0,0,,{\an7\fad(396,1)\bord2\fnSegoe UI\b1\c&HF6FAFE&\3c&HA46B01&\frz14.71\pos(200,262)\4c&H00DFE2&\shad2}Chuyển sinh thành {\c&H00ECF6&\3c&H0D0812&}Lính Đánh Thuê Vũ Trụ:\N{\c&HFEFDFB&\3c&HAFA7A8&}Thức Tỉnh Cùng {\c&HFFFDFB&\3c&HC77F00&}Chiến Hạm Tối Thượng!
+Dialogue: 0,0:04:09.17,0:04:10.72,DefaultItalics,SERENA,0,0,0,,Chẳng phải chuyện này là lỗi của anh sao?
+Dialogue: 0,0:04:10.72,0:04:12.17,Default,HIRO,0,0,0,,Tôi có làm gì sai đâu.
+Dialogue: 0,0:04:12.23,0:04:16.52,Signs,EPTITLE,0,0,0,,{\fad(736,888)\fnSegoe UI\fs22\b0\c&HEBEBEB&\4c&H242424&\shad2\blur3\t(27,736,\blur0.2)\t(3072,3947,\blur3)\pos(92,16)}Tập Kích
+Dialogue: 0,0:04:12.61,0:04:17.33,DefaultItalics,SERENA,0,0,0,,Đám hải tặc không thèm bén mảng tới gần nữa\Nkể từ khi chúng tôi thuê anh hộ tống.
+Dialogue: 0,0:04:17.33,0:04:21.31,Default,HIRO,0,0,0,,Có khi chúng nhận ra cô đứng sau con tàu này rồi.
+Dialogue: 0,0:04:21.62,0:04:23.08,DefaultItalics,SERENA,0,0,0,,Không thể nào.
+Dialogue: 0,0:04:23.08,0:04:26.28,DefaultItalics,SERENA,0,0,0,,Tôi vừa mới đổi mã định danh tàu mấy hôm trước mà.
+Dialogue: 0,0:04:26.28,0:04:28.55,Default,ELMA,0,0,0,,Cô ta vừa thú nhận chuyện điên rồ gì thế.
+Dialogue: 0,0:04:28.55,0:04:30.19,Default,MIMI,0,0,0,,Điên rồ sao ạ?
+Dialogue: 0,0:04:30.19,0:04:34.01,Default,ELMA,0,0,0,,Mỗi con tàu đều được cấp một mã định danh duy nhất.
+Dialogue: 0,0:04:34.01,0:04:36.45,Default,ELMA,0,0,0,,Không có hai con tàu nào trùng mã nhau,
+Dialogue: 0,0:04:36.45,0:04:39.74,Default,ELMA,0,0,0,,và luật Đế quốc nghiêm cấm tuyệt đối\Nmọi hành vi tự ý thay đổi mã tàu.
+Dialogue: 0,0:04:39.94,0:04:42.79,Default,MIMI,0,0,0,,Hả? C-Chẳng lẽ bọn em không nên nghe thấy chuyện đó sao?
+Dialogue: 0,0:04:42.79,0:04:44.24,Default,MIMI,0,0,0,,Khoan đã, Chris...
+Dialogue: 0,0:04:44.24,0:04:45.62,Default,MIMI,0,0,0,,Chơi ăn gian thế không được đâu, Chris!
+Dialogue: 0,0:04:45.62,0:04:48.36,Default,MIMI,0,0,0,,Cậu không thể giả vờ như mỗi mình cậu\Nkhông nghe thấy được đâu!
+Dialogue: 0,0:04:51.71,0:04:53.34,Default,MIMI,0,0,0,,Thiết bị đánh chặn không gian!
+Dialogue: 0,0:04:55.16,0:04:56.76,DefaultItalics,SERENA,0,0,0,,Cầm chân chúng trong năm phút.
+Dialogue: 0,0:04:56.76,0:04:58.11,Default,HIRO,0,0,0,,Rõ, thưa chỉ huy.
+Dialogue: 0,0:04:59.15,0:05:02.49,Default,HIRO,0,0,0,,Mimi, chuyển radar sang chế độ cận chiến.
+Dialogue: 0,0:05:02.49,0:05:05.18,Default,HIRO,0,0,0,,Đồng thời kết nối liên lạc với tàu Pelican IV.
+Dialogue: 0,0:05:05.48,0:05:09.48,Default,HIRO,0,0,0,,Elma, kẻ địch sẽ tấn công ngay khi\Nchúng ta thoát ra không gian thường.
+Dialogue: 0,0:05:09.48,0:05:11.15,Default,HIRO,0,0,0,,Cô phụ trách hệ thống phòng thủ nhé.
+Dialogue: 0,0:05:11.15,0:05:12.62,Default,MIMI,0,0,0,,V-Vâng ạ.
+Dialogue: 0,0:05:12.62,0:05:13.96,Default,ELMA,0,0,0,,Rõ, thưa Thuyền trưởng.
+Dialogue: 0,0:05:14.77,0:05:16.91,Default,MEI,0,0,0,,Tôi xin lỗi vì đã đến trễ.
+Dialogue: 0,0:05:16.91,0:05:20.06,Default,HIRO,0,0,0,,Không sao. Vào ngay vị trí an toàn đi.
+Dialogue: 0,0:05:20.06,0:05:22.12,Default,MEI,0,0,0,,Đã rõ.
+Dialogue: 0,0:05:22.94,0:05:24.68,DefaultItalics,CAPTAIN,0,0,0,,Đây là tàu Pelican IV.
+Dialogue: 0,0:05:24.68,0:05:26.09,DefaultItalics,CAPTAIN,0,0,0,,Xin chỉ thị của ngài, Thuyền trưởng Hiro?
+Dialogue: 0,0:05:26.36,0:05:30.73,Default,HIRO,0,0,0,,Đừng chống lại thiết bị đánh chặn.\NTắt động cơ tốc độ ánh sáng ngay.
+Dialogue: 0,0:05:30.73,0:05:33.66,Default,HIRO,0,0,0,,Sau đó tập trung toàn lực phòng thủ và rút lui.
+Dialogue: 0,0:05:33.66,0:05:35.38,Default,HIRO,0,0,0,,Quân tiếp viện sẽ có mặt trong năm phút.
+Dialogue: 0,0:05:35.38,0:05:36.43,DefaultItalics,CAPTAIN,0,0,0,,Rõ.
+Dialogue: 0,0:05:36.70,0:05:39.53,Default,MIMI,0,0,0,,Mười một chiến hạm không rõ danh tính.
+Dialogue: 0,0:05:39.53,0:05:40.40,Default,MIMI,0,0,0,,Cái gì cơ?
+Dialogue: 0,0:05:40.62,0:05:41.74,Default,HIRO,0,0,0,,Có chuyện gì thế?
+Dialogue: 0,0:05:41.74,0:05:44.72,Default,MIMI,0,0,0,,Hai chiếc thuộc lớp Tuần dương hạm.
+Dialogue: 0,0:05:44.72,0:05:46.86,Default,MIMI,0,0,0,,Và một chiếc thuộc lớp Thiết giáp hạm.
+Dialogue: 0,0:05:46.86,0:05:49.28,Default,ELMA,0,0,0,,Đúng là câu được một con cá quá cỡ rồi.
+Dialogue: 0,0:05:49.28,0:05:53.90,Default,HIRO,0,0,0,,Ngay khi vào không gian thường, tung mồi nhiễu,\Npháo sáng và gây nhiễu điện tử ngay.
+Dialogue: 0,0:05:53.90,0:05:54.95,Default,ELMA,0,0,0,,Rõ, thưa Thuyền trưởng.
+Dialogue: 0,0:05:54.95,0:05:56.42,Default,MIMI,0,0,0,,Đang tiến vào không gian thường.
+Dialogue: 0,0:05:56.42,0:05:58.87,Default,HIRO,0,0,0,,Tôi sẽ tăng tốc hết cỡ!\NCẩn thận đừng để cắn trúng lưỡi đấy!
+Dialogue: 0,0:06:03.62,0:06:04.77,Default,HIRO,0,0,0,,Chà chà!
+Dialogue: 0,0:06:05.98,0:06:08.88,Default,HIRO,0,0,0,,Không thèm cảnh cáo một câu? Đúng là không nương tay chút nào.
+Dialogue: 0,0:06:12.80,0:06:17.27,Default,HIRO,0,0,0,,Lũ hải tặc ta chạm trán trước kỳ nghỉ\Ncũng dùng đúng chiêu này. Nhàm chán thật.
+Dialogue: 0,0:06:17.51,0:06:21.68,Default,ELMA,0,0,0,,Nhưng hỏa lực lần này chẳng đùa được đâu\Nso với lần trước.
+Dialogue: 0,0:06:21.68,0:06:25.24,Default,ELMA,0,0,0,,Chúng không phải tàu quân sự lỗi thời,\Nmà toàn là mẫu chiến hạm đời mới nhất.
+Dialogue: 0,0:06:25.24,0:06:27.67,Default,HIRO,0,0,0,,Nghĩa là... Đùa chắc?
+Dialogue: 0,0:06:27.67,0:06:29.40,Default,HIRO,0,0,0,,Tôi không biết bọn chúng có dây mơ rễ má gì,
+Dialogue: 0,0:06:29.40,0:06:32.57,Default,HIRO,0,0,0,,nhưng lôi hẳn quân đội chính quy vào chuyện này\Nthì đúng là quá trơ trẽn rồi.
+Dialogue: 0,0:06:32.99,0:06:35.29,DefaultItalics,CHRIS/ID,0,0,0,,Ông ta quyết tâm bắt bằng được mình đến thế sao?
+Dialogue: 0,0:06:42.07,0:06:43.58,Default,HIRO,0,0,0,,Lần này thì gặp rắc rối to rồi.
+Dialogue: 0,0:06:43.58,0:06:48.33,Default,HIRO,0,0,0,,Ngay cả khiên năng lượng của Krishna cũng\Nkhông chịu nổi pháo chính của Thiết giáp hạm đâu.
+Dialogue: 0,0:06:48.33,0:06:50.76,Default,MIMI,0,0,0,,V-Vậy ta phải làm sao bây giờ ạ?
+Dialogue: 0,0:06:50.76,0:06:52.75,Default,HIRO,0,0,0,,Chỉ còn duy nhất một cách {\i1}có thể{\i0} làm thôi.
+Dialogue: 0,0:06:58.88,0:07:01.00,Default,MIMI,0,0,0,,Chúng ta lao thẳng vào đội hình chúng sao?!
+Dialogue: 0,0:07:01.00,0:07:05.98,Default,HIRO,0,0,0,,Giữ khoảng cách với một đối thủ to lớn\Nvà hỏa lực mạnh là chuyện ngu ngốc, nên...
+Dialogue: 0,0:07:06.47,0:07:08.46,Default,HIRO,0,0,0,,đây là lựa chọn duy nhất của ta!
+Dialogue: 0,0:07:27.81,0:07:30.29,Default,MIMI,0,0,0,,A-Anh đã từng làm trò này trước đây rồi đúng không ạ?
+Dialogue: 0,0:07:30.29,0:07:32.08,Default,ELMA,0,0,0,,Cách lái tàu của cậu vẫn điên rồ như mọi khi.
+Dialogue: 0,0:07:32.08,0:07:33.34,Default,HIRO,0,0,0,,Đừng có gọi là điên rồ.
+Dialogue: 0,0:07:33.34,0:07:34.88,Default,HIRO,0,0,0,,Chúng ta sẽ vô hiệu hóa khẩu pháo chính đó,
+Dialogue: 0,0:07:34.88,0:07:38.51,Default,HIRO,0,0,0,,rồi dùng chính Thiết giáp hạm làm lá chắn\Nđể xử gọn mấy chiếc còn lại lúc chúng bó tay.
+Dialogue: 0,0:07:40.85,0:07:43.95,Default,HIRO,0,0,0,,Chúng không thèm quan tâm sao? Chuyện gì thế này?
+Dialogue: 0,0:07:52.22,0:07:54.00,DefaultItalics,EUGEN,0,0,0,,Tập trung hỏa lực.
+Dialogue: 0,0:07:54.00,0:07:56.95,DefaultItalics,EUGEN,0,0,0,,Cứ tiếp tục khai hỏa cho đến khi\Nkhiên của tàu địch quá tải!
+Dialogue: 0,0:07:56.95,0:07:58.32,Default,ALL,0,0,0,,Cái gì?!
+Dialogue: 0,0:07:58.32,0:08:00.20,Default,HIRO,0,0,0,,Mei, là cô làm sao?
+Dialogue: 0,0:08:00.42,0:08:03.87,Default,MEI,0,0,0,,Vâng. Tôi vừa chặn thu tín hiệu liên lạc của địch.
+Dialogue: 0,0:08:03.87,0:08:08.16,Default,MEI,0,0,0,,Tôi xin lỗi. Chưa được nâng cấp thì\Ntôi chỉ làm được tới mức này thôi.
+Dialogue: 0,0:08:08.16,0:08:10.81,DefaultItalicsTop,EUGEN,0,0,0,,Nếu chúng không chịu di chuyển thì càng có lợi cho ta.
+Dialogue: 0,0:08:08.40,0:08:12.17,Default,ELMA,0,0,0,,Làm được thế là quá đỉnh rồi.\NChúng ta đang đối đầu chiến hạm quân đội đấy, cô biết không?
+Dialogue: 0,0:08:10.81,0:08:13.14,DefaultItalicsTop,EUGEN,0,0,0,,Bắn hạ cả tàu Vestall nếu cần thiết.
+Dialogue: 0,0:08:12.17,0:08:16.38,Default,HIRO,0,0,0,,Tôi hóng xem {\i1}sau khi nâng cấp{\i0} cô còn làm được gì nữa đấy.
+Dialogue: 0,0:08:13.14,0:08:15.14,DefaultItalicsTop,SUBORDINATE,0,0,0,,Nhưng thưa Đại tá Eugen...
+Dialogue: 0,0:08:15.14,0:08:16.91,DefaultItalicsTop,EUGEN,0,0,0,,Ta ra lệnh cho ngươi thi hành.
+Dialogue: 0,0:08:17.16,0:08:18.84,Default,MIMI,0,0,0,,Thế còn công việc của em thì sao...
+Dialogue: 0,0:08:17.53,0:08:18.48,DefaultItalicsTop,SUBORDINATE,0,0,0,,Rõ, thưa Đại tá!
+Dialogue: 0,0:08:19.98,0:08:24.19,Default,HIRO,0,0,0,,Nói chuyện đúng kiểu quân nhân Đế quốc thứ thiệt.\NHắn sẵn sàng làm mọi thứ.
+Dialogue: 0,0:08:24.19,0:08:29.27,Default,CHRIS,0,0,0,,Thật ra, nhiều khả năng ông ta là một trong\Nnhững kẻ cuồng tín Balthazar trong quân đội.
+Dialogue: 0,0:08:29.27,0:08:32.78,Default,CHRIS,0,0,0,,Lòng trung thành của ông ta vốn không thuộc về quân đội.
+Dialogue: 0,0:08:32.99,0:08:37.74,Default,HIRO,0,0,0,,Hiểu rồi. Vậy với tư cách hiệp sĩ của em,\Nanh không thể để thua hắn được.
+Dialogue: 0,0:08:38.01,0:08:39.60,Default,ELMA,0,0,0,,Hiro, cậu định làm gì thế?
+Dialogue: 0,0:08:39.60,0:08:40.84,Default,HIRO,0,0,0,,Đổi kế hoạch.
+Dialogue: 0,0:08:40.84,0:08:44.20,Default,HIRO,0,0,0,,Nếu bám sát Thiết giáp hạm không còn tác dụng,\Nthì ta biến nó thành trận hỗn chiến vậy.
+Dialogue: 0,0:08:48.03,0:08:51.96,Default,HIRO,0,0,0,,Có là chiến hạm quân đội đi nữa,\Nnhưng ở cự ly này thì...
+Dialogue: 0,0:08:56.00,0:09:00.81,Default,HIRO,0,0,0,,Và sau đây là bản tin thời tiết vũ trụ:\NDự báo sẽ có mưa rào dày đặc rải rác.
+Dialogue: 0,0:09:00.81,0:09:02.35,Default,HIRO,0,0,0,,Kiểu kiểu thế đấy.
+Dialogue: 0,0:09:02.67,0:09:05.27,Default,MIMI,0,0,0,,Hiro-sama, Thiết giáp hạm địch đang\Nkhai hỏa pháo chính!
+Dialogue: 0,0:09:07.19,0:09:11.51,Default,ELMA,0,0,0,,Cậu dùng khiên của ta làm chệch hướng đạn\Nđể chúng tự bắn lẫn nhau sao?
+Dialogue: 0,0:09:11.51,0:09:12.42,Default,ELMA,0,0,0,,Cậu đúng là—
+Dialogue: 0,0:09:12.42,0:09:15.53,Default,HIRO,0,0,0,,Thấy sao hả Elma? Tôi biết cô đang thèm xem\Nthêm mấy pha lái tàu điên rồ của tôi lắm mà!
+Dialogue: 0,0:09:15.53,0:09:17.96,Default,ELMA,0,0,0,,Còn lâu nhé!\NVà đừng có tự nhận mình điên rồ nữa!
+Dialogue: 0,0:09:17.96,0:09:19.09,Default,MEI,0,0,0,,Thật thú vị.
+Dialogue: 0,0:09:19.09,0:09:20.11,Default,ELMA,0,0,0,,Ta bị bao vây rồi!
+Dialogue: 0,0:09:20.11,0:09:22.69,Default,HIRO,0,0,0,,Không sao. Ta đã câu đủ thời gian cần thiết rồi.
+Dialogue: 0,0:09:22.69,0:09:24.79,Default,HIRO,0,0,0,,Quân tiếp viện tới rồi kia kìa.
+Dialogue: 0,0:09:25.09,0:09:27.76,DefaultItalics,SERENA,0,0,0,,Gửi các chiến hạm Đế quốc\Nđang tham chiến:
+Dialogue: 0,0:09:28.56,0:09:32.36,Default,SERENA,0,0,0,,Đây là Đơn vị Săn Hải Tặc Đế Quốc.
+Dialogue: 0,0:09:32.75,0:09:36.11,Default,SERENA,0,0,0,,Các người bị tình nghi vi phạm nghiêm trọng\Nkỷ luật quân đội.
+Dialogue: 0,0:09:36.50,0:09:40.23,DefaultItalics,SERENA,0,0,0,,Lập tức ngừng mọi hành động chiến đấu\Nvà tắt động cơ ngay.
+Dialogue: 0,0:09:40.44,0:09:43.04,Default,HIRO,0,0,0,,Thế là có chút thời gian thở phào rồi.
+Dialogue: 0,0:09:43.04,0:09:45.38,DefaultItalics,EUGEN,0,0,0,,Khai hỏa tự do toàn bộ vũ khí.
+Dialogue: 0,0:09:45.38,0:09:49.30,DefaultItalics,EUGEN,0,0,0,,Nhắm bắn tất cả các tàu trong khu vực!
+Dialogue: 0,0:09:49.30,0:09:51.89,DefaultItalics,SUBORDINATES,0,0,0,,Rõ! Khai hỏa tự do toàn bộ vũ khí!
+Dialogue: 0,0:09:51.89,0:09:52.95,Default,HIRO,0,0,0,,Cái gì?!
+Dialogue: 0,0:09:56.83,0:09:57.65,Default,HIRO,0,0,0,,Khốn kiếp!
+Dialogue: 0,0:10:02.44,0:10:03.79,Default,HIRO,0,0,0,,Suýt chút nữa thì tiêu!
+Dialogue: 0,0:10:03.79,0:10:07.19,DefaultItalics,SERENA,0,0,0,,Kể từ giây phút này, ta tuyên bố chúng là quân phản loạn.
+Dialogue: 0,0:10:07.19,0:10:09.43,DefaultItalics,SERENA,0,0,0,,Toàn hạm đội, khai hỏa!
+Dialogue: 0,0:10:14.51,0:10:16.68,Default,HIRO,0,0,0,,Thế là có thể giao lại cho Thiếu tá Serena\Nxử lý...
+Dialogue: 0,0:10:16.68,0:10:19.97,Default,HIRO,0,0,0,,Ấy chà, xem ra không được rồi!
+Dialogue: 0,0:10:27.16,0:10:28.80,Default,ELMA,0,0,0,,Tính sao đây, Thuyền trưởng?
+Dialogue: 0,0:10:28.80,0:10:30.72,Default,ELMA,0,0,0,,Không dùng ngư lôi thì ta không bắn tới chúng đâu.
+Dialogue: 0,0:10:30.72,0:10:32.67,Default,HIRO,0,0,0,,Ngư lôi đắt đỏ lắm,\Nnên tôi chẳng muốn xài chút nào.
+Dialogue: 0,0:10:32.67,0:10:33.90,Default,HIRO,0,0,0,,Dù chúng có là phản loạn đi nữa,
+Dialogue: 0,0:10:33.90,0:10:36.91,Default,HIRO,0,0,0,,bắn chìm một Thiết giáp hạm Đế quốc\Nchắc sẽ gây thù chuốc oán lắm...
+Dialogue: 0,0:10:37.66,0:10:40.28,Default,HIRO,0,0,0,,Mimi, nối máy cho anh với Thiếu tá Serena.
+Dialogue: 0,0:10:42.16,0:10:48.33,Default,SERENA,0,0,0,,Tôi hiểu rồi. Anh muốn chúng tôi cho anh mượn sức mạnh.
+Dialogue: 0,0:10:48.33,0:10:51.91,DefaultItalics,HIRO,0,0,0,,Không, là bọn tôi cho cô mượn sức mới đúng.
+Dialogue: 0,0:10:51.91,0:10:56.56,DefaultItalics,HIRO,0,0,0,,Nếu được phép làm tới bến, bọn tôi đánh chìm cả\NThiết giáp hạm cũng được, nhưng cô chắc chứ?
+Dialogue: 0,0:10:56.56,0:10:59.09,DefaultItalics,HIRO,0,0,0,,Cái đó đắt tiền lắm đấy, phải không?
+Dialogue: 0,0:11:10.06,0:11:12.30,Default,SERENA,0,0,0,,Anh đúng là một gã ranh ma.
+Dialogue: 0,0:11:12.72,0:11:14.35,Default,SERENA,0,0,0,,Chuẩn bị pháo chính!
+Dialogue: 0,0:11:15.07,0:11:16.55,Default,SERENA,0,0,0,,Khai hỏa!
+Dialogue: 0,0:11:17.05,0:11:19.16,Default,MIMI,0,0,0,,Tàu Lestarius đang bắn pháo chính!
+Dialogue: 0,0:11:19.16,0:11:20.78,Default,HIRO,0,0,0,,Đúng thứ tôi đang chờ đây rồi!
+Dialogue: 0,0:11:20.78,0:11:23.82,Default,HIRO,0,0,0,,Thiết giáp hạm thì cứ để Thiết giáp hạm đối đầu!
+Dialogue: 0,0:11:25.24,0:11:27.73,Default,HIRO,0,0,0,,Mọi chuyện kết thúc rồi!
+Dialogue: 0,0:11:31.81,0:11:34.16,DefaultItalics,SERENA,0,0,0,,Lũ phản loạn kia, mau đầu hàng đi.
+Dialogue: 0,0:11:34.58,0:11:36.89,DefaultItalics,SERENA,0,0,0,,Đừng để thương vong thêm vô ích nữa.
+Dialogue: 0,0:11:37.30,0:11:41.88,DefaultItalics,ROMANDO,0,0,0,,Đây là Hạm phó, Thiếu tá Romando Kestrel\Ncủa Thiết giáp hạm Vestall.
+Dialogue: 0,0:11:41.88,0:11:44.89,DefaultItalics,ROMANDO,0,0,0,,Chúng tôi xin tuân theo mệnh lệnh của ngài.
+Dialogue: 0,0:11:45.19,0:11:47.93,DefaultItalics,SERENA,0,0,0,,Tốt. Hạm trưởng của các người đâu?
+Dialogue: 0,0:11:48.82,0:11:53.85,DefaultItalics,ROMANDO,0,0,0,,Đại tá Eugen Herasmus đã tự sát,\Nnên tôi đã tiếp quản quyền chỉ huy.
+Dialogue: 0,0:11:54.85,0:11:56.49,Default,HIRO,0,0,0,,Ông ta tự sát rồi sao?
+Dialogue: 0,0:11:56.81,0:12:00.15,Default,MIMI,0,0,0,,N-Nhưng thế là mọi chuyện kết thúc rồi, đúng không ạ?
+Dialogue: 0,0:12:00.15,0:12:03.40,Default,MIMI,0,0,0,,Sẽ không còn ai truy sát Chris nữa chứ?
+Dialogue: 0,0:12:03.40,0:12:08.36,Default,ELMA,0,0,0,,Ừ. Chị không nghĩ lão ta còn quân cờ nào\Nmạnh hơn cả quân đội chính quy nữa đâu.
+Dialogue: 0,0:12:08.36,0:12:13.33,Default,CHRIS,0,0,0,,Vâng. Chúng ta vẫn không được mất cảnh giác,\Nnhưng hiện tại chắc an toàn rồi.
+Dialogue: 0,0:12:17.13,0:12:22.01,Signs,TITLE,0,0,0,,{\fad(901,1)\fs12\fscx88\an7\bord1.5\fnSegoe UI\b1\c&HF6FAFE&\3c&HA46B01&\frz14.71\4c&H1FEEFA&\shad1.5\pos(462,274)}Chuyển sinh thành {\c&H00ECF6&\3c&H0D0812&}Lính Đánh Thuê Vũ Trụ:\N{\c&HFEFDFB&\3c&HAFA7A8&}Thức Tỉnh Cùng {\c&HFFFDFB&\3c&HC77F00&}Chiến Hạm Tối Thượng!
+Dialogue: 0,0:12:19.78,0:12:21.32,Default,HIRO,0,0,0,,Vụ đó khó chịu thật sự.
+Dialogue: 0,0:12:22.01,0:12:27.01,Signs,TITLE,0,0,0,,{\fs12\fscx88\an7\bord1.5\fnSegoe UI\b1\c&HF6FAFE&\3c&HA46B01&\frz14.71\4c&H1FEEFA&\shad1.5\pos(452,270)}Chuyển sinh thành {\c&H00ECF6&\3c&H0D0812&}Lính Đánh Thuê Vũ Trụ:\N{\c&HFEFDFB&\3c&HAFA7A8&}Thức Tỉnh Cùng {\c&HFFFDFB&\3c&HC77F00&}Chiến Hạm Tối Thượng!
+Dialogue: 0,0:12:27.27,0:12:31.64,DefaultItalics,HIRO/NA,0,0,0,,Trên đường tới Hệ Sao Dexar,\Nchúng tôi ghé lại thuộc địa Cierra Prime.
+Dialogue: 0,0:12:31.64,0:12:36.60,DefaultItalics,HIRO/NA,0,0,0,,Tôi giao cho Elma và Mimi lo việc tiếp tế,\Ncòn mình thì đi nâng cấp cho Mei.
+Dialogue: 0,0:12:36.98,0:12:38.68,Default,WOMAN,0,0,0,,Xin cảm ơn quý khách!
+Dialogue: 0,0:12:41.41,0:12:42.55,Default,HIRO,0,0,0,,Đáng sợ thật.
+Dialogue: 0,0:12:44.43,0:12:46.48,Default,MEI,0,0,0,,Có chuyện gì vậy ạ?
+Dialogue: 0,0:12:46.48,0:12:48.04,Default,HIRO,0,0,0,,À không có gì.
+Dialogue: 0,0:12:48.04,0:12:52.09,Default,HIRO,0,0,0,,Tôi chỉ nghĩ loài người giờ hết cửa\Nthoát khỏi vòng tay của Trí tuệ Máy rồi.
+Dialogue: 0,0:12:52.09,0:12:55.17,Default,MEI,0,0,0,,Chà, Tập đoàn Công nghiệp Orient\Nlà hãng sản xuất người máy
+Dialogue: 0,0:12:55.17,0:12:58.33,Default,MEI,0,0,0,,nắm giữ thị phần lớn nhất\Ntại Hệ Sao Cierra mà.
+Dialogue: 0,0:12:58.33,0:12:59.47,Default,HIRO,0,0,0,,Thật sao?
+Dialogue: 0,0:13:00.09,0:13:04.17,Default,RECEPTIONIST,0,0,0,,Chào mừng quý khách đến với xưởng trực thuộc\Ncủa Tập đoàn Công nghiệp Orient.
+Dialogue: 0,0:13:04.44,0:13:09.57,Default,RECEPTIONIST,0,0,0,,Quý khách đến theo lịch hẹn nâng cấp cho cô Mei đúng không ạ?
+Dialogue: 0,0:13:09.98,0:13:14.27,DefaultItalics,HIRO/ID,0,0,0,,Đến cả nhân viên lễ tân ở cửa hàng trực thuộc\Ncũng là người máy luôn.
+Dialogue: 0,0:13:14.27,0:13:16.93,Default,HIRO,0,0,0,,Quá trình nâng cấp mất bao lâu vậy?
+Dialogue: 0,0:13:16.93,0:13:22.47,Default,RECEPTIONIST,0,0,0,,Thật ra việc này giống cài đặt lại hơn\Nlà nâng cấp,
+Dialogue: 0,0:13:22.47,0:13:24.97,Default,RECEPTIONIST,0,0,0,,nên sẽ không mất nhiều thời gian đâu ạ.
+Dialogue: 0,0:13:24.97,0:13:26.16,Default,HIRO,0,0,0,,Cài đặt lại sao?
+Dialogue: 0,0:13:26.16,0:13:31.85,Default,MEI,0,0,0,,Vâng. Cơ thể hiện tại của tôi chỉ tái hiện\Nlại ngoại hình theo bản thiết kế
+Dialogue: 0,0:13:31.85,0:13:34.58,Default,MEI,0,0,0,,mà ngài đã phác thảo trên Cierra III thôi.
+Dialogue: 0,0:13:35.02,0:13:39.42,Default,MEI,0,0,0,,Khi cài đặt lại AI của tôi vào một\Ncơ thể mới đầy đủ thông số kỹ thuật,
+Dialogue: 0,0:13:39.92,0:13:44.18,Default,MEI,0,0,0,,tôi sẽ trở thành Mei Hoàn Hảo,\Nmột phiên bản vượt trội hơn nữa của chính mình.
+Dialogue: 0,0:13:44.18,0:13:45.74,Default,HIRO,0,0,0,,Ừ, chắc vậy.
+Dialogue: 0,0:13:49.93,0:13:53.01,Default,RECEPTIONIST,0,0,0,,Vâng, mọi thứ đã hoàn tất rồi ạ.
+Dialogue: 0,0:13:53.01,0:13:54.65,Default,HIRO,0,0,0,,Nhanh thật đấy.
+Dialogue: 0,0:13:55.51,0:13:59.73,Default,HIRO,0,0,0,,Nhìn bên ngoài vẫn y hệt, nhưng không hiểu sao\Nkhí chất của cô lại đáng gờm hơn hẳn.
+Dialogue: 0,0:14:00.00,0:14:03.55,Default,MEI,0,0,0,,Ngài cảm nhận được sức mạnh tiềm ẩn trong tôi sao?
+Dialogue: 0,0:14:03.55,0:14:06.10,Default,MEI,0,0,0,,Sự gắn kết giữa Chủ nhân và Hầu gái của hai ta\Nthật sự vô cùng uy nghiêm.
+Dialogue: 0,0:14:06.10,0:14:07.70,Default,HIRO/ID,0,0,0,,Cô ấy thích cái dáng đứng đó lắm à?
+Dialogue: 0,0:14:07.70,0:14:10.72,Default,RECEPTIONIST,0,0,0,,Cơ thể cô ấy được chế tạo theo đúng thiết kế của anh,
+Dialogue: 0,0:14:10.72,0:14:15.14,Default,RECEPTIONIST,0,0,0,,nên cô Mei mạnh hơn rất nhiều\Nso với một hầu gái người máy thông thường.
+Dialogue: 0,0:14:15.14,0:14:16.86,Default,RECEPTIONIST,0,0,0,,Anh có muốn kiểm tra thử không?
+Dialogue: 0,0:14:16.86,0:14:18.11,Default,HIRO,0,0,0,,Tất nhiên rồi.
+Dialogue: 0,0:14:18.11,0:14:22.15,Default,HIRO,0,0,0,,À phải rồi. Hình như tôi có đặt kèm\Ntrang bị chiến đấu...
+Dialogue: 0,0:14:22.15,0:14:24.03,Default,MEI,0,0,0,,Xin chờ một lát ạ.
+Dialogue: 0,0:14:24.44,0:14:25.17,Default,HIRO,0,0,0,,Hả?
+Dialogue: 0,0:14:25.94,0:14:27.49,Default,MEI,0,0,0,,Đây chính là nó ạ.
+Dialogue: 0,0:14:28.00,0:14:31.00,Default,HIRO,0,0,0,,Cái gì thế? Mà cô lôi từ đâu ra vậy hả?!
+Dialogue: 0,0:14:31.00,0:14:36.22,Default,MEI,0,0,0,,Chúng được đúc từ kim loại nén\Ndùng để chế tạo giáp Thiết giáp hạm.
+Dialogue: 0,0:14:36.72,0:14:39.68,Default,MEI,0,0,0,,Khi ném ra với sức mạnh hiện tại của tôi,
+Dialogue: 0,0:14:39.68,0:14:43.17,Default,MEI,0,0,0,,chúng có thể xé toạc cả Giáp Chiến Đấu\Nnhư xé giấy ăn vậy!
+Dialogue: 0,0:14:45.57,0:14:47.04,Default,HIRO,0,0,0,,Kinh khủng quá đi mất.
+Dialogue: 0,0:14:48.83,0:14:53.52,Default,MEI,0,0,0,,Còn đây là dùi cui an ninh làm từ cùng loại vật liệu.
+Dialogue: 0,0:14:54.02,0:14:55.69,Default,HIRO,0,0,0,,Làm sao mà cô giấu vừa thứ đó trong đấy hay vậy?!
+Dialogue: 0,0:14:56.04,0:14:59.04,Default,MEI,0,0,0,,Khi dùng để đánh ai đó với sức mạnh hiện tại của tôi,
+Dialogue: 0,0:14:59.04,0:15:02.68,Default,MEI,0,0,0,,nó có thể xé toạc cả Giáp Chiến Đấu\Nnhư xé giấy ăn vậy!
+Dialogue: 0,0:15:03.31,0:15:04.86,Default,HIRO,0,0,0,,Kinh khủng quá đi mất.
+Dialogue: 0,0:15:04.86,0:15:08.95,Default,HIRO,0,0,0,,Mà khoan, cô có thù oán gì với\NGiáp Chiến Đấu hay sao thế?
+Dialogue: 0,0:15:09.25,0:15:13.60,Default,MEI,0,0,0,,Tôi vốn đã có quyền tiếp cận\Nvũ khí chùm tia trên tàu Krishna,
+Dialogue: 0,0:15:13.60,0:15:17.74,Default,MEI,0,0,0,,nên tôi chọn các loại vũ khí gọn nhẹ mang theo người\Nđể phá hủy trực diện.
+Dialogue: 0,0:15:17.74,0:15:21.48,Default,HIRO,0,0,0,,Ra vậy. Thôi, bảo vệ thủy thủ đoàn là nhiệm vụ của cô.
+Dialogue: 0,0:15:21.93,0:15:24.90,Default,HIRO,0,0,0,,Mấy thứ vũ khí có thể giấu trên người\Nnhư thế này rất hợp việc đó.
+Dialogue: 0,0:15:25.50,0:15:28.73,Default,MEI,0,0,0,,Vâng. Tôi rất mừng vì ngài thấu hiểu.
+Dialogue: 0,0:15:29.24,0:15:31.76,Default,RECEPTIONIST,0,0,0,,Trông anh có vẻ hài lòng rồi nhỉ.
+Dialogue: 0,0:15:31.76,0:15:34.38,Default,RECEPTIONIST,0,0,0,,Giờ ta tiến hành kiểm tra vận hành bước cuối nhé.
+Dialogue: 0,0:15:34.38,0:15:37.25,Default,HIRO,0,0,0,,Hả? Chẳng phải nãy giờ mới kiểm tra xong sao?
+Dialogue: 0,0:15:37.25,0:15:39.72,Default,RECEPTIONIST,0,0,0,,Chúng tôi không thể chắc chắn cô ấy có đúng\Ntheo thông số của anh không
+Dialogue: 0,0:15:39.72,0:15:43.24,Default,RECEPTIONIST,0,0,0,,cho tới khi anh tự mình kiểm chứng {\i1}trực tiếp{\i0}.
+Dialogue: 0,0:15:46.81,0:15:48.95,Default,RECEPTIONIST,0,0,0,,Đó là bước bắt buộc đấy.
+Dialogue: 0,0:15:48.95,0:15:53.03,Default,HIRO,0,0,0,,Cô đâu thể bắt tôi đồng ý cái rụp ngay tại chỗ thế được.
+Dialogue: 0,0:15:53.03,0:15:56.36,Default,RECEPTIONIST,0,0,0,,Quy trình bên chúng tôi vốn là vậy mà.
+Dialogue: 0,0:15:56.36,0:15:58.02,Default,HIRO,0,0,0,,Cô thực dụng quá mức rồi đấy!
+Dialogue: 0,0:15:58.02,0:16:01.75,Default,RECEPTIONIST,0,0,0,,Miệng nói thế thôi, chứ anh đang háo hức lắm rồi phải không?
+Dialogue: 0,0:16:06.37,0:16:07.73,Default,HIRO,0,0,0,,Khoan, khoan, khoan đã!
+Dialogue: 0,0:16:07.73,0:16:09.24,Default,HIRO,0,0,0,,Bình tĩnh nào, Mei!
+Dialogue: 0,0:16:13.04,0:16:14.54,Default,MEI,0,0,0,,Ngài không muốn chuyện này sao?
+Dialogue: 0,0:16:15.80,0:16:17.10,Default,HIRO,0,0,0,,Có, tôi muốn.
+Dialogue: 0,0:16:17.10,0:16:18.63,Default,MEI,0,0,0,,Vậy hãy tiếp tục thôi ạ.
+Dialogue: 0,0:16:19.81,0:16:23.11,Default,HIRO,0,0,0,,Cô trưng ra cái biểu cảm đó ngay lúc này\Nlà chơi ăn gian lắm đấy!
+Dialogue: 0,0:16:29.00,0:16:32.41,Default,HIRO/ID,0,0,0,,Cảm giác đó... thật khó tin.
+Dialogue: 0,0:16:36.15,0:16:38.63,Default,HIRO,0,0,0,,Tin nhắn từ Elma sao?
+Dialogue: 0,0:16:40.27,0:16:45.03,Default,HIRO,0,0,0,,Cái gì? Hạm đội của Bá tước Dalenwald\Nđang tiến về phía này sao?
+Dialogue: 0,0:16:46.23,0:16:50.60,Default,ELMA,0,0,0,,Ừ, ông ấy bảo họ sẽ tới nơi trong một hai ngày nữa.
+Dialogue: 0,0:16:50.60,0:16:52.81,Default,HIRO,0,0,0,,Chẳng phải thế là hơi nhanh quá sao?
+Dialogue: 0,0:16:52.81,0:16:58.10,Default,ELMA,0,0,0,,Ông ấy là quý tộc mà. Làm sao ngồi yên chờ\Nngười thừa kế duy nhất trở về được.
+Dialogue: 0,0:16:58.10,0:17:01.25,Default,ELMA,0,0,0,,Với lại chắc ông ấy cũng cưng chiều\Ncháu gái mình hết mực nữa.
+Dialogue: 0,0:17:02.26,0:17:03.86,Default,HIRO,0,0,0,,Ra vậy.
+Dialogue: 0,0:17:04.32,0:17:07.67,Default,HIRO,0,0,0,,Thảo nào hai đứa cứ quấn lấy nhau như thế.
+Dialogue: 0,0:17:08.00,0:17:12.65,Default,ELMA,0,0,0,,Ừ. Hai đứa trạc tuổi nhau, lại có hoàn cảnh khá giống nhau nữa.
+Dialogue: 0,0:17:12.65,0:17:13.91,Default,HIRO,0,0,0,,Hiểu rồi.
+Dialogue: 0,0:17:14.13,0:17:16.46,Default,ELMA,0,0,0,,À đúng rồi. Tôi quên mất chưa báo cậu.
+Dialogue: 0,0:17:16.46,0:17:19.46,Default,ELMA,0,0,0,,Thiếu tá Serena cũng gửi tin nhắn cho cậu đấy.
+Dialogue: 0,0:17:19.46,0:17:21.46,Default,HIRO,0,0,0,,Cái gì?
+Dialogue: 0,0:17:21.46,0:17:26.11,Default,ELMA,0,0,0,,Cô ta chắc phải phiền phức cỡ nào mới khiến\Nmột gã mê gái như cậu phản ứng kiểu đó.
+Dialogue: 0,0:17:28.59,0:17:29.36,Default,SERENA,0,0,0,,Cảm ơn anh.
+Dialogue: 0,0:17:30.01,0:17:34.74,Default,SERENA,0,0,0,,Tôi đã nhận được báo cáo về trận chiến với nhóm phản loạn.
+Dialogue: 0,0:17:35.13,0:17:40.29,Default,HIRO,0,0,0,,Tôi gửi qua thư điện tử cũng được mà.\NCó cần thiết phải đưa tận tay thế không?
+Dialogue: 0,0:17:40.92,0:17:43.59,Default,SERENA,0,0,0,,Đây là vấn đề nhạy cảm đối với quân đội.
+Dialogue: 0,0:17:43.59,0:17:46.62,Default,SERENA,0,0,0,,Chúng tôi không thể để rò rỉ bất kỳ thông tin nào.
+Dialogue: 0,0:17:47.18,0:17:48.60,Default,HIRO,0,0,0,,Hiểu rồi.
+Dialogue: 0,0:17:48.60,0:17:52.70,Default,HIRO,0,0,0,,Tức là dù bọn chúng không phải hải tặc,\Ntôi vẫn được trả công để giữ kín miệng chứ gì.
+Dialogue: 0,0:17:56.67,0:18:01.02,Default,SERENA,0,0,0,,Anh biết không, tôi cũng sắp\Nvào giờ nghỉ rồi.
+Dialogue: 0,0:18:01.02,0:18:04.84,Default,SERENA,0,0,0,,Để cảm ơn anh đã cất công tới tận đây,\Nhay là để tôi mời anh đi ăn tối nhé?
+Dialogue: 0,0:18:05.60,0:18:08.89,Default,HIRO,0,0,0,,Lại nữa à? Cô có chắc là mình không bị cô lập không đấy?
+Dialogue: 0,0:18:08.89,0:18:12.35,Default,SERENA,0,0,0,,Tôi không hề cô độc. Tôi rất hòa đồng với cấp dưới.
+Dialogue: 0,0:18:12.66,0:18:16.16,Default,SERENA,0,0,0,,Emma và Georg vẫn thường ăn chung với tôi\Nở nhà ăn đấy thôi.
+Dialogue: 0,0:18:18.81,0:18:20.87,Default,SERENA,0,0,0,,Tôi không hề cô độc!
+Dialogue: 0,0:18:20.87,0:18:23.67,Default,HIRO,0,0,0,,Rồi, rồi. Lỗi của tôi.
+Dialogue: 0,0:18:23.67,0:18:26.52,Default,HIRO,0,0,0,,Tôi sẽ đi ăn với cô, nên làm ơn đừng khóc.
+Dialogue: 0,0:18:26.52,0:18:27.94,Default,SERENA,0,0,0,,Tôi đâu có khóc.
+Dialogue: 0,0:18:27.94,0:18:30.59,Default,HIRO,0,0,0,,Nhưng tuyệt đối không rượu bia đấy nhé?
+Dialogue: 0,0:18:30.59,0:18:32.03,Default,SERENA,0,0,0,,Tôi biết rồi.
+Dialogue: 0,0:18:32.03,0:18:35.79,Default,SERENA,0,0,0,,Tôi là quân nhân Đế quốc và là một quý tộc kiêu hãnh.
+Dialogue: 0,0:18:35.79,0:18:37.96,Default,SERENA,0,0,0,,Tôi không bao giờ mắc cùng một sai lầm hai lần.
+Dialogue: 0,0:18:38.55,0:18:41.38,Default,SERENA,0,0,0,,Kệ mẹ nó đi!
+Dialogue: 0,0:18:41.63,0:18:44.63,Default,SERENA,0,0,0,,Lũ cáo già gian manh, hói đầu,\Nbụng phệ chết tiệt đó!
+Dialogue: 0,0:18:44.63,0:18:49.76,Default,SERENA,0,0,0,,Có ngày tôi sẽ \"vô tình\" bắn nhầm\Nvào bọn chúng cho coi!
+Dialogue: 0,0:18:52.67,0:18:54.56,Default,HIRO,0,0,0,,Sao tôi cứ thấy cảnh này quen quen thế nhỉ?
+Dialogue: 0,0:18:55.05,0:18:59.94,Default,SERENA,0,0,0,,Tất cả là tại anh lôi bọn tôi vào vụ này đấy.
+Dialogue: 0,0:18:59.94,0:19:04.45,Default,HIRO,0,0,0,,Khoan đã. Chuyện này bắt nguồn từ tranh chấp giữa giới quý tộc mà.
+Dialogue: 0,0:19:04.45,0:19:09.23,Default,HIRO,0,0,0,,Xong lại phải nhờ lính đánh thuê dọn dẹp đống hỗn độn,\Ncòn làm Chris phải khóc nữa.
+Dialogue: 0,0:19:09.23,0:19:11.79,Default,HIRO,0,0,0,,Bởi vậy tôi mới không ưa nổi bọn quý tộc.
+Dialogue: 0,0:19:12.12,0:19:15.04,Default,SERENA,0,0,0,,Chà, {\i1}xin lỗi{\i0} vì bọn tôi gây phiền phức quá nhé.
+Dialogue: 0,0:19:15.04,0:19:17.45,Default,HIRO,0,0,0,,Tôi đâu có nói cô.
+Dialogue: 0,0:19:17.45,0:19:20.24,Default,HIRO,0,0,0,,Dù cô cũng chẳng phải tấm gương mẫu mực gì\Ntrong giới quý tộc cả.
+Dialogue: 0,0:19:21.31,0:19:26.28,Default,HIRO,0,0,0,,Mà cô đi ăn tối riêng với đàn ông\Nnhư thế này liệu có ổn không đấy?
+Dialogue: 0,0:19:26.28,0:19:28.98,Default,HIRO,0,0,0,,Là tiểu thư quý tộc, hẳn cô phải có hôn phu rồi chứ.
+Dialogue: 0,0:19:30.53,0:19:35.10,Default,SERENA,0,0,0,,Ồ, {\i1}xin lỗi{\i0} vì tới tuổi này rồi mà tôi\Nvẫn chưa có hôn phu nhé!
+Dialogue: 0,0:19:35.10,0:19:36.94,Default,HIRO,0,0,0,,X-Xin lỗi.
+Dialogue: 0,0:19:36.94,0:19:39.14,Default,SERENA,0,0,0,,Tôi thì có điểm nào không tốt cơ chứ?
+Dialogue: 0,0:19:39.50,0:19:45.21,Default,SERENA,0,0,0,,Tôi có nhan sắc, tài dùng súng lẫn kiếm\Nngang ngửa cả một trung đội nhỏ,
+Dialogue: 0,0:19:45.21,0:19:48.24,Default,SERENA,0,0,0,,lại còn hào hiệp bênh vực kẻ yếu, trừng trị kẻ mạnh.
+Dialogue: 0,0:19:48.24,0:19:50.16,Default,SERENA,0,0,0,,Thế còn chưa đủ sao?
+Dialogue: 0,0:19:51.61,0:19:54.70,Default,HIRO,0,0,0,,Vậy thì cô đừng để ý tới tôi nữa.\NCô ở đẳng cấp cao hơn tôi nhiều quá.
+Dialogue: 0,0:19:54.70,0:19:57.12,Default,HIRO,0,0,0,,Thật đáng tiếc quá đi.
+Dialogue: 0,0:19:57.83,0:19:59.80,Default,SERENA,0,0,0,,Đúng vậy. Ngoại hình của anh {\i1}đúng là{\i0} hơi kém sắc thật.
+Dialogue: 0,0:19:59.80,0:20:01.05,Default,HIRO,0,0,0,,Này.
+Dialogue: 0,0:20:01.89,0:20:06.92,Default,SERENA,0,0,0,,Nhưng anh đã dũng cảm đánh bại một con dị biến\Nchỉ bằng Giáp Chiến Đấu.
+Dialogue: 0,0:20:07.25,0:20:11.10,Default,SERENA,0,0,0,,Anh còn có kỹ năng lái tàu không chỉ áp đảo\Nđám hải tặc,
+Dialogue: 0,0:20:11.10,0:20:13.20,Default,SERENA,0,0,0,,mà còn vượt trội cả quân chính quy\Ncủa Liên Bang Belbellum.
+Dialogue: 0,0:20:13.20,0:20:15.91,Default,SERENA,0,0,0,,Lại còn có đầu óc chiến thuật để nghĩ ra
+Dialogue: 0,0:20:15.91,0:20:18.60,Default,SERENA,0,0,0,,những chiến lược mới giúp tiêu diệt hải tặc\Nmột cách cực kỳ hiệu quả.
+Dialogue: 0,0:20:18.60,0:20:21.17,Default,HIRO,0,0,0,,Thôi được rồi, đủ rồi đấy.
+Dialogue: 0,0:20:21.57,0:20:24.41,Default,SERENA,0,0,0,,Ồ, tôi làm anh ngại rồi à?
+Dialogue: 0,0:20:24.40,0:20:28.55,Default,HIRO,0,0,0,,Bị cô khen làm tôi nổi hết da gà lại còn thấy bất an nữa.
+Dialogue: 0,0:20:28.55,0:20:32.62,Default,HIRO,0,0,0,,Hơn nữa, tôi đâu phải lựa chọn hợp lý gì.
+Dialogue: 0,0:20:32.90,0:20:36.33,Default,SERENA,0,0,0,,Phải, với tình trạng hiện tại của anh thì chắc chắn không.
+Dialogue: 0,0:20:38.23,0:20:39.92,Default,HIRO,0,0,0,,Thiếu tá?
+Dialogue: 0,0:20:40.14,0:20:43.31,Default,SERENA,0,0,0,,Nhưng tôi nghĩ hai ta vẫn có thể tính tiếp được
+Dialogue: 0,0:20:43.31,0:20:47.43,Default,SERENA,0,0,0,,nếu anh lên được Hạng Bạch Kim\Nvà giành được Sao Vàng.
+Dialogue: 0,0:20:47.78,0:20:49.44,Default,HIRO,0,0,0,,Sao Vàng?
+Dialogue: 0,0:20:50.52,0:20:52.95,Default,SERENA,0,0,0,,Huân chương Thập Tự Tinh Hạng Nhất.
+Dialogue: 0,0:20:53.95,0:21:00.72,Default,SERENA,0,0,0,,Nó được trao tặng cho những chiến công xuất sắc\Ntrong các chiến dịch quân sự.
+Dialogue: 0,0:21:00.95,0:21:02.68,Default,HIRO,0,0,0,,Ra vậy.
+Dialogue: 0,0:21:04.65,0:21:10.35,Default,SERENA,0,0,0,,Người nhận được sẽ hưởng khoản trợ cấp kếch xù\Nvà được đối đãi gần như một Tử tước.
+Dialogue: 0,0:21:10.35,0:21:13.66,Default,SERENA,0,0,0,,Tôi từng nghe có lính đánh thuê lấy được quý tộc sau khi nhận huân chương này.
+Dialogue: 0,0:21:13.89,0:21:15.72,Default,HIRO,0,0,0,,Đỉnh thật đấy.
+Dialogue: 0,0:21:18.97,0:21:24.12,Default,SERENA,0,0,0,,Tôi nghĩ anh hoàn toàn có thể giành được nó\Nnếu gặp đúng thời cơ.
+Dialogue: 0,0:21:24.66,0:21:28.26,Default,HIRO,0,0,0,,Xin lỗi, cho chúng tôi thêm một ly này nữa nhé?
+Dialogue: 0,0:21:30.72,0:21:33.43,Default,SERENA,0,0,0,,Sao anh lại thiếu nghiêm túc đến thế hả?!
+Dialogue: 0,0:21:33.95,0:21:37.06,Default,HIRO,0,0,0,,Cô xem lại lời ăn tiếng nói với hành động của mình trước đi!
+Dialogue: 0,0:21:37.06,0:21:38.63,Default,HIRO,0,0,0,,Buông tôi ra!
+Dialogue: 0,0:21:38.02,0:21:39.73,Default,ELMA,0,0,0,,Hai người đang làm trò gì thế?
+Dialogue: 0,0:21:39.73,0:21:42.90,Default,MIMI,0,0,0,,T-Tránh xa Hiro-sama ra ngay!
+Dialogue: 0,0:21:44.51,0:21:46.23,Default,CHRIS,0,0,0,,Sao Vàng sao...
+Dialogue: 0,0:21:46.71,0:21:49.95,Default,MEI,0,0,0,,Ném hay đánh đây ạ?
+Dialogue: 0,0:21:50.21,0:21:55.06,Default,SERENA,0,0,0,,Sao anh không chịu để tâm tới tôi nhiều hơn chứ?!
+Dialogue: 0,0:21:55.06,0:21:57.25,Default,HIRO,0,0,0,,Làm ơn, đủ rồi đấy!
+Dialogue: 0,0:21:57.25,0:22:02.15,Default,HIRO,0,0,0,,Cô sĩ quan này đúng là cơn đau đầu cấp Đế quốc!
+Dialogue: 0,0:23:35.01,0:23:40.09,Signs,NEXTEPTITLE,0,0,0,,{\fnSegoe UI\fs26\bord1.7\c&H2AFFFD&\3c&H171817&\pos(320,234)}Quá Tam Ba Bận\N{\fs14\i1\c&HFFFFFF&\3c&H000000&}Phụ đề Việt ngữ: Amtia(NOFACE){\i0}

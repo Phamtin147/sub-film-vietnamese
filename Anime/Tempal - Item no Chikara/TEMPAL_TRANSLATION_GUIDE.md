@@ -67,6 +67,10 @@
    - Người chơi chức nghiệp Thánh Kỵ Sĩ, cực kỳ mến mộ Các Thánh Nữ Của Rebecca (`Tôi - Rin / Cô / Anh Grid`; gọi Grid là `Anh Grid`).
 16. **Công tử Brand (Tập 11)**:
    - Con trai thứ của **Bá tước Ashur** (Lãnh chúa Patrian — kẻ thù cũ của Grid), bạn thanh mai trúc mã của Irene. Kiêu ngạo, khinh thường Grid lúc đầu (`Ta - Ngươi / Tên lừa đảo`; lễ phép `Thưa Bá tước Steim`, `Tiểu thư Irene`).
+17. **Piaro, Mumud & Ban lãnh đạo Tập đoàn S.A. (Tập 12)**:
+   - **Piaro**: Chiến binh cô độc nuôi mối thù với **Asmophel**, khao khát tìm nơi thuộc về sau khi báo thù (`Ta - Ngươi`).
+   - **Mumud**: Đại đệ tử cũ của Đại Ma Pháp Sư Braham (từng sáng chế Quả Cầu Ma Pháp tại Vương quốc đáy biển Siren).
+   - **Yazaki, Shimamura, Futaba**: Cấp dưới/đồng nghiệp của **Sakaeda** tại Tập đoàn S.A. (`Tôi - Anh/Mọi người`).
 
 ---
 
@@ -131,6 +135,8 @@
 - **Three Great Divine Vessels of Rebecca**: Tam Đại Thánh Khí Của Rebecca — **Thánh Thương Lifael (`Lifael's Spear`)**, **Thánh Thuẫn Everiel (`Everiel's Shield`)**, **Thánh Kiếm Ikael (`Ikael's Sword`)**
 - **Wheel of Light / Shield of Light / Guidance of Light / Chlorosis**: Bánh Xe Ánh Sáng / Khiên Ánh Sáng / Dẫn Lối Ánh Sáng / Chlorosis
 - **Breath of the Goddess / Wrath of the Gods**: Hơi Thở Của Nữ Thần / Cơn Thịnh Nộ Của Chư Thần
+- **Kỹ năng & Báu vật Tập 12**: *Kim Quang Thiểm (Golden Flash — kỹ năng Dainsleif Bản sao)*, *Sự Bảo Hộ Của Chư Thần (Protection of the Gods)*, *Kiếm Vũ Pagma: Liên (Pagma's Sword Dance: Ren — cấp 2, 22 đòn liên hoàn)*, *Sứ Giả Công Lý (Apostle of Justice)*, *Báu vật của Giáo hoàng Franz* (*Thánh Thủy Nữ Thần*, *Thánh Giáp Ánh Sáng*, *Thánh Thủ Sáo Ánh Sáng*, *Thánh Miện Ánh Sáng*)
+- **Địa danh, Danh hiệu & Boss Tập 12**: *Lãnh địa Bairan (Bairan)*, *Vương quốc dưới đáy biển Siren (Kingdom of Siren)*, *Nhẫn Thề Ước (Ring of Vows)*, *Phu Quân Của Lãnh Chúa Làng Winston*, *Tử Tước Vương Quốc Eternal*, chỉ số *Uy Nghi (Dignity)*, *Đại Ác Quỷ Hellgaow (Great Demon Hellgaow — Hơi Nóng Của Hellgaow)*
 
 ---
 

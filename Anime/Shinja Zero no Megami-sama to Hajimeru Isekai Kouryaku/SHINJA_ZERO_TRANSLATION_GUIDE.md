@@ -51,9 +51,15 @@ Cả lớp học của Takatsuki Makoto bị chuyển sinh sang dị giới. Kh�
     - Bạn cùng lớp của Makoto và Aya, đi cùng nhóm Sakurai (`Saki-chan` với Aya; `Yokoyama-san` với Makoto). Sở hữu kỹ năng *Thấu Thị Ma Lực (Mana Vision)*, ban đầu coi thường Makoto nhưng sau khâm phục và biết ơn (`Tôi/Tớ - Takatsuki-kun / Ryousuke`).
 14. **Bạch Đại Hiền Giả — Đời thứ 15 (White Grandsage, Tập 08–09)**:
     - Pháp sư mạnh nhất lục địa kế thừa cả kỹ năng lẫn ký ức từ đời đầu qua kỹ năng *Kế Thừa (Inheritance)*. Ngoại hình cô bé trùm mũ trắng tai thỏ, điềm tĩnh, sắc sảo (`Ta - Ngươi / Tinh Linh Sư`). Tặng Lucy vòng tay điều hòa ma lực và giải thích về *Cuồng Anh Hùng* 1.000 năm trước.
-15. **Công chúa Noelle Althena Highland & Công chúa Sophia (Roses, Tập 08–09)**:
+15. **Công chúa Noelle Althena Highland & Công chúa Sophia (Roses, Tập 08–10)**:
     - *Noelle* (Thánh Nữ Mặt Trời Highland): ôn hòa, trân trọng Makoto, đính hôn với Sakurai (`Ta - Cậu / Ngài Ryousuke`).
-    - *Sophia* (Công chúa Vương quốc Roses — Vương đô **Horn**): nghiêm khắc, công minh, gửi *Lệnh Triệu Tập* mời Makoto tới Vương đô Horn (`Ta - Cậu / Ngươi`).
+    - *Sophia* (Công chúa Vương quốc Roses — Vương đô **Horn**): nghiêm khắc, công minh, hết lòng vì đất nước nhưng khá mềm lòng trước em trai Leo (`Ta - Cậu / Ngươi`; với Leo: `Chị - Em`).
+16. **Hoàng tử Leonard Eir Roses / Leo (Tập 10)**:
+    - Em trai 9 tuổi của Công chúa Sophia, *Anh Hùng Băng Tuyết (Hero of Ice and Snow)* của Vương quốc Roses, sử dụng ma thuật nước Cấp Vương dưới sự gia hộ của *Nữ Thần Nước Eir*. Lễ phép, nhiệt huyết và vô cùng ngưỡng mộ Makoto (`Tôi / Em - Anh Makoto`; với Sophia: `Em - Chị`).
+17. **Osmond Glenspey (Tập 08, 10)**:
+    - Cựu kỵ sĩ hộ vệ của Công chúa Sophia (bị giáng chức chuyển sang làm Đội trưởng đội tuần tra Vương đô Horn sau Tập 08). Nóng tính, trọng tinh thần kỵ sĩ và tận tụy bảo vệ trị an (`Ta - Ngươi / Nhãi ranh / Cậu`; với Sophia: `Thần - Công chúa Sophia`). Makoto gọi là `ông Osmond`.
+18. **Đoàn xiếc Ophidia (Ophidia Carnival — Tập 10)**:
+    - Đoàn xiếc lưu động nổi tiếng khắp lục địa với các màn biểu diễn quái vật và bán Elf, ẩn giấu âm mưu đáng ngờ tại Vương đô Horn (Gã hề dẫn đoàn xưng `Tôi - Quý vị / Mọi người` trước đám đông, `Ta - Ngươi` khi ra lệnh cho thuộc hạ).
 
 ### 3.2. Ma trận xưng hô
 | Người nói | Người nghe | Xưng | Gọi | Sắc thái |
@@ -106,6 +112,9 @@ Cả lớp học của Takatsuki Makoto bị chuyển sinh sang dị giới. Kh�
 * **Water Magic: Yamata no Orochi / Tianlong**: Thủy Ma Pháp: Yamata no Orochi / Thủy Ma Pháp: Thiên Long
 * **Light Sword Slash**: Quang Kiếm Trảm
 * **White Grandsage / Elementalist / Apostle of an Evil God**: Bạch Đại Hiền Giả / Tinh Linh Sư / Sứ Đồ Của Tà Thần
+* **Hero of Ice and Snow / Goddess of Water, Eir**: Anh Hùng Băng Tuyết / Nữ Thần Nước Eir
+* **Water Magic: Water Dragon (King-rank)**: Thủy Ma Pháp: Thủy Long (Ma thuật Cấp Vương)
+* **Ophidia Carnival**: Đoàn xiếc Ophidia
 
 ---
 
