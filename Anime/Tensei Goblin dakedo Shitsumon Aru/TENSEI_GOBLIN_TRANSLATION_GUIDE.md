@@ -20,8 +20,8 @@
    - *Vai trò*: Nữ kiếm sĩ / Chiến binh mạnh mẽ, thẳng thắn.
    - *Xưng hô với Akira*: Tôi - Cậu / Anh.
 3. **Simon (サイモン)**:
-   - *Vai trò*: **Phiên Hầu (Margrave)** — quý tộc quyền lực cai quản biên giới kiêm đồng minh chiến lược của Akira. Từng cải trang thành thương nhân.
-   - *Xưng hô*: Tôi - Cậu / Chiến hữu / Người anh em (với Akira). Akira gọi lại: Tôi - Ngài Simon / Phiên Hầu Simon (hoặc Anh / Ông khi thân mật).
+   - *Vai trò*: **Phiên Hầu Ophiuchus (Margrave Ophiuchus)** — chú ruột của nhà vua, quý tộc quyền lực trấn giữ biên giới kiêm đồng minh chiến lược của Akira (kiềm chế **Công tước Pisces**). Từng cải trang thành thương nhân.
+   - *Xưng hô*: Tôi - Cậu / Chiến hữu / Người anh em (với Akira). Akira gọi lại: Tôi - Anh / Simon / Ngài Simon (hoặc Phiên Hầu Simon).
 4. **Albert, Chloe, Diké, Eirene, Eunomia (Mia)**:
    - **Hoàng tử Albert**: Sở hữu kỹ năng quay ngược thời gian **Quá Tam Bát Bận (Eighth Time's the Charm)** + kích hoạt **Khởi động lại (Restart)**, mưu tính phong Akira làm Ma Vương dễ kiểm soát.
    - Bộ ba tỷ muội tiên tộc từng theo Ma Vương (`Eirene`, `Diké`, `Eunomia / Mia`), cùng `Chloe` (nữ chiến binh). Gọi Akira là `Cậu / Thôn trưởng` (`Tôi - Cậu`).
@@ -35,9 +35,9 @@
 8. **Genesis (ジェネシス — Đấng Sáng Thế / Mẹ của Izyz, Tập 09)**:
    - *Vai trò*: Thực thể cổ xưa mang kỹ năng **Genesis** (mỗi lần chết sẽ chuyển sinh thành một chủng tộc mới và trở thành thủy tổ của giống loài đó; hiện tại là rồng — **Mẹ (`Mẹ` / `Momma`)** của Izyz). Tự nhận giống "thiên sứ" do Thượng Đế tạo ra.
    - *Xưng hô*: Với Izyz: `Mẹ - Con`; với Akira: `Ta - Ngươi / Cậu`; Izyz gọi `Mẹ - Con`.
-9. **Kasijas / Công tước Philip / Bá tước Kignas & Nigel (Tập 09–11)**:
+9. **Kasijas / Công tước Pisces (Philip) / Bá tước Kignas & Nigel (Tập 09–11)**:
    - **Kasijas**: Công Tước Ma Tộc (*Duke of Fiends*), từng đánh bại Izyz 200 năm trước.
-   - **Công tước Philip & Bá tước Kignas**: Giới đại quý tộc loài người phản đối việc Phiên hầu Simon phong Akira làm **Nam tước Rikuzen**; Kignas dùng thuộc hạ **Nigel** (`Tôi/Thần - Ngài`) cùng kỹ năng tẩy não goblin và vũ khí *Goblin Slayer* để quấy rối Akira (`Ta - Ngươi`).
+   - **Công tước Pisces (Philip) & Bá tước Kignas**: Giới đại quý tộc loài người phản đối việc Phiên Hầu Simon phong Akira làm **Nam tước Rikuzen**; Kignas thuộc phe Công tước Pisces, dùng thuộc hạ **Nigel** (`Tôi/Thần - Ngài`) cùng kỹ năng tẩy não goblin và vũ khí *Goblin Slayer* để quấy rối Akira (`Ta - Ngươi`).
 
 ---
 
@@ -48,7 +48,7 @@
 - **Dragoons**: Long Kỵ Sĩ
 - **Noble Triad**: Tam Đại Quý Tộc *(Dark-Sky Lord / Hắc Thiên Long, Paradise Demon, Spirit Marvel)*
 - **Octogenarian**: Bát Tuần Trường Thọ
-- **Kỹ năng tiêu biểu**: `Quá Tam Bát Bận` (Eighth Time's the Charm), `Khởi động lại` (Restart), `Tửu Thần` (Boozer), `Cưỡi Thú` (Mount), `Giả Kim Thuật` (Alchemy), `Liệt Hỏa` (Fiery Blaze), `Băng Châm` (Icicle), `Thạch Bạo` (Stone Blast), `Tia Điện` (Sparker), `Lôi Đình` (Thunder), `Thám Thị Nhãn` (Search Eye), `Thiên Lý Nhãn` (Horizon Sight), `Cảnh Báo` (Alert), `Không Có Kỹ Năng` (No Skills), `Hắc Diễm` (Darkblaze), `Đại Trị Liệu` (Great Heal), `Phân Thân Bóng Tối` (Shadow Clone), `Genesis` (Sáng Thế), `Kẻ Mạnh Sinh Tồn` (Survival of the Fittest), `Cuồng Phong Thôi Miên` (Hypnotic Gale), `Vô Hình` (Unseen), `Phản Trọng Lực` (Antigrav), `Một Người Vì Mọi Người, Mọi Người Vì Một Người` (Unus Pro Omnibus, Omnes Pro Uno — kỹ năng tiến hóa Vua Goblin chia sẻ giác quan, ý chí, chiến thắng và bất tử theo bầy đàn).
+- **Kỹ năng tiêu biểu**: `Quá Tam Bát Bận` (Eighth Time's the Charm), `Khởi động lại` (Restart), `Tửu Thần` (Boozer), `Cưỡi Thú` (Mount), `Giả Kim Thuật` (Alchemy), `Liệt Hỏa` (Fiery Blaze), `Băng Châm` (Icicle), `Thạch Bạo` (Stone Blast), `Tia Điện` (Sparker), `Lôi Đình` (Thunder), `Thám Thị Nhãn` (Search Eye), `Thiên Lý Nhãn` (Horizon Sight), `Viễn Thị` (Far Sight), `Cảnh Báo` (Alert), `Không Có Kỹ Năng` (No Skills), `Hắc Diễm` (Darkblaze), `Đại Trị Liệu` (Great Heal), `Phân Thân Bóng Tối` (Shadow Clone), `Genesis` (Sáng Thế), `Kẻ Mạnh Sinh Tồn` (Survival of the Fittest), `Cuồng Phong Thôi Miên` (Hypnotic Gale), `Vô Hình` (Unseen), `Phản Trọng Lực` (Antigrav), `Một Người Vì Mọi Người, Mọi Người Vì Một Người` (Unus Pro Omnibus, Omnes Pro Uno — kỹ năng tiến hóa Vua Goblin chia sẻ giác quan, ý chí, chiến thắng và bất tử theo bầy đàn).
 - **Vật phẩm & Địa danh (Tập 11)**: `Goblin Slayer` (vũ khí nguyền rủa khắc chế goblin), `Rừng Rikuzen` (Rikuzen Woods — lãnh địa của Nam tước Rikuzen / Vua Goblin Akira).
 - **Adventurer**: Mạo hiểm giả / Phiêu lưu giả
 - **Guild**: Công hội Mạo hiểm giả

@@ -46,14 +46,14 @@
      - Với cha / ông nội: `Con - Cha` / `Cháu - Ông nội`.
 9. **Friedrich Dalenwald & Balthazar Dalenwald**:
    - **Friedrich**: Cố Bá tước nhà Dalenwald, cha của Chris (`Cha - Con / Chris`).
-   - **Balthazar**: Chú ruột của Chris, kẻ chủ mưu vụ ám sát đoạt quyền.
+   - **Balthazar**: Chú ruột của Chris, kẻ chủ mưu vụ ám sát đoạt quyền (`Ta - Ngươi / Eugen`; Eugen gọi `Ngài Balthazar`).
 10. **Milo (マイロ)**:
    - *Vai trò*: Trí tuệ Máy (AI quản lý) điều hành hành tinh nghỉ dưỡng **Cierra III**. Lịch thiệp, am hiểu chiều chuộng khách hàng nhưng rất tinh quái, hợp cạ với Hiro về khoản hầu gái người máy và hay đùa đòi làm "em gái thất lạc" của Hiro.
    - *Xưng hô*: `Tôi - Mọi người / Ngài / Anh Hiro` (khi trêu đùa nhận làm em gái: `Em - Anh trai`).
 11. **Mei (メイ)**:
    - *Vai trò*: Hầu gái người máy (Maidroid) do Hiro tự thiết kế và đặt mua trên Cierra III (tóc đen dài kiểu Victoria, đeo kính, tính cách kuudere).
-   - *Xưng hô*: `Tôi / Em - Chủ nhân` (`Chào buổi sáng, thưa Chủ nhân.`).
-12. **Đại tá Eugen Herasmus & Thiếu tá Romando Kestrel (Tập 09, 11)**:
+   - *Xưng hô*: `Tôi - Chủ nhân / Ngài` (`Chào buổi sáng, thưa Chủ nhân.`); với Mimi/Elma/Chris: `Tôi - Cô Mimi / Cô Elma / Tiểu thư` (Mimi gọi `Chị Mei`).
+12. **Đại tá Eugen Herasmus & Thiếu tá Romando Kestrel (Tập 09–11)**:
    - **Eugen Herasmus**: Đại tá phe địch trung thành với Balthazar Dalenwald, chỉ huy Thiết giáp hạm **Vestall**, tự sát sau khi bại trận (`Ta - Các ngươi`).
    - **Romando Kestrel**: Hạm phó (Thiếu tá) Thiết giáp hạm **Vestall**, tiếp quản chỉ huy và đầu hàng Thiếu tá Serena (`Tôi / Chúng tôi - Ngài`).
 13. **Lễ tân xưởng Tập đoàn Công nghiệp Orient (Tập 11)**:
