@@ -31,12 +31,14 @@
    - Barrius (cựu hội trưởng trọc đầu của Nanh Vuốt Dã Thú, mở xe **Bếp Barrius** bán xúc xích bắp / corn dog; hi sinh ở Tập 09 sau khi bị nhóm Du Côn của Half tập kích, trăn trối khuyên Margaret gia nhập Tinh Thể Xanh), CEO (Giám đốc/Hội trưởng công hội Khiên Đế Quốc), Mia (Hội trưởng công hội Thần Cung).
 9. **Bà chủ Quán Trọ Iwayama (Tập 09)**:
    - Bà cụ hơi lãng tai nhưng thân thiện, yêu thích không khí náo nhiệt của mạo hiểm giả (`Bà - Các cháu / Quý khách`).
-10. **Martina Jeera (Tập 10)**:
-   - *Vai trò*: **Mạo hiểm giả Hoàng gia** (*Crown Adventurer*) xuất thân từ **Gia tộc Jeera** danh giá ở **Vương quốc Uralis** (em gái của **Melissa Jeera**), từng được công hội **Tinh Thể Xanh** (từ **Vương quốc Zeluge**) cưu mang vực dậy. Thực lực thực tế là **Hạng C** nhưng vì mặc cảm và lời hứa với người cha quá cố đã nói dối dân làng mình là **Hạng A**.
-   - *Xưng hô*: Lễ phép với Lily & Margaret (`Tôi - Cô Lily / Cô Margaret`), thân thiện với Rein & Mirabelle (`Tôi - Anh / Cô`), lễ phép với bà cụ nông dân (`Cháu - Bà`), với cha quá cố (`Con - Cha`).
-11. **Ông Matsukawa & Dân làng (Tập 10)**:
+10. **Martina Jeera (Tập 10–11)**:
+   - *Vai trò*: **Mạo hiểm giả Hoàng gia** (*Crown Adventurer*) xuất thân từ **Gia tộc Jeera** danh giá ở **Vương quốc Uralis** (em gái của **Melissa Jeera**), từng được công hội **Tinh Thể Xanh** (từ **Vương quốc Zeluge**) cưu mang vực dậy. Thực lực thực tế là **Hạng C** nhưng vì mặc cảm và lời hứa với người cha quá cố đã nói dối dân làng mình là **Hạng A**; ở Tập 11 được Rein vực dậy tinh thần, góp phần phát hiện thân phận Slime Khổng Lồ và chứng kiến phép ban phước +100 phi thường của Rein.
+   - *Xưng hô*: Lễ phép với Lily & Margaret (`Tôi - Cô Lily / Cô Margaret`), thân thiện với Rein & Mirabelle (`Tôi - Anh / Cô`, chuyển sang kính trọng `Ngài Rein` khi thấy phép ban phước +100), lễ phép với bà cụ nông dân (`Cháu - Bà`), với cha quá cố (`Con - Cha`).
+11. **Ông Matsukawa & Dân làng (Tập 10–11)**:
    - **Matsukawa**: Người quản lý làng, từng có thời tuổi trẻ bồng bột ở Tokyo rồi hoàn lương được dân làng bao dung (`Tôi / Chú - Các cháu / Cậu`).
-   - **Câu lạc bộ Săn bắn (Thợ săn A, B)**, **Bà cụ nông dân** (gọi Martina là `Mar`, nuôi chú chó **Pochi**) và **Chàng trai trẻ** (cháu trai bà cụ).
+   - **Câu lạc bộ Săn bắn (Thợ săn A, B & Cháu trai thích ném bóng)**, **Bà cụ nông dân** (gọi Martina là `Mar`, nuôi chú chó **Pochi**) và **Chàng trai trẻ** (cháu trai bà cụ). Thợ săn A chế tạo 8 máy bắn đá hỗ trợ nhóm Lily.
+12. **Slime Khổng Lồ (Giả Cyclops, Tập 10–11)**:
+   - *Vai trò*: Con slime đột biến khổng lồ giả dạng Cyclops, tàn bạo và thích khủng bố tinh thần loài người từ từ, dùng đàn slime con làm tai mắt trong làng và giấu con mắt thứ hai nối dưới lòng đất (`Ta - Ngươi / Lũ loài người`).
 
 ---
 
@@ -50,7 +52,8 @@
 - **The THUGs**: Nhóm Du Côn / Băng Du Côn (tổ đội của Half)
 - **Crown Adventurer**: Mạo hiểm giả Hoàng gia (làm việc trực tiếp cho Quốc vương như công chức)
 - **House Jeera / Uralis Kingdom / Kingdom of Zeluge**: Gia tộc Jeera / Vương quốc Uralis / Vương quốc Zeluge
-- **Cyclops / One-Eyed Giant**: Quái vật Một Mắt (Cyclops) / Người Khổng Lồ Một Mắt
+- **Cyclops / One-Eyed Giant**: Cyclops / Người Khổng Lồ Một Mắt (thực chất là **Slime Khổng Lồ** giả dạng, giấu con mắt thứ hai dưới lòng đất)
+- **Catapult / Black Explosive Rocks**: Máy bắn đá / Đá sơn đen ban phước `+300` (cải trang thành đá phát nổ) và quần áo dân làng ban phước `+100`
 - **Dragon Slaying Flash**: Hào Quang Đồ Long (tuyệt kỹ của Lily)
 - **Bokenman**: Bokenman (Cửa hàng trang bị mạo hiểm giả số 1)
 - **Barrius's Kitchen / Corn Dog**: Bếp Barrius / Xúc xích bắp

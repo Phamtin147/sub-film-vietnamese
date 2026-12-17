@@ -1,0 +1,346 @@
+﻿[Script Info]
+Title: Vietnamese Fansub (VietSub by Amtia(NOFACE))
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,64,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,1.5,2,75,75,75,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.58,0:00:03.00,Default,,0,0,0,,Một tỷ cram.
+Dialogue: 0,0:00:03.62,0:00:05.13,Default,,0,0,0,,Đó là số tiền chúng ta cần,
+Dialogue: 0,0:00:05.63,0:00:06.71,Default,,0,0,0,,Nia Liston.
+Dialogue: 0,0:00:09.21,0:00:11.05,Default,,0,0,0,,Một tỷ sao? Nhiều đến thế cơ ạ?
+Dialogue: 0,0:00:11.21,0:00:15.30,Default,,0,0,0,,Ta đang nói tới Đại hội Võ thuật\NToàn quốc của Altoire đấy,
+Dialogue: 0,0:00:15.59,0:00:17.55,Default,,0,0,0,,chừng đó mới chỉ là mức tối thiểu thôi.
+Dialogue: 0,0:00:18.47,0:00:21.98,Default,,0,0,0,,Cá nhân ta có thể bỏ ra\N50 triệu tiền mặt.
+Dialogue: 0,0:00:22.14,0:00:24.52,Default,,0,0,0,,Trích thêm Quốc khố thì được 200 triệu.
+Dialogue: 0,0:00:24.69,0:00:25.77,Default,,0,0,0,,Tiền của bá tánh sao ạ?
+Dialogue: 0,0:00:26.35,0:00:28.94,Default,,0,0,0,,Nhưng giải đấu này suy cho cùng vẫn mang tính giải trí,
+Dialogue: 0,0:00:29.11,0:00:32.49,Default,,0,0,0,,dân chúng rất dễ phản đối\Nmột khoản chi lớn như vậy.
+Dialogue: 0,0:00:33.03,0:00:37.66,Default,,0,0,0,,Nó có thể là một thành công vang dội,\Nnhưng ta sẽ phải gánh rủi ro cực lớn.
+Dialogue: 0,0:00:38.20,0:00:39.03,Default,,0,0,0,,Vậy nói tóm lại là,
+Dialogue: 0,0:00:39.58,0:00:44.54,Default,,0,0,0,,Bệ hạ sẽ giúp đỡ thần\Nnếu thần huy động đủ ngân sách ạ?
+Dialogue: 0,0:00:45.54,0:00:46.79,Default,,0,0,0,,"Giúp đỡ" ư? Nói đùa chắc.
+Dialogue: 0,0:00:47.33,0:00:50.42,Default,,0,0,0,,Nếu ngươi kiếm đủ tiền,\Nta sẽ trực tiếp đứng ra chủ trì dự án này.
+Dialogue: 0,0:00:50.80,0:00:52.55,Default,,0,0,0,,{\i1}Đúng ý mình quá rồi còn gì!{\i0}
+Dialogue: 0,0:00:52.71,0:00:56.34,Default,,0,0,0,,{\i1}Chỉ cần kiếm đủ tiền là đỡ phải lo\Nmấy thủ tục phiền phức rồi!{\i0}
+Dialogue: 0,0:00:56.51,0:00:57.47,Default,,0,0,0,,Hildetaura!
+Dialogue: 0,0:00:57.64,0:00:58.43,Default,,0,0,0,,Dạ?
+Dialogue: 0,0:00:59.68,0:01:01.56,Default,,0,0,0,,Con sẽ làm đầu mối liên lạc với cô bé.
+Dialogue: 0,0:01:02.22,0:01:06.69,Default,,0,0,0,,Nếu Nia nói muốn gặp ta,\Nhãy ưu tiên dẫn con bé tới ngay.
+Dialogue: 0,0:01:07.60,0:01:09.65,Default,,0,0,0,,Nguyên tác:\NMinamino Umikaze
+Dialogue: 0,0:01:15.15,0:01:16.45,Default,,0,0,0,,Thiết kế nhân vật gốc:\NCanata Katana, Jishaku
+Dialogue: 0,0:01:26.46,0:01:29.00,Default,,0,0,0,,{\an8}NIA LISTON: THE MERCILESS MAIDEN
+Dialogue: 0,0:01:30.75,0:01:33.25,Default,,0,0,0,,{\an3}Thiết kế nhân vật:\NYuki Itô, Kana Tosaoka
+Dialogue: 0,0:01:33.42,0:01:36.05,Default,,0,0,0,,{\an1}Biên kịch:\NGigaemon Ichikawa
+Dialogue: 0,0:01:36.93,0:01:39.59,Default,,0,0,0,,{\an8}Phối màu:\NRyota Katsuta, Maki Yamamoto
+Dialogue: 0,0:01:39.76,0:01:40.68,Default,,0,0,0,,{\an3}Chỉ đạo nghệ thuật:\NHiroshi Gôroku
+Dialogue: 0,0:01:40.85,0:01:41.72,Default,,0,0,0,,{\an1}Đạo diễn hình ảnh: Takashi Ooide
+Dialogue: 0,0:01:51.48,0:01:54.78,Default,,0,0,0,,{\an1}Dựng phim: Masayuki Kurosawa\NBối cảnh: Makaria
+Dialogue: 0,0:02:08.96,0:02:10.79,Default,,0,0,0,,Ca khúc mở đầu:\N"Respawn!!" — Watame Tsunomaki
+Dialogue: 0,0:02:18.01,0:02:18.97,Default,,0,0,0,,{\an1}Đạo diễn âm thanh: Hiromi Kikuta
+Dialogue: 0,0:02:24.31,0:02:25.72,Default,,0,0,0,,Âm nhạc: Naoki Endô
+Dialogue: 0,0:02:27.48,0:02:28.18,Default,,0,0,0,,{\an8}Xưởng hoạt hình: Konami Animation
+Dialogue: 0,0:02:28.35,0:02:29.48,Default,,0,0,0,,{\an8}Trợ lý đạo diễn: Haruta Segi
+Dialogue: 0,0:02:33.90,0:02:34.77,Default,,0,0,0,,Đạo diễn: Motoki Nakanishi
+Dialogue: 0,0:02:34.94,0:02:37.49,Default,,0,0,0,,Ủy ban sản xuất:\NThe Merciless Maiden
+Dialogue: 0,0:02:38.86,0:02:40.49,Default,,0,0,0,,Một tỷ trong vòng hai năm ư?
+Dialogue: 0,0:02:41.07,0:02:41.74,Default,,0,0,0,,Bất khả thi!
+Dialogue: 0,0:02:42.49,0:02:45.41,Default,,0,0,0,,Với một tỷ thì mua được những gì nhỉ?
+Dialogue: 0,0:02:46.87,0:02:51.08,Default,,0,0,0,,Em nghe nói một chiếc khinh khí cầu\Ncỡ vừa có giá khoảng 100 triệu ạ.
+Dialogue: 0,0:02:51.25,0:02:53.21,Default,,0,0,0,,Tức là mua được hẳn 10 chiếc cơ đấy.
+Dialogue: 0,0:02:53.63,0:02:56.13,Default,,0,0,0,,Hoặc là một hòn đảo lơ lửng cỡ nhỏ ạ.
+Dialogue: 0,0:02:56.46,0:02:59.47,Default,,0,0,0,,Đảo lơ lửng cỡ nhỏ,\Nrồi khinh khí cầu...
+Dialogue: 0,0:02:59.63,0:03:01.84,Default,,0,0,0,,Thú thật ta vẫn chẳng hình dung ra nổi.
+Dialogue: 0,0:03:02.64,0:03:04.39,Default,,0,0,0,,Lương của ngươi bao nhiêu thế, Rinokis?
+Dialogue: 0,0:03:05.01,0:03:08.81,Default,,0,0,0,,Cha mẹ tiểu thư trả cho em\Nkhoảng 400.000 cram mỗi tháng ạ.
+Dialogue: 0,0:03:08.98,0:03:10.77,Default,,0,0,0,,Thế có phải mức lương cao không?
+Dialogue: 0,0:03:10.94,0:03:13.61,Default,,0,0,0,,Theo như em được biết thì so với mặt bằng chung,
+Dialogue: 0,0:03:13.77,0:03:18.40,Default,,0,0,0,,mức lương trên 300.000 cram\Nđã được xem là khá cao rồi ạ.
+Dialogue: 0,0:03:18.61,0:03:22.66,Default,,0,0,0,,Vậy ra 1 tỷ cram\Nlà một con số khổng lồ đến thế sao!
+Dialogue: 0,0:03:22.99,0:03:23.70,Default,,0,0,0,,Vâng ạ.
+Dialogue: 0,0:03:26.24,0:03:27.95,Default,,0,0,0,,Với mức 300.000 cram mỗi tháng,
+Dialogue: 0,0:03:28.12,0:03:31.33,Default,,0,0,0,,để kiếm đủ 1 tỷ thì phải\Nlàm việc ròng rã 277 năm 9 tháng.
+Dialogue: 0,0:03:31.58,0:03:33.25,Default,,0,0,0,,- Hết hy vọng.\N- Hết thật ạ.
+Dialogue: 0,0:03:33.75,0:03:36.17,Default,,0,0,0,,Nhưng ta biết cách kiếm ra tiền rồi.
+Dialogue: 0,0:03:36.54,0:03:38.80,Default,,0,0,0,,Bằng cách săn quái vật và thám hiểm!
+Dialogue: 0,0:03:38.96,0:03:41.38,Default,,0,0,0,,Làm gì có chuyện dễ dàng thế được ạ...
+Dialogue: 0,0:03:41.55,0:03:42.84,Default,,0,0,0,,Này, Rinokis,
+Dialogue: 0,0:03:43.68,0:03:46.81,Default,,0,0,0,,ngươi từng thề sẽ hiến dâng\Ncả thân xác lẫn linh hồn cho ta, đúng không?
+Dialogue: 0,0:03:47.97,0:03:49.89,Default,,0,0,0,,Tất nhiên là đúng rồi ạ!
+Dialogue: 0,0:03:50.43,0:03:53.35,Default,,0,0,0,,Vậy thì...\NÀ khoan, không cần cởi đồ đâu.
+Dialogue: 0,0:03:53.60,0:03:54.52,Default,,0,0,0,,Cứ mặc nguyên đồ đi.
+Dialogue: 0,0:03:55.31,0:03:56.06,Default,,0,0,0,,Mặc lại ngay.
+Dialogue: 0,0:03:57.61,0:03:59.53,Default,,0,0,0,,Đây chính là sự quyết tâm của em đấy ạ!
+Dialogue: 0,0:03:59.69,0:04:01.07,Default,,0,0,0,,Quyết tâm làm cái gì cơ chứ?
+Dialogue: 0,0:04:03.78,0:04:07.20,Default,,0,0,0,,Nói ngắn gọn là, ngươi hãy tặng ta\Nmột tỷ cram đi!
+Dialogue: 0,0:04:07.53,0:04:10.54,Default,,0,0,0,,Em á? Trong tài khoản em\Nchỉ có 10 triệu tiết kiệm thôi...
+Dialogue: 0,0:04:11.66,0:04:12.75,Default,,0,0,0,,Thôi được rồi.
+Dialogue: 0,0:04:13.62,0:04:14.92,Default,,0,0,0,,Em sẽ tới sòng bạc!
+Dialogue: 0,0:04:15.08,0:04:16.33,Default,,0,0,0,,Đừng có khỏa thân mà ra đường đấy.
+Dialogue: 0,0:04:34.64,0:04:37.11,Default,,0,0,0,,Trong lúc ta đi học ở Học viện,
+Dialogue: 0,0:04:37.27,0:04:40.11,Default,,0,0,0,,ngươi hãy trở thành một mạo hiểm giả lừng danh.
+Dialogue: 0,0:04:40.90,0:04:44.61,Default,,0,0,0,,Vừa để rèn luyện chuẩn bị\Ncho giải đấu sắp tới,
+Dialogue: 0,0:04:44.90,0:04:47.70,Default,,0,0,0,,ngươi vừa phải giành lấy\Ncả tiền tài lẫn danh tiếng.
+Dialogue: 0,0:04:48.24,0:04:51.75,Default,,0,0,0,,Trở thành một nữ mạo hiểm giả\Nlừng lẫy khiến cả thế giới phải kiêng dè.
+Dialogue: 0,0:04:52.83,0:04:56.50,Default,,0,0,0,,Ngươi sẽ là tấm biển quảng cáo sống\Ncho Đại hội Võ thuật.
+Dialogue: 0,0:04:57.79,0:05:00.25,Default,,0,0,0,,Và rồi tại giải đấu đó,\Nngươi hãy giành ngôi vô địch!
+Dialogue: 0,0:05:01.96,0:05:03.51,Default,,0,0,0,,Em thì sẵn lòng thôi ạ,
+Dialogue: 0,0:05:04.30,0:05:05.88,Default,,0,0,0,,nhưng ai sẽ chăm sóc cho tiểu thư đây?
+Dialogue: 0,0:05:06.18,0:05:09.01,Default,,0,0,0,,Đã có Lynette và nhân viên ký túc xá rồi.
+Dialogue: 0,0:05:09.35,0:05:10.89,Default,,0,0,0,,Thế còn ở các buổi quay phim thì sao ạ?
+Dialogue: 0,0:05:11.06,0:05:15.27,Default,,0,0,0,,Bình thường ngươi có làm gì ở đó đâu.\NMà xung quanh ta lúc nào cũng đông người mà.
+Dialogue: 0,0:05:20.48,0:05:22.32,Default,,0,0,0,,Tiểu thư biết không...
+Dialogue: 0,0:05:22.90,0:05:23.78,Default,,0,0,0,,Chuyện gì?
+Dialogue: 0,0:05:24.57,0:05:28.74,Default,,0,0,0,,Em rất thích lúc tiểu thư\Nbắt ép em làm những chuyện kiểu này đấy...
+Dialogue: 0,0:05:28.91,0:05:29.53,Default,,0,0,0,,Thế à?
+Dialogue: 0,0:05:31.41,0:05:32.24,Default,,0,0,0,,{\i1}Giờ chỉ còn việc{\i0}
+Dialogue: 0,0:05:32.74,0:05:33.87,Default,,0,0,0,,{\i1}bắt tay vào hành động thôi!{\i0}
+Dialogue: 0,0:05:50.68,0:05:52.22,Default,,0,0,0,,Ngươi đã nắm vững tư thế rồi đấy.
+Dialogue: 0,0:05:52.47,0:05:57.14,Default,,0,0,0,,Cứ duy trì thế này trong một tuần\Nlà ngươi sẽ bắt đầu thấy hiệu quả.
+Dialogue: 0,0:05:57.31,0:05:58.19,Default,,0,0,0,,Em rõ rồi ạ!
+Dialogue: 0,0:06:06.74,0:06:08.49,Default,,0,0,0,,{\i1}Mình phải làm quen với Khí{\i0}
+Dialogue: 0,0:06:08.66,0:06:12.41,Default,,0,0,0,,{\i1}để đủ sức săn những con quái vật\Ncấp cao mới được.{\i0}
+Dialogue: 0,0:06:17.54,0:06:20.54,Default,,0,0,0,,Mình nghỉ một chút được chưa ạ, tiểu thư?
+Dialogue: 0,0:06:22.00,0:06:26.59,Default,,0,0,0,,Ngươi về trước đi. Ta cần\Ntu luyện tĩnh tâm suốt cả ngày hôm nay.
+Dialogue: 0,0:06:27.72,0:06:30.47,Default,,0,0,0,,Đó là một trong những mục tiêu\Ncho kỳ nghỉ lần này của ta.
+Dialogue: 0,0:06:30.64,0:06:32.72,Default,,0,0,0,,Tiểu thư không muốn đi chơi một chút sao ạ?
+Dialogue: 0,0:06:32.89,0:06:36.47,Default,,0,0,0,,Giờ đã có cả một giải đấu\Ncần chuẩn bị rồi,
+Dialogue: 0,0:06:36.64,0:06:38.10,Default,,0,0,0,,chuyện đó là ưu tiên số một của ta.
+Dialogue: 0,0:06:46.23,0:06:50.70,Default,,0,0,0,,Nếu tiểu thư không về,\Nthì tất nhiên em phải ở lại bên cạnh người chứ ạ!
+Dialogue: 0,0:06:50.99,0:06:53.62,Default,,0,0,0,,Ngươi định tu luyện cùng ta sao?\NTa khen ngợi tinh thần của ngươi đấy.
+Dialogue: 0,0:06:54.91,0:06:55.87,Default,,0,0,0,,Em cảm ơn...
+Dialogue: 0,0:06:56.29,0:06:58.58,Default,,0,0,0,,Thực ra ngươi thích chịu khổ đúng không?
+Dialogue: 0,0:07:04.42,0:07:06.05,Default,,0,0,0,,{\i1}Thế rồi sang ngày hôm sau...{\i0}
+Dialogue: 0,0:07:11.51,0:07:15.26,Default,,0,0,0,,Em xin lỗi, tiểu thư...\NEm không trụ nổi nữa rồi...
+Dialogue: 0,0:07:16.56,0:07:17.56,Default,,0,0,0,,Cứ nghỉ ngơi đi.
+Dialogue: 0,0:07:19.18,0:07:21.90,Default,,0,0,0,,Tiểu thư lại ngủ cùng em\Nđược không ạ...
+Dialogue: 0,0:07:36.37,0:07:38.62,Default,,0,0,0,,{\i1}Mình được tự do rồi!{\i0}
+Dialogue: 0,0:07:40.37,0:07:45.00,Default,,0,0,0,,{\i1}Cuối cùng trong kỳ nghỉ cũng có lúc\Nkhông bị ai giám sát thế này!{\i0}
+Dialogue: 0,0:07:45.25,0:07:47.17,Default,,0,0,0,,{\i1}Mình có thể làm bất cứ điều gì mình muốn!{\i0}
+Dialogue: 0,0:07:48.21,0:07:51.01,Default,,0,0,0,,{\i1}À đúng rồi, trên hòn đảo này có một hầm ngục!{\i0}
+Dialogue: 0,0:07:51.34,0:07:53.93,Default,,0,0,0,,{\i1}Không biết nó ẩn giấu\Nở chỗ nào nhỉ!{\i0}
+Dialogue: 0,0:07:54.59,0:07:57.43,Default,,0,0,0,,{\i1}Không biết mình có\Ntìm ra nó không nhỉ!{\i0}
+Dialogue: 0,0:07:58.22,0:08:00.98,Default,,0,0,0,,{\i1}Không biết mình có vào trong đó được không nhỉ!{\i0}
+Dialogue: 0,0:08:01.14,0:08:02.31,Default,,0,0,0,,Nia!
+Dialogue: 0,0:08:04.02,0:08:07.44,Default,,0,0,0,,Cậu làm gì ở đó thế?\NMau lại đây đi!
+Dialogue: 0,0:08:07.82,0:08:10.15,Default,,0,0,0,,Nia! Cậu có nghe tớ gọi không đấy?
+Dialogue: 0,0:08:13.07,0:08:16.95,Default,,0,0,0,,TẬP 11: MẶC ĐỒ BƠI KHÁM PHÁ HẦM NGỤC
+Dialogue: 0,0:08:19.12,0:08:22.71,Default,,0,0,0,,Cậu lại đang mơ mộng chuyện bạo lực\Nnữa chứ gì, khai mau!
+Dialogue: 0,0:08:23.46,0:08:25.25,Default,,0,0,0,,Trông mặt cậu sung sướng thấy rõ luôn kìa!
+Dialogue: 0,0:08:25.42,0:08:29.30,Default,,0,0,0,,{\i1}Mình chỉ tưởng tượng cảnh đập quái vật\Ntrong hầm ngục chút thôi mà...{\i0}
+Dialogue: 0,0:08:29.50,0:08:30.63,Default,,0,0,0,,Thôi bỏ đi!
+Dialogue: 0,0:08:31.21,0:08:35.47,Default,,0,0,0,,Đi bơi thôi nào! Đến tận đây rồi\Nmà không tận hưởng thì phí lắm!
+Dialogue: 0,0:08:37.47,0:08:39.97,Default,,0,0,0,,{\i1}Xem ra cậu ấy đã hết ám ảnh\Nvới hoàng gia rồi.{\i0}
+Dialogue: 0,0:08:40.64,0:08:42.10,Default,,0,0,0,,- Thôi, tớ xin kiếu.\N- Nia!
+Dialogue: 0,0:08:42.56,0:08:43.89,Default,,0,0,0,,Đi cùng tớ đi mà!
+Dialogue: 0,0:08:44.06,0:08:48.52,Default,,0,0,0,,Cậu đã hứa sẽ dành thời gian đi chơi\Ncùng cả tớ và Hilde rồi cơ mà!
+Dialogue: 0,0:08:48.98,0:08:51.03,Default,,0,0,0,,{\i1}Đúng là mình có hứa chuyện đó thật.{\i0}
+Dialogue: 0,0:08:54.65,0:08:56.45,Default,,0,0,0,,{\i1}Vậy thì đành chịu thôi...{\i0}
+Dialogue: 0,0:08:57.91,0:09:01.58,Default,,0,0,0,,{\i1}Ở kiếp trước,\Nmình đã vứt bỏ tất cả vì võ đạo.{\i0}
+Dialogue: 0,0:09:01.91,0:09:04.50,Default,,0,0,0,,{\i1}Nhưng mình có cảm giác rằng\Nở kiếp này,{\i0}
+Dialogue: 0,0:09:05.42,0:09:09.00,Default,,0,0,0,,{\i1}cuộc đời của Nia Liston,\Nmình không thể làm như vậy nữa.{\i0}
+Dialogue: 0,0:09:09.92,0:09:13.67,Default,,0,0,0,,{\i1}Mình phải trân trọng những điều\Nquan trọng nhất trong cuộc sống này!{\i0}
+Dialogue: 0,0:09:15.13,0:09:17.84,Default,,0,0,0,,Được rồi, vậy đi bơi thôi nào!
+Dialogue: 0,0:09:19.35,0:09:20.01,Default,,0,0,0,,Hoan hô!
+Dialogue: 0,0:09:20.89,0:09:25.85,Default,,0,0,0,,{\i1}Thôi thì ít nhất mình cũng tranh thủ rèn luyện\Nbằng cách bơi nhanh hết sức vậy.{\i0}
+Dialogue: 0,0:09:27.19,0:09:28.48,Default,,0,0,0,,Này, mấy nhóc kia!
+Dialogue: 0,0:09:30.98,0:09:32.94,Default,,0,0,0,,Đi hái nấm cho ta đi.
+Dialogue: 0,0:09:37.16,0:09:39.03,Default,,0,0,0,,Xin lỗi hai cậu thay cho cha tớ nhé...
+Dialogue: 0,0:09:39.49,0:09:42.66,Default,,0,0,0,,Thật ra cha tớ chỉ muốn\Ntổ chức tiệc nướng cùng tụi mình thôi!
+Dialogue: 0,0:09:42.83,0:09:45.66,Default,,0,0,0,,Nên ông mới sai tụi mình\Nđi kiếm nguyên liệu đấy.
+Dialogue: 0,0:09:46.25,0:09:49.54,Default,,0,0,0,,Thực ra đó là cách cha tớ\Nchào đón hai cậu tới đây chơi đấy.
+Dialogue: 0,0:09:49.88,0:09:52.05,Default,,0,0,0,,Chiều nay tụi mình vẫn đi bơi được mà, Relia.
+Dialogue: 0,0:09:52.21,0:09:53.88,Default,,0,0,0,,Tớ biết, nhưng mà...
+Dialogue: 0,0:09:54.88,0:09:55.76,Default,,0,0,0,,Có nấm rồi kìa!
+Dialogue: 0,0:09:56.38,0:09:57.72,Default,,0,0,0,,Mấy cây đó có độc đấy.
+Dialogue: 0,0:09:58.55,0:10:02.43,Default,,0,0,0,,Cứ như hoàng gia ấy,\Nphải tránh xa bằng mọi giá.
+Dialogue: 0,0:10:02.60,0:10:05.31,Default,,0,0,0,,Lời nhận xét vừa rồi cũng đầy chất độc đấy nhé...
+Dialogue: 0,0:10:08.77,0:10:10.06,Default,,0,0,0,,Kia là quả mọng phải không?
+Dialogue: 0,0:10:10.31,0:10:12.07,Default,,0,0,0,,Không, trứng bọ ngựa đỏ đấy.
+Dialogue: 0,0:10:13.78,0:10:15.57,Default,,0,0,0,,Đâu có, là quả mọng mà!
+Dialogue: 0,0:10:15.74,0:10:18.03,Default,,0,0,0,,Tớ đấm cậu một phát được không, Nia?
+Dialogue: 0,0:10:18.20,0:10:19.20,Default,,0,0,0,,Thôi xin kiếu.
+Dialogue: 0,0:10:26.33,0:10:27.04,Default,,0,0,0,,Nia!
+Dialogue: 0,0:10:28.00,0:10:30.33,Default,,0,0,0,,Đây là thánh kiếm {\i1}Arrow in Glass{\i0} của ta!
+Dialogue: 0,0:10:30.71,0:10:33.42,Default,,0,0,0,,Hỡi ma nữ tóc trắng, hãy biến mất đi!
+Dialogue: 0,0:10:37.59,0:10:41.39,Default,,0,0,0,,Ruột gan ta tuôn hết ra khỏi bụng rồi,\Nta chết mất thôi!
+Dialogue: 0,0:10:42.80,0:10:43.64,Default,,0,0,0,,Cậu diễn nhập tâm thật đấy!
+Dialogue: 0,0:10:43.81,0:10:46.10,Default,,0,0,0,,Lúc chịu chơi cậu cũng vui tính ghê nhỉ!
+Dialogue: 0,0:10:46.47,0:10:47.73,Default,,0,0,0,,Nào, mấy nhóc kia!
+Dialogue: 0,0:10:47.89,0:10:50.35,Default,,0,0,0,,Lại đây mau, tới giờ nướng đồ rồi!
+Dialogue: 0,0:10:53.86,0:10:55.40,Default,,0,0,0,,Ta có thêm mấy xiên nữa này!
+Dialogue: 0,0:10:55.61,0:10:57.24,Default,,0,0,0,,- Ngon tuyệt!\N- Tất nhiên rồi.
+Dialogue: 0,0:10:57.57,0:10:59.40,Default,,0,0,0,,Đồ ăn do chính Quốc vương nướng cơ mà!
+Dialogue: 0,0:10:59.57,0:11:00.36,Default,,0,0,0,,{\i1}Ngon thật đấy.{\i0}
+Dialogue: 0,0:11:03.49,0:11:05.83,Default,,0,0,0,,- Xin Bệ hạ hãy nghỉ ngơi!\N- Để chúng thần...
+Dialogue: 0,0:11:05.99,0:11:08.00,Default,,0,0,0,,Im hết đi mà ăn uống cho ngon!
+Dialogue: 0,0:11:17.59,0:11:21.01,Default,,0,0,0,,{\i1}Những khoảnh khắc yên bình thế này\Nthật sự rất dễ chịu.{\i0}
+Dialogue: 0,0:11:22.51,0:11:24.64,Default,,0,0,0,,{\i1}Đi bơi một lát cho tiêu cơm nào.{\i0}
+Dialogue: 0,0:11:33.61,0:11:37.03,Default,,0,0,0,,{\i1}Hồ đẹp thật đấy.\NNước mát lạnh sảng khoái quá.{\i0}
+Dialogue: 0,0:11:40.40,0:11:44.32,Default,,0,0,0,,{\i1}Thử xem mình có bắt được\Ncon cá nào to to dưới này không!{\i0}
+Dialogue: 0,0:11:50.29,0:11:52.42,Default,,0,0,0,,{\i1}Tăng tốc lên một chút nào.{\i0}
+Dialogue: 0,0:11:53.50,0:11:55.04,Default,,0,0,0,,{\i1}Tạo một bàn đạp bằng Khí...{\i0}
+Dialogue: 0,0:12:08.60,0:12:09.85,Default,,0,0,0,,{\i1}Mình cảm nhận được thứ gì đó.{\i0}
+Dialogue: 0,0:12:21.19,0:12:23.07,Default,,0,0,0,,{\i1}Nó đang rình mồi sao.{\i0}
+Dialogue: 0,0:12:33.37,0:12:36.50,Default,,0,0,0,,{\i1}Mình vác nó lên được đấy,\Nnhưng liệu có ăn được không nhỉ?{\i0}
+Dialogue: 0,0:12:36.96,0:12:40.67,Default,,0,0,0,,{\i1}Cá sống dưới bùn thường\Nkhó mà ăn ngay được.{\i0}
+Dialogue: 0,0:12:40.92,0:12:43.68,Default,,0,0,0,,{\i1}Ít nhất cũng phải làm sạch bụng trước đã...{\i0}
+Dialogue: 0,0:12:47.97,0:12:50.93,Default,,0,0,0,,{\i1}Ủa, mình không còn cảm nhận thấy con cá nữa...{\i0}
+Dialogue: 0,0:12:59.77,0:13:03.99,Default,,0,0,0,,{\i1}Ma pháp ẩn giấu sao!\NChẳng lẽ đây là lối vào hầm ngục?{\i0}
+Dialogue: 0,0:13:07.28,0:13:10.45,Default,,0,0,0,,{\i1}Chuyện bắt đầu thú vị rồi đây!{\i0}
+Dialogue: 0,0:13:10.16,0:13:12.50,Default,,0,0,0,,{\an8}NIA LISTON: THE MERCILESS MAIDEN
+Dialogue: 0,0:13:12.66,0:13:15.71,Default,,0,0,0,,{\an1}NIA LISTON:\NTHE MERCILESS MAIDEN
+Dialogue: 0,0:13:17.58,0:13:22.34,Default,,0,0,0,,{\i1}Chắc chắn sẽ vui lắm đây!\NNhất là nếu bên trong có quái vật!{\i0}
+Dialogue: 0,0:13:22.51,0:13:24.72,Default,,0,0,0,,Tiểu thư ơi!
+Dialogue: 0,0:13:25.09,0:13:29.22,Default,,0,0,0,,Đừng bơi ra xa thế, nguy hiểm lắm ạ.\NQuay lại ngay đi tiểu thư!
+Dialogue: 0,0:13:30.81,0:13:33.93,Default,,0,0,0,,{\i1}Sao cô ấy nỡ nói câu đó\Nvào đúng lúc này cơ chứ?{\i0}
+Dialogue: 0,0:13:34.43,0:13:36.77,Default,,0,0,0,,{\i1}Giấc mơ phiêu lưu của mình tan thành mây khói rồi...{\i0}
+Dialogue: 0,0:13:37.23,0:13:37.73,Default,,0,0,0,,{\i1}Không đời nào!{\i0}
+Dialogue: 0,0:13:38.56,0:13:40.40,Default,,0,0,0,,Rinokis!
+Dialogue: 0,0:13:41.57,0:13:42.48,Default,,0,0,0,,Lại đây nào!
+Dialogue: 0,0:13:43.19,0:13:45.24,Default,,0,0,0,,Cùng bơi với ta đi, chỉ hai đứa mình thôi!
+Dialogue: 0,0:13:45.40,0:13:47.24,Default,,0,0,0,,Hai đứa mình... chỉ hai đứa mình thôi...
+Dialogue: 0,0:13:49.03,0:13:50.58,Default,,0,0,0,,Vâng ạ!
+Dialogue: 0,0:13:51.37,0:13:53.37,Default,,0,0,0,,Tiểu thư đợi em, em bơi ra ngay đây!
+Dialogue: 0,0:13:53.95,0:13:56.37,Default,,0,0,0,,{\i1}Kỹ thuật bơi bướm hoàn hảo thật đấy!{\i0}
+Dialogue: 0,0:13:59.29,0:14:02.55,Default,,0,0,0,,Xin lỗi để tiểu thư phải đợi!\NTiểu thư muốn chơi trò gì cùng em ạ?
+Dialogue: 0,0:14:02.75,0:14:04.34,Default,,0,0,0,,Hít một hơi thật sâu đi.
+Dialogue: 0,0:14:04.76,0:14:05.59,Default,,0,0,0,,Đi thôi nào.
+Dialogue: 0,0:14:21.19,0:14:21.77,Default,,0,0,0,,{\i1}Đúng rồi,{\i0}
+Dialogue: 0,0:14:22.32,0:14:24.03,Default,,0,0,0,,{\i1}mình cảm nhận thấy đủ loại khí tức.{\i0}
+Dialogue: 0,0:14:24.40,0:14:27.65,Default,,0,0,0,,{\i1}Không gian này rõ ràng\Nhoàn toàn khác với bên ngoài.{\i0}
+Dialogue: 0,0:14:31.74,0:14:33.41,Default,,0,0,0,,{\i1}Con cá lúc nãy mình đánh ngất đây mà!{\i0}
+Dialogue: 0,0:14:35.25,0:14:36.45,Default,,0,0,0,,{\i1}Lối ra kia rồi...{\i0}
+Dialogue: 0,0:14:46.42,0:14:47.30,Default,,0,0,0,,Khoan đã nào,
+Dialogue: 0,0:14:48.76,0:14:50.26,Default,,0,0,0,,chúng ta đang ở trong hầm ngục sao?!
+Dialogue: 0,0:14:51.72,0:14:53.93,Default,,0,0,0,,Cấu trúc nơi này trông giống nhân tạo quá.
+Dialogue: 0,0:14:54.22,0:14:57.68,Default,,0,0,0,,Nhưng thực ra tất cả hầm ngục\Nđều hình thành hoàn toàn tự nhiên ạ.
+Dialogue: 0,0:14:58.14,0:15:02.48,Default,,0,0,0,,Theo một giả thuyết, chúng là\Nnhững mạch dẫn ma lực của lòng đất.
+Dialogue: 0,0:15:02.77,0:15:07.15,Default,,0,0,0,,Và vì quái vật bị thu hút bởi ma lực,\Nnên giả thuyết đó nghe cũng rất hợp lý ạ.
+Dialogue: 0,0:15:08.03,0:15:09.65,Default,,0,0,0,,Dừng lại đi tiểu thư!
+Dialogue: 0,0:15:09.82,0:15:11.28,Default,,0,0,0,,Ta chỉ ngó qua một chút thôi!
+Dialogue: 0,0:15:11.45,0:15:12.57,Default,,0,0,0,,Em đã bảo không được rồi mà!
+Dialogue: 0,0:15:13.12,0:15:15.54,Default,,0,0,0,,Tiểu thư sẽ làm xáo trộn hệ sinh thái nơi này mất!
+Dialogue: 0,0:15:16.08,0:15:17.45,Default,,0,0,0,,{\i1}Chết tiệt, ngươi nói có lý đấy.{\i0}
+Dialogue: 0,0:15:17.75,0:15:20.33,Default,,0,0,0,,Phần lớn các hầm ngục đều được giám sát chặt chẽ ạ!
+Dialogue: 0,0:15:20.71,0:15:23.92,Default,,0,0,0,,Bản đồ, lượt người ra vào,\Nsố quái vật bị tiêu diệt,
+Dialogue: 0,0:15:24.09,0:15:26.38,Default,,0,0,0,,tần suất xuất hiện, mối tương quan giữa chúng,
+Dialogue: 0,0:15:26.55,0:15:29.34,Default,,0,0,0,,mọi thông tin đó đều được\Nghi chép đầy đủ cả đấy ạ!
+Dialogue: 0,0:15:29.84,0:15:34.30,Default,,0,0,0,,Nói đúng ra thì quái vật cũng được\Nxem như một nguồn tài nguyên vậy.
+Dialogue: 0,0:15:34.68,0:15:36.31,Default,,0,0,0,,Ngươi rành mấy chuyện này ghê nhỉ!
+Dialogue: 0,0:15:36.51,0:15:39.35,Default,,0,0,0,,Hồi trung học em có lấy\Nchứng chỉ mạo hiểm giả mà ạ!
+Dialogue: 0,0:15:40.56,0:15:42.81,Default,,0,0,0,,{\i1}Nhưng đằng nào ta cũng lỡ vào tới đây rồi...{\i0}
+Dialogue: 0,0:15:42.98,0:15:43.86,Default,,0,0,0,,Tiểu thư có đang nghe em nói không đấy?
+Dialogue: 0,0:15:44.56,0:15:47.86,Default,,0,0,0,,Nếu tiểu thư gây náo loạn ở đây\Nmà bị phát hiện ra,
+Dialogue: 0,0:15:48.03,0:15:50.28,Default,,0,0,0,,thì cha mẹ tiểu thư sẽ phải chịu trách nhiệm đấy ạ!
+Dialogue: 0,0:15:51.70,0:15:55.91,Default,,0,0,0,,Ta đang rất muốn quậy một trận\Nvà quyết không chịu về đâu!
+Dialogue: 0,0:15:57.79,0:16:00.66,Default,,0,0,0,,Thôi được rồi, em hiểu rồi.\NChỉ thám hiểm thêm một chút thôi nhé.
+Dialogue: 0,0:16:01.08,0:16:01.75,Default,,0,0,0,,Thật chứ?
+Dialogue: 0,0:16:02.25,0:16:06.25,Default,,0,0,0,,Đằng nào em cũng đâu cản được người...\NNhưng cấm tiệt giết bất kỳ con quái vật nào đấy ạ!
+Dialogue: 0,0:16:06.67,0:16:07.75,Default,,0,0,0,,Được, chốt thế nhé!
+Dialogue: 0,0:16:11.88,0:16:14.76,Default,,0,0,0,,Tiểu thư ơi,\Ncả đàn quái vật đang đuổi sát sau lưng kìa!
+Dialogue: 0,0:16:16.18,0:16:17.56,Default,,0,0,0,,Ừ, ta biết rồi!
+Dialogue: 0,0:16:18.52,0:16:20.77,Default,,0,0,0,,Tiểu thư chạy nhanh quá trời luôn ấy ạ?
+Dialogue: 0,0:16:20.93,0:16:24.10,Default,,0,0,0,,Đâu có.\NThế này với ta còn là chậm đấy.
+Dialogue: 0,0:16:24.69,0:16:25.73,Default,,0,0,0,,Nhảy lên, Rinokis!
+Dialogue: 0,0:16:25.90,0:16:26.90,Default,,0,0,0,,Rõ ạ!
+Dialogue: 0,0:16:27.19,0:16:28.48,Default,,0,0,0,,Dừng lại, Rinokis!
+Dialogue: 0,0:16:29.44,0:16:30.40,Default,,0,0,0,,Rinokis!
+Dialogue: 0,0:16:30.57,0:16:31.53,Default,,0,0,0,,Rinokis!
+Dialogue: 0,0:16:31.70,0:16:32.95,Default,,0,0,0,,Rinokis!
+Dialogue: 0,0:16:39.83,0:16:42.29,Default,,0,0,0,,Tiểu thư đang làm gì thế ạ?
+Dialogue: 0,0:16:42.79,0:16:45.17,Default,,0,0,0,,Ta đang phóng thích Khí\Nđể thăm dò địa hình.
+Dialogue: 0,0:16:45.50,0:16:46.67,Default,,0,0,0,,Kiểu như vẽ bản đồ ấy mà.
+Dialogue: 0,0:16:47.50,0:16:49.67,Default,,0,0,0,,Khí thực sự làm được mọi thứ luôn sao ạ...
+Dialogue: 0,0:16:50.09,0:16:53.63,Default,,0,0,0,,Nó chỉ là kỹ thuật giúp\Ncường hóa năng lực vốn có của con người thôi.
+Dialogue: 0,0:16:53.80,0:16:55.80,Default,,0,0,0,,Chính con người chúng ta mới là kẻ làm được mọi thứ.
+Dialogue: 0,0:17:00.56,0:17:02.85,Default,,0,0,0,,Chắc ta đang ở khoảng tầng 6 rồi...
+Dialogue: 0,0:17:03.94,0:17:08.06,Default,,0,0,0,,Các hầm ngục nhỏ thường có\Ntừ 5 đến 10 tầng, đúng không?
+Dialogue: 0,0:17:08.40,0:17:11.65,Default,,0,0,0,,Thông thường là vậy ạ.\NNhưng cũng có rất nhiều ngoại lệ.
+Dialogue: 0,0:17:12.94,0:17:17.07,Default,,0,0,0,,Tiểu thư đang tìm kiếm thứ gì sao ạ?\NChẳng hạn như kho báu ấy?
+Dialogue: 0,0:17:17.24,0:17:19.20,Default,,0,0,0,,Đúng là ta đang tìm thứ gì đó.
+Dialogue: 0,0:17:19.37,0:17:20.58,Default,,0,0,0,,Vâng, nhưng là thứ gì cơ ạ?
+Dialogue: 0,0:17:22.66,0:17:25.87,Default,,0,0,0,,Con quái vật mạnh nhất\Nở tầng sâu nhất của hầm ngục này!
+Dialogue: 0,0:17:26.04,0:17:29.38,Default,,0,0,0,,Em hiểu rồi, tiểu thư đúng là trước sau như một...
+Dialogue: 0,0:17:29.71,0:17:33.42,Default,,0,0,0,,Nhưng ta nên sớm quay về thôi ạ,\Nbạn bè tiểu thư chắc đang lo lắm rồi.
+Dialogue: 0,0:17:33.76,0:17:37.59,Default,,0,0,0,,Được rồi, ta biết rồi. Nếu tầng này\Nkhông có gì thì ta quay về.
+Dialogue: 0,0:17:38.89,0:17:39.72,Default,,0,0,0,,Tiểu thư?
+Dialogue: 0,0:17:45.64,0:17:47.73,Default,,0,0,0,,Em có linh cảm chẳng lành lắm ạ.
+Dialogue: 0,0:17:48.06,0:17:50.98,Default,,0,0,0,,Xem ra chuyến ghé thăm này\Nkhông uổng công rồi!
+Dialogue: 0,0:17:51.32,0:17:53.36,Default,,0,0,0,,Nếu tình hình nguy hiểm thì phải chạy ngay đấy nhé.
+Dialogue: 0,0:17:53.74,0:17:54.90,Default,,0,0,0,,Nào, tiến lên thôi!
+Dialogue: 0,0:17:55.07,0:17:56.07,Default,,0,0,0,,Tiểu thư có nghe em nói không đấy?
+Dialogue: 0,0:17:56.36,0:18:01.12,Default,,0,0,0,,{\i1}Hồi hộp quá, thứ gì đang chờ ta đây!\NMột con Lich? Hay là một con rồng?{\i0}
+Dialogue: 0,0:18:01.28,0:18:04.58,Default,,0,0,0,,{\i1}Hoặc tuyệt hơn nữa: một Tử Thần\Nbất khả chiến bại!{\i0}
+Dialogue: 0,0:18:04.75,0:18:07.58,Default,,0,0,0,,{\i1}Nào, mau lộ diện đi, quái vật đáng sợ kia!{\i0}
+Dialogue: 0,0:18:13.21,0:18:15.34,Default,,0,0,0,,Hay mắt ta hoa mà chẳng thấy gì hết nhỉ?
+Dialogue: 0,0:18:17.26,0:18:18.51,Default,,0,0,0,,Nhảy lùi về sau mau!
+Dialogue: 0,0:18:40.95,0:18:42.91,Default,,0,0,0,,Cái quái gì thế này?
+Dialogue: 0,0:18:43.37,0:18:45.95,Default,,0,0,0,,Tiểu thư, nguy to rồi ạ!
+Dialogue: 0,0:18:50.38,0:18:53.75,Default,,0,0,0,,Một biến thể của slime sao.\NĐánh đấm chẳng có gì thú vị cả.
+Dialogue: 0,0:18:54.30,0:18:57.17,Default,,0,0,0,,Chắc nó ăn uống no nê lắm\Nmới to xác được tới cỡ này.
+Dialogue: 0,0:19:00.72,0:19:03.72,Default,,0,0,0,,Rút lui thôi ạ!\NChúng ta chẳng mang theo vũ khí gì cả!
+Dialogue: 0,0:19:17.15,0:19:18.36,Default,,0,0,0,,Nó bao vây ta rồi!
+Dialogue: 0,0:19:21.32,0:19:24.95,Default,,0,0,0,,Em sẽ mở một lối thoát.\NTiểu thư hãy mau chạy đi ạ!
+Dialogue: 0,0:19:25.79,0:19:26.66,Default,,0,0,0,,Nhanh lên ạ!
+Dialogue: 0,0:19:27.12,0:19:31.92,Default,,0,0,0,,Khoan đã, ngươi định hy sinh thân mình\Nđể cứu ta đấy à?
+Dialogue: 0,0:19:33.21,0:19:33.96,Default,,0,0,0,,Vâng ạ...
+Dialogue: 0,0:19:34.38,0:19:37.92,Default,,0,0,0,,Không cần đâu.\NCái thứ này cũng như chẻ nước thôi mà.
+Dialogue: 0,0:19:38.63,0:19:39.51,Default,,0,0,0,,Chẻ nước ạ?
+Dialogue: 0,0:19:40.80,0:19:42.59,Default,,0,0,0,,Lôi Quyền sao?
+Dialogue: 0,0:19:44.05,0:19:45.06,Default,,0,0,0,,Nhìn cho kỹ vào.
+Dialogue: 0,0:19:45.76,0:19:48.06,Default,,0,0,0,,{\i1}Tư thế đó... Tiểu thư định dùng chân sao?{\i0}
+Dialogue: 0,0:19:48.60,0:19:53.23,Default,,0,0,0,,Ta sẽ không giải thích nguyên lý đâu,\Nchỉ cần nhớ là chuyện này làm được.
+Dialogue: 0,0:19:54.19,0:19:56.32,Default,,0,0,0,,Nhưng tiểu thư không được giết nó đâu đấy!
+Dialogue: 0,0:19:56.48,0:20:00.45,Default,,0,0,0,,Được rồi, đừng lo,\Nta sẽ không đụng tới hạt nhân của nó đâu.
+Dialogue: 0,0:20:00.74,0:20:03.07,Default,,0,0,0,,Tiểu thư thực sự làm được chuyện đó sao ạ?
+Dialogue: 0,0:20:20.88,0:20:22.18,Default,,0,0,0,,Không thể tin nổi...
+Dialogue: 0,0:20:24.51,0:20:27.81,Default,,0,0,0,,Sao nào? Ngươi đã bắt đầu biết\Nkính trọng sư phụ của mình chưa?
+Dialogue: 0,0:20:28.26,0:20:30.43,Default,,0,0,0,,Vâng, tuyệt lắm ạ, nhưng nguyên lý là gì thế?
+Dialogue: 0,0:20:30.77,0:20:31.89,Default,,0,0,0,,"Vâng, tuyệt lắm" á?
+Dialogue: 0,0:20:32.64,0:20:34.65,Default,,0,0,0,,Hãy giải thích cho em cách tiểu thư làm đi mà!
+Dialogue: 0,0:20:34.98,0:20:36.94,Default,,0,0,0,,Cái kiểu "Vâng, tuyệt lắm" là sao hả?!
+Dialogue: 0,0:20:43.45,0:20:46.74,Default,,0,0,0,,Tiểu thư ơi!\NTuyệt đối đừng giết con quái vật nào đấy ạ!
+Dialogue: 0,0:20:47.28,0:20:48.74,Default,,0,0,0,,Hãy nghĩ cho hệ sinh thái đi mà!
+Dialogue: 0,0:20:57.46,0:20:59.63,Default,,0,0,0,,Đúng là đồ đệ ngốc nghếch mà!
+Dialogue: 0,0:20:59.80,0:21:00.80,Default,,0,0,0,,Nia!
+Dialogue: 0,0:21:01.84,0:21:04.84,Default,,0,0,0,,Cậu đã biến đi đâu thế?\NĐi chơi mảnh một mình đấy à?
+Dialogue: 0,0:21:05.76,0:21:06.89,Default,,0,0,0,,Tớ có chút việc bận...
+Dialogue: 0,0:21:07.43,0:21:09.68,Default,,0,0,0,,Relia đã đợi cậu suốt cả buổi chiều đấy.
+Dialogue: 0,0:21:09.85,0:21:10.89,Default,,0,0,0,,Làm gì có chuyện đó!
+Dialogue: 0,0:21:11.06,0:21:13.06,Default,,0,0,0,,Cậu đợi tớ thật à? Sao lại thế?
+Dialogue: 0,0:21:14.14,0:21:17.44,Default,,0,0,0,,Tại cậu bảo tụi mình\Nsẽ cùng nhau đi bơi còn gì!
+Dialogue: 0,0:21:18.69,0:21:20.15,Default,,0,0,0,,Thôi nào, giờ đi bơi thôi!
+Dialogue: 0,0:21:24.36,0:21:25.82,Default,,0,0,0,,À phải rồi, cậu nói đúng đấy.
+Dialogue: 0,0:21:27.99,0:21:29.41,Default,,0,0,0,,Lạnh quá!
+Dialogue: 0,0:21:29.58,0:21:31.12,Default,,0,0,0,,Cậu đợi đấy!
+Dialogue: 0,0:21:31.58,0:21:33.29,Default,,0,0,0,,Đỡ lấy này!
+Dialogue: 0,0:21:38.46,0:21:40.13,Default,,0,0,0,,{\i1}Kỳ nghỉ của chúng mình sắp kết thúc rồi.{\i0}
+Dialogue: 0,0:21:41.63,0:21:44.55,Default,,0,0,0,,{\i1}Chẳng phải lúc nào cũng êm ả,{\i0}
+Dialogue: 0,0:21:44.97,0:21:48.72,Default,,0,0,0,,{\i1}nhưng mình thực sự rất trân quý\Nnhững khoảnh khắc yên bình thế này.{\i0}
+Dialogue: 0,0:21:49.85,0:21:53.89,Default,,0,0,0,,{\i1}Mình chắc chắn tự nhủ sẽ sống\Ncuộc đời này bằng cách nâng niu{\i0}
+Dialogue: 0,0:21:55.06,0:21:56.56,Default,,0,0,0,,{\i1}những điều quan trọng nhất.{\i0}
+Dialogue: 0,0:22:07.07,0:22:10.41,Default,,0,0,0,,Nia Liston: Honoka Inoue\NRinokis Funk: Fuka Izumi
+Dialogue: 0,0:22:10.70,0:22:14.04,Default,,0,0,0,,{\an9}Hildetaura Altoire: Rina Honnizumi\NReliared Silver: Rina Hidaka
+Dialogue: 0,0:22:14.33,0:22:17.67,Default,,0,0,0,,Hyurence Altoire: Junichi Suwabe
+Dialogue: 0,0:22:17.96,0:22:21.17,Default,,0,0,0,,Đầu bếp: Genki Muro\NHầu gái: Yulo Takahashi
+Dialogue: 0,0:23:10.47,0:23:13.39,Default,,0,0,0,,Phụ đề Việt ngữ: Amtia(NOFACE)
+Dialogue: 0,0:23:25.03,0:23:27.53,Default,,0,0,0,,{\an8}Timing & Biên tập: Amtia(NOFACE)\NKiểm định chất lượng (QC): Amtia(NOFACE)
+Dialogue: 0,0:23:29.86,0:23:31.53,Default,,0,0,0,,Em đã báo với mọi người hết rồi ạ!
+Dialogue: 0,0:23:31.91,0:23:32.99,Default,,0,0,0,,Cảm ơn ngươi nhiều nhé.
+Dialogue: 0,0:23:33.49,0:23:36.54,Default,,0,0,0,,Em xin hứa sẽ hoàn thành\Nmọi mục tiêu của tiểu thư ạ!
+Dialogue: 0,0:23:36.95,0:23:38.66,Default,,0,0,0,,Tốt lắm, ta trông cậy vào ngươi đấy!
+Dialogue: 0,0:23:39.21,0:23:41.42,Default,,0,0,0,,Chúc ngươi may mắn với cuộc đời mạo hiểm giả!
+Dialogue: 0,0:23:41.83,0:23:42.38,Default,,0,0,0,,Em cảm ơn ạ!
+Dialogue: 0,0:23:50.51,0:23:52.51,Default,,0,0,0,,{\i1}Tập tiếp theo:\N"Cuộc Đời Mạo Hiểm Giả".{\i0}
+Dialogue: 0,0:23:51.01,0:23:54.55,Default,,0,0,0,,{\an8}TẬP TIẾP THEO:\N"CUỘC ĐỜI MẠO HIỂM GIẢ"
+

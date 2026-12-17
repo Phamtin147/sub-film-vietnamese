@@ -64,6 +64,11 @@
    - **Ông/Bà Silver**: Cha mẹ Reliared và Rikelvita (`Chú/Cô / Ta - Các cháu / Neal / Nia`).
 15. **Ông Kurtlich (Tập 09)**:
    - *Vai trò*: Mạo hiểm giả kỳ cựu làm khách mời chương trình cắm trại của Reliared và cung cấp tư liệu cho chương trình kịch tranh giấy của Rikelvita (`Tôi - Hai tiểu thư / Các cháu`).
+16. **Quốc vương Hyurence Altoire (Tập 11)**:
+   - *Vai trò*: Quốc vương Vương quốc Altoire, cha của Vương nữ Hildetaura. Quyết đoán khi bàn chuyện tổ chức Đại hội Võ thuật Toàn quốc (cần 1 tỷ cram), nhưng đời thường khi đi nghỉ dưỡng lại thích tự tay nướng thịt BBQ cho bọn trẻ.
+   - *Xưng hô*: Với Nia Liston: `Ta - Ngươi / Nia Liston` (khi gọi 3 cô bé: `Mấy nhóc kia`); với con gái Hildetaura: `Ta / Cha - Con`. Nia gọi lại: `Thần / Cháu - Bệ hạ` (`Thưa Bệ hạ`).
+17. **Lynette (Tập 11)**:
+   - *Vai trò*: Hầu gái hỗ trợ chăm sóc Nia tại ký túc xá Học viện trong lúc Rinokis đi làm mạo hiểm giả kiếm tiền và danh tiếng.
 
 ---
 
@@ -101,6 +106,8 @@
 - **Đấu Trường Hắc Ám**: Võ đài ngầm phi pháp (Umbral Arena / L'arène des ombres).
 - **Quán Rượu Chuột Xảo Quyệt**: Bar du Rat Sournois do Fressa quản lý.
 - **Kiếm Quỷ / Ma kiếm**: Biệt danh của Asuma Hinoki và các thanh kiếm bị nguyền rủa (lames maudites).
+- **Cram / Đảo lơ lửng / Hầm ngục**: Đơn vị tiền tệ `cram` (1 tỷ cram để tổ chức Đại hội Võ thuật Toàn quốc Altoire); `đảo lơ lửng` (île suspendue); `hầm ngục` (donjon — hình thành tự nhiên từ mạch ma lực dưới lòng đất).
+- **Lôi Quyền**: Tuyệt kỹ vận Khí (Poing du tonnerre / Ki-Faust: Donnerknall) và kỹ thuật chẻ nước mà Nia thi triển để đánh tan slime khổng lồ mà không phá hủy hạt nhân.
 
 ---
 
