@@ -107,7 +107,8 @@
 - **Quán Rượu Chuột Xảo Quyệt**: Bar du Rat Sournois do Fressa quản lý.
 - **Kiếm Quỷ / Ma kiếm**: Biệt danh của Asuma Hinoki và các thanh kiếm bị nguyền rủa (lames maudites).
 - **Cram / Đảo lơ lửng / Hầm ngục**: Đơn vị tiền tệ `cram` (1 tỷ cram để tổ chức Đại hội Võ thuật Toàn quốc Altoire); `đảo lơ lửng` (île suspendue); `hầm ngục` (donjon — hình thành tự nhiên từ mạch ma lực dưới lòng đất).
-- **Lôi Quyền**: Tuyệt kỹ vận Khí (Poing du tonnerre / Ki-Faust: Donnerknall) và kỹ thuật chẻ nước mà Nia thi triển để đánh tan slime khổng lồ mà không phá hủy hạt nhân.
+- **Lôi Quyền**: Tuyệt kỹ vận Khí sơ cấp (*Poing du tonnerre* / *Ki-Faust: Donnerknall*) tạo sóng xung kích chẻ đôi mặt hồ mà Nia truyền dạy cho Rinokis (Tập 10–11).
+- **Anh Linh / Anh linh nhập thể**: Hiện tượng cực hiếm được Giáo hội ghi nhận (*possession héroïque* / *Heldenseelenübernahme*) khi linh hồn anh hùng quá cố nhập vào cơ thể người sắp chết để hồi sinh; Rinokis phát hiện bí mật này của Nia ở Tập 10.
 
 ---
 
