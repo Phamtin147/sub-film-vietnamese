@@ -38,7 +38,11 @@
   - *Tăng Cường Thính Giác (Hearing Booster)*, *Giác Quan Thứ Sáu (Sixth Sense)*, *Bước Chân Lặng Lẽ (Stealthy Steps)* — bộ kỹ năng trinh sát của Kelt
   - *Breaker* — Trường kiếm gỉ sét cấp độ đề xuất 60, Tấn công +30, giá thị trường 14.000.000G (đồ rớt từ Patchworque)
   - *Khối Đa Diện Bi Ai (Lamenting Trapezohedron)* — Giá thị trường 25.000.000G, kết hợp ma lực hắc ám tinh khiết cao và linh hồn quái vật kết tinh bằng tử linh thuật, nguyên nhân gây dị biến hầm ngục
-  - *Lang Thang (Wandering / Chúa Tể Mộng Cảnh Lang Thang)* — Trạng thái Boss rời phòng truy đuổi ma lực con người khắp hầm ngục (Kỵ Sĩ Xương Nightbone Tiến Hóa Hiện Sinh cấp 85)
+  - *Lang Thang (Wandering / Chúa Tể Mộng Cảnh Lang Thang)* — Trạng thái Boss rời phòng truy đuổi ma lực con người khắp hầm ngục (Kỵ Sĩ Xương Nightbone Tiến Hóa Hiện Sinh cấp 85 -> **Skull Lord**)
+- **Kỹ năng & Boss mới (Ep 25)**:
+  - **Chúa Tể Mộng Cảnh: Skull Lord** (*Dreamlord: Skull Lord* — dạng Tiến Hóa Hiện Sinh cấp 85 của Nightbone, có khiên và tuyệt kỹ **Lôi Chấn Địa Liệt** / *Thunderous Earthshock*)
+  - **Lời Thề Trọng Giáp** (*Oath of the Heavy Armor* — cây kỹ năng Trọng Kỵ Sĩ), **Kiếm Thuật Sơ Cấp** (*Beginner Swordsmanship*), **Bảo Hộ** (*Protect* — kỹ năng thông dụng tạo kết giới giảm 30% sát thương kế tiếp trong 3 phút)
+  - **Tốc Chiến** (*Short Battle*), **Điểm Bắn** (*Shotpoint* — kỹ năng Thợ Săn của Kelt), **Lẩn Bóng** (*Shadow Skulk* — kỹ năng tàng hình của Kelt), **Làm Chậm** (*Slow* — phép giảm Công & Tốc độ của Maebel)
 
 ## 2. Hệ thống Nhân vật & Ma trận Xưng hô chuẩn Fansub
 - **Elymas Edvaughn** (Nam chính, Trọng Kỵ Sĩ cấp D):
@@ -47,7 +51,7 @@
   - Với Veruga: Xưng *cháu*, gọi *bác Veruga / bác* (kính trọng bậc trưởng bối).
   - Với Hilde: Xưng *tôi*, gọi *cô / Hilde* (giữ phong thái điềm tĩnh, dạy dỗ kẻ ngạo mạn).
   - Với Matilda & Hailenn: Xưng *tôi / chúng tôi*, gọi *cô / Hội trưởng Hailenn / ngài* (lịch thiệp, giữ phong thái quý tộc nhưng thận trọng).
-- **Ruche** (Nữ chính đồng hành, Pierrot cấp D):
+- **Ruche Luvis** (Nữ chính đồng hành, Pierrot cấp D):
   - Với Elymas: Xưng *em*, gọi *anh Elymas* (ngưỡng mộ, lễ phép, đôi lúc hoảng loạn đáng yêu vì vận may rớt đồ hiếm quá khủng).
   - Với Matilda & Hilde: Xưng *tôi / bọn tôi*, gọi *cô / chị ta*.
 - **Veruga** (Thợ rèn bậc thầy):
