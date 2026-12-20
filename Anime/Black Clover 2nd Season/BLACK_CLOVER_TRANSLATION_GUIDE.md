@@ -41,6 +41,7 @@
 | **Lucifero & Adrammelech (Tập 10–11)** | Ma Vương & Ác Ma Tối Thượng tầng 2 | **Lucifero** (Ma Vương Địa Ngục, Trọng Lực Ma Pháp, bán giáng lâm sau khi rút cạn sinh mệnh Morris, tàn bạo ngạo mạn: `Ta - Ngươi / Lũ rác rưởi / Thằng nhãi bẩn thỉu`). **Adrammelech** (Ác Ma Tối Thượng tầng 2, điềm nhiên quan sát và cà khịa Lucifero: `Ta - Ngươi / Các ngươi`). |
 | **Sekke Bronzazza (セッケ)** | Hiệp sĩ Lục Bọ Ngựa *(Tập 11)* | Nhút nhát, thích khoác lác (`Bah-ha!`), được Đức Vua ưu ái; nhưng trải qua chuyển biến nội tâm chân thành, tự vấn bản thân sâu sắc trước ý chí bất khuất của Asta. |
 | **Fuegoleon / William Vangeance / Secré (Nero)** | Đoàn trưởng & Hắc Bộc *(Tập 11)* | **Fuegoleon** (Đoàn trưởng Hồng Sư Vương, chính trực hào sảng); **William Vangeance** (Đoàn trưởng Kim Sắc Nhật Xuất, rèn *Kiếm Mistilteinn* gửi gắm cho Yami); **Secré** (lính mới Hắc Bộc, Phong Ấn Ma Pháp, phối hợp cùng Zora). |
+| **Slotos & Gimodelo** | Ác ma của Nacht *(Tập 12)* | Các ác ma khế ước với Nacht Faust. Slotos kiệt sức sau đòn đỡ cho Nacht; Gimodelo trung thành, hào hứng khi được khuếch đại sức mạnh trong *Sân Chơi Trẻ Nhỏ* (`Tôi - Ngài Nacht`). |
 
 ---
 
@@ -65,6 +66,8 @@
 | **Yami** | William / Patry | **Tôi - Cậu** | Ngang hàng đồng nghiệp Đoàn trưởng, thẳng thắn rạch ròi |
 | **Lucifero ↔ Adrammelech** | Ác Ma Địa Ngục | **Ta - Ngươi** | Lucifero ra lệnh bề trên; Adrammelech nhàn nhã phớt lờ, gọi thẳng tên `Lucifero` |
 | **Sekke** | Asta / Mimosa | **Tôi - Cậu** *(Asta)* / **Tôi - Cô** *(Mimosa)* | Từ hèn nhát khoác lác (`Bah-ha!`) chuyển sang chân thành tự vấn |
+| **Liebe ↔ Licita** | Mẹ nuôi & Con *(Tập 12)* | **Con - Mẹ / Mẹ ơi** ↔ **Mẹ - Con / Liebe** | Tình mẫu tử thiêng liêng, ấm áp và đầy day dứt; Asta & Liebe gọi nhau **Anh em / Cộng sự** |
+| **Gimodelo** | Nacht | **Tôi - Ngài Nacht** | Trung thành, phấn khích trước sức mạnh hợp thể |
 
 ---
 
@@ -126,4 +129,11 @@
 * **Team Angry Eyes**: Đội Mắt Hung Dữ *(biệt danh Yami đặt cho cặp Zora & Secré — Tập 11)*
 * **Royal Knights Selection Exam**: Kỳ Tuyển Chọn Hiệp Sĩ Hoàng Gia *(Tập 11)*
 * **Brat Number Two**: Nhóc Con Số Hai *(cách Mereoleona gọi Yuno — Tập 11)*
+* **The King of Devils and the Boys with No Magic**: Ma Vương Và Hai Chàng Trai Không Ma Pháp *(Tiêu đề Tập 12)*
+* **Shadow Magic x Dark Magic: Kids' Playground**: Ảnh Ma Pháp x Ám Ma Pháp: Sân Chơi Trẻ Nhỏ *(Nacht & Yami — Tập 12)*
+* **Devil Union: Canis x Felis**: Hợp Thể Ác Ma: Canis x Felis *(Nacht — Tập 12)*
+* **Dark Cloaked Deep Black Blade**: Ám Khí Bọc Kiếm: Hắc Đao Thâm U *(Yami — Tập 12)*
+* **Demon-Slasher: Infinite Slash**: Trảm Ma Katana: Vô Hạn Trảm *(Asta — Tập 12)*
+* **Combo Spell: Doppelganger**: Ma Pháp Hợp Kích: Song Sinh Ảnh *(Yami & Nacht — Tập 12)*
+* **True Devil Union**: Hợp Thể Ác Ma Thực Sự *(Asta & Liebe — Tập 12)*
 * **Translator / Timer / QC**: **Amtia(NOFACE)**

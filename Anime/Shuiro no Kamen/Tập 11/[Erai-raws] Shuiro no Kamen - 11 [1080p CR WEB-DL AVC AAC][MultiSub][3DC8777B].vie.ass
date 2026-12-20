@@ -1,0 +1,267 @@
+﻿[Script Info]
+Title: Vietnamese Fansub (VietSub by Amtia(NOFACE))
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,25,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.5,0.6,2,16,16,20,1
+Style: flashback,Segoe UI,25,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,1.5,0.6,2,16,16,20,1
+Style: top,Segoe UI,21,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0.6,8,20,20,16,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:02:03.56,0:02:06.98,Default,sign,0,0,0,,{\an8}TẬP 11\NHÒA GIẢI
+Dialogue: 0,0:02:20.96,0:02:23.21,Default,SHOPKEEPER,0,0,0,,Peru, Akane!
+Dialogue: 0,0:02:24.45,0:02:26.80,Default,SHOPKEEPER,0,0,0,,Mừng hai cháu đã về, hai đứa có sao không?
+Dialogue: 0,0:02:26.80,0:02:27.65,Default,PERU,0,0,0,,Vâng, cháu ổn.
+Dialogue: 0,0:02:29.86,0:02:32.78,Default,MOK,0,0,0,,Khu vực này vẫn còn tương đối nguyên vẹn.
+Dialogue: 0,0:02:32.78,0:02:35.08,Default,SHOPKEEPER,0,0,0,,Bên kia bị tàn phá nặng nề đến thế sao?
+Dialogue: 0,0:02:35.33,0:02:37.34,Default,SHOPKEEPER,0,0,0,,Chúng ta biết xoay xở thế nào đây?
+Dialogue: 0,0:02:40.09,0:02:42.81,Default,MOK,0,0,0,,Cháu tin mọi người rồi sẽ tìm ra cách thôi.
+Dialogue: 0,0:02:42.81,0:02:45.81,Default,MOK,0,0,0,,Hầu như cả đời cháu đều sống kiểu như vậy mà.
+Dialogue: 0,0:02:47.19,0:02:48.61,Default,SHOPKEEPER,0,0,0,,Cậu nói cũng phải.
+Dialogue: 0,0:02:50.02,0:02:50.68,Default,SONA,0,0,0,,Peru!
+Dialogue: 0,0:02:50.68,0:02:51.49,Default,MOK,0,0,0,,Khoan đã!
+Dialogue: 0,0:02:52.76,0:02:55.70,Default,SHOPKEEPER,0,0,0,,Không sao đâu, thằng bé chỉ đang ngủ thôi.
+Dialogue: 0,0:02:55.90,0:02:58.50,Default,MOK,0,0,0,,Quá nhiều chuyện xảy ra cùng lúc mà.
+Dialogue: 0,0:02:58.50,0:02:59.77,Default,MOK,0,0,0,,Chắc cậu ấy kiệt sức rồi.
+Dialogue: 0,0:03:00.16,0:03:02.32,Default,SHOPKEEPER,0,0,0,,Cứ để thằng bé nghỉ ngơi đi.
+Dialogue: 0,0:03:12.59,0:03:14.17,Default,PERU,0,0,0,,Nơi này là...
+Dialogue: 0,0:03:20.42,0:03:22.46,Default,MASTER,0,0,0,,Ồ, hoan nghênh.
+Dialogue: 0,0:03:24.92,0:03:26.61,Default,MASTER,0,0,0,,Tôi chưa gặp cậu bao giờ nhỉ.
+Dialogue: 0,0:03:26.93,0:03:29.86,Default,MASTER,0,0,0,,Cậu ở Phòng 401 đúng không?
+Dialogue: 0,0:03:29.86,0:03:33.51,Default,MASTER,0,0,0,,Tôi cứ nghĩ thế nào cũng sớm gặp cậu\Nvì phòng của cậu mới xuất hiện gần đây mà.
+Dialogue: 0,0:03:33.82,0:03:35.39,Default,PERU,0,0,0,,Cô là ai?
+Dialogue: 0,0:03:35.39,0:03:37.65,Default,MASTER,0,0,0,,Tôi là chủ quán ở đây.
+Dialogue: 0,0:03:37.40,0:03:41.11,Default,SIGN,0,0,0,,{\an8}CHỦ NHÂN ĐOÀN TÀU\NCHỦ QUÁN
+Dialogue: 0,0:03:37.65,0:03:41.10,Default,MASTER,0,0,0,,Tôi là người đã tạo ra thế giới này.
+Dialogue: 0,0:03:41.30,0:03:45.68,Default,PERU/ID,0,0,0,,{\i1}Cô ta tạo ra nó sao? Cô ta mất trí rồi à?
+Dialogue: 0,0:03:46.94,0:03:49.83,Default,PERU/ID,0,0,0,,{\i1}Khoan đã, dấu ấn kia...
+Dialogue: 0,0:03:50.42,0:03:52.33,Default,MASTER,0,0,0,,Mời ngồi đi.
+Dialogue: 0,0:03:56.57,0:03:58.44,Default,PERU,0,0,0,,Chiếc mặt nạ đó chẳng lẽ là...
+Dialogue: 0,0:03:58.44,0:04:00.35,Default,MASTER,0,0,0,,Cậu biết đây là thứ gì sao?
+Dialogue: 0,0:04:00.35,0:04:03.42,Default,MASTER,0,0,0,,Cậu là người mê mặt nạ hay là thợ làm mặt nạ vậy?
+Dialogue: 0,0:04:03.42,0:04:05.43,Default,PERU,0,0,0,,Cô là Masquerader sao?
+Dialogue: 0,0:04:05.43,0:04:10.01,Default,MASTER,0,0,0,,Chắc là vậy, dù tôi cũng chẳng biết\Nnhiều lắm về mấy chiếc mặt nạ đâu.
+Dialogue: 0,0:04:10.35,0:04:15.27,Default,SIGN,0,0,0,,{\an9\fs17\pos(622,16)}MẶT NẠ GIẤC MƠ — Chế tác: ???\NCho phép người đeo chia sẻ giấc mơ với người khác
+Dialogue: 0,0:04:10.57,0:04:15.28,Default,MASTER,0,0,0,,Mặt Nạ Giấc Mơ cho phép tôi mời người khác\Nbước vào giấc mơ của mình.
+Dialogue: 0,0:04:15.28,0:04:18.94,Default,MASTER,0,0,0,,Điều kiện duy nhất là cả hai phải\Nđang ngủ cùng một thời điểm.
+Dialogue: 0,0:04:20.85,0:04:24.05,Default,PERU,0,0,0,,Mời sao? Tại sao cô lại mời tôi?
+Dialogue: 0,0:04:24.05,0:04:28.44,Default,MASTER,0,0,0,,Thú thật thì, tôi không thể tự chọn người mình mời đâu.
+Dialogue: 0,0:04:28.44,0:04:32.29,Default,MASTER,0,0,0,,Chẳng mấy chốc lại thấy phòng mới xuất hiện,\Nrồi đủ hạng người kéo tới đây.
+Dialogue: 0,0:04:32.29,0:04:36.05,Default,MASTER,0,0,0,,Nếu tôi được tự chọn người để mời,\Nthì nên gọi ai tới đây nhỉ?
+Dialogue: 0,0:04:36.05,0:04:38.47,Default,MASTER,0,0,0,,Diễn viên điện ảnh ư? Hay ca sĩ yêu thích của tôi?
+Dialogue: 0,0:04:38.47,0:04:41.01,Default,MASTER,0,0,0,,Có nhiều lựa chọn quá đi mất!
+Dialogue: 0,0:04:41.01,0:04:46.29,Default,MASTER,0,0,0,,Chắc gu của tôi đổi rồi, dạo này tôi lại\Nthích mấy quý ông lớn tuổi có râu cơ.
+Dialogue: 0,0:04:46.71,0:04:48.42,Default,MASTER,0,0,0,,Nhưng mà...
+Dialogue: 0,0:04:48.74,0:04:51.87,Default,MASTER,0,0,0,,Có một điều chắc chắn đấy.
+Dialogue: 0,0:04:51.87,0:04:56.47,Default,MASTER,0,0,0,,Tất cả những ai tới đây đều đang ở\Ntâm điểm của những biến cố lớn sắp xảy ra.
+Dialogue: 0,0:04:57.77,0:04:59.10,Default,PERU,0,0,0,,Biến cố lớn sao?
+Dialogue: 0,0:04:59.10,0:05:03.53,Default,MASTER,0,0,0,,Phải, tôi từng tiếp những vị khách mà\Nngay hôm sau đã xuất hiện trên mặt báo.
+Dialogue: 0,0:05:03.53,0:05:07.47,Default,MASTER,0,0,0,,Còn có lần tôi trò chuyện rất vui vẻ\Nvới một người sau đó bị ám sát nữa.
+Dialogue: 0,0:05:08.16,0:05:13.11,Default,MASTER,0,0,0,,Anh chàng đeo kính tròn thỉnh thoảng ghé qua đây\Nbảo rằng chính định mệnh đã chọn họ đấy.
+Dialogue: 0,0:05:13.35,0:05:14.60,Default,PERU,0,0,0,,Ý cô là...
+Dialogue: 0,0:05:14.90,0:05:16.96,Default,RINNE,0,0,0,,Hai người đang nhắc đến tôi à?
+Dialogue: 0,0:05:16.96,0:05:18.17,Default,PERU,0,0,0,,Rinne!
+Dialogue: 0,0:05:20.59,0:05:22.61,Default,PERU,0,0,0,,Tại sao anh lại...
+Dialogue: 0,0:05:30.63,0:05:32.60,Default,PERU/ID,0,0,0,,{\i1}Cơ thể mình tự động di chuyển!
+Dialogue: 0,0:05:34.42,0:05:35.83,Default,PERU/ID,0,0,0,,{\i1}Giờ thì không cử động được nữa rồi.
+Dialogue: 0,0:05:36.49,0:05:39.92,Default,MASTER,0,0,0,,Tôi đã bảo rồi, tôi là chủ nơi này.
+Dialogue: 0,0:05:39.92,0:05:43.06,Default,MASTER,0,0,0,,Mọi người ở đây đều phải nghe theo lời tôi.
+Dialogue: 0,0:05:43.06,0:05:47.86,Default,MASTER,0,0,0,,Hai cậu tràn đầy sức sống thế thì tốt thôi,\Nnhưng cấm đánh nhau trong quán của tôi nhé.
+Dialogue: 0,0:05:51.30,0:05:53.33,Default,RINNE,0,0,0,,Đó chính là năng lực của bà chủ quán này đấy.
+Dialogue: 0,0:05:53.33,0:05:56.95,Default,MASTER,0,0,0,,Nếu giữa hai người có khúc mắc gì, thì hãy nói chuyện\Nvà giải quyết với nhau đi.
+Dialogue: 0,0:05:57.42,0:06:00.82,Default,MASTER,0,0,0,,Biết đâu hai cậu lại nhận ra mình\Nthực sự có thể hiểu nhau thì sao.
+Dialogue: 0,0:06:06.31,0:06:08.08,Default,RINNE,0,0,0,,Cậu cũng uống một chút đi.
+Dialogue: 0,0:06:08.08,0:06:10.35,Default,RINNE,0,0,0,,Cô ấy pha trà ngon lắm đấy.
+Dialogue: 0,0:06:16.59,0:06:19.17,Default,PERU,0,0,0,,Anh nói đúng.
+Dialogue: 0,0:06:21.31,0:06:25.33,Default,PERU,0,0,0,,Đáng lẽ chỉ những người đang mơ\Nmới có thể tới đây được.
+Dialogue: 0,0:06:25.73,0:06:27.36,Default,PERU,0,0,0,,Anh vẫn còn sống sao?
+Dialogue: 0,0:06:27.80,0:06:29.65,Default,RINNE,0,0,0,,Tôi không thể cứu nổi nữa rồi.
+Dialogue: 0,0:06:29.94,0:06:32.41,Default,RINNE,0,0,0,,Ngay lúc này máu vẫn còn đang chảy trong huyết quản,
+Dialogue: 0,0:06:32.90,0:06:35.86,Default,RINNE,0,0,0,,nhưng tôi chỉ đang nằm dưới đống đổ nát chờ chết thôi.
+Dialogue: 0,0:06:39.34,0:06:42.96,Default,PERU,0,0,0,,Tại sao anh không nắm lấy tay tôi?
+Dialogue: 0,0:06:42.96,0:06:46.24,Default,PERU,0,0,0,,Tại sao anh lại làm đến mức này?
+Dialogue: 0,0:06:46.70,0:06:49.28,Default,PERU,0,0,0,,Chắc chắn anh cũng có gia đình cơ mà.
+Dialogue: 0,0:06:50.05,0:06:52.45,Default,PERU,0,0,0,,Sao anh có thể làm chuyện như thế chứ?
+Dialogue: 0,0:06:53.34,0:06:57.55,Default,RINNE,0,0,0,,Gia đình tôi đã bị vu oan và sát hại.
+Dialogue: 0,0:06:59.51,0:07:04.22,Default,RINNE,0,0,0,,Kết thúc thế này thật tốt. Tôi không còn bị gì đè nặng nữa.
+Dialogue: 0,0:07:04.77,0:07:06.67,Default,RINNE,0,0,0,,Tôi cũng chẳng còn gánh vác nổi điều gì nữa rồi.
+Dialogue: 0,0:07:07.07,0:07:09.60,Default,RINNE,0,0,0,,Đây là lần cuối cùng tôi trò chuyện với một ai đó.
+Dialogue: 0,0:07:10.18,0:07:14.56,Default,RINNE,0,0,0,,Tôi chẳng xứng đáng được thế, nhưng cậu có thể\Nlắng nghe tôi một chút không?
+Dialogue: 0,0:07:15.02,0:07:17.06,Default,RINNE,0,0,0,,Tôi muốn cậu biết nỗi đau của tôi.
+Dialogue: 0,0:07:17.78,0:07:20.93,Default,RINNE,0,0,0,,Hãy để tôi kể cậu nghe về quá khứ của mình.
+Dialogue: 0,0:07:21.62,0:07:24.48,Default,RINNE,0,0,0,,Cậu đã chìa tay ra với tôi.
+Dialogue: 0,0:07:24.48,0:07:26.71,Default,RINNE,0,0,0,,Cậu còn bảo sẽ cùng tôi bước tiếp.
+Dialogue: 0,0:07:27.14,0:07:31.81,Default,RINNE,0,0,0,,Có lẽ chính vì thế mà tôi muốn cậu hiểu được
+Dialogue: 0,0:07:32.29,0:07:36.11,Default,RINNE,0,0,0,,địa ngục mà tôi đã trải qua là gì.
+Dialogue: 0,0:07:38.09,0:07:42.26,flashback,RINNE DAD,0,0,0,,Rinne à, lớn lên con muốn trở thành người thế nào?
+Dialogue: 0,0:07:42.51,0:07:44.48,flashback,YOUNG RINNE,0,0,0,,Một người giống cha ư...
+Dialogue: 0,0:07:46.31,0:07:49.89,flashback,YOUNG RINNE,0,0,0,,Làm gì cũng được. Miễn đừng giống cha là được.
+Dialogue: 0,0:07:49.36,0:07:51.82,Default,SIGN,0,0,0,,{\an8}RINNE (12 TUỔI)
+Dialogue: 0,0:07:51.82,0:07:54.23,flashback,YOUNG RINNE,0,0,0,,Cha chỉ về nhà mỗi khi không có việc.
+Dialogue: 0,0:07:54.23,0:07:57.11,flashback,YOUNG RINNE,0,0,0,,Thậm chí lắm lúc rảnh cha cũng chẳng về.
+Dialogue: 0,0:07:57.11,0:08:00.53,flashback,YOUNG RINNE,0,0,0,,Như thế là bỏ bê con cái, vì vậy mẹ mới bỏ đi đấy.
+Dialogue: 0,0:08:00.53,0:08:04.07,flashback,RINNE DAD,0,0,0,,Cha cũng hết cách thôi, cha là bác sĩ mà.
+Dialogue: 0,0:08:01.87,0:08:06.25,Default,SIGN,0,0,0,,{\an8}CHA CỦA RINNE\NFUSE
+Dialogue: 0,0:08:07.26,0:08:10.22,Default,RINNE,0,0,0,,Cha tôi có tinh thần chính nghĩa rất mạnh mẽ.
+Dialogue: 0,0:08:10.22,0:08:12.47,Default,RINNE,0,0,0,,Ông không thể làm ngơ trước bất kỳ ai gặp hoạn nạn.
+Dialogue: 0,0:08:12.47,0:08:16.17,Default,RINNE,0,0,0,,Chỉ cần bệnh nhân cần, bất kể ở đâu hay lúc nào\Nông cũng đều lên đường ngay.
+Dialogue: 0,0:08:16.68,0:08:21.93,Default,RINNE,0,0,0,,Nhờ tay nghề xuất sắc,\Nngười dân trong thị trấn ai cũng yêu mến ông.
+Dialogue: 0,0:08:22.80,0:08:26.33,Default,RINNE,0,0,0,,Nhưng ông hiếm khi nào ở nhà.
+Dialogue: 0,0:08:26.33,0:08:29.66,Default,RINNE,0,0,0,,Gặp ca bệnh nặng, có khi ông đi biệt\Ngần ba tháng trời.
+Dialogue: 0,0:08:30.77,0:08:33.68,Default,RINNE,0,0,0,,Sự vắng mặt của ông gây cho tôi không ít rắc rối.
+Dialogue: 0,0:08:33.68,0:08:38.40,Default,RINNE,0,0,0,,Tôi từng phải ngủ ngoài đường chỉ vì\Nông quên đóng tiền thuê nhà.
+Dialogue: 0,0:08:39.29,0:08:43.35,Default,RINNE,0,0,0,,Một ngày nọ, có một bài báo\Nlọt vào mắt cha tôi.
+Dialogue: 0,0:08:43.35,0:08:48.08,Default,RINNE,0,0,0,,Tại một nơi tên là Noakyard, số ca mắc ung thư\Nbỗng tăng vọt đột biến.
+Dialogue: 0,0:08:48.46,0:08:51.66,Default,RINNE,0,0,0,,Nguyên nhân là do ô nhiễm khói thải từ các nhà máy.
+Dialogue: 0,0:08:51.66,0:08:53.82,Default,RINNE,0,0,0,,Noakyard là một vùng đất nghèo khó,
+Dialogue: 0,0:08:53.82,0:08:57.06,Default,RINNE,0,0,0,,và người dân ở đó bị ép phải làm việc\Ntrong nhà máy như những cỗ máy.
+Dialogue: 0,0:08:57.50,0:08:59.41,flashback,RINNE DAD,0,0,0,,Cha sẽ đến Noakyard.
+Dialogue: 0,0:08:59.41,0:09:01.77,flashback,RINNE DAD,0,0,0,,Người dân ở đó cần sự giúp đỡ của cha.
+Dialogue: 0,0:09:02.12,0:09:08.14,Default,RINNE,0,0,0,,Tôi không chịu nổi cảnh bị bỏ lại một mình thêm nữa,\Nnên tôi đã đi theo ông.
+Dialogue: 0,0:09:14.76,0:09:19.04,Default,RINNE,0,0,0,,Trái ngược với tin tức trên báo,\Nngười dân Noakyard lại rất vui vẻ lạc quan.
+Dialogue: 0,0:09:19.33,0:09:21.54,flashback,GIRL A,0,0,0,,Cậu từ đâu chuyển tới thế?
+Dialogue: 0,0:09:21.85,0:09:24.08,Default,RINNE,0,0,0,,Thú thật thì tôi chẳng thể hòa nhập nổi với họ.
+Dialogue: 0,0:09:24.99,0:09:28.15,Default,RINNE,0,0,0,,Cha tôi tìm được một bệnh viện chịu tiếp nhận mình\Nvà chẳng lâu sau đã được cấp phép
+Dialogue: 0,0:09:28.15,0:09:30.70,Default,RINNE,0,0,0,,tiến hành phẫu thuật.
+Dialogue: 0,0:09:31.98,0:09:36.53,Default,RINNE,0,0,0,,Các bác sĩ ở Noakyard đều kinh ngạc\Ntrước tay nghề của cha tôi.
+Dialogue: 0,0:09:37.63,0:09:41.79,Default,RINNE,0,0,0,,Nửa năm sau,\Nông trở thành người hùng của cả bệnh viện.
+Dialogue: 0,0:09:42.50,0:09:44.34,Default,RINNE,0,0,0,,Tôi từng rất tự hào về ông.
+Dialogue: 0,0:09:46.56,0:09:50.52,Default,RINNE,0,0,0,,Thế nhưng chẳng bao lâu sau, một vấn đề khác lại ập đến.
+Dialogue: 0,0:09:59.20,0:10:00.56,Default,RINNE,0,0,0,,Một trận dịch bệnh bùng phát.
+Dialogue: 0,0:10:01.61,0:10:06.21,Default,RINNE,0,0,0,,Không hề có thuốc đặc trị cho căn bệnh mới này.
+Dialogue: 0,0:10:06.21,0:10:09.42,Default,RINNE,0,0,0,,Chẳng mấy chốc bệnh viện đã chật kín bệnh nhân.
+Dialogue: 0,0:10:10.01,0:10:13.46,Default,RINNE,0,0,0,,Những đứa trẻ thể trạng yếu ớt\Nlà những người nhiễm bệnh nhanh nhất.
+Dialogue: 0,0:10:13.46,0:10:16.32,Default,RINNE,0,0,0,,Và phần lớn chúng đều không qua khỏi.
+Dialogue: 0,0:10:17.30,0:10:20.02,Default,RINNE,0,0,0,,Trình độ y tế ở Noakyard khi ấy vẫn còn thấp kém.
+Dialogue: 0,0:10:20.02,0:10:24.40,Default,RINNE,0,0,0,,Dù cha tôi có giải thích bao nhiêu về biện pháp phòng dịch,\Nhọ cũng chẳng thể nào hiểu nổi.
+Dialogue: 0,0:10:28.05,0:10:31.10,Default,RINNE,0,0,0,,Một tin đồn bắt đầu lan truyền trong bệnh viện.
+Dialogue: 0,0:10:31.44,0:10:37.10,Default,RINNE,0,0,0,,Người ta nói chính cha con tôi\Nđã mang dịch bệnh từ bên ngoài vào.
+Dialogue: 0,0:10:37.59,0:10:41.83,Default,RINNE,0,0,0,,Có vẻ họ tưởng rằng chúng tôi cứ đi đi về về\Ngiữa nơi này với quê hương mình.
+Dialogue: 0,0:10:42.15,0:10:44.05,Default,RINNE,0,0,0,,Và cuộc bức hại bắt đầu.
+Dialogue: 0,0:11:14.02,0:11:16.48,flashback,RINNE DAD,0,0,0,,Con về rồi à, con có sao không?
+Dialogue: 0,0:11:16.48,0:11:19.19,flashback,RINNE DAD,0,0,0,,Lại có ai ném đá vào con nữa à?
+Dialogue: 0,0:11:19.44,0:11:20.97,flashback,YOUNG RINNE,0,0,0,,Không có gì đâu ạ.
+Dialogue: 0,0:11:21.99,0:11:25.87,flashback,RINNE DAD,0,0,0,,Ra vậy, con nhớ rửa tay cẩn thận nhé.
+Dialogue: 0,0:11:33.36,0:11:35.42,flashback,YOUNG RINNE,0,0,0,,Đồng hồ hỏng rồi kìa.
+Dialogue: 0,0:11:35.42,0:11:39.57,flashback,RINNE DAD,0,0,0,,Đúng nhỉ, đợi mọi chuyện lắng xuống\Ncha con mình sẽ mang đi sửa.
+Dialogue: 0,0:11:39.57,0:11:41.02,flashback,YOUNG RINNE,0,0,0,,Không biết có sửa lại được không nữa.
+Dialogue: 0,0:11:45.65,0:11:46.93,flashback,RINNE DAD,0,0,0,,Các người là ai?
+Dialogue: 0,0:11:47.32,0:11:48.43,flashback,RINNE DAD,0,0,0,,Rinne!
+Dialogue: 0,0:11:48.43,0:11:50.43,flashback,RINNE DAD,0,0,0,,Các người làm cái gì thế? Dừng lại ngay!
+Dialogue: 0,0:11:50.43,0:11:51.55,flashback,RINNE DAD,0,0,0,,Rinne!
+Dialogue: 0,0:12:10.25,0:12:11.24,flashback,YOUNG RINNE,0,0,0,,Đau quá...
+Dialogue: 0,0:13:28.83,0:13:30.04,flashback,YOUNG RINNE,0,0,0,,Không thể nào...
+Dialogue: 0,0:13:32.16,0:13:36.55,Default,RINNE,0,0,0,,Chính lúc đó tôi mới thấu hiểu bản chất thật của loài người.
+Dialogue: 0,0:13:40.63,0:13:43.00,Default,SIGN,0,0,0,,{\an8}MẶT NẠ GIẤC MƠ
+Dialogue: 0,0:13:45.63,0:13:48.01,Default,SIGN,0,0,0,,{\an8}MẶT NẠ VONG LINH
+Dialogue: 0,0:13:50.26,0:13:56.47,Default,RINNE,0,0,0,,Cha tôi cố gắng cứu giúp tất cả mọi người,\Nvậy mà họ lại lấy oán báo ân.
+Dialogue: 0,0:13:56.80,0:13:59.03,Default,RINNE,0,0,0,,Tôi không còn hiểu nổi bất cứ chuyện gì nữa.
+Dialogue: 0,0:13:59.56,0:14:01.70,Default,RINNE,0,0,0,,Tôi không hiểu tại sao cha mình lại bị giết...
+Dialogue: 0,0:14:02.50,0:14:04.86,Default,RINNE,0,0,0,,cũng chẳng hiểu tại sao mình lại bị nhốt.
+Dialogue: 0,0:14:12.07,0:14:16.86,Default,RINNE,0,0,0,,Bọn chúng còn cá cược xem khi nào thì tôi sẽ tự sát.
+Dialogue: 0,0:14:23.04,0:14:26.10,Default,RINNE,0,0,0,,Nhưng tôi đã dùng con dao ấy
+Dialogue: 0,0:14:26.10,0:14:30.75,Default,RINNE,0,0,0,,cùng thi hài của cha mình để trèo lên tường\Nvà trốn thoát khỏi nhà kho.
+Dialogue: 0,0:14:31.02,0:14:32.82,flashback,TOWNSFOLK A,0,0,0,,Này, thằng nhóc chạy mất rồi!
+Dialogue: 0,0:14:32.82,0:14:35.45,flashback,TOWNSFOLK B,0,0,0,,Mau tìm nó! Đừng để nó thoát!
+Dialogue: 0,0:14:57.59,0:15:00.31,Default,RINNE,0,0,0,,Tôi đã thề sẽ trả thù toàn thể nhân loại.
+Dialogue: 0,0:15:01.22,0:15:06.88,Default,RINNE,0,0,0,,Để thực hiện mục tiêu to lớn đến thế,\Ntôi cần một chiếc mặt nạ kinh khủng.
+Dialogue: 0,0:15:07.28,0:15:09.66,Default,RINNE,0,0,0,,Tôi đã tìm hiểu kỹ lưỡng về các loại mặt nạ,
+Dialogue: 0,0:15:10.13,0:15:14.55,Default,RINNE,0,0,0,,và cuối cùng tìm thấy một chiếc có thể thực hiện nguyện vọng của mình.
+Dialogue: 0,0:15:17.65,0:15:20.07,flashback,RINNE,0,0,0,,Vậy ngươi là Mặt Nạ Vong Linh.
+Dialogue: 0,0:15:21.19,0:15:23.02,flashback,NECROMANCY MASK,0,0,0,,Quả là một con người tuyệt vời.
+Dialogue: 0,0:15:24.92,0:15:28.08,flashback,RINNE,0,0,0,,Chúng ta lập giao kèo đi.
+Dialogue: 0,0:15:32.56,0:15:34.26,flashback,NECROMANCY MASK,0,0,0,,Nếu là cậu thì tôi đồng ý.
+Dialogue: 0,0:15:35.06,0:15:38.31,Default,RINNE,0,0,0,,Sau đó, tôi quay trở lại Noakyard.
+Dialogue: 0,0:15:38.74,0:15:43.17,Default,RINNE,0,0,0,,Tôi đã tận diệt lũ súc sinh lấy oán báo ân
+Dialogue: 0,0:15:43.17,0:15:46.83,Default,RINNE,0,0,0,,và gây ra thảm cảnh đó cho cha tôi.
+Dialogue: 0,0:15:47.75,0:15:53.82,Default,RINNE,0,0,0,,Rồi tôi lập nên giáo phái của người chết\Nvà nhắm đến thành phố này.
+Dialogue: 0,0:15:54.57,0:15:56.84,Default,PERU,0,0,0,,Thành phố của tôi đâu có liên quan gì tới chuyện đó.
+Dialogue: 0,0:15:57.10,0:15:59.94,Default,RINNE,0,0,0,,Vấn đề không phải là ai đã làm gì.
+Dialogue: 0,0:15:59.94,0:16:02.56,Default,RINNE,0,0,0,,Vấn đề nằm ở chính bản chất con người.
+Dialogue: 0,0:16:02.78,0:16:06.15,Default,RINNE,0,0,0,,Một khi con người biến thành đám đông cuồng loạn,\Nkhông gì có thể ngăn cản họ được.
+Dialogue: 0,0:16:06.73,0:16:09.99,Default,RINNE,0,0,0,,Con người vốn dĩ là sinh vật vô trách nhiệm.
+Dialogue: 0,0:16:09.99,0:16:16.28,Default,RINNE,0,0,0,,Họ sống cả đời chỉ để giả vờ mình có\Nlương tâm và đạo đức.
+Dialogue: 0,0:16:19.45,0:16:21.92,Default,RINNE,0,0,0,,Tôi đã nghĩ mình phải xóa sổ bọn họ.
+Dialogue: 0,0:16:24.88,0:16:28.63,Default,RINNE,0,0,0,,Nhưng vẫn có những người như cậu.
+Dialogue: 0,0:16:29.25,0:16:34.21,Default,RINNE,0,0,0,,Cậu đã khiến tôi nhận ra mình đã thay đổi đến nhường nào.
+Dialogue: 0,0:16:34.52,0:16:38.63,Default,RINNE,0,0,0,,Lúc ấy tôi đã nghe thấy cuộc nói chuyện giữa cậu và Rayen.
+Dialogue: 0,0:16:39.61,0:16:41.26,Default,RINNE,0,0,0,,Hai người từng là bạn bè.
+Dialogue: 0,0:16:43.39,0:16:48.86,Default,RINNE,0,0,0,,Cậu nói đúng, nhưng tôi không thể vứt bỏ chính mình được.
+Dialogue: 0,0:16:49.23,0:16:54.09,Default,RINNE,0,0,0,,Chính vì thế mà tôi đã không thể nắm lấy tay cậu.
+Dialogue: 0,0:16:54.70,0:16:56.01,Default,RINNE,0,0,0,,Tôi xin lỗi.
+Dialogue: 0,0:16:57.00,0:17:02.12,Default,RINNE,0,0,0,,Giá như chúng ta gặp nhau sớm hơn,\Ncó lẽ mọi chuyện đã khác rồi.
+Dialogue: 0,0:17:08.80,0:17:13.38,flashback,RINNE DAD,0,0,0,,{\i1}Rinne à, lớn lên con muốn trở thành người thế nào?
+Dialogue: 0,0:17:19.12,0:17:20.29,Default,RINNE,0,0,0,,Đến lúc rồi.
+Dialogue: 0,0:17:20.90,0:17:23.02,Default,RINNE,0,0,0,,Aries đang ở ngay bên cạnh tôi.
+Dialogue: 0,0:17:23.32,0:17:25.23,Default,RINNE,0,0,0,,Khi tỉnh dậy cậu hãy đi tìm chiếc mặt nạ ấy nhé.
+Dialogue: 0,0:17:25.65,0:17:26.72,Default,PERU,0,0,0,,Rinne.
+Dialogue: 0,0:17:27.29,0:17:30.93,Default,PERU,0,0,0,,Tôi mừng vì chúng ta đã có thể nói chuyện với nhau.
+Dialogue: 0,0:17:30.93,0:17:32.99,Default,PERU,0,0,0,,Tôi hiểu nỗi đau của anh...
+Dialogue: 0,0:17:33.45,0:17:37.40,Default,PERU,0,0,0,,Vậy nên đừng làm chuyện như thế nữa, được chứ?
+Dialogue: 0,0:17:40.44,0:17:41.35,Default,RINNE,0,0,0,,Ừ.
+Dialogue: 0,0:17:43.67,0:17:47.61,Default,RINNE,0,0,0,,Nhân tiện, tôi có một thỉnh cầu cuối cùng.
+Dialogue: 0,0:18:07.92,0:18:10.90,Default,NECROMANCY MASK,0,0,0,,Chào nhé, tôi ở đây này.
+Dialogue: 0,0:18:16.03,0:18:18.26,Default,NECROMANCY MASK,0,0,0,,Cậu ấy qua đời trong đêm rồi.
+Dialogue: 0,0:18:18.26,0:18:19.19,Default,PERU,0,0,0,,Ra vậy.
+Dialogue: 0,0:18:19.67,0:18:21.23,Default,PERU,0,0,0,,Anh ấy có nhắn nhủ gì không?
+Dialogue: 0,0:18:21.23,0:18:23.93,Default,NECROMANCY MASK,0,0,0,,Cậu ấy bảo tôi hãy đi cùng cậu.
+Dialogue: 0,0:18:24.93,0:18:28.41,Default,NECROMANCY MASK,0,0,0,,Tôi nóng lòng muốn xem vẻ mặt của Bornarte\Nlúc thấy tôi lắm rồi đấy.
+Dialogue: 0,0:18:36.89,0:18:38.18,Default,AKANE,0,0,0,,Tôi đang ở đâu đây?
+Dialogue: 0,0:18:38.82,0:18:40.95,Default,SHOPKEEPER,0,0,0,,Mừng cháu đã trở về, Akane.
+Dialogue: 0,0:18:43.84,0:18:45.00,Default,AKANE,0,0,0,,Con của cháu đâu rồi?
+Dialogue: 0,0:18:48.23,0:18:51.29,Default,AKANE,0,0,0,,Vậy thì tại sao tôi lại làm tất cả những chuyện đó chứ?
+Dialogue: 0,0:18:52.16,0:18:54.45,Default,SHOPKEEPER,0,0,0,,Akane, cầm lấy đi cháu.
+Dialogue: 0,0:18:57.02,0:19:01.37,Default,SHOPKEEPER,0,0,0,,Người đàn ông đưa cháu về đây\Nđã để lại thứ này cho cháu đấy.
+Dialogue: 0,0:19:01.77,0:19:02.94,Default,AKANE,0,0,0,,Ai cơ ạ?
+Dialogue: 0,0:19:03.82,0:19:06.54,Default,SIGN,0,0,0,,{\an8}"Cho kẹo này, vui lên đi nhé"
+Dialogue: 0,0:19:20.56,0:19:26.74,Default,PERU,0,0,0,,Tôi đã hứa sẽ đưa anh tới gặp người\Ncó thể tháo chiếc mặt nạ đó khỏi mặt anh rồi mà.
+Dialogue: 0,0:19:26.74,0:19:28.05,Default,PERU,0,0,0,,Nào, đi thôi.
+Dialogue: 0,0:19:28.05,0:19:32.24,Default,MOK,0,0,0,,Biết rồi, nhưng sao chúng ta phải khởi hành sớm thế này chứ?
+Dialogue: 0,0:19:32.24,0:19:34.52,Default,MOK,0,0,0,,Cho tôi ngủ nướng tới trưa đi mà.
+Dialogue: 0,0:19:34.52,0:19:36.67,Default,PERU,0,0,0,,Chúng ta ở lại đây quá lâu rồi.
+Dialogue: 0,0:19:36.67,0:19:39.23,Default,PERU,0,0,0,,Xin lỗi, nhưng tôi là kẻ đang bị truy nã đấy.
+Dialogue: 0,0:19:39.49,0:19:41.64,Default,PERU,0,0,0,,Tôi luôn cố tránh ở yên một chỗ quá lâu.
+Dialogue: 0,0:19:41.64,0:19:43.06,Default,MOK,0,0,0,,Rồi, rồi.
+Dialogue: 0,0:19:43.06,0:19:47.03,Default,SONA,0,0,0,,Peru, chúng ta không cần ở lại giúp người dân\Nxây dựng lại thành phố sao?
+Dialogue: 0,0:19:47.03,0:19:52.01,Default,PERU,0,0,0,,Thành phố này sẽ ổn thôi,\Nvì người dân ở đây ai cũng mạnh mẽ cả.
+Dialogue: 0,0:20:07.25,0:20:08.56,Default,PERU,0,0,0,,Tôi đi đây.
+Dialogue: 0,0:21:45.45,0:21:48.29,Default,MASTER,0,0,0,,Vậy là Rinne đã qua đời rồi.
+Dialogue: 0,0:21:51.38,0:21:56.89,Default,MASTER/ID,0,0,0,,{\i1}Chuyện này lúc nào cũng xảy ra, nhưng mất đi những người\Nmình từng trò chuyện lần nào cũng khiến mình đau lòng.
+Dialogue: 0,0:21:57.44,0:22:01.36,Default,MASTER/ID,0,0,0,,{\i1}Cảm giác bất lực này chắc hẳn là\Ntác dụng phụ của Mặt Nạ Giấc Mơ rồi.
+Dialogue: 0,0:22:02.83,0:22:06.04,Default,LIBERAL,0,0,0,,Hả? Không mở được à, chuyện gì thế này?
+Dialogue: 0,0:22:06.04,0:22:08.03,Default,MASTER,0,0,0,,Phòng 101.
+Dialogue: 0,0:22:08.61,0:22:15.01,Default,MASTER,0,0,0,,Căn phòng này đã ở đây từ lúc tôi mới tới,\Nnhưng tôi chưa từng thấy ai ra hay vào đó cả.
+Dialogue: 0,0:22:15.40,0:22:17.62,Default,MASTER,0,0,0,,Tôi cứ tưởng nó là phòng trống chứ.
+Dialogue: 0,0:22:19.36,0:22:20.78,Default,LIBERAL,0,0,0,,Ơ? Mở ra rồi này.
+Dialogue: 0,0:22:26.17,0:22:27.38,Default,LIBERAL,0,0,0,,Chào buổi sáng.
+Dialogue: 0,0:22:32.72,0:22:34.25,Default,COMMANDER CHO,0,0,0,,Tình hình bên đó thế nào rồi?
+Dialogue: 0,0:22:34.25,0:22:37.68,Default,KAKU,0,0,0,,Ở đây đang vô cùng hỗn loạn.
+Dialogue: 0,0:22:37.68,0:22:40.94,Default,KAKU,0,0,0,,Tôi sắp bắt đầu phụ giúp dọn dẹp đống đổ nát đây.
+Dialogue: 0,0:22:40.94,0:22:43.95,Default,COMMANDER CHO,0,0,0,,Đừng làm thế, cậu còn có nhiệm vụ khác.
+Dialogue: 0,0:22:43.95,0:22:48.79,Default,KAKU,0,0,0,,Chỉ huy Cho, tôi nhận công việc này\Nlà để có thể cứu giúp mọi người.
+Dialogue: 0,0:22:48.79,0:22:52.55,Default,COMMANDER CHO,0,0,0,,Tôi hiểu, nhưng đó không phải việc cậu cần làm lúc này.
+Dialogue: 0,0:22:52.98,0:22:55.21,Default,COMMANDER CHO,0,0,0,,Tôi đã điều động quân đội tới rồi.
+Dialogue: 0,0:22:55.21,0:22:57.20,Default,COMMANDER CHO,0,0,0,,Đừng để tình cảm cá nhân xen vào công việc.
+Dialogue: 0,0:22:58.32,0:23:02.87,Default,SUZUME,0,0,0,,Gây ra ngần ấy chuyện xong,\Nthằng nhóc đó lại trốn tội bằng cái chết sao?
+Dialogue: 0,0:23:02.87,0:23:07.40,Default,COMMANDER CHO,0,0,0,,Gác chuyện đó sang một bên, có người báo rằng\Nđã nhìn thấy thợ làm mặt nạ Peru.
+Dialogue: 0,0:23:08.77,0:23:09.79,Default,KAKU,0,0,0,,Thật sao?
+Dialogue: 0,0:23:10.62,0:23:14.87,Default,KAKU,0,0,0,,Vậy thì chúng ta phải bắt giữ Peru thôi.
+Dialogue: 0,0:23:21.02,0:23:26.52,Default,SONA/NA,0,0,0,,{\i1}Sau khi rời Iris, chúng tôi hướng đến thành phố\Ncó người có thể tháo chiếc mặt nạ của Mok.
+Dialogue: 0,0:23:27.43,0:23:31.17,Default,SONA/NA,0,0,0,,{\i1}Ôi trời ơi, vậy là hành trình ba người\Ncủa bọn mình đến đây là kết thúc sao.
+Dialogue: 0,0:23:31.40,0:23:35.16,Default,SONA/NA,0,0,0,,{\i1}Tưởng thế, ai ngờ lại có hai kẻ bí ẩn\Nbắt đầu truy đuổi Peru!
+Dialogue: 0,0:23:35.60,0:23:39.98,Default,SONA/NA,0,0,0,,{\i1}Hai người là ai vậy? Định bắt Peru sao?!
+Dialogue: 0,0:23:41.40,0:23:45.93,Default,SONA/NA,0,0,0,,{\i1}Tập tiếp theo của {\i0}Mặt Nạ Chu Sa{\i1}, Tập 12:\N"Biệt Đội Libra".
+Dialogue: 0,0:23:45.93,0:23:48.47,Default,SONA/NA,0,0,0,,{\i1}Và hành trình của những chiếc mặt nạ bắt đầu!
+Dialogue: 0,0:23:46.69,0:23:50.06,Default,sign,0,0,0,,{\an8}TẬP 12\NBIỆT ĐỘI LIBRA
+Dialogue: 0,0:20:13.04,0:20:16.76,top,credits,0,0,0,,Phụ đề Việt ngữ (VietSub): Amtia(NOFACE)
+Dialogue: 0,0:20:26.60,0:20:29.77,top,credits,0,0,0,,Dịch thuật & Biên tập: Amtia(NOFACE)
+Dialogue: 0,0:20:29.77,0:20:32.86,top,credits,0,0,0,,Kiểm định chất lượng (QC): Amtia(NOFACE)
+Dialogue: 0,0:20:33.11,0:20:36.11,top,credits,0,0,0,,Phát hành bởi: Amtia(NOFACE)

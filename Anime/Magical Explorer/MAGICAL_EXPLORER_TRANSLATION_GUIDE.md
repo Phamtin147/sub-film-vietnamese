@@ -97,7 +97,10 @@ Biết trước thế giới này sẽ phải đối mặt với vô số thảm
 | **Magic Sigil Stone (Sound / Medium Grade Fire)** | Phù thạch ma pháp (hệ Âm / hệ Hỏa trung cấp) | Vật phẩm tiêu hao khắc ma pháp để né giao tranh hoặc công kích uy lực cao |
 | **Magic Particles** | Hạt ma lực | Tàn dư ma pháp quái vật rơi ra (tương đương điểm kinh nghiệm / EXP) |
 | **Knocker / Clammbon / Bloody Bat / Harpyia** | Knocker / Clammbon / Dơi Huyết / Harpyia | Quái vật & trùm nổi bật tại tầng 13, 27, 30 và 31+ của Hầm Ngục Học Viện Tsukuyomi |
-| **Icarus** | Icarus | Trùm ẩn mang hình dáng thiên thần ở Tầng 40, chỉ xuất hiện khi solo không dịch chuyển về lần nào |
+| **Icarus** | Icarus | Trùm ẩn cấp **Vực Thẳm (Abyssal)** mang hình dáng thiên thần ở Tầng 40, chỉ xuất hiện khi solo không dịch chuyển về lần nào; sở hữu trạng thái **Cuồng Nộ** |
+| **Flash: Second Form** | Thiểm Quang: Thức Thứ Hai | Đòn kết liễu nâng cấp của Kousuke hạ gục Icarus (Tập 13) |
+| **Seeds of Potential** | Hạt Giống Tiềm Năng | Vật phẩm hiếm rớt từ Icarus cần thiết để nhân vật phụ đột phá sức mạnh tối thượng (Tập 13) |
+| **Hanamura Family** | Gia tộc Hanamura | Thế lực hùng mạnh bảo hộ Kousuke (Marino là người bảo hộ gọi Kousuke là "con trai tôi") |
 
 ---
 

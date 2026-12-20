@@ -94,6 +94,12 @@
 * **Cha của Rinne (*Rinne Dad* - Tập 10)**: Xuất hiện trong hồi ức tuổi thơ của Rinne (*"Lớn lên con muốn trở thành người thế nào?"*).
 * **Kết cục của Zent / Rayen (Tập 10)**: Tiết lộ **Mặt Nạ Nhện** (*Mask of the Spider*) từng là kiệt tác thời học việc của Zent được sư phụ Gaston khen ngợi. Zent thực chất đã chết đau đớn sau thảm sát của Võ Thần và sống lại từ cõi chết (*"Kẻ đã chết thì không sợ cái chết đâu!"*) vì lòng căm hận Peru, nhưng hận thù dần nguội lạnh theo thời gian; Zent liều mình ghì chặt Võ Thần gọi tỉnh Peru, tha thứ cho em và tan biến thanh thản.
 
+### 3.12. Đoàn Tàu Giấc Mơ & Biệt Đội Libra (Tập 11+)
+* **Chủ Quán / Master (*Owner of the Train*)**: **Nữ** — Người sở hữu **Mặt Nạ Giấc Mơ** (*Mask of Dreams*, chưa rõ người chế tác), kiến tạo nên thế giới Đoàn Tàu Giấc Mơ. Không tự chọn được khách mời (nhưng mọi vị khách xuất hiện đều đứng ở tâm điểm biến cố lớn sắp xảy ra); có quyền năng tuyệt đối cấm xô xát trong quán và pha trà rất ngon.
+* **Fuse**: Cha ruột quá cố của **Rinne**, một bác sĩ tài giỏi và giàu lòng chính nghĩa; đến **Noakyard** chữa trị ung thư do ô nhiễm nhà máy và cứu dân giữa đại dịch nhưng bị đám đông cuồng loạn vu oan là kẻ mang dịch bệnh rồi sát hại tàn nhẫn.
+* **Liberal**: Nhân vật bí ẩn lần đầu bước ra từ **Phòng 101** trên Đoàn Tàu Giấc Mơ (căn phòng tồn tại từ đầu nhưng chưa từng có ai ra vào).
+* **Biệt Đội Libra (*Libra Task Force*) — Chỉ huy Cho, Kaku, Suzume**: Lực lượng mới xuất hiện tại Iris sau khi Rinne qua đời, nhận nhiệm vụ truy bắt thợ làm mặt nạ **Peru**. **Chỉ huy Cho** nghiêm khắc, đặt nhiệm vụ lên trên tình cảm cá nhân; **Kaku** có lòng muốn cứu giúp dân thường; **Suzume** cộng sự điềm tĩnh.
+
 ---
 
 ## 4. MA TRẬN ĐẠI TỪ XƯNG HÔ CHUẨN (VIETNAMESE PRONOUN MATRIX)
@@ -143,6 +149,9 @@
 | **Rinne** | **Lũ côn đồ (Punk A/B/C)** | Ta | Các ngươi | Lạnh lùng, khinh miệt đám cặn bã. |
 | **Rayen / Necro** | **Rinne** | Tôi / Chúng tôi | Ngài Rinne | Tôn kính thủ lĩnh giáo phái. |
 | **Mặt Nạ Vong Linh (*Aries*)** | **Rinne** | Tôi | Rinne / Bạn thân | Đồng điệu tư tưởng hủy diệt nhân loại, xưng hô bình đẳng đầy thân thiết. |
+| **Chủ Quán (*Master*)** | **Peru / Rinne** | Tôi | Cậu / Hai cậu | Nữ chủ nhân Đoàn Tàu Giấc Mơ; vui vẻ, hơi lập dị nhưng cấm đánh nhau trong quán. |
+| **Peru** | **Chủ Quán (*Master*)** | Tôi | Cô | Lịch sự, cảnh giác trước người sở hữu Mặt Nạ Giấc Mơ. |
+| **Chỉ huy Cho ↔ Kaku** | **Cấp trên – Thuộc hạ** | Tôi | Cậu / Chỉ huy Cho | Kỷ luật quân đội/đặc nhiệm trong Biệt Đội Libra. |
 
 ---
 
@@ -165,6 +174,8 @@
 * **Mask of Cannons**: Mặt Nạ Đại Bác *(Tập 5)*
 * **Mask of the Cat / Kite**: Mặt Nạ Mèo / Mặt Nạ Diều *(Tập 6)*
 * **Mask of Spirits / Necromancy (*"Aries"*)**: Mặt Nạ Vong Linh (*Aries*) *(Tập 7, cấp độ nguy hiểm 4)*
+* **Mask of Dreams**: Mặt Nạ Giấc Mơ *(Tập 11, chưa rõ người chế tác; cho phép chia sẻ giấc mơ với người khác)*
+* **Libra Task Force**: Biệt Đội Libra *(Tập 11–12)*
 
 ### 5.2. Địa Danh & Tổ Chức
 * **Lisblanc (リスブラン)**: Vương quốc Lisblanc
