@@ -1,0 +1,719 @@
+﻿[Script Info]
+Title: Vietnamese Fansub (VietSub by Amtia(NOFACE))
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,62,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2.8,1.2,2,60,60,42,1
+Style: Sign,Segoe UI,52,&H00E8F6FF,&H000000FF,&H00121824,&H80000000,-1,0,0,0,100,100,0,0,1,2.4,1.0,8,60,60,34,1
+Style: Credits,Segoe UI,46,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2.2,1.0,8,60,60,36,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:03.00,Default,,0,0,0,,(Tập 11: Chuyến Du Lịch Biển Mùa Hè!)
+Dialogue: 1,0:00:03.70,0:00:05.20,Default,,0,0,0,,Suy cho cùng,
+Dialogue: 1,0:00:05.20,0:00:07.08,Default,,0,0,0,,chính những kẻ kiên quyết
+Dialogue: 1,0:00:07.25,0:00:10.70,Default,,0,0,0,,giành lấy thắng lợi mới là người chiến thắng trận chiến.
+Dialogue: 1,0:00:11.04,0:00:13.41,Default,,0,0,0,,Lev Nikolayevich Tolstoy.
+Dialogue: 1,0:00:14.20,0:00:16.04,Default,,0,0,0,,Cậu định đắc ý tự mãn tới bao giờ nữa thế?
+Dialogue: 1,0:00:16.04,0:00:19.29,Default,,0,0,0,,Chỉ thoát được lớp học phụ đạo thôi,\Ncó gì mà làm quá lên vậy?
+Dialogue: 1,0:00:19.29,0:00:21.79,Default,,0,0,0,,Cứ thi đạt điểm cao là xong. Dễ ợt.
+Dialogue: 1,0:00:21.79,0:00:23.29,Default,,0,0,0,,Đúng là đồ ngốc mà.
+Dialogue: 1,0:00:24.45,0:00:28.83,Default,,0,0,0,,Chắc cậu làm sao hiểu nổi cảm giác chiến đấu
+Dialogue: 1,0:00:28.83,0:00:30.62,Default,,0,0,0,,chỉ để khỏi bị ở lại lớp chứ.
+Dialogue: 1,0:00:30.62,0:00:32.33,Default,,0,0,0,,Ừ, chịu thật đấy.
+Dialogue: 1,0:00:32.33,0:00:33.83,Default,,0,0,0,,Đúng không, Komaro?
+Dialogue: 0,0:00:33.83,0:00:38.30,Sign,,0,0,0,,(Vẩy bút cho mực chảy đều)
+Dialogue: 1,0:00:38.58,0:00:41.41,Default,,0,0,0,,Ừ, tớ thật sự không hiểu nổi đâu. Xin lỗi nhé.
+Dialogue: 1,0:00:42.66,0:00:45.12,Default,,0,0,0,,Cảm ơn vì đã nghiêm túc suy nghĩ giùm nhé.
+Dialogue: 1,0:00:45.41,0:00:50.16,Default,,0,0,0,,Ít ra giờ tụi mình cũng có thể yên tâm tận hưởng kỳ nghỉ hè rồi.
+Dialogue: 1,0:00:50.16,0:00:51.16,Default,,0,0,0,,Ừ.
+Dialogue: 1,0:00:51.16,0:00:52.00,Default,,0,0,0,,Ừm.
+Dialogue: 0,0:00:52.25,0:00:53.19,Sign,,0,0,0,,(Meo!)
+Dialogue: 1,0:00:52.25,0:00:53.19,Default,,0,0,0,,Vậy hai cậu có kế hoạch gì cho kỳ nghỉ hè chưa?
+Dialogue: 1,0:00:53.19,0:00:55.50,Default,,0,0,0,,Vậy hai cậu có kế hoạch gì cho kỳ nghỉ hè chưa?
+Dialogue: 1,0:00:55.50,0:00:57.58,Default,,0,0,0,,Để xem nào...
+Dialogue: 1,0:00:57.79,0:01:00.62,Default,,0,0,0,,Chắc tớ sẽ tranh thủ đọc hết đống tiểu thuyết còn tồn đọng.
+Dialogue: 1,0:01:01.08,0:01:02.16,Default,,0,0,0,,Đúng là kiểu mọt sách ở lì trong nhà.
+Dialogue: 1,0:01:02.16,0:01:03.37,Default,,0,0,0,,Còn cậu thì sao, Komaro?
+Dialogue: 1,0:01:04.50,0:01:05.87,Default,,0,0,0,,Đi bắt côn trùng chăng?
+Dialogue: 1,0:01:05.87,0:01:07.29,Default,,0,0,0,,Cậu là học sinh tiểu học đấy à?
+Dialogue: 1,0:01:07.29,0:01:10.20,Default,,0,0,0,,Và chắc sẽ đi làm thêm vài ca nữa.
+Dialogue: 1,0:01:10.79,0:01:12.20,Default,,0,0,0,,Ra vậy.
+Dialogue: 1,0:01:12.20,0:01:13.79,Default,,0,0,0,,Nghe cũng ổn áp đấy.
+Dialogue: 1,0:01:14.58,0:01:16.87,Default,,0,0,0,,Còn cậu thì sao? Có kế hoạch gì chưa?
+Dialogue: 1,0:01:16.87,0:01:18.00,Default,,0,0,0,,Tất nhiên là có rồi!
+Dialogue: 1,0:01:18.00,0:01:19.29,Default,,0,0,0,,Tớ sẽ... Nhìn đây này!
+Dialogue: 0,0:01:19.29,0:01:20.79,Sign,,0,0,0,,(2 Ngày 1 Đêm — Bao Trọn Căn Biệt Thự)
+Dialogue: 1,0:01:19.29,0:01:20.79,Default,,0,0,0,,Tớ sẽ... Nhìn đây này!
+Dialogue: 0,0:01:20.79,0:01:21.54,Sign,,0,0,0,,(Phiếu Nghỉ Dưỡng Biệt Thự Cao Cấp)
+Dialogue: 1,0:01:21.87,0:01:22.91,Default,,0,0,0,,Tin hay không tùy cậu,
+Dialogue: 1,0:01:22.91,0:01:25.12,Default,,0,0,0,,một người hâm mộ đã tặng tớ thứ này đấy.
+Dialogue: 1,0:01:25.12,0:01:26.70,Default,,0,0,0,,Một căn biệt thự nghỉ dưỡng siêu xịn luôn.
+Dialogue: 1,0:01:26.70,0:01:27.66,Default,,0,0,0,,Hoàn toàn miễn phí!
+Dialogue: 1,0:01:27.66,0:01:28.87,Default,,0,0,0,,Đỉnh của chóp chưa?
+Dialogue: 1,0:01:28.87,0:01:31.79,Default,,0,0,0,,Nói vòng vo chỉ để khoe của...
+Dialogue: 1,0:01:31.79,0:01:36.16,Default,,0,0,0,,Cơ mà chỗ này chứa được cả một đám đông luôn đấy.
+Dialogue: 1,0:01:36.75,0:01:38.62,Default,,0,0,0,,Đi có một mình thì cũng hơi...
+Dialogue: 1,0:01:38.62,0:01:40.33,Default,,0,0,0,,Đúng là khó xử ghê.
+Dialogue: 1,0:01:40.33,0:01:41.70,Default,,0,0,0,,Ồ, hiểu rồi...
+Dialogue: 1,0:01:42.29,0:01:44.66,Default,,0,0,0,,Nếu cậu không phiền thì cho tớ đi cùng nhé.
+Dialogue: 0,0:01:44.95,0:01:47.70,Sign,,0,0,0,,(Nắm chặt)
+Dialogue: 1,0:01:44.95,0:01:47.70,Default,,0,0,0,,Tớ đâu có định mời cậu đâu nhé.
+Dialogue: 0,0:01:47.70,0:01:49.79,Sign,,0,0,0,,(Nắm chặt)
+Dialogue: 1,0:01:47.70,0:01:49.79,Default,,0,0,0,,Nhưng đã năn nỉ khéo léo thế kia,
+Dialogue: 0,0:01:49.79,0:01:51.54,Sign,,0,0,0,,(Nắm chặt)
+Dialogue: 1,0:01:49.79,0:01:51.54,Default,,0,0,0,,thì tớ cũng đành chịu vậy.
+Dialogue: 1,0:01:51.54,0:01:53.16,Default,,0,0,0,,Được rồi, được rồi.
+Dialogue: 1,0:01:53.16,0:01:54.91,Default,,0,0,0,,Michinoku có đi cùng không?
+Dialogue: 1,0:01:56.37,0:01:57.58,Default,,0,0,0,,Nhưng mà...
+Dialogue: 1,0:01:57.58,0:01:58.70,Default,,0,0,0,,Tính theo lịch thì
+Dialogue: 1,0:01:58.70,0:02:01.54,Default,,0,0,0,,cậu vẫn còn dư dả thời gian đi làm thêm mà.
+Dialogue: 1,0:02:01.95,0:02:04.29,Default,,0,0,0,,Ở đó cũng có nhiều phòng lắm.
+Dialogue: 1,0:02:04.29,0:02:07.41,Default,,0,0,0,,Chứa được một hai tá Komaro ngon ơ luôn.
+Dialogue: 1,0:02:07.41,0:02:09.79,Default,,0,0,0,,Tụi mình được bao trọn cả căn nhà cơ mà.
+Dialogue: 1,0:02:10.95,0:02:11.87,Default,,0,0,0,,Tớ muốn đi!
+Dialogue: 1,0:02:11.87,0:02:12.69,Default,,0,0,0,,Tuyệt vời.
+Dialogue: 0,0:02:12.69,0:02:13.08,Sign,,0,0,0,,(Hòm Thư Góp Ý)
+Dialogue: 0,0:02:13.08,0:02:14.58,Sign,,0,0,0,,(Hòm Thư Góp Ý)
+Dialogue: 1,0:02:13.08,0:02:14.58,Default,,0,0,0,,Vậy chốt kèo nhé.
+Dialogue: 1,0:02:14.58,0:02:16.66,Default,,0,0,0,,Ngại quá vì được đi ké miễn phí, nhưng cảm ơn cậu nhé.
+Dialogue: 1,0:02:18.66,0:02:20.37,Default,,0,0,0,,Chị cũng muốn đi nữa!
+Dialogue: 1,0:02:21.91,0:02:22.66,Default,,0,0,0,,- Đội Tan lên đường hết thôi.
+Dialogue: 1,0:02:22.66,0:02:24.20,Default,,0,0,0,,- Với cái bầu không khí kia...\N- Đội Tan lên đường hết thôi.
+Dialogue: 1,0:02:24.20,0:02:25.45,Default,,0,0,0,,- Là đàn chị, mình chen ngang vào thì kỳ lắm.\N- Đội Tan á?
+Dialogue: 1,0:02:25.45,0:02:27.16,Default,,0,0,0,,- Là đàn chị, mình chen ngang vào thì kỳ lắm.\N- Háo hức quá... Hải sâm ơi!
+Dialogue: 1,0:02:27.16,0:02:29.75,Default,,0,0,0,,Giá như mình rủ mọi người từ sớm hơn thì tốt rồi.
+Dialogue: 1,0:02:29.75,0:02:32.95,Default,,0,0,0,,Mình đã có thể đi du lịch cùng Ume rồi.
+Dialogue: 1,0:02:33.70,0:02:34.91,Default,,0,0,0,,Mẹ ơi...
+Dialogue: 1,0:02:34.91,0:02:36.63,Default,,0,0,0,,Mà ở đó vẫn còn khối phòng trống đấy.
+Dialogue: 0,0:02:36.63,0:02:38.38,Sign,,0,0,0,,(Vút)
+Dialogue: 1,0:02:36.63,0:02:38.38,Default,,0,0,0,,Mà ở đó vẫn còn khối phòng trống đấy.
+Dialogue: 1,0:02:38.38,0:02:38.50,Default,,0,0,0,,Mà ở đó vẫn còn khối phòng trống đấy.
+Dialogue: 1,0:02:38.66,0:02:40.20,Default,,0,0,0,,Nhân tiện thì,
+Dialogue: 0,0:02:40.20,0:02:41.25,Sign,,0,0,0,,(Ực)
+Dialogue: 1,0:02:41.25,0:02:43.14,Default,,0,0,0,,hay tụi mình rủ luôn cả Arisu nhé.
+Dialogue: 0,0:02:43.14,0:02:43.54,Sign,,0,0,0,,(Rầm!)
+Dialogue: 1,0:02:43.14,0:02:43.54,Default,,0,0,0,,hay tụi mình rủ luôn cả Arisu nhé.
+Dialogue: 0,0:02:43.54,0:02:44.22,Sign,,0,0,0,,(Rầm!)
+Dialogue: 1,0:02:44.41,0:02:45.87,Default,,0,0,0,,Chị ấy mê tít mấy vụ thế này mà.
+Dialogue: 1,0:02:45.87,0:02:47.54,Default,,0,0,0,,Kiểu gì cũng nhận lời ngay tắp lự.
+Dialogue: 1,0:02:47.54,0:02:49.29,Default,,0,0,0,,Đúng thật.
+Dialogue: 1,0:02:50.87,0:02:52.20,Default,,0,0,0,,Đành chịu thôi.
+Dialogue: 1,0:02:52.20,0:02:53.45,Default,,0,0,0,,Lỗi tại mình cả.
+Dialogue: 1,0:02:53.45,0:02:56.54,Default,,0,0,0,,Mình vừa lớn hơn, lại còn phải học lớp hè nữa.
+Dialogue: 1,0:02:56.54,0:02:58.12,Default,,0,0,0,,Thế nếu vậy thì,
+Dialogue: 1,0:02:58.62,0:03:00.62,Default,,0,0,0,,tụi mình cũng phải mời cả chị Hội trưởng nữa chứ.
+Dialogue: 1,0:03:03.37,0:03:05.79,Default,,0,0,0,,Phải đấy, thiếu chị ấy thì còn gì vui nữa.
+Dialogue: 1,0:03:05.79,0:03:08.04,Default,,0,0,0,,Vừa là bạn đồng hành, vừa là người giám hộ luôn.
+Dialogue: 1,0:03:08.04,0:03:09.50,Default,,0,0,0,,Chuẩn rồi.
+Dialogue: 1,0:03:10.00,0:03:12.41,Default,,0,0,0,,Nhưng Hội trưởng bận rộn lắm mà, đúng không?
+Dialogue: 1,0:03:13.25,0:03:14.41,Default,,0,0,0,,Cũng đúng.
+Dialogue: 1,0:03:14.41,0:03:16.87,Default,,0,0,0,,Chị ấy nhiều bạn lắm, chắc kín hết lịch rồi.
+Dialogue: 1,0:03:16.87,0:03:18.33,Default,,0,0,0,,Không hề có đâu!
+Dialogue: 1,0:03:18.33,0:03:19.50,Default,,0,0,0,,Tiếc thật đấy.
+Dialogue: 1,0:03:19.50,0:03:21.91,Default,,0,0,0,,Chị ấy lúc nào cũng tất bật đủ chuyện cả.
+Dialogue: 1,0:03:21.91,0:03:23.41,Default,,0,0,0,,Lịch của chị trống trơn luôn mà!
+Dialogue: 1,0:03:23.41,0:03:25.95,Default,,0,0,0,,Ôi trời ơi, chịu hết nổi rồi!
+Dialogue: 1,0:03:27.45,0:03:29.16,Default,,0,0,0,,Hai chị cũng đi nữa!
+Dialogue: 1,0:03:29.16,0:03:32.16,Default,,0,0,0,,Hả? Chị Hội trưởng với chị Terui sao?
+Dialogue: 1,0:03:32.16,0:03:34.83,Default,,0,0,0,,Hai người nghe hết cả rồi à?
+Dialogue: 1,0:03:35.33,0:03:36.70,Default,,0,0,0,,Tất nhiên rồi.
+Dialogue: 1,0:03:36.91,0:03:39.41,Default,,0,0,0,,Sao chị Hội trưởng lại ngồi bệt dưới sàn thế kia?
+Dialogue: 1,0:03:39.41,0:03:41.16,Default,,0,0,0,,À... Thì...
+Dialogue: 1,0:03:41.66,0:03:42.79,Default,,0,0,0,,Đứng dậy nào?
+Dialogue: 1,0:03:43.04,0:03:45.79,Default,,0,0,0,,Chuyến du lịch biển của Hội học sinh chính thức chốt kèo!
+Dialogue: 1,0:03:47.16,0:03:48.41,Default,,0,0,0,,Ngoài này nóng như đổ lửa ấy.
+Dialogue: 1,0:03:48.41,0:03:50.29,Default,,0,0,0,,Trời ơi, muốn đi biển quá đi mất.
+Dialogue: 1,0:03:50.29,0:03:52.75,Default,,0,0,0,,Phải làm vài ly mới chịu nổi cái nóng này.
+Dialogue: 1,0:03:52.75,0:03:54.50,Default,,0,0,0,,Cô Hiratsuka ơi.
+Dialogue: 1,0:03:55.04,0:03:56.45,Default,,0,0,0,,Nóng quá đi...
+Dialogue: 1,0:03:58.50,0:03:59.79,Default,,0,0,0,,Bộ này thì sao?
+Dialogue: 1,0:03:59.79,0:04:02.70,Default,,0,0,0,,Không. Phải khoe vòng một thêm chút nữa chứ?
+Dialogue: 1,0:04:02.70,0:04:04.70,Default,,0,0,0,,Hay chọn luôn bộ này đi?
+Dialogue: 1,0:04:04.70,0:04:06.83,Default,,0,0,0,,Ôi chà, đúng chuẩn sát thủ hạ gục cánh mày râu!
+Dialogue: 1,0:04:06.83,0:04:09.08,Default,,0,0,0,,Kể cả cậu ta có hơi sốc,\Nthì cũng chỉ là con trai cấp ba thôi mà.
+Dialogue: 1,0:04:09.08,0:04:10.54,Default,,0,0,0,,Dễ như ăn kẹo.
+Dialogue: 1,0:04:10.54,0:04:11.91,Default,,0,0,0,,Thế kiểu như bộ này thì sao...
+Dialogue: 1,0:04:11.91,0:04:13.58,Default,,0,0,0,,Chà, hoàn hảo luôn!
+Dialogue: 1,0:04:13.79,0:04:14.95,Default,,0,0,0,,Bộ đó hơi táo bạo quá đấy.
+Dialogue: 1,0:04:14.95,0:04:17.54,Default,,0,0,0,,Ai chẳng biết đã dồn hết lực tấn công\Nthì phải bỏ trống phòng thủ chứ.
+Dialogue: 1,0:04:18.70,0:04:20.58,Default,,0,0,0,,Cậu thấy sao hả Hisako?
+Dialogue: 1,0:04:20.87,0:04:22.33,Default,,0,0,0,,Cho tớ xem bộ nào bình thường chút đi.
+Dialogue: 1,0:04:22.33,0:04:23.37,Default,,0,0,0,,Đừng có kéo banh nó ra chứ!
+Dialogue: 1,0:04:24.33,0:04:25.83,Default,,0,0,0,,Thôi nào cậu ơi.
+Dialogue: 1,0:04:25.83,0:04:28.66,Default,,0,0,0,,Nghe đồn cô nàng nghiêm túc đoan trang Hisako\Nđang nhắm tới một chàng trai,
+Dialogue: 1,0:04:28.66,0:04:30.45,Default,,0,0,0,,nên tớ mới cất công tới chỉ giáo vài chiêu đấy.
+Dialogue: 1,0:04:30.45,0:04:31.25,Default,,0,0,0,,Đúng không?
+Dialogue: 1,0:04:31.25,0:04:33.54,Default,,0,0,0,,Cứ giao cho tớ. Tớ là chuyên gia đấy.
+Dialogue: 1,0:04:33.54,0:04:35.58,Default,,0,0,0,,Đâu có phải chuyện đó đâu!
+Dialogue: 0,0:04:35.58,0:04:36.58,Sign,,0,0,0,,(Dạo này hai cậu hay mặc đồ gì thế?)
+Dialogue: 0,0:04:36.58,0:04:39.79,Sign,,0,0,0,,(Có bạn trai rồi à?!)
+Dialogue: 1,0:04:36.58,0:04:39.79,Default,,0,0,0,,Cậu lúc nào cũng cuống cuồng lên vì mấy chuyện cỏn con.
+Dialogue: 0,0:04:39.79,0:04:42.75,Sign,,0,0,0,,(Có bạn trai rồi à?!)
+Dialogue: 1,0:04:39.79,0:04:42.75,Default,,0,0,0,,Chắc chắn là dính dáng tới con trai rồi.
+Dialogue: 1,0:04:42.75,0:04:44.95,Default,,0,0,0,,Đã bảo không phải mà!
+Dialogue: 1,0:04:45.20,0:04:48.37,Default,,0,0,0,,Không biết anh chàng nào mà lại khiến\Nmột cô gái cực phẩm như Hisako...
+Dialogue: 1,0:04:48.37,0:04:49.95,Default,,0,0,0,,...mê mệt đến thế nhỉ?
+Dialogue: 1,0:04:49.95,0:04:51.62,Default,,0,0,0,,Tớ nói không phải vậy rồi mà.
+Dialogue: 1,0:04:51.62,0:04:54.41,Default,,0,0,0,,Tớ chỉ đi du lịch\Ncùng Hội học sinh thôi.
+Dialogue: 1,0:04:54.41,0:04:56.50,Default,,0,0,0,,Khoan, có phải anh chàng kia không?
+Dialogue: 1,0:04:56.79,0:04:56.94,Default,,0,0,0,,Ohara bên CLB Bóng đá ấy hả?
+Dialogue: 0,0:04:56.94,0:04:58.12,Sign,,0,0,0,,(Bạn học cấp hai)
+Dialogue: 1,0:04:56.94,0:04:58.12,Default,,0,0,0,,Ohara bên CLB Bóng đá ấy hả?
+Dialogue: 0,0:04:58.12,0:04:59.16,Sign,,0,0,0,,(Bạn học cấp hai)
+Dialogue: 1,0:04:58.12,0:04:59.16,Default,,0,0,0,,Không phải!
+Dialogue: 0,0:04:59.16,0:04:59.37,Sign,,0,0,0,,(Thở phì phò)
+Dialogue: 0,0:04:59.37,0:05:00.75,Sign,,0,0,0,,(Thở phì phò)
+Dialogue: 1,0:04:59.37,0:05:00.75,Default,,0,0,0,,Cậu ấy tử tế hơn Ohara gấp vạn lần.
+Dialogue: 0,0:05:00.75,0:05:02.58,Sign,,0,0,0,,(Thở phì phò)
+Dialogue: 1,0:05:00.75,0:05:02.58,Default,,0,0,0,,Hai người đó chẳng giống nhau chút nào hết!
+Dialogue: 0,0:05:02.58,0:05:03.28,Sign,,0,0,0,,(Thở phì phò)
+Dialogue: 1,0:05:03.62,0:05:06.91,Default,,0,0,0,,Vậy ra là kiểu trai tân thư sinh văn nghệ hả?
+Dialogue: 1,0:05:07.37,0:05:10.08,Default,,0,0,0,,Trúng phóc luôn.
+Dialogue: 1,0:05:10.08,0:05:12.16,Default,,0,0,0,,Chết tiệt, bị cậu ấy bắt bài rồi.
+Dialogue: 1,0:05:12.37,0:05:14.54,Default,,0,0,0,,Thôi đừng nói chuyện tớ nữa. Hai cậu thì sao?
+Dialogue: 1,0:05:14.54,0:05:15.58,Default,,0,0,0,,Tớ á?
+Dialogue: 1,0:05:15.58,0:05:16.70,Default,,0,0,0,,Ừ.
+Dialogue: 0,0:05:16.70,0:05:18.12,Sign,,0,0,0,,(Hừ!)
+Dialogue: 1,0:05:16.70,0:05:18.12,Default,,0,0,0,,Không nói đâu.
+Dialogue: 0,0:05:18.12,0:05:19.09,Sign,,0,0,0,,(Hừ!)
+Dialogue: 1,0:05:18.12,0:05:19.09,Default,,0,0,0,,Thôi nào.
+Dialogue: 1,0:05:19.09,0:05:19.41,Default,,0,0,0,,Thôi nào.
+Dialogue: 1,0:05:19.41,0:05:22.54,Default,,0,0,0,,Cậu kể chuyện của cậu đi, rồi tụi tớ kể chuyện tụi tớ.
+Dialogue: 1,0:05:22.54,0:05:23.58,Default,,0,0,0,,Đúng không?
+Dialogue: 1,0:05:23.79,0:05:24.62,Default,,0,0,0,,Cậu đúng là ranh ma thật đấy.
+Dialogue: 1,0:05:24.62,0:05:24.72,Default,,0,0,0,,Tớ vừa tóm được một anh sinh viên đại học đẹp trai.
+Dialogue: 0,0:05:24.72,0:05:25.72,Sign,,0,0,0,,(Chữ V (Hai))
+Dialogue: 1,0:05:24.72,0:05:25.72,Default,,0,0,0,,Tớ vừa tóm được một anh sinh viên đại học đẹp trai.
+Dialogue: 1,0:05:25.72,0:05:27.79,Default,,0,0,0,,Tớ vừa tóm được một anh sinh viên đại học đẹp trai.
+Dialogue: 1,0:05:27.79,0:05:29.33,Default,,0,0,0,,Lại nữa rồi đấy.
+Dialogue: 1,0:05:29.33,0:05:31.75,Default,,0,0,0,,Kiếm được anh gia sư đúng chuẩn gu luôn.
+Dialogue: 1,0:05:31.75,0:05:33.70,Default,,0,0,0,,Tốn hai vạn yên là anh ấy thành của tớ liền.
+Dialogue: 1,0:05:33.70,0:05:35.33,Default,,0,0,0,,Ra hai ngón tay ban nãy là ý đó à?
+Dialogue: 1,0:05:35.33,0:05:37.91,Default,,0,0,0,,Hiện tại thì tớ chưa có bạn trai.
+Dialogue: 1,0:05:38.20,0:05:39.87,Default,,0,0,0,,Thế cậu làm bộ úp mở làm gì?
+Dialogue: 1,0:05:39.87,0:05:43.20,Default,,0,0,0,,Nhưng mà tớ cũng đang để ý một người.
+Dialogue: 1,0:05:43.41,0:05:44.29,Default,,0,0,0,,Tin mới đấy nha.
+Dialogue: 1,0:05:44.29,0:05:45.04,Default,,0,0,0,,Ai vậy?
+Dialogue: 0,0:05:45.29,0:05:47.45,Sign,,0,0,0,,(Khuấy ly)
+Dialogue: 1,0:05:45.29,0:05:47.45,Default,,0,0,0,,À thì... Thật ra...
+Dialogue: 0,0:05:47.45,0:05:49.50,Sign,,0,0,0,,(Khuấy ly)
+Dialogue: 1,0:05:47.45,0:05:49.50,Default,,0,0,0,,Anh ấy hơi lớn tuổi hơn tớ một chút.
+Dialogue: 1,0:05:49.50,0:05:50.75,Default,,0,0,0,,Đừng nói với tớ là...
+Dialogue: 1,0:05:50.75,0:05:52.62,Default,,0,0,0,,Ừ. Là người đã đi làm rồi.
+Dialogue: 1,0:05:52.62,0:05:52.70,Default,,0,0,0,,Lại bắt đầu rồi.
+Dialogue: 0,0:05:52.70,0:05:53.66,Sign,,0,0,0,,(Kiểu quen thuộc hôm nay)
+Dialogue: 1,0:05:52.70,0:05:53.66,Default,,0,0,0,,Lại bắt đầu rồi.
+Dialogue: 1,0:05:53.66,0:05:54.08,Default,,0,0,0,,Lại bắt đầu rồi.
+Dialogue: 1,0:05:54.08,0:05:56.08,Default,,0,0,0,,Cậu đang vi phạm luật bảo vệ trẻ vị thành niên đấy.
+Dialogue: 1,0:05:56.08,0:05:57.33,Default,,0,0,0,,Còn bạo hơn cả tớ nữa!
+Dialogue: 1,0:05:57.33,0:05:59.04,Default,,0,0,0,,Im đi, đồ ngốc.
+Dialogue: 1,0:05:59.25,0:06:00.83,Default,,0,0,0,,Lần này tớ nghiêm túc với anh ấy thật mà.
+Dialogue: 1,0:06:00.83,0:06:04.45,Default,,0,0,0,,Kể cả cảnh sát hay chính trị gia\Ncũng chẳng cản nổi tụi tớ đâu, nhỉ?
+Dialogue: 1,0:06:04.45,0:06:06.04,Default,,0,0,0,,Cản ngon ơ luôn ấy chứ.
+Dialogue: 1,0:06:06.04,0:06:08.33,Default,,0,0,0,,Nên hè này, tớ quyết tâm...
+Dialogue: 1,0:06:08.62,0:06:10.45,Default,,0,0,0,,sẽ chia tay đời con gái.
+Dialogue: 1,0:06:10.45,0:06:11.62,Default,,0,0,0,,Tới câu đó rồi.
+Dialogue: 1,0:06:11.62,0:06:13.29,Default,,0,0,0,,Đời con gái á? Ý cậu là...
+Dialogue: 1,0:06:13.29,0:06:15.29,Default,,0,0,0,,Vượt rào luôn ấy hả?
+Dialogue: 1,0:06:15.70,0:06:17.70,Default,,0,0,0,,Nghe hơi... Ừm...
+Dialogue: 1,0:06:17.95,0:06:20.79,Default,,0,0,0,,Hai cậu lấy tư cách gì mà nói tớ chứ.
+Dialogue: 1,0:06:20.79,0:06:23.75,Default,,0,0,0,,Này, cấm trượt về gôn đấy nhé!
+Dialogue: 1,0:06:23.75,0:06:26.16,Default,,0,0,0,,Ồ, hóa ra cậu vẫn còn chút lý trí cơ đấy.
+Dialogue: 1,0:06:26.33,0:06:27.95,Default,,0,0,0,,Kệ Setsu đi.
+Dialogue: 1,0:06:27.95,0:06:31.20,Default,,0,0,0,,Cùng cố gắng lên nào, đồng minh đang yêu ơi!
+Dialogue: 1,0:06:31.20,0:06:32.91,Default,,0,0,0,,Thật ra thì tớ...
+Dialogue: 1,0:06:32.91,0:06:34.25,Default,,0,0,0,,Tớ xin kiếu...
+Dialogue: 1,0:06:34.25,0:06:35.37,Default,,0,0,0,,Chuyện trinh tiết ấy...
+Dialogue: 1,0:06:35.91,0:06:39.20,Default,,0,0,0,,Này, đừng có nhát cáy thế chứ Hisako!
+Dialogue: 1,0:06:39.20,0:06:41.79,Default,,0,0,0,,Không, tớ hiểu tâm trạng của Hisako mà.
+Dialogue: 1,0:06:41.95,0:06:45.04,Default,,0,0,0,,Muốn giữ "cửa trước" tới ngày cưới đúng không?
+Dialogue: 1,0:06:45.62,0:06:47.20,Default,,0,0,0,,Vậy cậu dùng "cửa sau" rồi à?
+Dialogue: 1,0:06:47.20,0:06:49.16,Default,,0,0,0,,C-C-C-Cậu nói cái quái gì thế hả?!
+Dialogue: 1,0:06:49.16,0:06:50.54,Default,,0,0,0,,Kể chi tiết nghe coi nào.
+Dialogue: 1,0:06:50.54,0:06:50.55,Default,,0,0,0,,Mấy cô gái ơi...
+Dialogue: 0,0:06:50.55,0:06:51.39,Sign,,0,0,0,,(Kiểu quen thuộc hôm nay)
+Dialogue: 1,0:06:50.55,0:06:51.39,Default,,0,0,0,,Mấy cô gái ơi...
+Dialogue: 1,0:06:51.39,0:06:51.66,Default,,0,0,0,,Mấy cô gái ơi...
+Dialogue: 1,0:06:53.50,0:06:56.20,Default,,0,0,0,,Mấy cô làm phiền các vị khách khác đấy ạ.
+Dialogue: 1,0:06:58.70,0:07:00.54,Default,,0,0,0,,Tụi em xin lỗi ạ...
+Dialogue: 1,0:07:01.54,0:07:03.16,Default,,0,0,0,,Anh nhân viên đó trông cũng dễ thương phết.
+Dialogue: 1,0:07:03.16,0:07:04.83,Default,,0,0,0,,Mới đó đã định cắm sừng rồi à?
+Dialogue: 1,0:07:05.29,0:07:07.33,Default,,0,0,0,,Thành viên CLB Quần vợt mềm tới năm ba,
+Dialogue: 1,0:07:07.33,0:07:08.75,Default,,0,0,0,,Aina Kawajiri.
+Dialogue: 1,0:07:08.75,0:07:11.54,Default,,0,0,0,,Mẫu người lý tưởng là quý ông lịch lãm, chín chắn,
+Dialogue: 1,0:07:11.54,0:07:15.08,Default,,0,0,0,,đáng tin cậy và hợp với\Nhương thơm của cà phê.
+Dialogue: 1,0:07:15.25,0:07:17.45,Default,,0,0,0,,Thành viên CLB Judo tới năm ba,
+Dialogue: 1,0:07:17.45,0:07:19.04,Default,,0,0,0,,Setsu Goki.
+Dialogue: 1,0:07:19.04,0:07:21.04,Default,,0,0,0,,Tư thế yêu thích là kiểu truyền giáo ngược.
+Dialogue: 1,0:07:21.04,0:07:24.29,Default,,0,0,0,,Thành viên CLB Điền kinh\Ntới năm ba, Hisako Kotobuki.
+Dialogue: 1,0:07:24.29,0:07:26.45,Default,,0,0,0,,Mẫu người của tớ á? Để nghĩ xem...
+Dialogue: 1,0:07:26.45,0:07:29.08,Default,,0,0,0,,Chắc là người thật thà chân thành.
+Dialogue: 1,0:07:29.08,0:07:30.08,Default,,0,0,0,,Nhạt nhẽo quá.
+Dialogue: 1,0:07:33.29,0:07:35.33,Default,,0,0,0,,Ngày kia là đi rồi, cuối cùng cũng tới!
+Dialogue: 0,0:07:35.75,0:07:36.75,Sign,,0,0,0,,(Mượn được bếp nướng đấy.) (Tuyệt, làm tiệc nướng thôi!)
+Dialogue: 1,0:07:35.75,0:07:36.75,Default,,0,0,0,,Mọi người hào hứng ra mặt luôn.
+Dialogue: 0,0:07:36.75,0:07:37.79,Sign,,0,0,0,,(Vậy tối đầu làm BBQ nhé)
+Dialogue: 1,0:07:36.75,0:07:37.79,Default,,0,0,0,,Mọi người hào hứng ra mặt luôn.
+Dialogue: 1,0:07:38.12,0:07:39.66,Default,,0,0,0,,Cơ mà...
+Dialogue: 1,0:07:39.87,0:07:41.70,Default,,0,0,0,,Vậy là tụi mình sẽ tổ chức tiệc nướng BBQ à?
+Dialogue: 1,0:07:41.91,0:07:44.79,Default,,0,0,0,,Hành lý của mình vốn đã chất cả đống rồi,
+Dialogue: 1,0:07:45.00,0:07:46.37,Default,,0,0,0,,nhưng đâu phải lúc nào cũng có dịp thế này.
+Dialogue: 0,0:07:46.37,0:07:47.08,Sign,,0,0,0,,(Khuyến mãi hôm nay)
+Dialogue: 0,0:07:47.08,0:07:48.58,Sign,,0,0,0,,(Khuyến mãi hôm nay)
+Dialogue: 1,0:07:47.08,0:07:48.58,Default,,0,0,0,,Chơi hết mình một phen luôn!
+Dialogue: 0,0:07:48.58,0:07:48.87,Sign,,0,0,0,,(Khuyến mãi hôm nay)
+Dialogue: 1,0:07:49.20,0:07:51.50,Default,,0,0,0,,Vậy Tan ơi, đi mua đồ thôi nào.
+Dialogue: 1,0:07:51.50,0:07:52.91,Default,,0,0,0,,Tớ muốn ngủ cơ.
+Dialogue: 1,0:07:52.91,0:07:55.29,Default,,0,0,0,,Không phải tới nơi rồi cả đám\Ncùng mua đồ nướng BBQ
+Dialogue: 1,0:07:55.29,0:07:57.66,Default,,0,0,0,,sẽ tiện hơn sao?
+Dialogue: 1,0:07:57.66,0:08:00.20,Default,,0,0,0,,Không, ở đây nhiều lựa chọn hơn.
+Dialogue: 1,0:08:00.20,0:08:02.41,Default,,0,0,0,,Với lại tạo bất ngờ cho mọi người sẽ vui hơn nhiều.
+Dialogue: 1,0:08:02.41,0:08:04.08,Default,,0,0,0,,Tớ không có quyền ý kiến luôn à?
+Dialogue: 1,0:08:04.45,0:08:07.41,Default,,0,0,0,,Mà sao tụi mình phải dậy sớm thế này cơ chứ?
+Dialogue: 1,0:08:08.66,0:08:10.62,Default,,0,0,0,,Tại hôm nay siêu thị giảm giá mà.
+Dialogue: 1,0:08:10.62,0:08:12.75,Default,,0,0,0,,Sống một mình là phải rành mấy vụ này đấy.
+Dialogue: 1,0:08:12.75,0:08:15.66,Default,,0,0,0,,Nam sinh lớp 10 nào mà rành mấy vụ này thế không biết?
+Dialogue: 1,0:08:15.66,0:08:18.29,Default,,0,0,0,,Có vài món giới hạn mỗi người chỉ được mua một phần thôi.
+Dialogue: 1,0:08:18.50,0:08:20.91,Default,,0,0,0,,Cậu cố giúp một tay cho có ích đi.
+Dialogue: 1,0:08:23.12,0:08:25.83,Default,,0,0,0,,Thế món bất ngờ lớn của cậu là gì?
+Dialogue: 1,0:08:26.20,0:08:28.70,Default,,0,0,0,,Mấy món cần sơ chế cầu kỳ một chút.
+Dialogue: 1,0:08:29.50,0:08:31.37,Default,,0,0,0,,Ví dụ như sườn heo nướng chẳng hạn.
+Dialogue: 1,0:08:31.37,0:08:32.58,Default,,0,0,0,,Sườn heo nướng...
+Dialogue: 1,0:08:32.58,0:08:35.70,Default,,0,0,0,,Thịt gà chiên xù tự làm\Nvà xúc xích bạch tuộc nhỏ,
+Dialogue: 1,0:08:35.70,0:08:37.33,Default,,0,0,0,,rồi thêm gạch cua nướng nguyên mai nữa.
+Dialogue: 1,0:08:37.33,0:08:39.16,Default,,0,0,0,,Gà chiên, xúc xích bạch tuộc...
+Dialogue: 1,0:08:39.37,0:08:40.62,Default,,0,0,0,,Ngon đấy!
+Dialogue: 1,0:08:40.62,0:08:42.45,Default,,0,0,0,,Cơ mà món gạch cua thì cho tớ xin kiếu nhé.
+Dialogue: 1,0:08:42.45,0:08:43.33,Default,,0,0,0,,Thật không đấy?
+Dialogue: 1,0:08:43.33,0:08:44.83,Default,,0,0,0,,Cứ chờ xem đi.
+Dialogue: 0,0:08:44.83,0:08:46.70,Sign,,0,0,0,,(Siêu thị Thực phẩm tươi sống Buryuri)
+Dialogue: 1,0:08:47.08,0:08:49.29,Default,,0,0,0,,Đi mua thịt trước đã.
+Dialogue: 1,0:08:49.58,0:08:51.58,Default,,0,0,0,,Nhiều thịt quá trời!
+Dialogue: 1,0:08:51.91,0:08:54.00,Default,,0,0,0,,Sườn heo đang giảm giá này, rồi...
+Dialogue: 1,0:08:54.00,0:08:56.37,Default,,0,0,0,,Tan, cậu muốn ăn gì không?
+Dialogue: 1,0:08:56.37,0:08:57.75,Default,,0,0,0,,Thật không đấy?
+Dialogue: 1,0:08:57.95,0:09:00.83,Default,,0,0,0,,Vậy cho tớ phần thăn ngoại bò Wagyu này.
+Dialogue: 1,0:09:00.83,0:09:02.00,Default,,0,0,0,,Trước mắt cứ lấy hai ký đi.
+Dialogue: 1,0:09:02.00,0:09:03.12,Default,,0,0,0,,Vâng, có ngay ạ.
+Dialogue: 1,0:09:04.50,0:09:07.04,Default,,0,0,0,,Chính cậu hỏi tớ trước mà, đồ keo kiệt!
+Dialogue: 1,0:09:07.04,0:09:09.12,Default,,0,0,0,,Cậu lợi dụng lòng tốt người khác vừa phải thôi chứ!
+Dialogue: 1,0:09:09.33,0:09:11.00,Default,,0,0,0,,Xin lỗi chú. Chú cho cháu trả lại phần đó được không ạ?
+Dialogue: 1,0:09:11.00,0:09:12.08,Default,,0,0,0,,Vâng, tất nhiên rồi.
+Dialogue: 1,0:09:12.33,0:09:13.45,Default,,0,0,0,,Đồ keo kiệt.
+Dialogue: 1,0:09:14.00,0:09:16.12,Default,,0,0,0,,Giờ tới món gạch cua nào...
+Dialogue: 1,0:09:16.12,0:09:17.83,Default,,0,0,0,,Ume, nhìn kìa!
+Dialogue: 1,0:09:18.41,0:09:20.33,Default,,0,0,0,,Cua tuyết kìa!
+Dialogue: 1,0:09:20.33,0:09:22.66,Default,,0,0,0,,Đừng có nghịch hàng trưng bày chứ.
+Dialogue: 1,0:09:22.66,0:09:25.41,Default,,0,0,0,,Cậu không thấy thương nó sao,\Ntrông như bị nguyền rủa thế kia?
+Dialogue: 0,0:09:25.60,0:09:26.31,Sign,,0,0,0,,(Cạch)
+Dialogue: 1,0:09:26.91,0:09:28.87,Default,,0,0,0,,Xin lỗi chú, cháu lấy con này ạ.
+Dialogue: 1,0:09:28.87,0:09:30.16,Default,,0,0,0,,Vâng ạ. Cảm ơn quý khách!
+Dialogue: 0,0:09:30.16,0:09:30.58,Sign,,0,0,0,,(Quầy Rau Củ Tươi)
+Dialogue: 0,0:09:30.58,0:09:32.54,Sign,,0,0,0,,(Quầy Rau Củ Tươi)
+Dialogue: 1,0:09:30.58,0:09:32.54,Default,,0,0,0,,Tốn nhiều tiền hơn dự tính rồi.
+Dialogue: 0,0:09:32.54,0:09:32.87,Sign,,0,0,0,,(Quầy Rau Củ Tươi)
+Dialogue: 1,0:09:32.87,0:09:35.08,Default,,0,0,0,,Nhưng mà rau củ ở đây rẻ ghê.
+Dialogue: 1,0:09:35.29,0:09:35.80,Default,,0,0,0,,Tan, nhìn mấy cây nấm kỳ lạ này xem.
+Dialogue: 0,0:09:35.80,0:09:36.80,Sign,,0,0,0,,(Rắc...)
+Dialogue: 1,0:09:35.80,0:09:36.80,Default,,0,0,0,,Tan, nhìn mấy cây nấm kỳ lạ này xem.
+Dialogue: 1,0:09:36.80,0:09:38.00,Default,,0,0,0,,Tan, nhìn mấy cây nấm kỳ lạ này xem.
+Dialogue: 1,0:09:38.00,0:09:39.66,Default,,0,0,0,,Chắc chị Terui sẽ thích mê luôn đấy.
+Dialogue: 1,0:09:39.66,0:09:40.58,Default,,0,0,0,,Trả lại chỗ cũ đi.
+Dialogue: 1,0:09:40.58,0:09:42.37,Default,,0,0,0,,Đừng có bỏ lại chứ!
+Dialogue: 1,0:09:42.37,0:09:45.37,Default,,0,0,0,,Ăn toàn thịt xong ngán phát ốm lên thì đừng trách tớ nhé.
+Dialogue: 1,0:09:45.37,0:09:48.62,Default,,0,0,0,,Cơ thể con người làm từ thịt mà. Việc gì phải ăn rau?
+Dialogue: 0,0:09:48.79,0:09:48.83,Sign,,0,0,0,,(Quầy Đồ Ăn Vặt)
+Dialogue: 0,0:09:48.83,0:09:49.48,Sign,,0,0,0,,(Quầy Đồ Ăn Vặt)
+Dialogue: 1,0:09:48.83,0:09:49.48,Default,,0,0,0,,Kẹo dẻo marshmallow! Kẹo dẻo!
+Dialogue: 0,0:09:49.48,0:09:50.79,Sign,,0,0,0,,(Kẹo dẻo marshmallow!)
+Dialogue: 1,0:09:49.48,0:09:50.79,Default,,0,0,0,,Kẹo dẻo marshmallow! Kẹo dẻo!
+Dialogue: 0,0:09:50.83,0:09:52.58,Sign,,0,0,0,,(Quầy Đồ Ăn Vặt)
+Dialogue: 1,0:09:50.83,0:09:52.58,Default,,0,0,0,,Đi BBQ là không thể thiếu món này.
+Dialogue: 1,0:09:52.58,0:09:53.79,Default,,0,0,0,,Cho vào giỏ luôn.
+Dialogue: 1,0:09:54.04,0:09:56.29,Default,,0,0,0,,Chị Hội trưởng thích đồ ngọt gì nhỉ?
+Dialogue: 1,0:09:56.29,0:09:58.25,Default,,0,0,0,,Chịu thôi.
+Dialogue: 1,0:09:58.75,0:10:02.12,Default,,0,0,0,,Hình như chị ấy từng bảo thích\Nbánh ngọt truyền thống Nhật Bản.
+Dialogue: 1,0:10:02.12,0:10:03.45,Default,,0,0,0,,À, đúng rồi.
+Dialogue: 1,0:10:03.45,0:10:06.29,Default,,0,0,0,,Vậy lấy thạch đậu đỏ yokan này nhé.
+Dialogue: 1,0:10:06.54,0:10:09.45,Default,,0,0,0,,Tớ ghét bánh ngọt kiểu Nhật lắm. Đừng mua.
+Dialogue: 1,0:10:09.45,0:10:11.00,Default,,0,0,0,,Vậy cậu cứ ăn kẹo dẻo tới khi nôn ra luôn đi.
+Dialogue: 0,0:10:11.00,0:10:11.75,Sign,,0,0,0,,(Thạch Đậu Đỏ Yokan)
+Dialogue: 1,0:10:12.12,0:10:13.33,Default,,0,0,0,,Chắc cỡ này là đủ rồi nhỉ.
+Dialogue: 1,0:10:13.33,0:10:14.83,Default,,0,0,0,,Trông hấp dẫn ghê không?
+Dialogue: 1,0:10:15.04,0:10:19.16,Default,,0,0,0,,Có món sang chảnh, món chắc bụng,\Nlẫn cả thực đơn kiểu trẻ con nữa.
+Dialogue: 1,0:10:19.62,0:10:20.95,Default,,0,0,0,,Xong xuôi cả rồi.
+Dialogue: 1,0:10:20.95,0:10:23.58,Default,,0,0,0,,Ume này, có phải cậu...
+Dialogue: 1,0:10:23.58,0:10:26.54,Default,,0,0,0,,chọn toàn những món mà ai cũng thích không?
+Dialogue: 1,0:10:27.00,0:10:30.41,Default,,0,0,0,,- Thì đúng rồi. Bất ngờ nằm ở chỗ đó mà.\N- Xin kính chào quý khách!
+Dialogue: 1,0:10:30.41,0:10:30.91,Default,,0,0,0,,Cậu đúng là chu đáo quá đi.
+Dialogue: 0,0:10:30.91,0:10:32.04,Sign,,0,0,0,,(Hội Học Sinh Học Viện Tosei)
+Dialogue: 1,0:10:30.91,0:10:32.04,Default,,0,0,0,,Cậu đúng là chu đáo quá đi.
+Dialogue: 0,0:10:32.04,0:10:32.54,Sign,,0,0,0,,(Hội Học Sinh Học Viện Tosei)
+Dialogue: 1,0:10:33.25,0:10:36.25,Default,,0,0,0,,Nhà tớ thỉnh thoảng cũng hay làm tiệc nướng BBQ,
+Dialogue: 1,0:10:36.25,0:10:38.66,Default,,0,0,0,,nên tớ nghĩ có thể tận dụng kinh nghiệm đó.
+Dialogue: 1,0:10:38.66,0:10:42.41,Default,,0,0,0,,Trông kìa, biết quan tâm mọi người ghê chưa!
+Dialogue: 1,0:10:42.58,0:10:44.70,Default,,0,0,0,,Mà nói thật nhé, cậu đừng lo.
+Dialogue: 1,0:10:44.70,0:10:47.95,Default,,0,0,0,,Cậu nấu món gì thì mọi người cũng sẽ thích mê thôi.
+Dialogue: 1,0:10:48.70,0:10:50.62,Default,,0,0,0,,Tớ cũng mong vậy.
+Dialogue: 1,0:10:50.87,0:10:52.37,Default,,0,0,0,,Xin lỗi đã để quý khách chờ lâu.
+Dialogue: 1,0:10:53.12,0:10:55.45,Default,,0,0,0,,Hôm nay để tớ khao chầu này nhé.
+Dialogue: 1,0:10:55.45,0:10:59.45,Default,,0,0,0,,Tổng hóa đơn của quý khách là 32.893 yên ạ.
+Dialogue: 0,0:10:59.83,0:11:00.37,Sign,,0,0,0,,(Thăn Ngoại Bò Wagyu Đen Thượng Hạng)
+Dialogue: 0,0:11:00.37,0:11:02.83,Sign,,0,0,0,,(Thăn Ngoại Bò Wagyu Đen Thượng Hạng)
+Dialogue: 1,0:11:00.37,0:11:02.83,Default,,0,0,0,,Hả? Cái quái gì thế này...?
+Dialogue: 1,0:11:05.37,0:11:06.54,Default,,0,0,0,,Cậu đấy!
+Dialogue: 1,0:11:06.54,0:11:08.04,Default,,0,0,0,,Chính cậu tự nguyện bao còn gì.
+Dialogue: 1,0:11:08.04,0:11:10.54,Default,,0,0,0,,Cứ coi như đó là món quà bất ngờ dành cho tớ đi.
+Dialogue: 1,0:11:10.54,0:11:13.70,Default,,0,0,0,,Đó là toàn bộ tiền ăn cả tháng của tớ đấy!
+Dialogue: 0,0:11:19.00,0:11:19.79,Sign,,0,0,0,,(Bến Phà)
+Dialogue: 0,0:11:19.79,0:11:21.91,Sign,,0,0,0,,(Bến Phà)
+Dialogue: 1,0:11:19.79,0:11:21.91,Default,,0,0,0,,Sáng ngày khởi hành.
+Dialogue: 0,0:11:21.91,0:11:22.16,Sign,,0,0,0,,(Bến Phà)
+Dialogue: 1,0:11:22.16,0:11:23.91,Default,,0,0,0,,Được rồi, tới nơi rồi.
+Dialogue: 0,0:11:24.20,0:11:27.25,Sign,,0,0,0,,(6 giờ 30 sáng)
+Dialogue: 1,0:11:24.20,0:11:27.25,Default,,0,0,0,,Mình tới hơi sớm quá chăng?
+Dialogue: 0,0:11:27.25,0:11:27.37,Sign,,0,0,0,,(6 giờ 30 sáng)
+Dialogue: 1,0:11:28.00,0:11:29.41,Default,,0,0,0,,Chắc tại háo hức quá đây mà.
+Dialogue: 1,0:11:29.41,0:11:31.54,Default,,0,0,0,,Sớm thế này chắc chẳng có ai tới trước đâu...
+Dialogue: 0,0:11:31.58,0:11:33.54,Sign,,0,0,0,,(Rentoken)
+Dialogue: 1,0:11:36.50,0:11:37.45,Default,,0,0,0,,Chị Hội trưởng?
+Dialogue: 0,0:11:37.45,0:11:38.13,Sign,,0,0,0,,(Hội Học Sinh Học Viện Tosei)
+Dialogue: 1,0:11:38.91,0:11:40.00,Default,,0,0,0,,Ume!
+Dialogue: 1,0:11:40.00,0:11:41.58,Default,,0,0,0,,Chào buổi sáng em.
+Dialogue: 1,0:11:41.58,0:11:43.20,Default,,0,0,0,,Chị tới rồi cơ ạ!
+Dialogue: 1,0:11:43.50,0:11:44.54,Default,,0,0,0,,May quá đi.
+Dialogue: 1,0:11:44.54,0:11:46.95,Default,,0,0,0,,Em cứ tưởng mình phải đứng chờ một mình chứ.
+Dialogue: 1,0:11:47.25,0:11:49.45,Default,,0,0,0,,Chị cũng mới tới thôi ạ?
+Dialogue: 0,0:11:49.45,0:11:49.89,Sign,,0,0,0,,(Giật mình)
+Dialogue: 1,0:11:49.45,0:11:49.89,Default,,0,0,0,,Ừ, cũng đại khái thế.
+Dialogue: 1,0:11:49.89,0:11:50.70,Default,,0,0,0,,Ừ, cũng đại khái thế.
+Dialogue: 0,0:11:50.70,0:11:52.62,Sign,,0,0,0,,(Tới từ trước 6 giờ sáng)
+Dialogue: 1,0:11:50.70,0:11:52.62,Default,,0,0,0,,Ừ, cũng đại khái thế.
+Dialogue: 1,0:11:52.62,0:11:52.66,Default,,0,0,0,,Ừ, cũng đại khái thế.
+Dialogue: 1,0:11:53.00,0:11:54.83,Default,,0,0,0,,Để hành lý chung một chỗ nhé?
+Dialogue: 1,0:11:54.83,0:11:56.12,Default,,0,0,0,,Vâng ạ.
+Dialogue: 1,0:11:56.33,0:12:01.58,Default,,0,0,0,,Hôm nay chị Hội trưởng ăn mặc sành điệu thật đấy ạ.
+Dialogue: 1,0:12:02.20,0:12:03.79,Default,,0,0,0,,Em thấy thế thật à?
+Dialogue: 1,0:12:03.79,0:12:06.04,Default,,0,0,0,,Công sức chuẩn bị không uổng phí chút nào!
+Dialogue: 0,0:12:06.05,0:12:08.79,Sign,,0,0,0,,(Lời tư vấn phối đồ của bạn thân thành công rực rỡ!)
+Dialogue: 1,0:12:06.05,0:12:08.79,Default,,0,0,0,,Lời tư vấn phối đồ của bạn thân thành công rực rỡ!
+Dialogue: 0,0:12:08.87,0:12:08.95,Sign,,0,0,0,,(Cả một đống đồ)
+Dialogue: 0,0:12:08.95,0:12:12.66,Sign,,0,0,0,,(Cả một đống đồ)
+Dialogue: 1,0:12:08.95,0:12:12.66,Default,,0,0,0,,Mizunoe mang hành lý nặng tay ghê nhỉ.
+Dialogue: 0,0:12:12.66,0:12:14.00,Sign,,0,0,0,,(Cả một đống đồ)
+Dialogue: 1,0:12:12.66,0:12:14.00,Default,,0,0,0,,Đúng là thế thật ạ.
+Dialogue: 1,0:12:14.00,0:12:14.33,Default,,0,0,0,,Đúng là thế thật ạ.
+Dialogue: 1,0:12:14.33,0:12:16.54,Default,,0,0,0,,Cứ nghĩ tới mấy chuyện\Ntụi mình sẽ làm vào buổi tối,
+Dialogue: 1,0:12:16.54,0:12:18.16,Default,,0,0,0,,thế là em gom ra cả đống đồ này luôn.
+Dialogue: 1,0:12:18.16,0:12:19.70,Default,,0,0,0,,Vào buổi tối á?!
+Dialogue: 1,0:12:19.70,0:12:23.95,Default,,0,0,0,,Em nghĩ tụi mình sẽ cần bếp nướng\Nvới đèn lồng cho tiệc BBQ ấy ạ.
+Dialogue: 1,0:12:24.29,0:12:25.45,Default,,0,0,0,,Ồ, hóa ra là mấy thứ đó.
+Dialogue: 1,0:12:25.45,0:12:26.54,Default,,0,0,0,,Vâng ạ.
+Dialogue: 1,0:12:27.20,0:12:29.66,Default,,0,0,0,,Hội trưởng! Ume!
+Dialogue: 0,0:12:30.18,0:12:30.58,Sign,,0,0,0,,(Lọc cọc, lọc cọc)
+Dialogue: 0,0:12:30.58,0:12:32.25,Sign,,0,0,0,,(Lọc cọc, lọc cọc)
+Dialogue: 1,0:12:30.58,0:12:32.25,Default,,0,0,0,,Chào buổi sáng!
+Dialogue: 0,0:12:32.25,0:12:32.45,Sign,,0,0,0,,(Lọc cọc, lọc cọc)
+Dialogue: 0,0:12:32.45,0:12:33.56,Sign,,0,0,0,,(Lọc cọc, lọc cọc)
+Dialogue: 1,0:12:32.45,0:12:33.56,Default,,0,0,0,,Đồ nghề hầm hố ghê!
+Dialogue: 1,0:12:33.56,0:12:33.91,Default,,0,0,0,,Đồ nghề hầm hố ghê!
+Dialogue: 1,0:12:33.91,0:12:36.75,Default,,0,0,0,,Chị Terui mang bộ đồ nghề hoành tráng thế ạ.
+Dialogue: 1,0:12:36.75,0:12:38.00,Default,,0,0,0,,Ồ, cái này hả?
+Dialogue: 1,0:12:38.33,0:12:41.08,Default,,0,0,0,,Chị định đứng trên đê chắn sóng\Nquăng cần chút
+Dialogue: 1,0:12:41.08,0:12:42.95,Default,,0,0,0,,câu vài con cá đá ấy mà.
+Dialogue: 1,0:12:42.95,0:12:44.20,Default,,0,0,0,,Chị là cần thủ chuyên nghiệp à?
+Dialogue: 1,0:12:44.20,0:12:46.13,Default,,0,0,0,,Còn kiện hành lý này là Komaro.
+Dialogue: 0,0:12:46.13,0:12:47.41,Sign,,0,0,0,,(Khò khò...)
+Dialogue: 1,0:12:46.13,0:12:47.41,Default,,0,0,0,,Còn kiện hành lý này là Komaro.
+Dialogue: 1,0:12:47.41,0:12:48.75,Default,,0,0,0,,Kiện hành lý luôn cơ ạ?
+Dialogue: 1,0:12:48.75,0:12:51.16,Default,,0,0,0,,Nghe bảo tối qua em ấy phấn khích quá\Nnên chẳng ngủ được.
+Dialogue: 1,0:12:51.16,0:12:52.79,Default,,0,0,0,,Ôi chao, dễ thương quá đi!
+Dialogue: 1,0:12:52.79,0:12:54.87,Default,,0,0,0,,Chắc đi làm thêm nhiều quá nên cũng thấm mệt rồi.
+Dialogue: 1,0:12:54.87,0:12:57.45,Default,,0,0,0,,Chị ấy kéo nguyên đống đó tới đây bằng một tay luôn sao...?
+Dialogue: 0,0:12:57.54,0:12:57.91,Sign,,0,0,0,,(Kính chào quý khách)
+Dialogue: 0,0:12:57.91,0:13:00.75,Sign,,0,0,0,,(Kính chào quý khách)
+Dialogue: 1,0:12:57.91,0:13:00.75,Default,,0,0,0,,Vậy chỉ còn thiếu chủ xị thôi nhỉ.
+Dialogue: 0,0:13:00.75,0:13:01.51,Sign,,0,0,0,,(Kính chào quý khách)
+Dialogue: 1,0:13:00.75,0:13:01.51,Default,,0,0,0,,Vâng.
+Dialogue: 1,0:13:01.51,0:13:01.91,Default,,0,0,0,,Vâng.
+Dialogue: 0,0:13:01.91,0:13:04.41,Sign,,0,0,0,,(Mang mấy khăn tắm? Cá mập có đánh chìm tàu không?)
+Dialogue: 1,0:13:01.91,0:13:04.41,Default,,0,0,0,,Cậu ấy dậy sớm nhất, nhắn tin náo loạn cả nhóm.
+Dialogue: 0,0:13:04.41,0:13:06.08,Sign,,0,0,0,,(Chắc Ume mang dư quần lót. Tớ mang hẳn 10 cái!)
+Dialogue: 1,0:13:04.41,0:13:06.08,Default,,0,0,0,,Không biết giờ đang làm gì rồi nhỉ.
+Dialogue: 0,0:13:06.20,0:13:08.62,Sign,,0,0,0,,(Ý tớ là khăn tắm. Ai đó mang bấm móng tay nhé)
+Dialogue: 1,0:13:06.20,0:13:08.62,Default,,0,0,0,,Hay là đi mua quà lưu niệm rồi?
+Dialogue: 1,0:13:08.62,0:13:11.16,Default,,0,0,0,,À... Về chuyện đó...
+Dialogue: 1,0:13:11.70,0:13:14.54,Default,,0,0,0,,Em vừa nhắn tin vào nhóm lúc nãy.
+Dialogue: 1,0:13:14.54,0:13:17.37,Default,,0,0,0,,Chỉ có mỗi Tan là chưa xem thôi.
+Dialogue: 0,0:13:17.37,0:13:18.11,Sign,,0,0,0,,(Rùng mình...)
+Dialogue: 1,0:13:18.41,0:13:20.41,Default,,0,0,0,,Đừng nói là...
+Dialogue: 1,0:13:20.41,0:13:21.79,Default,,0,0,0,,Cậu ấy lăn ra ngủ tiếp rồi chứ?
+Dialogue: 1,0:13:23.62,0:13:25.00,Default,,0,0,0,,Alo?
+Dialogue: 1,0:13:25.45,0:13:26.66,Default,,0,0,0,,Ồ.
+Dialogue: 1,0:13:27.87,0:13:29.95,Default,,0,0,0,,Hiểu rồi. Được rồi.
+Dialogue: 1,0:13:30.58,0:13:31.83,Default,,0,0,0,,Đi cẩn thận đấy.
+Dialogue: 1,0:13:32.95,0:13:35.12,Default,,0,0,0,,Cậu ấy mới ngủ dậy và còn chưa xếp đồ nữa.
+Dialogue: 1,0:13:35.12,0:13:37.12,Default,,0,0,0,,Cậu ấy sẽ đi chuyến phà sau tụi mình hai chuyến.
+Dialogue: 1,0:13:37.12,0:13:39.20,Default,,0,0,0,,Cậu ấy còn bảo em bịa giùm một lý do thật hay nữa.
+Dialogue: 1,0:13:39.20,0:13:40.75,Default,,0,0,0,,Thật không thể tin nổi.
+Dialogue: 0,0:13:41.08,0:13:43.96,Sign,,0,0,0,,(Hội Học Sinh Học Viện Tosei)
+Dialogue: 1,0:13:41.08,0:13:43.96,Default,,0,0,0,,Thôi, tụi mình cứ lên phà trước vậy.
+Dialogue: 1,0:13:43.96,0:13:44.29,Default,,0,0,0,,Thôi, tụi mình cứ lên phà trước vậy.
+Dialogue: 1,0:13:44.66,0:13:48.08,Default,,0,0,0,,Xin lỗi nhé, thật ra còn một vị khách nữa đi cùng tụi mình.
+Dialogue: 1,0:13:48.75,0:13:49.75,Default,,0,0,0,,Đề phòng bất trắc,
+Dialogue: 1,0:13:49.75,0:13:52.29,Default,,0,0,0,,chị nghĩ nên có một người lớn đi theo.
+Dialogue: 1,0:13:52.54,0:13:54.62,Default,,0,0,0,,Ồ, đúng rồi. Em quên khuấy mất vụ đó.
+Dialogue: 1,0:13:54.62,0:13:56.83,Default,,0,0,0,,Thế là ai thế ạ?
+Dialogue: 1,0:13:58.83,0:14:00.08,Default,,0,0,0,,Được rồi.
+Dialogue: 1,0:14:24.83,0:14:27.08,Default,,0,0,0,,Này, Terui... Cô Terui ơi.
+Dialogue: 1,0:14:27.08,0:14:28.54,Default,,0,0,0,,Chuyện này đâu có đúng như cô hứa với tôi!
+Dialogue: 1,0:14:28.54,0:14:31.95,Default,,0,0,0,,Chuyến du lịch biển toàn trai đẹp của tôi đâu mất rồi?!
+Dialogue: 1,0:14:32.66,0:14:35.34,Default,,0,0,0,,Em đã bảo cậu ấy là chàng trai tốt mà.
+Dialogue: 1,0:14:35.34,0:14:36.08,Default,,0,0,0,,Đùa nhau đấy à?!
+Dialogue: 1,0:14:36.08,0:14:37.75,Default,,0,0,0,,Nó mới chỉ là thằng nhóc thôi mà!
+Dialogue: 1,0:14:37.75,0:14:39.08,Default,,0,0,0,,Ồ, hóa ra là cô ấy...
+Dialogue: 1,0:14:39.29,0:14:42.87,Default,,0,0,0,,Tôi muốn đàn ông trưởng thành cơ!
+Dialogue: 1,0:14:43.62,0:14:45.33,Default,,0,0,0,,Nào, xuất phát thôi!
+Dialogue: 1,0:14:45.33,0:14:47.95,Default,,0,0,0,,- Ừ!\N- Háo hức quá đi!
+Dialogue: 1,0:14:48.45,0:14:50.50,Default,,0,0,0,,Kỳ nghỉ hè của tôi...
+Dialogue: 1,0:14:50.50,0:14:52.41,Default,,0,0,0,,Chuyến Du Lịch Biển Bắt Đầu!
+Dialogue: 1,0:14:52.95,0:14:54.95,Default,,0,0,0,,Cuối cùng cả đám phải đứng chờ dài cổ.
+Dialogue: 1,0:14:54.95,0:14:57.29,Default,,0,0,0,,Xin lỗi, xin lỗi, xin lỗi mọi người!
+Dialogue: 1,0:14:57.29,0:14:58.54,Default,,0,0,0,,Ve sầu xin lỗi.
+Dialogue: 1,0:14:58.70,0:14:59.83,Default,,0,0,0,,Cậu dám làm thế sao...
+Dialogue: 1,0:15:06.00,0:15:07.12,Default,,0,0,0,,Tới nơi rồi!
+Dialogue: 1,0:15:07.12,0:15:08.70,Default,,0,0,0,,Trật tự nào.
+Dialogue: 1,0:15:09.12,0:15:11.75,Default,,0,0,0,,Chẳng mấy chốc các em sẽ chán ngấy cảnh này thôi.
+Dialogue: 1,0:15:11.75,0:15:15.45,Default,,0,0,0,,- Phà sắp cập bến đảo Haba Oshima.\N- Tụi mình xuống thôi!
+Dialogue: 1,0:15:15.83,0:15:18.75,Default,,0,0,0,,Ngồi yên tại chỗ cho tới khi có thông báo\Nđược phép rời phà.
+Dialogue: 1,0:15:18.75,0:15:20.33,Default,,0,0,0,,Với lại chú ý bước chân đấy.
+Dialogue: 1,0:15:20.33,0:15:21.37,Default,,0,0,0,,Kẻo lại bị thương bây giờ.
+Dialogue: 0,0:15:21.37,0:15:22.37,Sign,,0,0,0,,(Kiểu quen thuộc hôm nay)
+Dialogue: 1,0:15:21.37,0:15:22.37,Default,,0,0,0,,Vâng ạ!
+Dialogue: 0,0:15:22.37,0:15:23.35,Sign,,0,0,0,,(Kiểu quen thuộc hôm nay)
+Dialogue: 1,0:15:22.37,0:15:23.35,Default,,0,0,0,,Cô Saegusa trông tháo vát thật đấy.
+Dialogue: 1,0:15:23.35,0:15:24.79,Default,,0,0,0,,Cô Saegusa trông tháo vát thật đấy.
+Dialogue: 1,0:15:24.79,0:15:27.04,Default,,0,0,0,,Cô ấy rất khéo chăm sóc người khác.
+Dialogue: 1,0:15:27.83,0:15:29.66,Default,,0,0,0,,Đã cập bến.
+Dialogue: 1,0:15:30.20,0:15:31.87,Default,,0,0,0,,Toàn là trời xanh với biển rộng thôi!
+Dialogue: 1,0:15:31.87,0:15:33.20,Default,,0,0,0,,Đẹp quá đi mất.
+Dialogue: 1,0:15:33.20,0:15:34.37,Default,,0,0,0,,Ừ.
+Dialogue: 0,0:15:34.37,0:15:36.62,Sign,,0,0,0,,(Ọe!)
+Dialogue: 1,0:15:34.37,0:15:36.62,Default,,0,0,0,,Ghê quá! Đừng nhìn sang bên kia nhé.
+Dialogue: 0,0:15:36.62,0:15:37.54,Sign,,0,0,0,,(Ọe!)
+Dialogue: 1,0:15:36.62,0:15:37.54,Default,,0,0,0,,Komaro ơi?
+Dialogue: 1,0:15:37.54,0:15:37.62,Default,,0,0,0,,Komaro ơi?
+Dialogue: 1,0:15:38.62,0:15:40.20,Default,,0,0,0,,Đàn cá đang bơi tới kìa!
+Dialogue: 1,0:15:40.41,0:15:41.45,Default,,0,0,0,,Thật luôn kìa!
+Dialogue: 1,0:15:41.45,0:15:44.04,Default,,0,0,0,,Hòn đảo này trù phú sự sống ghê.
+Dialogue: 0,0:15:44.04,0:15:45.83,Sign,,0,0,0,,(Hòa mình vào thiên nhiên)
+Dialogue: 1,0:15:44.04,0:15:45.83,Default,,0,0,0,,Hòa mình vào thiên nhiên.
+Dialogue: 1,0:15:48.75,0:15:51.45,Default,,0,0,0,,Mái tóc đen tung bay trong gió biển...
+Dialogue: 1,0:15:51.45,0:15:52.79,Default,,0,0,0,,Đẹp thật đấy.
+Dialogue: 1,0:15:52.79,0:15:54.58,Default,,0,0,0,,Ume, nhìn đằng kia kìa.
+Dialogue: 1,0:15:55.20,0:15:58.58,Default,,0,0,0,,Em thấy chỗ sóng cứ gợn lăn tăn liên tục kia không?
+Dialogue: 1,0:15:58.58,0:16:00.08,Default,,0,0,0,,Đó là giao điểm hai dòng hải lưu đấy.
+Dialogue: 1,0:16:00.33,0:16:02.37,Default,,0,0,0,,Quăng mồi sắt xuống chỗ đó,
+Dialogue: 1,0:16:02.37,0:16:04.75,Default,,0,0,0,,là có thể câu dính cá biển khơi đấy.
+Dialogue: 1,0:16:04.75,0:16:06.79,Default,,0,0,0,,Thôi xong. Chị ấy bật chế độ đi săn rồi.
+Dialogue: 1,0:16:07.33,0:16:08.70,Default,,0,0,0,,Tôi...
+Dialogue: 1,0:16:08.70,0:16:11.50,Default,,0,0,0,,Giết... tôi đi...
+Dialogue: 1,0:16:14.66,0:16:15.83,Default,,0,0,0,,Tới biệt thự rồi!
+Dialogue: 1,0:16:15.83,0:16:17.20,Default,,0,0,0,,Là chỗ này sao?
+Dialogue: 1,0:16:17.20,0:16:18.29,Default,,0,0,0,,Tuyệt cú mèo!
+Dialogue: 1,0:16:18.29,0:16:19.87,Default,,0,0,0,,Mà tụi mình được ở đây miễn phí thật á?!
+Dialogue: 1,0:16:19.87,0:16:21.12,Default,,0,0,0,,Tan, mang chìa khóa theo không?
+Dialogue: 1,0:16:21.12,0:16:22.66,Default,,0,0,0,,Tất nhiên rồi.
+Dialogue: 1,0:16:22.66,0:16:23.83,Default,,0,0,0,,Nếu muốn tớ mở cửa,
+Dialogue: 1,0:16:23.83,0:16:24.83,Default,,0,0,0,,thì để xem nào...
+Dialogue: 1,0:16:24.83,0:16:27.25,Default,,0,0,0,,Bóp vai cho tớ đi.
+Dialogue: 1,0:16:27.25,0:16:28.04,Default,,0,0,0,,Cậu đúng là phiền phức thật đấy.
+Dialogue: 1,0:16:28.04,0:16:29.42,Default,,0,0,0,,Chỗ này hả?
+Dialogue: 0,0:16:29.42,0:16:29.75,Sign,,0,0,0,,(Phập)
+Dialogue: 0,0:16:29.75,0:16:30.26,Sign,,0,0,0,,(Phập)
+Dialogue: 1,0:16:29.75,0:16:30.26,Default,,0,0,0,,Á!
+Dialogue: 1,0:16:30.26,0:16:30.95,Default,,0,0,0,,Á!
+Dialogue: 1,0:16:30.95,0:16:33.00,Default,,0,0,0,,- Có thứ gì vừa đâm xuyên người tớ à?!\N- Chỗ này hả?
+Dialogue: 0,0:16:33.00,0:16:34.83,Sign,,0,0,0,,(Hỗ trợ khảo sát: Izu Oshima QUENOS)
+Dialogue: 1,0:16:33.00,0:16:34.83,Default,,0,0,0,,Cảm ơn vì đã đón tiếp tụi em!
+Dialogue: 0,0:16:34.95,0:16:35.83,Sign,,0,0,0,,(Phòng Khách)
+Dialogue: 0,0:16:35.83,0:16:36.83,Sign,,0,0,0,,(Phòng Khách)
+Dialogue: 1,0:16:35.83,0:16:36.83,Default,,0,0,0,,Rộng quá trời luôn!
+Dialogue: 0,0:16:36.83,0:16:37.79,Sign,,0,0,0,,(Phòng Khách)
+Dialogue: 1,0:16:36.83,0:16:37.79,Default,,0,0,0,,Đẹp quá đi mất!
+Dialogue: 1,0:16:37.79,0:16:38.00,Default,,0,0,0,,Đẹp quá đi mất!
+Dialogue: 1,0:16:38.00,0:16:40.79,Default,,0,0,0,,Cảnh hướng biển đúng là đỉnh không tưởng!
+Dialogue: 1,0:16:40.79,0:16:41.95,Default,,0,0,0,,Không có gì đâu.
+Dialogue: 1,0:16:42.20,0:16:44.50,Default,,0,0,0,,Michinoku, điều hòa mát không?
+Dialogue: 1,0:16:44.75,0:16:46.04,Default,,0,0,0,,Mát rượi luôn.
+Dialogue: 1,0:16:46.04,0:16:47.16,Default,,0,0,0,,Tốt rồi.
+Dialogue: 1,0:16:47.41,0:16:49.36,Default,,0,0,0,,Phòng ngủ cũng xịn nữa.
+Dialogue: 0,0:16:49.36,0:16:49.70,Sign,,0,0,0,,(Hì)
+Dialogue: 1,0:16:49.36,0:16:49.70,Default,,0,0,0,,Phòng ngủ cũng xịn nữa.
+Dialogue: 0,0:16:49.70,0:16:49.98,Sign,,0,0,0,,(Hì)
+Dialogue: 1,0:16:50.70,0:16:50.86,Default,,0,0,0,,Mát mẻ dễ chịu ghê.
+Dialogue: 0,0:16:50.86,0:16:51.65,Sign,,0,0,0,,(Khẽ chạm...)
+Dialogue: 1,0:16:50.86,0:16:51.65,Default,,0,0,0,,Mát mẻ dễ chịu ghê.
+Dialogue: 1,0:16:51.65,0:16:51.91,Default,,0,0,0,,Mát mẻ dễ chịu ghê.
+Dialogue: 1,0:16:51.91,0:16:53.75,Default,,0,0,0,,Đúng là có hai phòng ngủ thật.
+Dialogue: 1,0:16:53.75,0:16:55.45,Default,,0,0,0,,Một phòng lớn với một phòng nhỏ.
+Dialogue: 1,0:16:55.45,0:16:58.20,Default,,0,0,0,,Chia theo quân số thì phòng này cho con gái.
+Dialogue: 1,0:16:58.20,0:17:00.00,Default,,0,0,0,,Còn phòng nhỏ cho con trai.
+Dialogue: 1,0:17:00.00,0:17:01.37,Default,,0,0,0,,Khoan đã nào.
+Dialogue: 1,0:17:01.37,0:17:04.79,Default,,0,0,0,,Phòng nhỏ để làm phòng cho người lớn được không?
+Dialogue: 1,0:17:04.79,0:17:07.91,Default,,0,0,0,,Thấy chỗ này xịn hơn tưởng tượng\Nnên giờ cô lại nổi lòng tham à?
+Dialogue: 1,0:17:07.91,0:17:09.00,Default,,0,0,0,,Không, không phải thế.
+Dialogue: 1,0:17:09.00,0:17:10.12,Default,,0,0,0,,Tôi cất công đi tới tận đây cùng lũ nhóc các cô cậu.
+Dialogue: 1,0:17:10.12,0:17:12.25,Default,,0,0,0,,Cho tôi hưởng chút đặc quyền đi chứ.
+Dialogue: 1,0:17:12.25,0:17:14.04,Default,,0,0,0,,Nhưng vậy thì nam nữ sẽ ở chung...
+Dialogue: 1,0:17:14.04,0:17:16.79,Default,,0,0,0,,Kệ đi chứ? Tạo kỷ niệm thanh xuân đi nào!
+Dialogue: 1,0:17:16.79,0:17:18.95,Default,,0,0,0,,Có tôi ở đó các cô cậu cũng ngại thôi.
+Dialogue: 1,0:17:18.95,0:17:21.29,Default,,0,0,0,,Cứ thoải mái mà tán tỉnh nhau cho đã đời đi.
+Dialogue: 1,0:17:21.29,0:17:22.54,Default,,0,0,0,,Tán tỉnh á?!
+Dialogue: 0,0:17:22.54,0:17:23.12,Sign,,0,0,0,,(Phòng Chung Nam Nữ)
+Dialogue: 0,0:17:23.12,0:17:25.45,Sign,,0,0,0,,(Phòng Chung Nam Nữ)
+Dialogue: 1,0:17:23.12,0:17:25.45,Default,,0,0,0,,Chẳng hiểu sao cuối cùng\Ntụi mình lại nghe theo phương án của cô Saegusa.
+Dialogue: 0,0:17:25.45,0:17:26.87,Sign,,0,0,0,,(Phòng Chung Nam Nữ)
+Dialogue: 1,0:17:25.45,0:17:26.87,Default,,0,0,0,,Ừ.
+Dialogue: 0,0:17:26.87,0:17:27.04,Sign,,0,0,0,,(Phòng Chung Nam Nữ)
+Dialogue: 1,0:17:27.04,0:17:28.33,Default,,0,0,0,,Tớ không gỡ ra được.
+Dialogue: 1,0:17:28.33,0:17:29.66,Default,,0,0,0,,Kẹt cứng luôn rồi.
+Dialogue: 1,0:17:29.66,0:17:32.04,Default,,0,0,0,,- Thứ này bị làm sao thế?\N- Thôi kệ đi. Cứ vui chơi đã.
+Dialogue: 1,0:17:32.04,0:17:35.50,Default,,0,0,0,,- Thật sao...?\N- Thật tình... / - Nếu mọi người không phiền thì...
+Dialogue: 0,0:17:35.50,0:17:36.16,Sign,,0,0,0,,(Phiền Lắm Luôn)
+Dialogue: 0,0:17:36.16,0:17:37.66,Sign,,0,0,0,,(Phiền Lắm Luôn)
+Dialogue: 1,0:17:36.16,0:17:37.66,Default,,0,0,0,,Tán tỉnh...
+Dialogue: 0,0:17:37.66,0:17:39.32,Sign,,0,0,0,,(Phiền Lắm Luôn)
+Dialogue: 1,0:17:37.66,0:17:39.32,Default,,0,0,0,,Phiền lắm luôn đấy!
+Dialogue: 1,0:17:39.32,0:17:39.45,Default,,0,0,0,,Phiền lắm luôn đấy!
+Dialogue: 1,0:17:39.62,0:17:41.45,Default,,0,0,0,,Nào, hết giờ nghỉ ngơi rồi!
+Dialogue: 1,0:17:41.45,0:17:43.54,Default,,0,0,0,,Ra bãi biển thôi!
+Dialogue: 1,0:17:43.54,0:17:44.62,Default,,0,0,0,,Đi thôi!
+Dialogue: 1,0:17:45.08,0:17:47.12,Default,,0,0,0,,Chỉ cần đồ bơi với đồ thay thôi, đúng không?
+Dialogue: 1,0:17:47.12,0:17:48.04,Default,,0,0,0,,Đại khái vậy đấy.
+Dialogue: 1,0:17:48.04,0:17:48.95,Default,,0,0,0,,Hả?
+Dialogue: 1,0:17:48.95,0:17:51.45,Default,,0,0,0,,Chị Hội trưởng, có chuyện gì thế ạ?
+Dialogue: 1,0:17:52.29,0:17:53.75,Default,,0,0,0,,Không có gì, không có gì đâu.
+Dialogue: 1,0:17:53.75,0:17:55.33,Default,,0,0,0,,Nhà chị đang gọi điện kiếm chị ấy mà.
+Dialogue: 1,0:17:55.33,0:17:57.95,Default,,0,0,0,,Chị gọi lại một lát. Mấy đứa cứ ra trước đi.
+Dialogue: 1,0:17:57.95,0:17:59.29,Default,,0,0,0,,Ồ, vâng ạ.
+Dialogue: 1,0:17:59.29,0:18:01.62,Default,,0,0,0,,Em cứ tưởng chị quên mang đồ bơi chứ.
+Dialogue: 1,0:18:01.62,0:18:03.75,Default,,0,0,0,,Làm gì có chuyện đó!
+Dialogue: 1,0:18:03.75,0:18:05.70,Default,,0,0,0,,Vậy hẹn gặp chị ngoài đó nhé.
+Dialogue: 1,0:18:08.83,0:18:10.70,Default,,0,0,0,,Ờm...
+Dialogue: 1,0:18:10.95,0:18:13.00,Default,,0,0,0,,Mình rõ ràng có mang đồ bơi mà.
+Dialogue: 1,0:18:13.00,0:18:14.54,Default,,0,0,0,,Nhưng mà...
+Dialogue: 1,0:18:14.91,0:18:15.03,Default,,0,0,0,,Cái quái gì thế này?!
+Dialogue: 0,0:18:15.03,0:18:16.57,Sign,,0,0,0,,(Bé xíu)
+Dialogue: 1,0:18:15.03,0:18:16.57,Default,,0,0,0,,Cái quái gì thế này?!
+Dialogue: 1,0:18:16.57,0:18:17.04,Default,,0,0,0,,Cái quái gì thế này?!
+Dialogue: 1,0:18:17.25,0:18:18.50,Default,,0,0,0,,Mình chắc chắn đã xếp vào túi rồi mà.
+Dialogue: 1,0:18:18.50,0:18:20.50,Default,,0,0,0,,Bộ đồ bơi dễ thương mình đã chọn sẵn từ trước.
+Dialogue: 1,0:18:20.50,0:18:22.33,Default,,0,0,0,,Sao nó lại biến thành cái bộ đồ bơi hở hang...
+Dialogue: 1,0:18:22.33,0:18:23.95,Default,,0,0,0,,chi chít lỗ thế này hả?!
+Dialogue: 0,0:18:24.52,0:18:25.66,Sign,,0,0,0,,(Mẹ tìm thấy bộ đồ bơi mẹ thích nhất hồi trẻ đấy!)
+Dialogue: 1,0:18:24.52,0:18:25.66,Default,,0,0,0,,Cố lên nha con!
+Dialogue: 0,0:18:25.66,0:18:26.66,Sign,,0,0,0,,(Mẹ tráo vào túi giùm con rồi đó!)
+Dialogue: 1,0:18:25.66,0:18:26.66,Default,,0,0,0,,Cố lên nha con!
+Dialogue: 1,0:18:26.79,0:18:29.91,Default,,0,0,0,,Mẹ đã làm cái chuyện gì thế này?!
+Dialogue: 1,0:18:29.91,0:18:31.25,Default,,0,0,0,,Bình tĩnh, bình tĩnh nào.
+Dialogue: 1,0:18:31.25,0:18:33.66,Default,,0,0,0,,Giờ phải làm sao đây, Hisako Kotobuki?
+Dialogue: 1,0:18:35.00,0:18:36.66,Default,,0,0,0,,Tới bắt tôi đi nào!
+Dialogue: 1,0:18:36.66,0:18:38.66,Default,,0,0,0,,Bị bắt thật đấy. Cảnh sát tóm cổ bây giờ!
+Dialogue: 0,0:18:38.97,0:18:40.80,Sign,,0,0,0,,(Bãi Tắm Biển)
+Dialogue: 1,0:18:41.91,0:18:43.41,Default,,0,0,0,,Tới biển rồi!
+Dialogue: 0,0:18:43.41,0:18:45.68,Sign,,0,0,0,,(Chói mắt)
+Dialogue: 1,0:18:45.95,0:18:47.91,Default,,0,0,0,,Bầu trời xanh ngắt luôn!
+Dialogue: 1,0:18:47.91,0:18:49.87,Default,,0,0,0,,Vắng người hơn mình tưởng đấy.
+Dialogue: 1,0:18:49.87,0:18:51.16,Default,,0,0,0,,Đàn ông đâu hết cả rồi?
+Dialogue: 1,0:18:51.16,0:18:53.16,Default,,0,0,0,,Ai chạy ra tới trước được thưởng 1.000 yên!
+Dialogue: 1,0:18:53.16,0:18:55.37,Default,,0,0,0,,Cậu chơi ăn gian!
+Dialogue: 1,0:18:55.37,0:18:57.25,Default,,0,0,0,,Phải xuất phát cùng lúc chứ!
+Dialogue: 1,0:18:59.08,0:19:00.95,Default,,0,0,0,,Không được chạy lung tung!
+Dialogue: 1,0:19:01.12,0:19:03.66,Default,,0,0,0,,Chết tiệt, mình đã tập giữ dáng chỉ để chờ ngày này đấy!
+Dialogue: 1,0:19:03.66,0:19:05.91,Default,,0,0,0,,Cô đầu tư tâm huyết thật đấy nhỉ?
+Dialogue: 1,0:19:10.75,0:19:12.41,Default,,0,0,0,,Komaro, sao biển kìa!
+Dialogue: 1,0:19:13.50,0:19:15.95,Default,,0,0,0,,Chị Terui bơi giỏi thật đấy.
+Dialogue: 1,0:19:15.95,0:19:19.16,Default,,0,0,0,,Chắc tại ít lực cản nước hơn đấy mà.
+Dialogue: 1,0:19:19.16,0:19:20.58,Default,,0,0,0,,Dưới nhỏ mà trên cũng nhỏ.
+Dialogue: 1,0:19:20.58,0:19:21.50,Default,,0,0,0,,Nghe cũng có lý.
+Dialogue: 1,0:19:21.50,0:19:23.41,Default,,0,0,0,,Chị nghe thấy hết rồi đấy nhé!
+Dialogue: 1,0:19:23.79,0:19:26.08,Default,,0,0,0,,Cô Saegusa không xuống nước sao ạ?
+Dialogue: 1,0:19:27.37,0:19:28.66,Default,,0,0,0,,Tôi đâu phải trẻ con nữa.
+Dialogue: 1,0:19:28.66,0:19:31.12,Default,,0,0,0,,Bãi biển thì có gì mà hào hứng chứ?
+Dialogue: 1,0:19:32.83,0:19:35.25,Default,,0,0,0,,Tại cô Saegusa không biết bơi đấy.
+Dialogue: 1,0:19:35.25,0:19:37.50,Default,,0,0,0,,Có phải vì lực cản nước nhiều quá không ạ?
+Dialogue: 1,0:19:37.50,0:19:38.83,Default,,0,0,0,,Trên to, dưới cũng to nữa.
+Dialogue: 1,0:19:38.83,0:19:40.75,Default,,0,0,0,,- Đồ chết tiệt!\N- Thân nhau ghê nhỉ.
+Dialogue: 1,0:19:42.41,0:19:44.16,Default,,0,0,0,,Chân tớ cứ tê rần rần ấy.
+Dialogue: 1,0:19:44.16,0:19:45.79,Default,,0,0,0,,Có phải dòng chảy xa bờ không?
+Dialogue: 1,0:19:47.79,0:19:49.25,Default,,0,0,0,,Cảm giác đã quá đi mất.
+Dialogue: 1,0:19:49.25,0:19:51.33,Default,,0,0,0,,Cảnh này chiếu lên sóng có ổn không đấy?
+Dialogue: 1,0:19:51.87,0:19:53.91,Default,,0,0,0,,Thật may quá vì mình đã chịu khó đi làm thêm.
+Dialogue: 1,0:19:53.91,0:19:55.08,Default,,0,0,0,,Giờ cậu mới nói câu đó à?
+Dialogue: 1,0:19:56.29,0:19:58.04,Default,,0,0,0,,Ume, nhìn kìa, nhìn kìa!
+Dialogue: 1,0:19:58.54,0:20:00.33,Default,,0,0,0,,Gia tộc Inugami kìa!
+Dialogue: 1,0:20:00.33,0:20:01.45,Default,,0,0,0,,Đỉnh thật đấy!
+Dialogue: 1,0:20:02.79,0:20:04.70,Default,,0,0,0,,Làm thế nào mà Tan vẫn nói chuyện được vậy?
+Dialogue: 1,0:20:05.50,0:20:08.45,Default,,0,0,0,,Ờm, có thứ gì đang lủng lẳng\Ngiữa hai chân cậu kìa.
+Dialogue: 1,0:20:10.12,0:20:11.25,Default,,0,0,0,,Là hải sâm đấy.
+Dialogue: 0,0:20:12.83,0:20:17.79,Sign,,0,0,0,,(Hải sâm sẽ phụt nội tạng ra khi bị túm chặt)
+Dialogue: 1,0:20:18.20,0:20:19.70,Default,,0,0,0,,Xin lỗi đã để mọi người chờ lâu!
+Dialogue: 1,0:20:19.70,0:20:20.91,Default,,0,0,0,,Chị Hội trưởng!
+Dialogue: 1,0:20:20.91,0:20:22.62,Default,,0,0,0,,Chị thay đồ lâu thế ạ.
+Dialogue: 1,0:20:23.45,0:20:24.66,Default,,0,0,0,,Có chút trục trặc ấy mà.
+Dialogue: 1,0:20:24.66,0:20:27.08,Default,,0,0,0,,Chị mặc áo phông luôn hả?
+Dialogue: 1,0:20:27.29,0:20:29.04,Default,,0,0,0,,Ừ.
+Dialogue: 1,0:20:29.04,0:20:30.66,Default,,0,0,0,,Phải che chắn chống nắng chút chứ.
+Dialogue: 1,0:20:30.66,0:20:31.79,Default,,0,0,0,,Cũng hợp lý.
+Dialogue: 1,0:20:32.12,0:20:34.79,Default,,0,0,0,,Cẩn thận đấy! Ngoài kia sâu lắm.
+Dialogue: 1,0:20:35.00,0:20:36.54,Default,,0,0,0,,Nhanh lên, nhanh lên!
+Dialogue: 1,0:20:36.54,0:20:38.25,Default,,0,0,0,,Sắp xong rồi đây!
+Dialogue: 1,0:20:38.79,0:20:41.00,Default,,0,0,0,,Chị Hội trưởng không xuống bơi sao?
+Dialogue: 1,0:20:41.00,0:20:42.87,Default,,0,0,0,,Chị ấy cứ lo chăm sóc mọi người nãy giờ.
+Dialogue: 1,0:20:42.87,0:20:44.25,Default,,0,0,0,,Ừ nhỉ.
+Dialogue: 1,0:20:44.95,0:20:47.95,Default,,0,0,0,,Cậu đang háo hức muốn ngắm đồ bơi của chị ấy lắm đúng không?
+Dialogue: 1,0:20:47.95,0:20:49.79,Default,,0,0,0,,Đâu có... À thì cũng có chút.
+Dialogue: 1,0:20:49.79,0:20:51.95,Default,,0,0,0,,Ý tớ là tớ lo cho chị ấy thôi mà.
+Dialogue: 1,0:20:52.50,0:20:54.70,Default,,0,0,0,,Rồi, sẵn sàng hết chưa!
+Dialogue: 1,0:20:54.70,0:20:56.04,Default,,0,0,0,,Quăng tớ đi!
+Dialogue: 1,0:20:57.83,0:20:58.66,Default,,0,0,0,,Khoan đã!
+Dialogue: 1,0:20:59.91,0:21:01.75,Default,,0,0,0,,Mấy đứa đang làm trò gì thế?
+Dialogue: 1,0:21:01.75,0:21:03.08,Default,,0,0,0,,Trò ném người đấy ạ!
+Dialogue: 1,0:21:03.08,0:21:04.25,Default,,0,0,0,,Nguy hiểm lắm đấy!
+Dialogue: 1,0:21:04.25,0:21:05.62,Default,,0,0,0,,Khoan, ném người là toàn bộ trò chơi luôn à?
+Dialogue: 1,0:21:05.62,0:21:07.20,Default,,0,0,0,,Tới lượt chị tiếp theo nhé!
+Dialogue: 0,0:21:08.62,0:21:09.04,Sign,,0,0,0,,(Vù!)
+Dialogue: 0,0:21:09.04,0:21:10.62,Sign,,0,0,0,,(Vù!)
+Dialogue: 1,0:21:09.04,0:21:10.62,Default,,0,0,0,,Tớ với Tan mới nghĩ ra trò này đấy.
+Dialogue: 1,0:21:10.62,0:21:11.58,Default,,0,0,0,,Tớ với Tan mới nghĩ ra trò này đấy.
+Dialogue: 1,0:21:11.58,0:21:13.41,Default,,0,0,0,,Mấy đứa nghĩ ra toàn trò điên rồ không à.
+Dialogue: 1,0:21:13.41,0:21:15.37,Default,,0,0,0,,Chị Hội trưởng muốn chơi thử không ạ?
+Dialogue: 1,0:21:18.33,0:21:21.08,Default,,0,0,0,,Gật đầu đi nếu muốn được Ume bế ném xuống nước.
+Dialogue: 1,0:21:21.08,0:21:22.50,Default,,0,0,0,,Chị nghĩ chị xin kiếu...
+Dialogue: 1,0:21:22.50,0:21:23.20,Default,,0,0,0,,Được rồi!
+Dialogue: 1,0:21:23.20,0:21:24.70,Default,,0,0,0,,Chị tới đây, Ume!
+Dialogue: 1,0:21:24.70,0:21:25.20,Default,,0,0,0,,Sẵn sàng!
+Dialogue: 0,0:21:25.58,0:21:27.16,Sign,,0,0,0,,(Hội Học Sinh Học Viện Tosei)
+Dialogue: 1,0:21:25.58,0:21:27.16,Default,,0,0,0,,Một, hai, ba!
+Dialogue: 1,0:21:34.12,0:21:35.33,Default,,0,0,0,,Đúng là một cảnh tượng ngoạn mục!
+Dialogue: 1,0:21:42.58,0:21:43.95,Default,,0,0,0,,Tuyệt vời quá!
+Dialogue: 1,0:21:43.95,0:21:45.37,Default,,0,0,0,,Phải diễn tả thế nào đây nhỉ?
+Dialogue: 1,0:21:48.37,0:21:50.62,Default,,0,0,0,,Cảm giác sảng khoái quá đi mất!
+Dialogue: 1,0:21:52.33,0:21:53.16,Default,,0,0,0,,Chị sao thế ạ?
+Dialogue: 1,0:21:53.16,0:21:55.29,Default,,0,0,0,,(Mải vui chơi quá nên quên khuấy mất\Nbộ đồ bơi hở bạo)
+Dialogue: 1,0:21:55.29,0:21:59.50,Default,,0,0,0,,Kotobuki đã ủ rũ suốt một tiếng đồng hồ sau đó.
+Dialogue: 0,0:21:59.50,0:22:00.58,Sign,,0,0,0,,(Bịch, bịch)
+Dialogue: 0,0:22:00.58,0:22:01.33,Sign,,0,0,0,,(Bịch, bịch)
+Dialogue: 1,0:22:00.58,0:22:01.33,Default,,0,0,0,,Không được!
+Dialogue: 0,0:22:01.33,0:22:04.87,Sign,,0,0,0,,(Bịch, bịch)
+Dialogue: 1,0:22:01.33,0:22:04.87,Default,,0,0,0,,Mình mà ủ rũ là phá hỏng cuộc vui của mọi người mất!
+Dialogue: 1,0:23:35.00,0:23:36.00,Default,,0,0,0,,(Xem Trước Tập Tiếp Theo)
+Dialogue: 1,0:23:36.00,0:23:40.00,Default,,0,0,0,,(Chào Mừng Trở Về!)
+Dialogue: 2,0:22:18.00,0:22:28.00,Credits,CREDITS,0,0,0,,{\fad(300,300)}Phụ đề Việt ngữ (VietSub): Amtia(NOFACE)\NDịch thuật, Biên tập & QC: Amtia(NOFACE)

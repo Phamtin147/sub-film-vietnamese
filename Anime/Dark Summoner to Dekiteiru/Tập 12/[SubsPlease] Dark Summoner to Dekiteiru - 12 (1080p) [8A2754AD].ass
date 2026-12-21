@@ -1,0 +1,226 @@
+﻿[Script Info]
+Title: Vietnamese Fansub (VietSub by Amtia(NOFACE))
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,20,1
+Style: Q0,Segoe UI,44,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2.6,0,2,20,20,46,1
+Style: Q1,Segoe UI,27,&H00009BE2,&H00009BE2,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,2,20,20,20,1
+Style: Q2,Segoe UI,52,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2.6,0,2,20,20,46,1
+Style: Q3,Segoe UI,44,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2.6,0,2,20,20,46,1
+Style: Q4,Segoe UI,52,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2.6,0,2,20,20,46,1
+Style: Q5,Segoe UI,52,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2.6,0,2,20,20,46,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 1,0:00:04.00,0:00:06.58,Q0,,0,0,0,,Làm đi! Mau làm tới luôn đi!
+Dialogue: 1,0:00:06.58,0:00:09.29,Q0,,0,0,0,,Khóa chặt mục tiêu rồi đó!
+Dialogue: 1,0:00:09.29,0:00:12.21,Q0,,0,0,0,,Làm đi! Mau làm tới luôn đi!
+Dialogue: 1,0:00:12.21,0:00:14.83,Q0,,0,0,0,,Khóa chặt mục tiêu rồi đó!
+Dialogue: 1,0:00:15.00,0:00:17.75,Q0,,0,0,0,,Mềm nhũn cả người, thích ghê, mê thật đấy
+Dialogue: 1,0:00:17.75,0:00:20.38,Q0,,0,0,0,,Một khi đã thèm thì cứ nhào vô mà húp
+Dialogue: 1,0:00:20.38,0:00:23.42,Q0,,0,0,0,,Ráng mà kìm nén là nổ tung cho coi
+Dialogue: 1,0:00:23.42,0:00:24.79,Q0,,0,0,0,,Bảo là đang đùa với cưng thôi á?
+Dialogue: 1,0:00:24.79,0:00:25.92,Q0,,0,0,0,,Không đâu, nói nghiêm túc đấy!
+Dialogue: 1,0:00:26.17,0:00:28.88,Q0,,0,0,0,,Ai ai cũng làm, ai nấy đều mần cả thôi
+Dialogue: 1,0:00:28.88,0:00:30.13,Q0,,0,0,0,,Làm á? Mần gì cơ?
+Dialogue: 1,0:00:30.13,0:00:31.25,Q0,,0,0,0,,Làm cái gì mới được chứ?!
+Dialogue: 1,0:00:31.54,0:00:32.83,Q0,,0,0,0,,Làm chuyện gì đó đi nào
+Dialogue: 1,0:00:32.83,0:00:34.38,Q0,,0,0,0,,Một khi đã bắt đầu rồi
+Dialogue: 1,0:00:34.38,0:00:37.13,Q0,,0,0,0,,Sẽ là chuyến phiêu lưu tuôn trào đầy nguy hiểm
+Dialogue: 1,0:00:37.13,0:00:38.21,Q0,,0,0,0,,Làm cái chi cơ?
+Dialogue: 1,0:00:38.21,0:00:39.92,Q0,,0,0,0,,Mỗi khi miệng bảo chẳng thèm quan tâm
+Dialogue: 1,0:00:39.92,0:00:42.79,Q0,,0,0,0,,Là trong lòng lại muốn nhào vô quất liền đúng không?
+Dialogue: 1,0:00:42.79,0:00:43.92,Q0,,0,0,0,,Làm chuyện gì đó đi mà
+Dialogue: 1,0:00:43.92,0:00:45.38,Q0,,0,0,0,,Rồi sau đó thì sao nè?
+Dialogue: 1,0:00:45.38,0:00:46.63,Q0,,0,0,0,,Làm chuyện gì đó đi nào
+Dialogue: 1,0:00:46.63,0:00:48.13,Q0,,0,0,0,,Tới lúc đó bọn mình sẽ làm gì?
+Dialogue: 1,0:00:48.13,0:00:50.29,Q0,,0,0,0,,Giờ tính sao? Phải làm tới bến thôi
+Dialogue: 1,0:00:50.29,0:00:52.88,Q0,,0,0,0,,Đúng không nè? Tới luôn đi chứ!
+Dialogue: 1,0:00:52.88,0:00:54.13,Q0,,0,0,0,,Chiến luôn đi nào!
+Dialogue: 1,0:00:54.13,0:00:56.38,Q0,,0,0,0,,Làm đi! Mau làm tới luôn đi!
+Dialogue: 1,0:00:56.38,0:00:58.83,Q0,,0,0,0,,Khóa chặt mục tiêu rồi đó!
+Dialogue: 1,0:01:01.96,0:01:05.04,Q2,,0,0,0,,{\an8}Hỡi ác ma hầu cận từ dị giới,
+Dialogue: 1,0:01:05.04,0:01:07.58,Q2,,0,0,0,,{\an8}hãy nghe lệnh triệu hồi của ta mà hiện thân!
+Dialogue: 1,0:01:07.58,0:01:10.13,Q2,,0,0,0,,Hãy lập khế ước với ta ngay tại đây!
+Dialogue: 1,0:01:10.13,0:01:13.33,Q2,,0,0,0,,Ác Ma Dục Vọng, Succubus!
+Dialogue: 1,0:01:20.92,0:01:22.46,Q2,,0,0,0,,Tuyệt đối không!
+Dialogue: 1,0:01:22.46,0:01:25.00,Q2,,0,0,0,,Với tư cách trưởng làng kiêm mục sư nơi đây,
+Dialogue: 1,0:01:25.00,0:01:29.96,Q2,,0,0,0,,ta kiên quyết không cho phép lũ ác ma chuyển sinh\Ngọi là tộc Shin bước chân vào ngôi làng của ta!
+Dialogue: 1,0:01:29.96,0:01:34.71,Q2,,0,0,0,,Cái ý nghĩ để quái vật hay ác ma làm ô uế\Nsự kiện lâu đời đáng tự hào của làng,
+Dialogue: 1,0:01:34.71,0:01:37.21,Q2,,0,0,0,,Lễ Hội Lil Ponycorn,\Nthật là hoang đường hết sức!
+Dialogue: 1,0:01:37.21,0:01:39.13,Q2,,0,0,0,,Sự kiện quái dị gì thế kia?
+Dialogue: 1,0:01:43.08,0:01:45.25,Q2,,0,0,0,,Vậy tôi ra ngoài chờ nhé.
+Dialogue: 1,0:01:45.25,0:01:47.25,Q2,,0,0,0,,Có chuyện gì cứ gọi tôi.
+Dialogue: 1,0:01:47.67,0:01:48.88,Q2,,0,0,0,,Amona!
+Dialogue: 1,0:01:54.58,0:01:57.88,Q2,,0,0,0,,Ờm, cậu đừng để bụng chuyện đó nhé?
+Dialogue: 1,0:01:57.88,0:01:59.88,Q2,,0,0,0,,Tôi đâu có bận tâm mấy đâu.
+Dialogue: 1,0:02:01.25,0:02:06.00,Q2,,0,0,0,,Thôi nào, tớ tin nếu nói chuyện rõ ràng,\Nhọ cũng sẽ nhận ra nét cuốn hút của cậu thôi!
+Dialogue: 1,0:02:08.33,0:02:09.58,Q2,,0,0,0,,Ồ?
+Dialogue: 1,0:02:11.63,0:02:13.17,Q2,,0,0,0,,Giống như anh ấy hả?
+Dialogue: 1,0:02:15.00,0:02:16.71,Q2,,0,0,0,,A-Amona...
+Dialogue: 1,0:02:19.29,0:02:23.96,Q2,,0,0,0,,Cô đừng có tùy tiện phô bày da thịt\Nnhư thế chứ...
+Dialogue: 1,0:02:33.29,0:02:35.29,Q2,,0,0,0,,Ra là vậy...
+Dialogue: 1,0:02:35.63,0:02:39.88,Q2,,0,0,0,,Cô triệu hồi tôi là vì muốn làm cho\Ngã đàn ông kia rạo rực điên cuồng
+Dialogue: 1,0:02:35.63,0:02:43.21,Q4,,0,0,0,,{\pos(640,80)}{\an8}Succubus
+Dialogue: 1,0:02:35.63,0:02:43.21,Q3,,0,0,0,,{\pos(640,34)}{\an8}Ác Ma Dục Vọng
+Dialogue: 1,0:02:39.88,0:02:43.21,Q2,,0,0,0,,để thoát khỏi cảnh nhàm chán chuyện chăn gối đúng không?
+Dialogue: 1,0:02:43.21,0:02:45.83,Q2,,0,0,0,,Hả?! Kh-Không phải thế!
+Dialogue: 1,0:02:45.83,0:02:47.83,Q2,,0,0,0,,Chỉ là...
+Dialogue: 1,0:02:47.96,0:02:51.50,Q2,,0,0,0,,Đúng rồi, tôi chỉ ngứa mắt cái bộ dạng\Nđạo mạo giả tạo của Roni thôi!
+Dialogue: 1,0:02:53.67,0:02:55.83,Q2,,0,0,0,,Vậy nếu thế thì...
+Dialogue: 1,0:02:58.58,0:03:00.67,Q2,,0,0,0,,Đó là Dâm Văn.
+Dialogue: 1,0:03:00.67,0:03:05.67,Q2,,0,0,0,,Bất kỳ ai nhìn thấy ấn chú đó\Nsẽ lập tức đánh mất sạch lý trí trước dục vọng.
+Dialogue: 1,0:03:07.63,0:03:09.79,Q2,,0,0,0,,Thế cái giá tôi phải trả là gì?
+Dialogue: 1,0:03:11.25,0:03:17.25,Q2,,0,0,0,,Vì đây là lần đầu tiên của ngài,\Nnên sẽ áp dụng gói dùng thử miễn phí!
+Dialogue: 1,0:03:17.58,0:03:18.96,Q2,,0,0,0,,Nghe sặc mùi lừa đảo quá đi mất.
+Dialogue: 1,0:03:18.96,0:03:20.92,Q2,,0,0,0,,Chủ nhân tốt nhất đừng dây dưa\Nvới loại như ả ta thì hơn.
+Dialogue: 1,0:03:18.96,0:03:20.92,Q5,,0,0,0,,Miễn phí, miễn phí đấy.
+Dialogue: 1,0:03:20.92,0:03:22.21,Q2,,0,0,0,,Chủ nhân tốt nhất đừng dây dưa\Nvới loại như ả ta thì hơn.
+Dialogue: 1,0:03:20.92,0:03:22.21,Q5,,0,0,0,,Thật đấy.
+Dialogue: 1,0:03:22.21,0:03:23.21,Q2,,0,0,0,,Chủ nhân tốt nhất đừng dây dưa\Nvới loại như ả ta thì hơn.
+Dialogue: 1,0:03:23.21,0:03:24.83,Q2,,0,0,0,,Ngươi đang làm cái trò gì ở đó thế?!
+Dialogue: 1,0:03:25.21,0:03:28.33,Q2,,0,0,0,,Quả nhiên ngươi định triệu hồi ác ma\Nđể tấn công ngôi làng đúng không?!
+Dialogue: 1,0:03:28.33,0:03:30.67,Q2,,0,0,0,,Chậc! Đúng là phiền phức!
+Dialogue: 1,0:03:41.54,0:03:43.38,Q2,,0,0,0,,Lil Ponycorn! Lil Ponycorn ơi!
+Dialogue: 1,0:03:43.38,0:03:48.21,Q2,,0,0,0,,Ta đã chẳng thể rời mắt khỏi\Ncặp mông săn chắc bé xinh của ngươi từ lâu lắm rồi!
+Dialogue: 1,0:03:48.33,0:03:51.67,Q2,,0,0,0,,Ông trưởng làng kia lên cơn gì thế?
+Dialogue: 1,0:03:51.67,0:03:55.67,Q2,,0,0,0,,Mà khoan, cả ngôi làng này trông\Ncũng có gì đó sai sai thì phải?
+Dialogue: 1,0:03:59.21,0:04:03.13,Q2,,0,0,0,,Amona, cô lại sai Imp bày trò gì rồi đúng không?
+Dialogue: 1,0:04:04.46,0:04:06.79,Q2,,0,0,0,,Thật vô lễ! Tôi chẳng làm gì hết!
+Dialogue: 1,0:04:06.79,0:04:09.83,Q2,,0,0,0,,Anh đừng có đi nghi ngờ người khác\Nmà chẳng có bằng chứng gì chứ!
+Dialogue: 1,0:04:09.83,0:04:11.58,Q2,,0,0,0,,Có thứ gì vừa nhảy ra kìa!
+Dialogue: 1,0:04:11.83,0:04:13.75,Q2,,0,0,0,,Cô đã dùng sức mạnh của ác ma ư?!
+Dialogue: 1,0:04:13.75,0:04:16.42,Q2,,0,0,0,,Thế này là đi quá giới hạn rồi!\NCứ đà này thì mọi chuyện sẽ...
+Dialogue: 1,0:04:16.42,0:04:18.50,Q2,,0,0,0,,C-Câm mồm đi! Tất cả là tại anh đấy!
+Dialogue: 1,0:04:24.04,0:04:25.88,Q2,,0,0,0,,A-Amona...?!
+Dialogue: 1,0:04:25.88,0:04:27.00,Q2,,0,0,0,,Roni!
+Dialogue: 1,0:04:27.79,0:04:31.13,Q2,,0,0,0,,Mau ngăn lão trưởng làng lại trước khi lão\Nđâm xuyên từng ngóc ngách của Ponycorn đi!
+Dialogue: 1,0:04:31.13,0:04:32.21,Q2,,0,0,0,,Hả...?!
+Dialogue: 1,0:04:32.42,0:04:35.04,Q2,,0,0,0,,Kh-Khoan chờ chút đã...!
+Dialogue: 1,0:04:38.92,0:04:40.67,Q2,,0,0,0,,Chuyện gì đang xảy ra thế này...?
+Dialogue: 1,0:04:40.67,0:04:42.71,Q2,,0,0,0,,Cả người mình nhạy cảm quá mức...
+Dialogue: 1,0:04:42.71,0:04:44.67,Q2,,0,0,0,,Chỉ khẽ chạm vào thôi mà đã...
+Dialogue: 1,0:04:48.38,0:04:50.17,Q2,,0,0,0,,Này, Succubus!
+Dialogue: 1,0:04:50.17,0:04:52.75,Q2,,0,0,0,,Ngươi bảo cái này không tốn\Ncái giá nào cơ mà!
+Dialogue: 1,0:04:53.25,0:04:56.25,Q2,,0,0,0,,Cái giá ư? Làm gì có chuyện đó.
+Dialogue: 1,0:04:56.88,0:05:02.00,Q2,,0,0,0,,Chỉ là mỗi lần ngài sử dụng Dâm Văn,\Ncơ thể ngài sẽ trở nên nhạy cảm hơn thôi.
+Dialogue: 1,0:05:02.00,0:05:06.88,Q2,,0,0,0,,Khoái cảm tăng lên thì phải gọi là\Nphần thưởng chứ sao lại gọi là cái giá được nhỉ?
+Dialogue: 1,0:05:08.63,0:05:11.83,Q2,,0,0,0,,Khốn kiếp...! Phải mau chóng\Nhủy bỏ khế ước này mới được...
+Dialogue: 1,0:05:11.83,0:05:12.88,Q2,,0,0,0,,Hả?!
+Dialogue: 1,0:05:12.88,0:05:14.67,Q2,,0,0,0,,Dâm Văn biến mất rồi!
+Dialogue: 1,0:05:15.25,0:05:19.17,Q2,,0,0,0,,Thật đáng tiếc, thời gian dùng thử của ngài\Nđã kết thúc,
+Dialogue: 1,0:05:19.17,0:05:21.88,Q2,,0,0,0,,nên Dâm Văn đã tự động được\Nđăng ký thành hợp đồng chính thức rồi!
+Dialogue: 1,0:05:21.88,0:05:24.88,Q2,,0,0,0,,Còn một điều nữa mà tôi\Nquên chưa nói với ngài.
+Dialogue: 1,0:05:25.13,0:05:28.58,Q2,,0,0,0,,Nếu ngài quan hệ với bất kỳ ai\Ntrong lúc đang ở trạng thái này...
+Dialogue: 1,0:05:28.58,0:05:32.13,Q2,,0,0,0,,Tâm trí ngài sẽ hoàn toàn tan vỡ\Nvì khoái cảm quá độ,
+Dialogue: 1,0:05:32.13,0:05:37.13,Q2,,0,0,0,,và rất có thể biến thành một nô lệ dâm đãng\Nchỉ biết nghĩ tới chuyện làm tình thôi đấy!
+Dialogue: 1,0:05:42.04,0:05:43.71,Q2,,0,0,0,,Hẹn Hò Cùng Hắc Triệu Hồi Sư.
+Dialogue: 1,0:05:48.79,0:05:49.88,Q2,,0,0,0,,Amona!
+Dialogue: 1,0:05:50.21,0:05:53.08,Q2,,0,0,0,,Bọn tôi đã kịp trấn tĩnh dân làng\Nthoát khỏi trạng thái kỳ quái đó rồi,
+Dialogue: 1,0:05:53.08,0:05:56.83,Q2,,0,0,0,,nhưng nếu Giáo hội phát hiện sức mạnh ác ma\Nbị dùng để gây hại thì...
+Dialogue: 1,0:05:57.21,0:05:58.21,Q2,,0,0,0,,Hả?
+Dialogue: 1,0:05:59.08,0:06:00.29,Q2,,0,0,0,,Em làm sao thế?
+Dialogue: 1,0:06:02.42,0:06:04.00,Q2,,0,0,0,,Em thấy không khỏe trong người à?
+Dialogue: 1,0:06:04.00,0:06:05.46,Q2,,0,0,0,,Mặt em đỏ bừng lên rồi kìa...
+Dialogue: 1,0:06:05.46,0:06:06.75,Q2,,0,0,0,,Đừng chạm vào em!
+Dialogue: 1,0:06:12.00,0:06:13.46,Q2,,0,0,0,,Amona...
+Dialogue: 1,0:06:13.46,0:06:15.54,Q2,,0,0,0,,Thứ gì trên bụng em thế kia...?!
+Dialogue: 1,0:06:15.54,0:06:17.25,Q2,,0,0,0,,Đó là Dâm Văn đấy.
+Dialogue: 1,0:06:18.54,0:06:24.38,Q2,,0,0,0,,Nhờ có nó mà toàn thân Chủ nhân\Ngiờ đang đắm chìm trong khoái lạc nhục dục.
+Dialogue: 1,0:06:24.75,0:06:30.46,Q2,,0,0,0,,Chẳng mấy chốc nữa thôi, cô ấy sẽ hóa thành ả dâm nữ\Nchẳng thể nghĩ tới gì ngoài đàn ông!
+Dialogue: 1,0:06:31.54,0:06:32.92,Q2,,0,0,0,,Anh thấy thế nào?
+Dialogue: 1,0:06:32.92,0:06:34.63,Q2,,0,0,0,,Đừng có giỡn mặt nữa, con ác ma khốn kiếp!
+Dialogue: 1,0:06:34.63,0:06:36.33,Q2,,0,0,0,,Mau hóa giải lời nguyền cho Amona ngay!
+Dialogue: 1,0:06:36.33,0:06:38.21,Q2,,0,0,0,,Đừng lo lắng.
+Dialogue: 1,0:06:38.21,0:06:40.67,Q2,,0,0,0,,Tôi chắc chắn sẽ dành sẵn một suất cho anh!
+Dialogue: 1,0:06:40.67,0:06:43.58,Q2,,0,0,0,,Trong bữa tiệc quần giao tuyệt diệu giữa Chủ nhân
+Dialogue: 1,0:06:43.58,0:06:47.42,Q2,,0,0,0,,và tất cả đám đàn ông trong làng\Nđang hừng hực dục vọng ngoài kia!
+Dialogue: 1,0:06:53.79,0:06:55.21,Q2,,0,0,0,,Hả?!
+Dialogue: 1,0:06:57.58,0:06:58.75,Q2,,0,0,0,,Imp?!
+Dialogue: 1,0:07:01.33,0:07:04.13,Q2,,0,0,0,,Có hai chuyện ta tuyệt đối không bao giờ tha thứ!
+Dialogue: 1,0:07:04.13,0:07:08.17,Q2,,0,0,0,,Một là kiểu cắm sừng bất thình lình\Nchen ngang vào truyện tình thuần ái!
+Dialogue: 1,0:07:08.17,0:07:10.38,Q2,,0,0,0,,Hai là kiểu bà chị lớn tuổi cặp với cậu nhóc trẻ măng,
+Dialogue: 1,0:07:10.38,0:07:12.29,Q2,,0,0,0,,rồi thằng nhóc lại rủ thêm lũ bạn tới góp vui!
+Dialogue: 1,0:07:14.00,0:07:17.63,Q2,,0,0,0,,Cơ mà, ta lại chẳng ghét thể loại\Ncô gái say xỉn bị đưa về nhà,
+Dialogue: 1,0:07:17.63,0:07:21.04,Q2,,0,0,0,,rồi càng lúc càng nhiều gã đàn ông kéo tới...
+Dialogue: 1,0:07:21.04,0:07:22.63,Q2,,0,0,0,,Kỳ lạ nhỉ?
+Dialogue: 1,0:07:25.46,0:07:28.13,Q2,,0,0,0,,I-Imp...!
+Dialogue: 1,0:07:29.21,0:07:31.33,Q2,,0,0,0,,Roni! Muốn hóa giải được Dâm Văn,
+Dialogue: 1,0:07:29.21,0:07:31.33,Q5,,0,0,0,,Cái quái gì thế này?!
+Dialogue: 1,0:07:31.33,0:07:33.79,Q2,,0,0,0,,anh phải làm cho Chủ nhân sướng điên người lên!
+Dialogue: 1,0:07:31.33,0:07:33.79,Q5,,0,0,0,,Này, dừng lại đi đồ khốn!
+Dialogue: 1,0:07:33.79,0:07:34.71,Q2,,0,0,0,,Cái gì?!
+Dialogue: 1,0:07:34.71,0:07:37.04,Q2,,0,0,0,,Nhưng nếu anh làm quá mạnh tay\Nkhiến khoái cảm chạm đỉnh,
+Dialogue: 1,0:07:37.04,0:07:42.38,Q2,,0,0,0,,thì tâm trí cô ấy sẽ không chịu nổi\Nvà chuyện kinh khủng sẽ xảy ra đấy!
+Dialogue: 1,0:07:42.63,0:07:47.88,Q2,,0,0,0,,Anh phải tung ra chuỗi khoái cảm nhẹ liên hoàn,\Ntích tụ dần dần từng chút một!
+Dialogue: 1,0:07:48.21,0:07:49.25,Q2,,0,0,0,,Nói cách khác...!
+Dialogue: 1,0:07:49.25,0:07:52.29,Q2,,0,0,0,,Anh phải giữ Chủ nhân mãi ở ngay\Nngưỡng cửa cực khoái đấy!
+Dialogue: 1,0:07:53.21,0:07:55.67,Q2,,0,0,0,,Chúc may mắn nhé, đồng chí!
+Dialogue: 1,0:07:53.21,0:07:55.67,Q5,,0,0,0,,Muốn đánh nhau à, thằng nhãi ranh?!
+Dialogue: 1,0:08:10.63,0:08:12.04,Q2,,0,0,0,,Amona...
+Dialogue: 1,0:08:12.29,0:08:15.67,Q2,,0,0,0,,Tại sao em lại định dùng tới\Nsức mạnh của ác ma như vậy?
+Dialogue: 1,0:08:20.25,0:08:24.25,Q2,,0,0,0,,Tại vì dạo gần đây\Nanh chẳng có hứng gì cả...
+Dialogue: 1,0:08:24.25,0:08:25.50,Q2,,0,0,0,,Có hứng...?
+Dialogue: 1,0:08:29.04,0:08:30.54,Q2,,0,0,0,,À...
+Dialogue: 1,0:08:32.25,0:08:38.54,Q2,,0,0,0,,Anh nghĩ đàn ông mà lúc nào cũng\Nthèm khát đòi hỏi thì mất mặt lắm...
+Dialogue: 1,0:08:39.21,0:08:40.50,Q2,,0,0,0,,Hả...?
+Dialogue: 1,0:08:40.71,0:08:42.00,Q2,,0,0,0,,Hả?!
+Dialogue: 1,0:08:42.00,0:08:44.92,Q2,,0,0,0,,Thế anh bảo em chủ động đòi hỏi là mất mặt à?!
+Dialogue: 1,0:08:44.92,0:08:47.46,Q2,,0,0,0,,Hừ! Hừ! Hừ! Hừ!
+Dialogue: 1,0:08:44.92,0:08:47.46,Q5,,0,0,0,,Cái gì?! Không, anh không có ý đó... Á!
+Dialogue: 1,0:08:51.79,0:08:54.21,Q2,,0,0,0,,X-Xin lỗi em! Em có sao không...?
+Dialogue: 1,0:08:54.21,0:08:59.54,Q2,,0,0,0,,Hứ, lúc nào anh cũng cố tỏ ra\Nthuần khiết ngây thơ thế hả...!
+Dialogue: 1,0:09:00.46,0:09:02.46,Q2,,0,0,0,,Em ghét lắm đấy!
+Dialogue: 1,0:09:10.67,0:09:13.67,Q2,,0,0,0,,Anh đã ra bao nhiêu lần rồi đấy?
+Dialogue: 1,0:09:14.29,0:09:16.96,Q2,,0,0,0,,N-Năm lần...
+Dialogue: 1,0:09:16.96,0:09:19.71,Q2,,0,0,0,,Anh làm hăng quá rồi đấy, đồ ngốc!
+Dialogue: 1,0:09:20.33,0:09:23.96,Q2,,0,0,0,,Chỉ có mỗi em mới chịu để anh làm thế\Nmà không nổi giận thôi đấy...
+Dialogue: 1,0:09:23.96,0:09:26.33,Q2,,0,0,0,,Tới rồi đấy! Đúng chuẩn câu thoại\Ncủa mấy cô nàng đơn thuần ngây ngô,
+Dialogue: 1,0:09:26.33,0:09:27.96,Q2,,0,0,0,,"Chỉ có mỗi em thôi!"
+Dialogue: 1,0:09:28.75,0:09:33.75,Q2,,0,0,0,,Cơ mà, chắc anh cũng chẳng coi em\Nlà gì ngoài một bạn tình
+Dialogue: 1,0:09:33.75,0:09:37.04,Q2,,0,0,0,,mỗi khi anh muốn giải tỏa thôi nhỉ...
+Dialogue: 1,0:09:39.46,0:09:45.00,Q2,,0,0,0,,Với anh, anh chỉ tỏ ra bảnh bao\Nhay ngượng ngùng xấu hổ...
+Dialogue: 1,0:09:46.00,0:09:48.33,Q2,,0,0,0,,khi ở bên người mà anh đem lòng yêu thương thôi.
+Dialogue: 1,0:09:52.50,0:09:54.21,Q2,,0,0,0,,Anh đang nói cái gì thế?!
+Dialogue: 1,0:09:54.21,0:09:58.00,Q2,,0,0,0,,Em ghét cái kiểu anh cứ thản nhiên buông\Nmấy lời sến súa xấu hổ như thế lắm!
+Dialogue: 1,0:09:58.00,0:10:01.17,Q2,,0,0,0,,Dù anh mới mất đời trai vào tay em\Nchưa được bao lâu mà!
+Dialogue: 1,0:10:01.17,0:10:02.58,Q2,,0,0,0,,Lại thêm một câu thoại ngây thơ nữa!
+Dialogue: 1,0:10:02.58,0:10:05.13,Q2,,0,0,0,,"Dù anh mới mất đời trai vào tay em!"
+Dialogue: 1,0:10:09.67,0:10:10.96,Q2,,0,0,0,,Này!
+Dialogue: 1,0:10:11.54,0:10:13.33,Q2,,0,0,0,,Anh làm gì thế...?
+Dialogue: 1,0:10:19.21,0:10:22.04,Q2,,0,0,0,,Em... cũng yêu anh...
+Dialogue: 1,0:10:28.88,0:10:30.92,Q2,,0,0,0,,Ra vậy...
+Dialogue: 1,0:10:30.92,0:10:35.92,Q2,,0,0,0,,Xem ra hai người họ vẫn mặn nồng\Nchẳng cần tới sức mạnh của ta đâu.
+Dialogue: 1,0:10:35.92,0:10:37.96,Q2,,0,0,0,,Còn gã mục sư kia...
+Dialogue: 1,0:10:37.96,0:10:41.42,Q2,,0,0,0,,Nhìn thấy Dâm Văn mà chẳng hề có\Nbất kỳ biến chuyển nào cả.
+Dialogue: 1,0:10:41.42,0:10:44.33,Q2,,0,0,0,,Tức là lúc nào hắn cũng rạo rực vì Chủ nhân sao?
+Dialogue: 1,0:10:44.33,0:10:46.83,Q2,,0,0,0,,Dục vọng khủng khiếp thật đấy...
+Dialogue: 1,0:10:47.54,0:10:50.46,Q2,,0,0,0,,Tạm thời ta xin rút lui trước. Tuy nhiên...
+Dialogue: 1,0:10:50.75,0:10:53.25,Q2,,0,0,0,,Chuyện chăn gối rơi vào lối mòn là lẽ thường tình.
+Dialogue: 1,0:10:53.25,0:10:54.88,Q2,,0,0,0,,Và tới lúc đó thì...
+Dialogue: 1,0:10:55.04,0:10:57.67,Q2,,0,0,0,,Truyện gốc trong manga vốn dài hai kỳ,
+Dialogue: 1,0:10:57.67,0:11:00.42,Q2,,0,0,0,,nên chuyển thể thành tập anime 18+ mười phút\Nnghe cảm giác hơi lạ chút.
+Dialogue: 1,0:11:00.42,0:11:06.13,Q2,,0,0,0,,Cơ mà nói công bằng thì không chèn thêm đoạn câu giờ\Nnhịp phim trôi cũng mượt hơn hẳn...
+Dialogue: 1,0:11:06.13,0:11:06.92,Q2,,0,0,0,,Bộ Ingoku Danchi cũng thành công\Nnhờ thế còn gì?
+Dialogue: 1,0:11:06.92,0:11:09.13,Q2,,0,0,0,,Bộ Ingoku Danchi cũng thành công\Nnhờ thế còn gì?
+Dialogue: 1,0:11:06.92,0:11:09.13,Q5,,0,0,0,,Gã này lắm mồm phát mệt!
+Dialogue: 1,0:11:09.13,0:11:10.42,Q2,,0,0,0,,À, thế nhưng...
+Dialogue: 1,0:11:11.71,0:11:15.75,Q2,,0,0,0,,Ký ức của ta hơi mơ hồ,\Nnhưng giờ có một điều ta đã ngộ ra.
+Dialogue: 1,0:11:15.75,0:11:21.63,Q2,,0,0,0,,Điều cốt yếu là phải dám đối diện thẳng thắn\Nvà thừa nhận những góc khuất đáng xấu hổ của bản thân.
+Dialogue: 1,0:11:22.21,0:11:25.21,Q2,,0,0,0,,Lão già này vừa đạt tới cảnh giới\Ngiác ngộ hậu xuất tinh hay gì thế?
+Dialogue: 1,0:11:26.04,0:11:30.00,Q2,,0,0,0,,May quá, dân làng trông có vẻ\Ncũng thỏa mãn cả rồi.
+Dialogue: 1,0:11:30.00,0:11:31.54,Q2,,0,0,0,,Đúng không, Amona?
+Dialogue: 1,0:11:32.00,0:11:35.75,Q2,,0,0,0,,Anh hiểu nhầm hết cả rồi!\NTôi đâu có bảo tôi yêu anh!
+Dialogue: 1,0:11:35.88,0:11:38.29,Q2,,0,0,0,,Tôi chỉ thích làm tình thôi!
+Dialogue: 1,0:11:38.83,0:11:41.00,Q2,,0,0,0,,Chứ còn anh thì...
+Dialogue: 1,0:11:41.00,0:11:44.96,Q2,,0,0,0,,Tôi chẳng có tình cảm kiểu đó với anh đâu!
+Dialogue: 1,0:11:55.79,0:11:57.92,Q2,,0,0,0,,Tôi chẳng có tình cảm kiểu đó...
+Dialogue: 0,0:01:01.96,0:01:05.83,Q1,,0,0,0,,{\pos(102.4,604.8)}{\an7}Tập 12: Hẹn Hò Cùng Hắc Triệu Hồi Sư
+Dialogue: 2,0:11:50.00,0:12:00.50,Q0,,0,0,0,,{\an9\pos(1240,36)\fs30\fad(300,300)}Phụ đề Việt ngữ: Amtia(NOFACE)
