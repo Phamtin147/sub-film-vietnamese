@@ -41,6 +41,7 @@ Câu chuyện xoay quanh các thành viên hội học sinh trường trung họ
 15. **Trưởng ca Cửa hàng tiện lợi (Tập 10)**: Phụ nữ 26 tuổi tomboy tóc ngắn, gần như chưa có kinh nghiệm yêu đương, làm trưởng ca tại cửa hàng tiện lợi nơi Komaro đi làm thêm (hay bị Komaro gọi nhầm là Quản lý) (`Chị - Em / Michinoku`).
 16. **Bố & Em gái út của Hisako (Tập 10)**: Bố Hisako từng là thầy giáo cũ của Mayuki (tính trầm, ngày trẻ hay ngại); em gái út nhỏ nhắn (`Bố - Con`).
 17. **Mẹ của Komaro (Tập 10)**: Nhà nghiên cứu tự nhiên, ấm áp và hay ủng hộ con gái (`Mẹ - Con`).
+18. **Aina Kawajiri & Setsu Goki (Tập 11)**: Hai cô bạn thân năm ba của **Hisako Kotobuki** (`Tớ - Cậu / Hisako`). **Aina Kawajiri** (cựu thành viên CLB Quần vợt) thích quý ông trưởng thành, chín chắn hợp mùi cà phê; **Setsu Goki** (cựu thành viên CLB Judo) tính tình cực kỳ bạo dạn, chuyên bày mưu tư vấn đồ bơi và lén tráo bộ đồ bơi hở bạo vào túi Hisako trước chuyến đi biển.
 
 ### 3.2. Ma trận xưng hô
 | Người nói | Người nghe | Xưng | Gọi | Sắc thái |
@@ -72,6 +73,7 @@ Câu chuyện xoay quanh các thành viên hội học sinh trường trung họ
 * **Doukanyama Zoo**: Sở thú Doukanyama.
 * **Rentoken, Ramen (Tập 10)**: Quán Mì Ramen Rentoken.
 * **Ono Bookstore (Tập 10)**: Hiệu Sách Ono.
+* **Hahama Island / Supermarket Buryuri (Tập 11)**: Đảo Hahama / Siêu thị Buryuri.
 * **Student Council**: Hội học sinh
 * **President**: Hội trưởng
 * **Vice President**: Phó hội trưởng

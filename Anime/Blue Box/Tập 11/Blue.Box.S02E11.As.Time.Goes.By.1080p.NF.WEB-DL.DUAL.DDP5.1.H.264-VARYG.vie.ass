@@ -1,0 +1,343 @@
+﻿[Script Info]
+Title: Vietnamese Fansub (VietSub by Amtia(NOFACE))
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,22,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,1.6,0.8,2,18,18,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:17.02,0:00:18.31,Default,,0,0,0,,Hả...
+Dialogue: 0,0:00:18.39,0:00:20.94,Default,,0,0,0,,{\an8}Chúc mừng sinh nhật lên 3 tuổi nhé.
+Dialogue: 0,0:00:21.86,0:00:23.31,Default,,0,0,0,,{\an8}Ra là cậu tặng quà sinh nhật cho cậu ấy à.
+Dialogue: 0,0:00:24.36,0:00:26.07,Default,,0,0,0,,{\an8}Tớ quên hẳn chuyện đó rồi.
+Dialogue: 0,0:00:40.04,0:00:42.62,Default,,0,0,0,,Mình phải đi tập buổi sáng mới được.
+Dialogue: 0,0:00:43.67,0:00:45.59,Default,,0,0,0,,TRƯỜNG THPT TƯ THỤC EIMEI
+Dialogue: 0,0:00:47.67,0:00:49.30,Default,,0,0,0,,Chào buổi sáng, Hina.
+Dialogue: 0,0:00:49.38,0:00:50.34,Default,,0,0,0,,Chào buổi sáng.
+Dialogue: 0,0:01:02.69,0:01:06.61,Default,,0,0,0,,{\i1}Có một dạo, ngay cả nhìn vào mặt Taiki\Nmình cũng thấy thật khó khăn.{\i0}
+Dialogue: 0,0:01:07.36,0:01:09.11,Default,,0,0,0,,{\i1}Nhưng giờ mình đã ổn hơn nhiều rồi.{\i0}
+Dialogue: 0,0:01:09.19,0:01:12.11,Default,,0,0,0,,Hina, mang cái này đi giúp nhé.
+Dialogue: 0,0:01:23.04,0:01:25.63,Default,,0,0,0,,- Giúp tớ mang cả cái này nữa đi.\N- Hina.
+Dialogue: 0,0:01:26.21,0:01:27.67,Default,,0,0,0,,Cậu định đến phòng giáo viên đúng không?
+Dialogue: 0,0:01:27.75,0:01:30.63,Default,,0,0,0,,Dù có thế đi nữa,\Ncậu cũng phải tự mang đồ của mình chứ.
+Dialogue: 0,0:01:30.72,0:01:34.38,Default,,0,0,0,,{\i1}Đấy, mình đã có thể nói chuyện với cậu ấy\Nnhư trước đây rồi.{\i0}
+Dialogue: 0,0:01:34.47,0:01:37.60,Default,,0,0,0,,Cảm giác lên 16 tuổi thế nào?
+Dialogue: 0,0:01:37.68,0:01:39.81,Default,,0,0,0,,À nhầm, lên 3 tuổi chứ.
+Dialogue: 0,0:01:39.89,0:01:41.94,Default,,0,0,0,,Tớ thấy mình trưởng thành lắm rồi đấy.
+Dialogue: 0,0:01:42.02,0:01:44.27,Default,,0,0,0,,Sắp lên năm hai rồi còn gì.
+Dialogue: 0,0:01:44.85,0:01:46.31,Default,,0,0,0,,Hina mà cũng làm đàn chị ấy hả?
+Dialogue: 0,0:01:46.40,0:01:48.69,Default,,0,0,0,,Thế thì có vấn đề gì nào?
+Dialogue: 0,0:01:49.86,0:01:51.53,Default,,0,0,0,,{\i1}Bọn mình đã quay lại làm bạn bè rồi...{\i0}
+Dialogue: 0,0:01:52.20,0:01:54.28,Default,,0,0,0,,Taiki cũng phải cố lên đấy nhé!
+Dialogue: 0,0:01:54.86,0:01:59.58,Default,,0,0,0,,Cậu mà không mau tỏ tình với chị Chinatsu,\Nlà bị mấy em năm nhất cuỗm mất đấy.
+Dialogue: 0,0:02:07.50,0:02:08.84,Default,,0,0,0,,Thật ra thì...
+Dialogue: 0,0:02:23.48,0:02:27.65,Default,,0,0,0,,BLUE BOX\NMÙA 2
+Dialogue: 0,0:03:50.56,0:03:52.23,Default,,0,0,0,,TẬP 36\NKHI THỜI GIAN TRÔI QUA
+Dialogue: 0,0:03:52.32,0:03:55.44,Default,,0,0,0,,{\i1}Vậy là cậu ấy đã tỏ tình rồi.{\i0}
+Dialogue: 0,0:03:57.78,0:03:59.70,Default,,0,0,0,,{\i1}Không ngờ lại nhanh thế...{\i0}
+Dialogue: 0,0:04:02.28,0:04:05.62,Default,,0,0,0,,{\i1}Lúc bị cậu ấy từ chối, cảm giác như có ai đó\Ncầm búa tạ{\i0}
+Dialogue: 0,0:04:05.70,0:04:07.62,Default,,0,0,0,,{\i1}giáng thẳng nát vụn trái tim mình vậy.{\i0}
+Dialogue: 0,0:04:09.29,0:04:13.88,Default,,0,0,0,,{\i1}Còn lần này, nỗi đau lại giống như có ai đó\Ncào móng tay vào sâu trong lồng ngực.{\i0}
+Dialogue: 0,0:04:17.67,0:04:20.97,Default,,0,0,0,,{\i1}Không được khóc! Phải bước tiếp thôi!{\i0}
+Dialogue: 0,0:04:21.55,0:04:24.35,Default,,0,0,0,,{\i1}Mình sẽ chịu đựng vượt qua nỗi đau này.{\i0}
+Dialogue: 0,0:04:25.06,0:04:27.35,Default,,0,0,0,,{\i1}Đừng có coi thường hạng ba giải Toàn quốc nhé.{\i0}
+Dialogue: 0,0:04:27.43,0:04:29.23,Default,,0,0,0,,{\i1}Mình là Chono Hina vĩ đại cơ mà!{\i0}
+Dialogue: 0,0:04:30.81,0:04:32.23,Default,,0,0,0,,{\i1}Xem ra...{\i0}
+Dialogue: 0,0:04:32.86,0:04:34.73,Default,,0,0,0,,{\i1}lần này mình phải từ bỏ cậu ấy hoàn toàn rồi.{\i0}
+Dialogue: 0,0:04:40.24,0:04:41.95,Default,,0,0,0,,Hết cả hồn!
+Dialogue: 0,0:04:42.03,0:04:43.49,Default,,0,0,0,,Câu đó phải để tớ nói mới đúng.
+Dialogue: 0,0:04:43.57,0:04:45.49,Default,,0,0,0,,Mặt cậu có chút nào là giật mình đâu!
+Dialogue: 0,0:04:46.33,0:04:48.50,Default,,0,0,0,,Tim tớ đang đập thình thịch đây này.
+Dialogue: 0,0:04:49.29,0:04:50.75,Default,,0,0,0,,Ayame à.
+Dialogue: 0,0:04:53.33,0:04:55.25,Default,,0,0,0,,Cậu làm bạn gái tớ nhé?
+Dialogue: 0,0:04:55.84,0:04:58.26,Default,,0,0,0,,Tớ thấy cậu dễ thương lắm...
+Dialogue: 0,0:04:58.84,0:05:02.05,Default,,0,0,0,,Xin lỗi, cho tớ suy nghĩ thêm chút được không?
+Dialogue: 0,0:05:02.14,0:05:03.47,Default,,0,0,0,,Ừ, được thôi.
+Dialogue: 0,0:05:08.35,0:05:09.64,Default,,0,0,0,,Hai người nghe lén đấy à?
+Dialogue: 0,0:05:09.73,0:05:12.02,Default,,0,0,0,,Xin lỗi, bọn tớ vô tình nghe thấy thôi!
+Dialogue: 0,0:05:12.10,0:05:14.23,Default,,0,0,0,,Mà thôi, tớ cũng chẳng để tâm đâu.
+Dialogue: 0,0:05:14.31,0:05:16.52,Default,,0,0,0,,Xin lỗi cậu bạn vừa nãy nhé.
+Dialogue: 0,0:05:17.11,0:05:19.28,Default,,0,0,0,,Thế cậu định trả lời cậu ấy thế nào?
+Dialogue: 0,0:05:22.36,0:05:26.16,Default,,0,0,0,,Cũng lâu rồi tớ chưa có bạn trai,\Nnên hẹn hò thử cũng chẳng sao.
+Dialogue: 0,0:05:26.74,0:05:29.29,Default,,0,0,0,,Dù sao hẹn hò cũng vui mà,
+Dialogue: 0,0:05:29.37,0:05:31.25,Default,,0,0,0,,nên tớ đang tính nhận lời đây.
+Dialogue: 0,0:05:31.33,0:05:32.66,Default,,0,0,0,,Ra vậy.
+Dialogue: 0,0:05:33.75,0:05:35.58,Default,,0,0,0,,{\i1}Ai cũng trưởng thành hết cả rồi.{\i0}
+Dialogue: 0,0:05:39.50,0:05:42.97,Default,,0,0,0,,Ayame ơi, cậu giới thiệu cho tớ một bạn nam đi!
+Dialogue: 0,0:05:43.05,0:05:45.64,Default,,0,0,0,,Hả, sao đột nhiên lại nói thế?
+Dialogue: 0,0:05:45.72,0:05:48.85,Default,,0,0,0,,Tớ cũng muốn thử trải nghiệm hẹn hò xem sao!
+Dialogue: 0,0:05:49.60,0:05:51.60,Default,,0,0,0,,Với lại gặp gỡ người mới cũng tốt mà.
+Dialogue: 0,0:05:54.19,0:05:57.48,Default,,0,0,0,,{\an8}Mấy tên con trai tớ quen toàn mấy gã ra gì đâu.
+Dialogue: 0,0:06:01.32,0:06:06.24,Default,,0,0,0,,Nhưng nếu tìm được anh chàng điển trai lịch thiệp\Nhợp với Hinacchi, tớ hứa sẽ giới thiệu ngay!
+Dialogue: 0,0:06:06.32,0:06:08.58,Default,,0,0,0,,Tớ biết cậu muốn thử cho có kinh nghiệm,
+Dialogue: 0,0:06:08.66,0:06:11.58,Default,,0,0,0,,nhưng phải là người khiến tim cậu rung động\Nmới được chứ.
+Dialogue: 0,0:06:12.41,0:06:13.50,Default,,0,0,0,,Ừ.
+Dialogue: 0,0:06:13.58,0:06:15.75,Default,,0,0,0,,Từ giờ đến lúc đó cứ đi chơi với tớ nhé!
+Dialogue: 0,0:06:15.83,0:06:18.42,Default,,0,0,0,,Coi như khoảng thời gian tự hoàn thiện bản thân đi!
+Dialogue: 0,0:06:19.59,0:06:20.96,Default,,0,0,0,,Này, Ayame.
+Dialogue: 0,0:06:21.05,0:06:22.01,Default,,0,0,0,,Gì thế?
+Dialogue: 0,0:06:24.13,0:06:26.51,Default,,0,0,0,,Kyo nữa, nếu biết ai tốt\Nthì giới thiệu cho tớ với nhé.
+Dialogue: 0,0:06:31.60,0:06:36.02,Default,,0,0,0,,Vậy là cậu đã sẵn sàng để thích người mới rồi à.
+Dialogue: 0,0:06:42.53,0:06:43.36,Default,,0,0,0,,Ừ.
+Dialogue: 0,0:06:46.95,0:06:51.28,Default,,0,0,0,,Thật ra thì, tớ với chị Chinatsu\Nbắt đầu hẹn hò rồi.
+Dialogue: 0,0:06:57.12,0:06:58.75,Default,,0,0,0,,Ra vậy.
+Dialogue: 0,0:07:00.75,0:07:05.34,Default,,0,0,0,,Thế thì phải nói sớm hơn chứ!\NLàm tớ cứ lo hão mãi.
+Dialogue: 0,0:07:05.42,0:07:09.18,Default,,0,0,0,,Có chuyện vui thế này thì không thể bắt cậu\Nxách đồ giúp tớ được rồi.
+Dialogue: 0,0:07:11.76,0:07:14.64,Default,,0,0,0,,Chào mừng đến với Cuộc thi Bật nhảy tại chỗ lần thứ nhất!
+Dialogue: 0,0:07:14.72,0:07:17.85,Default,,0,0,0,,Người thắng sẽ nhận phiếu mua hàng\Ntrị giá 500 yên ở tiệm đồ thể thao!
+Dialogue: 0,0:07:17.94,0:07:18.90,Default,,0,0,0,,- Thật hả?!\N- Em muốn lấy!
+Dialogue: 0,0:07:18.98,0:07:22.48,Default,,0,0,0,,Liệu có đối thủ nào vượt qua được\Nnhà đương kim vô địch là anh đây không?
+Dialogue: 0,0:07:22.57,0:07:23.69,Default,,0,0,0,,Haryu vừa vượt qua rồi kìa!
+Dialogue: 0,0:07:23.78,0:07:25.44,Default,,0,0,0,,67 centimet!
+Dialogue: 0,0:07:25.53,0:07:26.90,Default,,0,0,0,,Để em thử với!
+Dialogue: 0,0:07:27.49,0:07:29.91,Default,,0,0,0,,Xem nào, mua gì bằng phiếu này đây ta?
+Dialogue: 0,0:07:37.08,0:07:38.79,Default,,0,0,0,,Sao mấy người đó lại hăng máu vì chuyện này thế nhỉ?
+Dialogue: 0,0:07:38.88,0:07:41.46,Default,,0,0,0,,- Tiếc quá, thiếu đúng 2 centimet!\N- Đám con trai thích tranh đua lắm.
+Dialogue: 0,0:07:41.54,0:07:43.38,Default,,0,0,0,,Cho em nhảy lại lần nữa đi!
+Dialogue: 0,0:07:46.84,0:07:50.26,Default,,0,0,0,,Hina, nhờ cậu đấy! Trả thù giúp tớ đi!
+Dialogue: 0,0:07:50.34,0:07:51.85,Default,,0,0,0,,Cậu chắc chứ?
+Dialogue: 0,0:07:51.93,0:07:54.76,Default,,0,0,0,,Tớ là Chono mà. Bay lượn như cánh bướm là sở trường đấy!
+Dialogue: 0,0:07:55.85,0:07:57.77,Default,,0,0,0,,Chơi ăn gian nhé!
+Dialogue: 0,0:08:00.40,0:08:03.73,Default,,0,0,0,,Thôi, tớ phải đi chuẩn bị tập luyện đây.
+Dialogue: 0,0:08:03.82,0:08:06.03,Default,,0,0,0,,Ừ, cố lên nhé.
+Dialogue: 0,0:08:11.12,0:08:16.04,Default,,0,0,0,,{\i1}Ổn mà, mình vẫn nói chuyện với cậu ấy\Nđược như trước đây.{\i0}
+Dialogue: 0,0:08:18.62,0:08:22.67,Default,,0,0,0,,Này, Kasahara.\NCậu ra nói chuyện với Hinacchi đi.
+Dialogue: 0,0:08:22.75,0:08:24.67,Default,,0,0,0,,Hả? Tại sao?
+Dialogue: 0,0:08:24.75,0:08:27.17,Default,,0,0,0,,Cậu ấy còn nhờ tớ giới thiệu bạn trai cơ mà.
+Dialogue: 0,0:08:27.26,0:08:28.97,Default,,0,0,0,,Chắc tâm trạng đang tệ lắm đấy.
+Dialogue: 0,0:08:29.76,0:08:32.97,Default,,0,0,0,,Cậu vốn rất khéo quan tâm người khác mà.
+Dialogue: 0,0:08:33.05,0:08:36.18,Default,,0,0,0,,Tớ tin cậu ấy sẽ nhẹ lòng hơn\Nnếu có người để trút bầu tâm sự.
+Dialogue: 0,0:08:36.26,0:08:37.39,Default,,0,0,0,,Nhờ cậu đấy nhé?
+Dialogue: 0,0:08:47.69,0:08:49.20,Default,,0,0,0,,Cho tớ ngồi cùng với được không?
+Dialogue: 0,0:08:49.90,0:08:50.82,Default,,0,0,0,,{\an8}Ừ, ngồi đi.
+Dialogue: 0,0:09:00.04,0:09:01.21,Default,,0,0,0,,{\an8}Này, Kyo,
+Dialogue: 0,0:09:04.79,0:09:07.71,Default,,0,0,0,,trước đây cậu từng bảo có người mình thích mà.
+Dialogue: 0,0:09:09.30,0:09:10.72,Default,,0,0,0,,Ừ.
+Dialogue: 0,0:09:11.30,0:09:12.72,Default,,0,0,0,,Làm sao cậu quên được người đó thế?
+Dialogue: 0,0:09:13.72,0:09:15.35,Default,,0,0,0,,Nhờ thời gian trôi qua thôi.
+Dialogue: 0,0:09:15.43,0:09:17.60,Default,,0,0,0,,Ai cũng nói câu đó hết.
+Dialogue: 0,0:09:18.60,0:09:24.10,Default,,0,0,0,,Nhưng liệu thời gian trôi qua rồi,\Nmọi thứ có thật sự trở lại như trước được không?
+Dialogue: 0,0:09:25.52,0:09:28.02,Default,,0,0,0,,Dù cứ tự nhủ rằng mình đã buông bỏ được rồi,
+Dialogue: 0,0:09:28.11,0:09:31.74,Default,,0,0,0,,nhưng lúc nghe tin cậu ấy hẹn hò,\Nngực tớ vẫn nhói đau lên.
+Dialogue: 0,0:09:32.66,0:09:36.12,Default,,0,0,0,,Tớ đang cố nói chuyện với cậu ấy như trước đây,
+Dialogue: 0,0:09:36.66,0:09:39.37,Default,,0,0,0,,nhưng cứ sợ mình đang làm sai cách hoàn toàn.
+Dialogue: 0,0:09:40.00,0:09:41.00,Default,,0,0,0,,Hay là...
+Dialogue: 0,0:09:42.25,0:09:45.75,Default,,0,0,0,,cứ không nói chuyện với cậu ấy nữa\Nthì sẽ nhẹ nhõm hơn nhỉ?
+Dialogue: 0,0:09:45.84,0:09:49.00,Default,,0,0,0,,Như thế có khi cũng giúp tớ\Ndễ tìm người mới hơn.
+Dialogue: 0,0:09:49.09,0:09:53.55,Default,,0,0,0,,Thế giả sử tớ bảo tớ thích cậu thì sao?
+Dialogue: 0,0:09:53.63,0:09:54.51,Default,,0,0,0,,Hả?!
+Dialogue: 0,0:09:54.59,0:09:57.47,Default,,0,0,0,,Nếu cậu từ chối rồi tớ cố tình giữ khoảng cách,
+Dialogue: 0,0:09:57.56,0:09:59.85,Default,,0,0,0,,mất đi một người bạn như tớ cậu cũng chịu được à?
+Dialogue: 0,0:10:05.10,0:10:09.02,Default,,0,0,0,,{\an8}Người tớ từng thích sống ngay nhà bên cạnh.
+Dialogue: 0,0:10:09.11,0:10:12.03,Default,,0,0,0,,{\an8}Bọn tớ quen nhau từ thuở bé xíu rồi.
+Dialogue: 0,0:10:12.90,0:10:15.78,Default,,0,0,0,,{\i1}Tớ lúc nào cũng mang tình cảm ấy với cậu ấy,{\i0}
+Dialogue: 0,0:10:15.86,0:10:17.53,Default,,0,0,0,,{\i1}nhưng đối phương thì không.{\i0}
+Dialogue: 0,0:10:18.37,0:10:20.95,Default,,0,0,0,,{\i1}Một ngày nọ, tớ thấy cậu ấy đi về nhà\Ncùng một chàng trai khác.{\i0}
+Dialogue: 0,0:10:21.04,0:10:21.91,Default,,0,0,0,,Hả?!
+Dialogue: 0,0:10:22.00,0:10:24.66,Default,,0,0,0,,{\i1}Sau đó cậu ấy kể với tớ là mình có bạn trai rồi.{\i0}
+Dialogue: 0,0:10:25.75,0:10:27.58,Default,,0,0,0,,{\an8}Cậu vượt qua chuyện đó bằng cách nào thế?
+Dialogue: 0,0:10:27.67,0:10:32.88,Default,,0,0,0,,{\an8}Ban đầu tớ cũng tức lắm vì cậu ấy quen\Nmột gã chẳng rõ nguồn gốc nào đó.
+Dialogue: 0,0:10:32.96,0:10:35.34,Default,,0,0,0,,{\an8}Nhưng rồi dần dần cũng thấy nhẹ lòng hơn.
+Dialogue: 0,0:10:36.26,0:10:38.93,Default,,0,0,0,,{\i1}Bởi vì Saki trông rất hạnh phúc.{\i0}
+Dialogue: 0,0:10:39.51,0:10:42.89,Default,,0,0,0,,Trên gương mặt cậu ấy hiện lên nét rạng rỡ mà\Nsuốt hơn mười năm quen biết tớ chưa từng thấy.
+Dialogue: 0,0:10:42.98,0:10:47.44,Default,,0,0,0,,Nhìn thấy cậu ấy hạnh phúc như vậy,\Ntớ chẳng còn bận tâm đến cảm xúc của bản thân nữa.
+Dialogue: 0,0:10:50.02,0:10:55.57,Default,,0,0,0,,{\an8}Khó thật đấy, vì vốn chẳng có đáp án đúng\Ncho việc đối mặt với nỗi đau thất tình đâu.
+Dialogue: 0,0:10:56.16,0:11:00.08,Default,,0,0,0,,Đương nhiên có những người mình cần phải\Nnghĩ cho cảm xúc của họ.
+Dialogue: 0,0:11:00.70,0:11:02.74,Default,,0,0,0,,Nhưng một khi vượt qua được giai đoạn đó,
+Dialogue: 0,0:11:02.83,0:11:06.46,Default,,0,0,0,,tớ nghĩ quay lại làm bạn hay giữ khoảng cách\Nđều là quyền tự do của cậu.
+Dialogue: 0,0:11:06.54,0:11:07.46,Default,,0,0,0,,Ừ.
+Dialogue: 0,0:11:09.08,0:11:10.34,Default,,0,0,0,,Chỉ là theo quan điểm của tớ thì...
+Dialogue: 0,0:11:11.30,0:11:16.51,Default,,0,0,0,,{\an8}để chuyện yêu đương chi phối các mối quan hệ của mình\Nthì hơi đáng buồn đấy.
+Dialogue: 0,0:11:27.02,0:11:29.10,Default,,0,0,0,,{\i1}Cậu ấy đang tập bật nhảy tại chỗ đấy à?!{\i0}
+Dialogue: 0,0:11:31.19,0:11:32.36,Default,,0,0,0,,{\i1}Đúng thật...{\i0}
+Dialogue: 0,0:11:32.44,0:11:34.36,Default,,0,0,0,,{\i1}Chỉ vì một chuyện như bị từ chối...{\i0}
+Dialogue: 0,0:11:34.44,0:11:37.61,Default,,0,0,0,,Tuyệt vời! Mình vượt qua anh Haryu rồi!
+Dialogue: 0,0:11:37.70,0:11:42.12,Default,,0,0,0,,{\i1}Mà lại đi cắt đứt quan hệ với tên ngốc này,{\i0}
+Dialogue: 0,0:11:42.74,0:11:45.12,Default,,0,0,0,,{\i1}cái tên cứ dốc hết sức vì mấy chuyện\Nchẳng liên quan gì tới CLB thế kia thì phí quá.{\i0}
+Dialogue: 0,0:11:47.96,0:11:50.29,Default,,0,0,0,,{\i1}Ngược lại, chính nhờ bị cậu ấy từ chối,{\i0}
+Dialogue: 0,0:11:50.38,0:11:52.38,Default,,0,0,0,,{\i1}mình mới có thể lưu giữ chuyện này như một kỷ niệm đẹp.{\i0}
+Dialogue: 0,0:11:53.55,0:11:54.38,Default,,0,0,0,,Taiki.
+Dialogue: 0,0:11:57.34,0:12:00.39,Default,,0,0,0,,Lúc nãy tớ quên nói một chuyện rất quan trọng.
+Dialogue: 0,0:12:03.68,0:12:06.27,Default,,0,0,0,,Chúc mừng cậu có bạn gái đầu tiên nhé!
+Dialogue: 0,0:12:10.48,0:12:11.40,Default,,0,0,0,,- Đúng thật nhỉ?\N- Ừ.
+Dialogue: 0,0:12:11.48,0:12:13.40,Default,,0,0,0,,Các cậu nghe tin chưa?
+Dialogue: 0,0:12:13.48,0:12:17.19,Default,,0,0,0,,Nghe bảo trường Saisho vừa thắng trường San\Ntrong trận đấu tập đấy!
+Dialogue: 0,0:12:17.28,0:12:19.28,Default,,0,0,0,,Yumeka học ở Saisho đúng không?
+Dialogue: 0,0:12:19.36,0:12:22.32,Default,,0,0,0,,Trường San năm ngoái lọt vào top 4 đấy.
+Dialogue: 0,0:12:22.41,0:12:24.83,Default,,0,0,0,,Mà vốn dĩ Saisho cũng đâu phải đội yếu.
+Dialogue: 0,0:12:24.91,0:12:26.29,Default,,0,0,0,,Cậu nghĩ là nhờ sức mạnh của Yumeka à?
+Dialogue: 0,0:12:26.37,0:12:31.25,Default,,0,0,0,,Biết đâu ở vòng loại giải Toàn quốc,\NSaisho lại là đối thủ lớn nhất của chúng ta đấy.
+Dialogue: 0,0:12:34.88,0:12:37.51,Default,,0,0,0,,Sao quản lý lại đi tập thể lực thế kia?
+Dialogue: 0,0:12:37.59,0:12:40.22,Default,,0,0,0,,Sắp đến Giải Đấu Năm Nhất rồi còn gì!
+Dialogue: 0,0:12:40.30,0:12:41.26,Default,,0,0,0,,Nhưng cậu có thi đấu đâu.
+Dialogue: 0,0:12:41.34,0:12:45.72,Default,,0,0,0,,{\an8}Tớ muốn xuất hiện thật xinh đẹp trước mặt\Nanh chàng đẹp trai đầu nấm chứ sao!
+Dialogue: 0,0:12:45.81,0:12:47.48,Default,,0,0,0,,Tưởng cậu quên cậu ta rồi chứ.
+Dialogue: 0,0:12:47.56,0:12:48.77,Default,,0,0,0,,Không đời nào!
+Dialogue: 0,0:12:48.85,0:12:52.44,Default,,0,0,0,,Các cậu tưởng tớ chịu khó dọn dẹp\Ncái phòng CLB bẩn thỉu này vì cái gì hả?
+Dialogue: 0,0:12:52.52,0:12:53.65,Default,,0,0,0,,Xin lỗi nhé.
+Dialogue: 0,0:12:53.73,0:12:57.90,Default,,0,0,0,,Mà này, nếu Yusa đụng độ một bạn năm nhất\Ncủa trường mình,
+Dialogue: 0,0:12:57.98,0:12:59.65,Default,,0,0,0,,thì cậu cổ vũ ai?
+Dialogue: 0,0:12:59.74,0:13:00.86,Default,,0,0,0,,Hả?
+Dialogue: 0,0:13:01.74,0:13:02.70,Default,,0,0,0,,Xin lỗi mọi người nhé.
+Dialogue: 0,0:13:02.78,0:13:03.62,Default,,0,0,0,,Đồ phản bội!
+Dialogue: 0,0:13:04.62,0:13:06.41,Default,,0,0,0,,Yusa nổi tiếng thật đấy.
+Dialogue: 0,0:13:06.49,0:13:10.79,Default,,0,0,0,,Nói thật thì, ứng viên sáng giá nhất cho chức vô địch\NGiải Đấu Năm Nhất chắc vẫn là Yusa thôi.
+Dialogue: 0,0:13:18.51,0:13:19.92,Default,,0,0,0,,Em vẫn còn non lắm.
+Dialogue: 0,0:13:20.67,0:13:22.43,Default,,0,0,0,,Cho em đấu thêm một trận nữa đi ạ!
+Dialogue: 0,0:13:25.01,0:13:27.14,Default,,0,0,0,,Em hiểu rõ rồi đúng không?
+Dialogue: 0,0:13:27.22,0:13:28.85,Default,,0,0,0,,Để vào được giải Toàn quốc,
+Dialogue: 0,0:13:28.93,0:13:31.06,Default,,0,0,0,,em buộc phải đánh bại anh hoặc Yusa.
+Dialogue: 0,0:13:33.48,0:13:36.23,Default,,0,0,0,,Nếu đến Giải Đấu Năm Nhất mà còn không vô địch nổi,
+Dialogue: 0,0:13:36.32,0:13:39.07,Default,,0,0,0,,thì đừng mơ đến chuyện dự giải Toàn quốc.
+Dialogue: 0,0:13:39.69,0:13:41.32,Default,,0,0,0,,Phải bước vào giải với tâm thế đó.
+Dialogue: 0,0:13:42.28,0:13:43.61,Default,,0,0,0,,Em biết ạ.
+Dialogue: 0,0:13:44.66,0:13:47.12,Default,,0,0,0,,Em hiểu rõ thực lực hiện tại của mình còn kém thế nào.
+Dialogue: 0,0:13:47.91,0:13:50.33,Default,,0,0,0,,Chính vì vậy em nhất định phải thắng.
+Dialogue: 0,0:13:51.50,0:13:52.54,Default,,0,0,0,,Kyo, vào thay anh đi.
+Dialogue: 0,0:13:52.62,0:13:54.83,Default,,0,0,0,,Ơ, nhưng em muốn đấu lại mà.
+Dialogue: 0,0:13:55.42,0:13:58.59,Default,,0,0,0,,Tập với bạn cùng khối năm nhất\Nsẽ có ích cho em hơn lúc này đấy.
+Dialogue: 0,0:14:00.55,0:14:03.59,Default,,0,0,0,,Tình hình đám năm nhất sao rồi?
+Dialogue: 0,0:14:03.68,0:14:06.10,Default,,0,0,0,,Người có cơ hội tiến sâu nhất vẫn là Taiki à?
+Dialogue: 0,0:14:06.18,0:14:09.01,Default,,0,0,0,,Xét về thực lực thì đúng vậy.
+Dialogue: 0,0:14:09.10,0:14:10.60,Default,,0,0,0,,Nghe giọng có vẻ còn lấn cấn nhỉ.
+Dialogue: 0,0:14:12.94,0:14:17.11,Default,,0,0,0,,Có khi tại cậu ta đấu với tớ nhiều quá nên lại thành dở.
+Dialogue: 0,0:14:17.19,0:14:21.11,Default,,0,0,0,,Nói tốt hay xấu thì cậu ta vẫn mang tâm thế kẻ thách thức.
+Dialogue: 0,0:14:21.69,0:14:26.12,Default,,0,0,0,,Cũng có thể coi tinh thần xông pha thẳng tiến ấy\Nlà điểm mạnh của Taiki,
+Dialogue: 0,0:14:27.12,0:14:32.62,Default,,0,0,0,,nhưng kẻ thách thức thường mặc định sẵn\Ntỷ lệ thua cao hơn người khác.
+Dialogue: 0,0:14:32.70,0:14:35.54,Default,,0,0,0,,Cậu ta chưa có được sự tự tin tuyệt đối rằng mình mạnh.
+Dialogue: 0,0:14:36.71,0:14:38.92,Default,,0,0,0,,Cậu biết truyện "Thỏ và Rùa" chứ?
+Dialogue: 0,0:14:39.00,0:14:39.84,Default,,0,0,0,,Hửm?
+Dialogue: 0,0:14:39.92,0:14:43.01,Default,,0,0,0,,Con thỏ tự mãn rồi thua cuộc trước con rùa ấy.
+Dialogue: 0,0:14:43.09,0:14:43.92,Default,,0,0,0,,À, sao cơ?
+Dialogue: 0,0:14:44.51,0:14:48.43,Default,,0,0,0,,Ở giải này, Taiki có thể là một chú rùa xuất sắc,
+Dialogue: 0,0:14:49.10,0:14:51.93,Default,,0,0,0,,nhưng trên đời này vẫn có những con thỏ\Nkhông bao giờ lười biếng.
+Dialogue: 0,0:14:52.02,0:14:54.39,Default,,0,0,0,,Ví dụ như tớ đây chẳng hạn.
+Dialogue: 0,0:14:57.06,0:14:59.32,Default,,0,0,0,,Muốn thắng được bọn tớ,
+Dialogue: 0,0:15:00.06,0:15:03.32,Default,,0,0,0,,cậu ta phải lột xác khỏi cái vỏ rùa\Nvà trở thành thứ gì đó khác.
+Dialogue: 0,0:15:08.49,0:15:12.08,Default,,0,0,0,,{\i1}May mà mình đã nhờ quay lại trận đấu tập.{\i0}
+Dialogue: 0,0:15:14.83,0:15:17.62,Default,,0,0,0,,{\i1}Nếu mình đánh bại được Yusa ở giải sắp tới,{\i0}
+Dialogue: 0,0:15:17.71,0:15:20.59,Default,,0,0,0,,{\i1}liệu mình có thể sánh ngang với mọi người không nhỉ?{\i0}
+Dialogue: 0,0:15:21.54,0:15:23.09,Default,,0,0,0,,CUỘC GỌI ĐẾN\NCHINATSU KANO
+Dialogue: 0,0:15:23.17,0:15:24.09,Default,,0,0,0,,Hả?!
+Dialogue: 0,0:15:27.18,0:15:29.51,Default,,0,0,0,,- A lô?\N- Em ngủ chưa thế?
+Dialogue: 0,0:15:29.60,0:15:31.10,Default,,0,0,0,,Chưa ạ, em tỉnh táo lắm!
+Dialogue: 0,0:15:32.60,0:15:34.89,Default,,0,0,0,,Chị nghe bảo ngày mai em thi đấu rồi.
+Dialogue: 0,0:15:34.98,0:15:36.18,Default,,0,0,0,,Vâng ạ.
+Dialogue: 0,0:15:36.68,0:15:38.60,Default,,0,0,0,,Chị muốn cổ vũ em một chút.
+Dialogue: 0,0:15:38.69,0:15:40.10,Default,,0,0,0,,Em cảm ơn chị ạ.
+Dialogue: 0,0:15:40.19,0:15:42.86,Default,,0,0,0,,Sao nào, em có tự tin thắng không?
+Dialogue: 0,0:15:46.65,0:15:47.86,Default,,0,0,0,,Có chứ ạ.
+Dialogue: 0,0:15:47.95,0:15:50.07,Default,,0,0,0,,Sao nghe hơi ngập ngừng thế?
+Dialogue: 0,0:15:50.16,0:15:51.62,Default,,0,0,0,,Làm gì có ạ!
+Dialogue: 0,0:15:54.58,0:15:55.62,Default,,0,0,0,,Taiki này.
+Dialogue: 0,0:15:55.70,0:15:57.54,Default,,0,0,0,,Em giơ tay ra phía trước đi.
+Dialogue: 0,0:15:59.50,0:16:00.58,Default,,0,0,0,,Vâng ạ.
+Dialogue: 0,0:16:00.67,0:16:02.80,Default,,0,0,0,,Giờ em áp tay lên tường nhé.
+Dialogue: 0,0:16:14.22,0:16:17.43,Default,,0,0,0,,Dạ... em đang áp tay rồi ạ.
+Dialogue: 0,0:16:17.52,0:16:18.89,Default,,0,0,0,,Được rồi đấy.
+Dialogue: 0,0:16:18.98,0:16:21.52,Default,,0,0,0,,Ơ? Vừa nãy là gì thế chị?
+Dialogue: 0,0:16:21.60,0:16:23.15,Default,,0,0,0,,Bọn mình đi ngủ thôi.
+Dialogue: 0,0:16:23.73,0:16:25.07,Default,,0,0,0,,Ngày mai cố lên nhé.
+Dialogue: 0,0:16:29.74,0:16:34.16,Default,,0,0,0,,{\i1}Vừa nãy chị ấy truyền sức mạnh cho mình\Nqua bức tường sao?{\i0}
+Dialogue: 0,0:16:38.96,0:16:42.29,Default,,0,0,0,,{\i1}Mình bắt đầu hiểu được cách suy nghĩ của chị Chinatsu rồi đấy.{\i0}
+Dialogue: 0,0:16:47.38,0:16:50.80,Default,,0,0,0,,{\an8}GIẢI CẦU LÔNG NAM NĂM NHẤT\NCẤP THPT TỈNH SAITAMA
+Dialogue: 0,0:16:50.88,0:16:54.30,Default,,0,0,0,,{\i1}Giải Toàn quốc mùa hè chỉ có hai suất đơn nam.{\i0}
+Dialogue: 0,0:16:55.43,0:17:01.06,Default,,0,0,0,,{\i1}Hai ứng viên sáng giá nhất hiện giờ là anh Haryu\Nvà Yusa của trường THPT Sazikawa.{\i0}
+Dialogue: 0,0:17:03.15,0:17:08.32,Default,,0,0,0,,{\i1}Muốn giành một trong hai suất đó, điều tối thiểu\Nmình phải làm được ở Giải Đấu Năm Nhất này{\i0}
+Dialogue: 0,0:17:08.90,0:17:10.15,Default,,0,0,0,,{\i1}là lên ngôi vô địch.{\i0}
+Dialogue: 0,0:17:11.40,0:17:13.41,Default,,0,0,0,,Trường Sazikawa kìa.
+Dialogue: 0,0:17:13.91,0:17:17.33,Default,,0,0,0,,Toàn năm nhất thôi mà tỏa áp lực ghê thật.
+Dialogue: 0,0:17:17.41,0:17:19.58,Default,,0,0,0,,Thể hình đúng là khác hẳn.
+Dialogue: 0,0:17:20.46,0:17:21.33,Default,,0,0,0,,{\i1}Ủa?{\i0}
+Dialogue: 0,0:17:21.92,0:17:23.12,Default,,0,0,0,,{\i1}Không thấy Yusa đâu cả?{\i0}
+Dialogue: 0,0:17:23.21,0:17:24.79,Default,,0,0,0,,- Này, nghe chưa!\N- Chuyện gì thế?
+Dialogue: 0,0:17:24.88,0:17:27.46,Default,,0,0,0,,{\an8}Yusa rút khỏi giải đấu rồi!
+Dialogue: 0,0:17:28.55,0:17:29.88,Default,,0,0,0,,Cái gì?!
+Dialogue: 0,0:17:29.96,0:17:33.51,Default,,0,0,0,,Nghe bảo đội hình chủ lực của Sazikawa\Nđi tập huấn ở nước ngoài rồi.
+Dialogue: 0,0:17:33.59,0:17:35.47,Default,,0,0,0,,Và bên năm nhất thì Yusa được chọn đi cùng.
+Dialogue: 0,0:17:36.35,0:17:38.47,Default,,0,0,0,,{\i1}Tập huấn nước ngoài sao...{\i0}
+Dialogue: 0,0:17:38.56,0:17:41.39,Default,,0,0,0,,Hẹn gặp lại nhé, Inomata.
+Dialogue: 0,0:17:42.56,0:17:45.23,Default,,0,0,0,,{\i1}Mình đã háo hức biết bao chỉ vì cậu ấy nhớ tên mình.{\i0}
+Dialogue: 0,0:17:45.31,0:17:50.49,Default,,0,0,0,,{\i1}Hóa ra chỉ có một mình mình\Nmong chờ được đấu với cậu ấy ở giải này...{\i0}
+Dialogue: 0,0:17:51.61,0:17:54.53,Default,,0,0,0,,{\i1}Mình chẳng là gì trong mắt cậu ấy cả.{\i0}
+Dialogue: 0,0:17:56.62,0:17:58.99,Default,,0,0,0,,Tập huấn nước ngoài cơ à?
+Dialogue: 0,0:17:59.08,0:18:01.54,Default,,0,0,0,,Taiki đã mong chờ trận này lắm đấy.
+Dialogue: 0,0:18:01.62,0:18:04.12,Default,,0,0,0,,Cậu ấy muốn đánh bại Yusa trong một trận chính thức mà.
+Dialogue: 0,0:18:04.71,0:18:06.96,Default,,0,0,0,,Nhưng nghĩ ngược lại thì thế này lại hay đấy chứ.
+Dialogue: 0,0:18:07.04,0:18:07.88,Default,,0,0,0,,Sao lại thế?
+Dialogue: 0,0:18:08.63,0:18:12.38,Default,,0,0,0,,Càng không còn lý do gì để thua nữa,\Nngoài vô địch ra thì không thể khác được.
+Dialogue: 0,0:18:12.47,0:18:14.51,Default,,0,0,0,,Đừng dồn áp lực lên đàn em thế chứ.
+Dialogue: 0,0:18:14.59,0:18:16.68,Default,,0,0,0,,Hai anh đang nói chuyện gì thế?
+Dialogue: 0,0:18:16.76,0:18:19.22,Default,,0,0,0,,Đang bàn xem con rùa sẽ làm gì
+Dialogue: 0,0:18:19.31,0:18:20.97,Default,,0,0,0,,sau khi con thỏ lên máy bay đi mất rồi.
+Dialogue: 0,0:18:21.06,0:18:21.89,Default,,0,0,0,,- Hả?\N- Gì cơ?
+Dialogue: 0,0:18:23.06,0:18:27.65,Default,,0,0,0,,Thứ Taiki cần là sự tự tin đủ để\Nkhiến đối thủ phải dè chừng.
+Dialogue: 0,0:18:28.69,0:18:33.70,Default,,0,0,0,,Thay vì nghĩ "muốn thắng", cậu ta phải nghĩ rằng\Nmình không được phép thua.
+Dialogue: 0,0:18:34.86,0:18:39.16,Default,,0,0,0,,Áp lực ở mức độ đó sẽ giúp cậu ta\Nmạnh lên nữa trong tương lai.
+Dialogue: 0,0:18:39.24,0:18:42.54,Default,,0,0,0,,Cũng giống chuyện yêu đương thôi.
+Dialogue: 0,0:18:42.62,0:18:45.29,Default,,0,0,0,,Khi đã hẹn hò rồi thì cần tự tin hơn hẳn lúc trước chứ sao.
+Dialogue: 0,0:18:45.87,0:18:47.54,Default,,0,0,0,,Cậu ta đang ở đúng giai đoạn đó đấy.
+Dialogue: 0,0:18:47.63,0:18:49.04,Default,,0,0,0,,Ý cậu là sao?
+Dialogue: 0,0:18:49.80,0:18:51.63,Default,,0,0,0,,{\i1}Em đã từng đánh bại Yusa một lần rồi.{\i0}
+Dialogue: 0,0:18:53.13,0:18:56.55,Default,,0,0,0,,{\i1}Đừng mãi làm kẻ thách thức nữa, Taiki.{\i0}
+Dialogue: 0,0:18:59.64,0:19:02.64,Default,,0,0,0,,Tớ cứ tưởng Yusa sẽ vô địch giải này chứ.
+Dialogue: 0,0:19:02.72,0:19:04.77,Default,,0,0,0,,Thế còn ứng viên nào khác không?
+Dialogue: 0,0:19:04.85,0:19:06.06,Default,,0,0,0,,Bên Sazikawa vẫn còn...
+Dialogue: 0,0:19:06.14,0:19:10.57,Default,,0,0,0,,Người ta đang đồn giải này cậu sẽ vô địch đấy,
+Dialogue: 0,0:19:10.65,0:19:11.98,Default,,0,0,0,,Mochizuki.
+Dialogue: 0,0:19:14.24,0:19:17.49,Default,,0,0,0,,Thật sao? Nghe vui phết đấy.
+Dialogue: 0,0:19:18.28,0:19:22.58,Default,,0,0,0,,Phải chứng tỏ bản thân để thiên hạ đừng nói\NSazikawa không có Yusa là phế vật chứ.
+Dialogue: 0,0:19:24.33,0:19:26.08,Default,,0,0,0,,Này, xử lý cô ấy sao đây?
+Dialogue: 0,0:19:26.16,0:19:28.08,Default,,0,0,0,,Kệ cậu ấy đi.
+Dialogue: 0,0:19:29.08,0:19:33.50,Default,,0,0,0,,Anh chàng đầu nấm... à nhầm, Yusa ơi, sao anh lại bỏ đi thế?!
+Dialogue: 0,0:19:33.59,0:19:35.55,Default,,0,0,0,,Cậu làm quá lên rồi đấy.
+Dialogue: 0,0:19:35.63,0:19:39.97,Default,,0,0,0,,{\an8}Hôm qua tớ đã đi mát-xa lẫn tập giãn cơ kỹ càng\Nchỉ để chờ ngày hôm nay cơ mà!
+Dialogue: 0,0:19:40.05,0:19:41.47,Default,,0,0,0,,Cậu nói cứ như vận động viên ấy.
+Dialogue: 0,0:19:41.56,0:19:43.64,Default,,0,0,0,,Tớ cứ tưởng cuối cùng cũng được gặp lại anh ấy rồi!
+Dialogue: 0,0:19:43.72,0:19:47.19,Default,,0,0,0,,Nhưng đi tập huấn nước ngoài nghe ngầu thật đấy!
+Dialogue: 0,0:19:47.27,0:19:51.32,Default,,0,0,0,,Vậy giờ cậu có thể toàn tâm cổ vũ cho bọn tớ rồi nhé.
+Dialogue: 0,0:19:51.40,0:19:53.94,Default,,0,0,0,,Thì ngay từ đầu tớ vẫn định thế mà.
+Dialogue: 0,0:19:54.03,0:19:57.70,Default,,0,0,0,,Xem ra giải này Mochizuki vô địch chắc rồi.
+Dialogue: 0,0:19:57.78,0:19:59.95,Default,,0,0,0,,Ai cũng đang đoán người vô địch nhỉ.
+Dialogue: 0,0:20:00.03,0:20:05.20,Default,,0,0,0,,Đủ thấy Yusa áp đảo cỡ nào trong lứa năm nhất rồi đấy.
+Dialogue: 0,0:20:05.79,0:20:08.46,Default,,0,0,0,,Kyo nghĩ ai sẽ vô địch?
+Dialogue: 0,0:20:10.04,0:20:12.67,Default,,0,0,0,,Cậu hỏi thật tớ câu đó à?
+Dialogue: 0,0:20:15.26,0:20:17.22,Default,,0,0,0,,Dù gì tớ cũng tham gia giải này đấy nhé.
+Dialogue: 0,0:20:17.30,0:20:18.59,Default,,0,0,0,,- Không, ý tớ không phải...\N- Kyo ơi.
+Dialogue: 0,0:20:18.68,0:20:19.51,Default,,0,0,0,,Tớ ra ngay.
+Dialogue: 0,0:20:24.31,0:20:25.97,Default,,0,0,0,,Ý tớ không phải vậy đâu mà!
+Dialogue: 0,0:20:27.35,0:20:28.98,Default,,0,0,0,,Bệnh của cô ấy nặng hơn rồi kìa!
+Dialogue: 0,0:20:37.15,0:20:39.07,Default,,0,0,0,,VÒNG HAI
+Dialogue: 0,0:20:51.46,0:20:52.96,Default,,0,0,0,,- Cảm ơn vì trận đấu.\N- Cảm ơn vì trận đấu.
+Dialogue: 0,0:20:57.26,0:20:59.47,Default,,0,0,0,,{\i1}Trận vừa rồi mình có nhiều pha giằng co thừa quá.{\i0}
+Dialogue: 0,0:20:59.55,0:21:01.51,Default,,0,0,0,,{\i1}Phải đánh nhiều pha dọc biên dứt khoát hơn...{\i0}
+Dialogue: 0,0:21:01.59,0:21:03.64,Default,,0,0,0,,- {\i1}Nếu muốn đấu với Yusa...{\i0}\N- Taiki?
+Dialogue: 0,0:21:05.30,0:21:06.47,Default,,0,0,0,,Kishi!
+Dialogue: 0,0:21:06.56,0:21:08.31,Default,,0,0,0,,Đúng là cậu thật rồi.
+Dialogue: 0,0:21:08.39,0:21:09.23,Default,,0,0,0,,Ý cậu là sao?
+Dialogue: 0,0:21:09.31,0:21:11.23,Default,,0,0,0,,Tớ vừa xem trận đấu của cậu xong.
+Dialogue: 0,0:21:11.31,0:21:14.48,Default,,0,0,0,,Thú thật, cậu mạnh lên nhiều quá làm tớ thấy lo đấy.
+Dialogue: 0,0:21:15.98,0:21:17.48,Default,,0,0,0,,Tớ sẽ còn mạnh hơn nữa.
+Dialogue: 0,0:21:18.19,0:21:21.49,Default,,0,0,0,,{\i1}Vì tớ có một người muốn noi theo mà.{\i0}
+Dialogue: 0,0:21:23.32,0:21:26.70,Default,,0,0,0,,Tớ lúc nào cũng bị anh Haryu hành cho tơi bời.
+Dialogue: 0,0:21:26.78,0:21:28.83,Default,,0,0,0,,Phải đạt tới trình độ đủ sức\Nđứng vững đối đầu với anh ấy mới được.
+Dialogue: 0,0:21:28.91,0:21:32.29,Default,,0,0,0,,Dù sao mục tiêu của tớ là tiến vào giải Toàn quốc mà!
+Dialogue: 0,0:21:35.00,0:21:37.17,Default,,0,0,0,,À, xin thất lễ.
+Dialogue: 0,0:21:37.92,0:21:43.18,Default,,0,0,0,,Thời buổi này hiếm thấy ai dám nói thẳng\Nmục tiêu của mình ra như thế đấy.
+Dialogue: 0,0:21:43.26,0:21:45.18,Default,,0,0,0,,Khoan đã, cậu là...
+Dialogue: 0,0:21:45.76,0:21:48.18,Default,,0,0,0,,Cậu là người từng thắng Yusa\Ntrong trận đấu tập đúng không?
+Dialogue: 0,0:21:49.22,0:21:52.31,Default,,0,0,0,,Lúc đấu với cậu là do Yusa phải đánh liên tiếp nhiều trận rồi.
+Dialogue: 0,0:21:55.40,0:21:57.52,Default,,0,0,0,,Cậu không muốn tiến vào giải Toàn quốc sao?
+Dialogue: 0,0:21:57.61,0:22:00.82,Default,,0,0,0,,Tớ đâu dám mơ cao xa đến thế.
+Dialogue: 0,0:22:00.90,0:22:02.90,Default,,0,0,0,,Tớ chơi cầu lông chỉ vì thích thôi.
+Dialogue: 0,0:22:03.53,0:22:07.91,Default,,0,0,0,,Thực ra tớ còn thấy Yusa vắng mặt ở giải này\Nlà một vận may nữa cơ.
+Dialogue: 0,0:22:07.99,0:22:12.08,Default,,0,0,0,,Vì có cậu ta ở đây thì tớ chẳng có cửa vô địch đâu.
+Dialogue: 0,0:22:16.84,0:22:18.42,Default,,0,0,0,,{\i1}"Vận may" ư?{\i0}
+Dialogue: 0,0:22:19.30,0:22:23.42,Default,,0,0,0,,{\i1}Thứ may mắn kiểu đó thì có ý nghĩa gì chứ?!{\i0}
+Dialogue: 0,0:23:48.88,0:23:53.89,Default,,0,0,0,,{\an8}Phụ đề Việt ngữ: Amtia(NOFACE)

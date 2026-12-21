@@ -1,0 +1,877 @@
+﻿[Script Info]
+Title: Vietnamese Fansub (VietSub by Amtia(NOFACE))
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Mask,Segoe UI,20,&H000F0B0B,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Default,Segoe UI,20,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1.4,0.6,5,48,48,20,1
+Style: Italics,Segoe UI,20,&H00F2F2F2,&H000000FF,&H00000000,&H80000000,-1,-1,0,0,100,100,0,0,1,1.4,0.6,5,48,48,20,1
+Style: TopBox,Segoe UI,20,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1.4,0.6,5,54,54,20,1
+Style: Preview,Segoe UI,20,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1.8,0.8,2,24,24,18,1
+Style: Credits,Segoe UI,18,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1.6,0.6,8,20,20,14,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.75,0:00:10.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:00:03.75,0:00:10.25,Default,TAN,0,0,0,,{\pos(320,307)}"Suy cho cùng, chiến thắng trong trận chiến\Nthuộc về những ai kiên quyết chiến đấu."
+Dialogue: 0,0:00:11.00,0:00:13.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:00:11.00,0:00:13.25,Default,TAN,0,0,0,,{\pos(320,307)}Lev Nikolayevich Tolstoy.
+Dialogue: 0,0:00:14.25,0:00:15.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:00:14.25,0:00:15.75,Default,UME,0,0,0,,{\pos(320,307)}Cậu định đắc ý chuyện này tới bao giờ nữa?
+Dialogue: 0,0:00:16.25,0:00:19.00,Mask,MASK_TOP,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 46 28 l 594 28 594 84 46 84
+Dialogue: 1,0:00:16.25,0:00:19.00,TopBox,UME,0,0,0,,{\pos(320,56)}Chỉ thoát lớp học phụ đạo thôi\Nmà làm quá lên thế.
+Dialogue: 0,0:00:23.25,0:00:24.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:00:23.25,0:00:24.25,Default,TAN,0,0,0,,{\pos(320,307)}Cái gì?
+Dialogue: 0,0:00:24.30,0:00:29.50,Mask,MASK_TOP,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 46 28 l 594 28 594 84 46 84
+Dialogue: 1,0:00:24.30,0:00:29.50,TopBox,TAN,0,0,0,,{\pos(320,56)}Thôi, cậu làm sao hiểu nổi\Ncảm giác đó chứ.
+Dialogue: 0,0:00:30.00,0:00:34.25,Mask,MASK_TOP,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 46 28 l 594 28 594 84 46 84
+Dialogue: 1,0:00:30.00,0:00:34.25,TopBox,UME,0,0,0,,{\pos(320,56)}Ừ, tớ thật sự không hiểu nổi đâu.
+Dialogue: 0,0:00:38.50,0:00:41.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:00:38.50,0:00:41.25,Default,UME,0,0,0,,{\pos(320,307)}Cậu nói đúng đấy.\NTớ cũng chẳng hiểu nổi. Xin lỗi nhé.
+Dialogue: 0,0:00:45.50,0:00:48.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:00:45.50,0:00:48.25,Default,UME,0,0,0,,{\pos(320,307)}Thôi, ít ra giờ cậu cũng có thể\Ntận hưởng kỳ nghỉ hè
+Dialogue: 0,0:00:48.25,0:00:50.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:00:48.25,0:00:50.00,Default,UME,0,0,0,,{\pos(320,307)}mà chẳng phải bận tâm gì trên đời nữa!
+Dialogue: 0,0:00:50.25,0:00:51.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:00:50.25,0:00:51.75,Default,TAN/KOMARO,0,0,0,,{\pos(320,307)}- Đúng thật.\N- Ừ nhỉ.
+Dialogue: 0,0:00:52.25,0:00:55.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:00:52.25,0:00:55.25,Default,TAN,0,0,0,,{\pos(320,307)}Vậy hai cậu có kế hoạch gì\Ncho kỳ nghỉ hè chưa?
+Dialogue: 0,0:00:55.50,0:00:57.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:00:55.50,0:00:57.25,Default,UME,0,0,0,,{\pos(320,307)}À, để xem nào...
+Dialogue: 0,0:00:57.75,0:01:00.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:00:57.75,0:01:00.50,Default,UME,0,0,0,,{\pos(320,307)}Tớ muốn tranh thủ đọc hết đống tiểu thuyết\Nmình tích trữ từ trước tới giờ.
+Dialogue: 0,0:01:00.50,0:01:03.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:01:00.50,0:01:03.25,Default,TAN,0,0,0,,{\pos(320,307)}Chà, đúng là mọt sách.\NCòn cậu thì sao, Komaro?
+Dialogue: 0,0:01:14.50,0:01:16.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:01:14.50,0:01:16.75,Default,UME,0,0,0,,{\pos(320,307)}Còn cậu thì sao? Có kế hoạch gì chưa?
+Dialogue: 0,0:01:17.00,0:01:19.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:01:17.00,0:01:19.25,Default,TAN,0,0,0,,{\pos(320,307)}Tất nhiên là có rồi! Đừng có đùa!
+Dialogue: 0,0:01:21.75,0:01:25.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:01:21.75,0:01:25.25,Default,TAN,0,0,0,,{\pos(320,307)}Chuyện là thế này,\Nmột người theo dõi đã tặng tớ thứ này đấy.
+Dialogue: 0,0:01:25.25,0:01:28.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:01:25.25,0:01:28.75,Default,TAN,0,0,0,,{\pos(320,307)}Một chuyến nghỉ miễn phí ở biệt thự nghỉ dưỡng!\NTuyệt cú mèo không?!
+Dialogue: 0,0:01:29.00,0:01:31.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:01:29.00,0:01:31.50,Default,TAN,0,0,0,,{\pos(320,307)}Tớ chỉ muốn khoe chuyện này thôi!
+Dialogue: 0,0:01:31.75,0:01:35.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:01:31.75,0:01:35.75,Default,TAN,0,0,0,,{\pos(320,307)}Mà dù sao thì, chỗ này chứa được\Nnhiều người lắm đấy.
+Dialogue: 0,0:01:36.75,0:01:40.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:01:36.75,0:01:40.25,Default,TAN,0,0,0,,{\pos(320,307)}Nên tớ đang phân vân không biết\Nnên đi một mình hay là...
+Dialogue: 0,0:01:40.50,0:01:41.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:01:40.50,0:01:41.50,Default,UME,0,0,0,,{\pos(320,307)}Ra vậy.
+Dialogue: 0,0:01:41.75,0:01:44.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:01:41.75,0:01:44.75,Default,UME/TAN,0,0,0,,{\pos(320,307)}- Ồ, thế nếu được thì tớ đi cùng nhé.\N- Cái gì?!
+Dialogue: 0,0:01:45.00,0:01:47.80,Mask,MASK_TOP,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 46 28 l 594 28 594 84 46 84
+Dialogue: 1,0:01:45.00,0:01:47.80,TopBox,TAN,0,0,0,,{\pos(320,56)}Tớ còn chẳng hề nghĩ tới chuyện mời cậu đâu nhé!
+Dialogue: 0,0:01:48.00,0:01:51.60,Mask,MASK_TOP,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 46 28 l 594 28 594 84 46 84
+Dialogue: 1,0:01:48.00,0:01:51.60,TopBox,TAN,0,0,0,,{\pos(320,56)}Nhưng nếu cậu cứ năn nỉ thì cũng đành!\NCho cậu đi cùng cũng được.
+Dialogue: 0,0:01:51.70,0:01:52.75,Mask,MASK_TOP,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 46 28 l 594 28 594 84 46 84
+Dialogue: 1,0:01:51.70,0:01:52.75,TopBox,UME/KOMARO,0,0,0,,{\pos(320,56)}- Được rồi, được rồi.\N- Ừ, ừ.
+Dialogue: 0,0:01:52.75,0:01:55.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:01:52.75,0:01:55.25,Default,UME,0,0,0,,{\pos(320,307)}Còn cậu thì sao, Michinoku?
+Dialogue: 0,0:01:56.00,0:01:58.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:01:56.00,0:01:58.25,Default,KOMARO,0,0,0,,{\pos(320,307)}Nhưng mà...
+Dialogue: 0,0:01:58.50,0:02:01.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:01:58.50,0:02:01.75,Default,UME,0,0,0,,{\pos(320,307)}Chắc cậu vẫn còn nhiều ngày khác\Nđể đi làm thêm mà.
+Dialogue: 0,0:02:02.00,0:02:04.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:02:02.00,0:02:04.25,Default,TAN,0,0,0,,{\pos(320,307)}Ở đó cũng có nhiều phòng lắm.
+Dialogue: 0,0:02:04.25,0:02:07.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:02:04.25,0:02:07.50,Default,TAN,0,0,0,,{\pos(320,307)}Chứa được tận mười,\Nkhông, hai mươi Komaro ngon ơ luôn.
+Dialogue: 0,0:02:07.50,0:02:09.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:02:07.50,0:02:09.50,Default,TAN,0,0,0,,{\pos(320,307)}Tụi mình được bao trọn cả căn nhà luôn đấy!
+Dialogue: 0,0:02:13.00,0:02:14.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:02:13.00,0:02:14.50,Default,TAN,0,0,0,,{\pos(320,307)}Triển thôi nào!
+Dialogue: 0,0:02:14.50,0:02:16.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:02:14.50,0:02:16.50,Default,UME,0,0,0,,{\pos(320,307)}Ngại quá vì được đi ké miễn phí,\Nnhưng cảm ơn cậu nhé!
+Dialogue: 0,0:02:18.00,0:02:21.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:02:18.00,0:02:21.50,Italics,HISAKO,0,0,0,,{\pos(320,307)}Chị... Chị cũng muốn đi nữa!
+Dialogue: 0,0:02:21.50,0:02:24.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:02:21.50,0:02:24.00,Default,TAN/HISAKO,0,0,0,,{\pos(320,307)}- Đội Tan-Tan lên đường thôi!\N- Cái bầu không khí này...
+Dialogue: 0,0:02:24.00,0:02:27.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:02:24.00,0:02:27.00,Default,HISAKO/KOMARO,0,0,0,,{\pos(320,307)}- Là đàn chị, mình không nên chen vào.\N- Tớ háo hức đi xem hải sâm quá.
+Dialogue: 0,0:02:27.00,0:02:32.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:02:27.00,0:02:32.50,Italics,HISAKO,0,0,0,,{\pos(320,307)}Giá như mình rủ Mizunoe và mọi người\Nđi du lịch từ sớm hơn thì tốt biết mấy.
+Dialogue: 0,0:02:36.50,0:02:38.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:02:36.50,0:02:38.50,Default,TAN,0,0,0,,{\pos(320,307)}À, nhưng chỗ đó vẫn còn rộng lắm,\Nthêm người vẫn dư sức.
+Dialogue: 0,0:02:38.50,0:02:40.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:02:38.50,0:02:40.25,Default,TAN,0,0,0,,{\pos(320,307)}Hay là tụi mình...
+Dialogue: 0,0:02:40.25,0:02:41.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:02:40.25,0:02:41.00,Default,HISAKO,0,0,0,,{\pos(320,307)}Ực.
+Dialogue: 0,0:02:41.00,0:02:43.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:02:41.00,0:02:43.25,Default,TAN,0,0,0,,{\pos(320,307)}...rủ cả Arisu đi cùng nhé?
+Dialogue: 0,0:02:43.25,0:02:44.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:02:43.25,0:02:44.25,Italics,HISAKO,0,0,0,,{\pos(320,307)}Hả?!
+Dialogue: 0,0:02:44.50,0:02:47.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:02:44.50,0:02:47.50,Default,TAN,0,0,0,,{\pos(320,307)}Chị ấy mê mấy vụ kiểu này lắm,\Nchắc chắn sẽ hào hứng ngay thôi!
+Dialogue: 0,0:02:47.75,0:02:48.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:02:47.75,0:02:48.75,Default,KOMARO,0,0,0,,{\pos(320,307)}Đúng thật.
+Dialogue: 0,0:02:49.25,0:02:50.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:02:49.25,0:02:50.50,Italics,HISAKO,0,0,0,,{\pos(320,307)}Ôi trời ơi...
+Dialogue: 0,0:02:50.75,0:02:53.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:02:50.75,0:02:53.50,Italics,HISAKO,0,0,0,,{\pos(320,307)}Thôi đành chịu vậy.\NLỗi tại mình cả thôi.
+Dialogue: 0,0:02:53.50,0:02:56.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:02:53.50,0:02:56.00,Italics,HISAKO,0,0,0,,{\pos(320,307)}Mình lớn hơn các em ấy,\Nlại còn phải học phụ đạo nữa.
+Dialogue: 0,0:02:56.25,0:02:58.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:02:56.25,0:02:58.00,Default,UME,0,0,0,,{\pos(320,307)}Thế nếu vậy thì,
+Dialogue: 0,0:02:58.25,0:03:00.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:02:58.25,0:03:00.50,Default,UME,0,0,0,,{\pos(320,307)}tụi mình phải mời cả chị Hội trưởng nữa chứ!
+Dialogue: 0,0:03:03.25,0:03:05.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:03:03.25,0:03:05.75,Default,UME,0,0,0,,{\pos(320,307)}Dù sao thiếu chị Hội trưởng\Nthì đâu có bắt đầu được,
+Dialogue: 0,0:03:05.75,0:03:08.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:03:05.75,0:03:08.00,Default,UME,0,0,0,,{\pos(320,307)}vừa là đồng đội vừa là người dẫn đoàn nữa.
+Dialogue: 0,0:03:08.00,0:03:09.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:03:08.00,0:03:09.25,Default,KOMARO,0,0,0,,{\pos(320,307)}Tớ cũng đồng ý.
+Dialogue: 0,0:03:09.25,0:03:12.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:03:09.25,0:03:12.00,Default,TAN,0,0,0,,{\pos(320,307)}À, nhưng Hội trưởng bận rộn lắm mà, đúng không?
+Dialogue: 0,0:03:13.25,0:03:14.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:03:13.25,0:03:14.50,Default,UME,0,0,0,,{\pos(320,307)}Cũng đúng nhỉ.
+Dialogue: 0,0:03:14.50,0:03:16.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:03:14.50,0:03:16.75,Default,UME,0,0,0,,{\pos(320,307)}Chị ấy có nhiều bạn lắm,\Nnên chắc kín lịch cả rồi.
+Dialogue: 0,0:03:16.75,0:03:18.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:03:16.75,0:03:18.25,Italics,HISAKO,0,0,0,,{\pos(320,307)}Không hề có đâu!
+Dialogue: 0,0:03:18.25,0:03:19.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:03:18.25,0:03:19.50,Default,KOMARO,0,0,0,,{\pos(320,307)}Tiếc thật đấy.
+Dialogue: 0,0:03:19.50,0:03:21.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:03:19.50,0:03:21.75,Default,KOMARO,0,0,0,,{\pos(320,307)}Chị ấy lúc nào cũng tất bật ngược xuôi mà.
+Dialogue: 0,0:03:22.00,0:03:23.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:03:22.00,0:03:23.25,Italics,HISAKO,0,0,0,,{\pos(320,307)}Chị vẫn chưa có lịch gì hết mà!
+Dialogue: 0,0:03:23.25,0:03:25.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:03:23.25,0:03:25.75,Default,ARISU,0,0,0,,{\pos(320,307)}Trời ạ, càng lúc càng quá đà rồi đấy.
+Dialogue: 0,0:03:27.25,0:03:29.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:03:27.25,0:03:29.25,Default,ARISU,0,0,0,,{\pos(320,307)}Hai chị cũng sẽ tham gia đấy!
+Dialogue: 0,0:03:29.25,0:03:31.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:03:29.25,0:03:31.75,Default,UME,0,0,0,,{\pos(320,307)}Hả? Chị Hội trưởng với chị Terui sao?
+Dialogue: 0,0:03:32.00,0:03:34.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:03:32.00,0:03:34.50,Default,TAN,0,0,0,,{\pos(320,307)}Gì thế? Hai người đứng nghe lén à?
+Dialogue: 0,0:03:34.50,0:03:36.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:03:34.50,0:03:36.50,Default,ARISU,0,0,0,,{\pos(320,307)}Tất nhiên rồi.
+Dialogue: 0,0:03:36.75,0:03:39.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:03:36.75,0:03:39.50,Default,UME,0,0,0,,{\pos(320,307)}Sao chị Hội trưởng lại nằm dài dưới sàn thế kia?
+Dialogue: 0,0:03:44.00,0:03:46.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:03:44.00,0:03:46.00,Default,NARRATOR,0,0,0,,{\pos(320,307)}Thế là chuyến đi biển mùa hè\Ncùng cả hội chính thức chốt kèo.
+Dialogue: 0,0:03:46.25,0:03:50.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:03:46.25,0:03:50.25,Default,HIRATSUKA,0,0,0,,{\pos(320,307)}Trời ơi, nóng kinh khủng.\NGiờ mà được đi biển thì tuyệt biết mấy.
+Dialogue: 0,0:03:50.25,0:03:52.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:03:50.25,0:03:52.75,Default,HIRATSUKA,0,0,0,,{\pos(320,307)}Phải làm vài ly mới chịu nổi cái nóng này.
+Dialogue: 0,0:03:52.75,0:03:54.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:03:52.75,0:03:54.25,Default,STUDENTS,0,0,0,,{\pos(320,307)}Cô Hiratsuka?!
+Dialogue: 0,0:03:54.50,0:03:56.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:03:54.50,0:03:56.00,Default,HIRATSUKA,0,0,0,,{\pos(320,307)}Nóng quá đi!
+Dialogue: 0,0:03:58.00,0:04:00.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:03:58.00,0:04:00.25,Default,AINA,0,0,0,,{\pos(320,307)}Bộ này thì sao?
+Dialogue: 0,0:04:01.00,0:04:02.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:01.00,0:04:02.50,Default,SETSU,0,0,0,,{\pos(320,307)}Không được, phải khoe vòng một thêm chút nữa.
+Dialogue: 0,0:04:02.75,0:04:04.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:02.75,0:04:04.75,Default,AINA,0,0,0,,{\pos(320,307)}Thế còn bộ này thì sao?
+Dialogue: 0,0:04:04.75,0:04:06.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:04.75,0:04:06.75,Default,SETSU,0,0,0,,{\pos(320,307)}Đỉnh đấy. Chắc chắn sẽ khiến cậu ta đứng hình.
+Dialogue: 0,0:04:07.00,0:04:09.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:07.00,0:04:09.00,Default,SETSU,0,0,0,,{\pos(320,307)}Kể cả cậu ta có hơi sốc\Nthì cũng chẳng sao đâu.
+Dialogue: 0,0:04:09.00,0:04:10.40,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:09.00,0:04:10.40,Default,SETSU,0,0,0,,{\pos(320,307)}Cậu ta cũng chỉ là con trai cấp ba thôi mà!
+Dialogue: 0,0:04:10.50,0:04:11.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:10.50,0:04:11.75,Default,HISAKO,0,0,0,,{\pos(320,307)}Nhưng còn bộ này thì sao?
+Dialogue: 0,0:04:12.00,0:04:13.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:12.00,0:04:13.50,Default,SETSU,0,0,0,,{\pos(320,307)}Quá hoàn hảo luôn!
+Dialogue: 0,0:04:13.75,0:04:14.80,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:13.75,0:04:14.80,Default,AINA,0,0,0,,{\pos(320,307)}Chơi lớn tới bến luôn à?!
+Dialogue: 0,0:04:15.00,0:04:17.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:15.00,0:04:17.25,Default,SETSU,0,0,0,,{\pos(320,307)}Quy luật nó là thế mà.\NĐã dồn lực tấn công thì phòng thủ phải hở thôi.
+Dialogue: 0,0:04:17.75,0:04:20.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:17.75,0:04:20.75,Default,AINA,0,0,0,,{\pos(320,307)}À, này.\NBộ này thế nào hả Hisako?
+Dialogue: 0,0:04:24.50,0:04:25.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:24.50,0:04:25.50,Default,AINA,0,0,0,,{\pos(320,307)}Hả?
+Dialogue: 0,0:04:25.75,0:04:28.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:25.75,0:04:28.00,Default,SETSU,0,0,0,,{\pos(320,307)}Tớ đã cất công tới tận đây để chỉ giáo\Ncho cô nàng nghiêm túc Hisako,
+Dialogue: 0,0:04:28.00,0:04:30.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:28.00,0:04:30.50,Default,SETSU,0,0,0,,{\pos(320,307)}vì nghe bảo cậu đang nhắm tới một chàng trai mà.
+Dialogue: 0,0:04:30.50,0:04:33.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:30.50,0:04:33.50,Default,AINA/SETSU,0,0,0,,{\pos(320,307)}- Đúng không?\N- Tớ là dân chuyên nghiệp, cứ giao cho tớ.
+Dialogue: 0,0:04:33.50,0:04:35.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:33.50,0:04:35.50,Default,HISAKO,0,0,0,,{\pos(320,307)}Hai cậu hiểu nhầm hết cả rồi!
+Dialogue: 0,0:04:38.00,0:04:39.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:38.00,0:04:39.75,Default,AINA,0,0,0,,{\pos(320,307)}Cậu lúc nào cũng làm quá lên\Nchỉ vì mấy dòng tin nhắn bé xíu.
+Dialogue: 0,0:04:39.75,0:04:42.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:39.75,0:04:42.75,Default,SETSU,0,0,0,,{\pos(320,307)}Ai nhìn vào mà chẳng biết\Nchuyện này liên quan tới con trai.
+Dialogue: 0,0:04:42.75,0:04:45.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:42.75,0:04:45.00,Default,HISAKO,0,0,0,,{\pos(320,307)}Không phải thế thật mà!
+Dialogue: 0,0:04:45.00,0:04:48.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:45.00,0:04:48.50,Default,SETSU,0,0,0,,{\pos(320,307)}Chà, tớ bất ngờ khi thấy cậu\Nmê mệt người ta đến thế đấy.
+Dialogue: 0,0:04:48.50,0:04:49.85,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:48.50,0:04:49.85,Default,AINA,0,0,0,,{\pos(320,307)}Tò mò không biết cậu ấy là kiểu con trai nào nhỉ.
+Dialogue: 0,0:04:50.00,0:04:51.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:50.00,0:04:51.75,Default,HISAKO,0,0,0,,{\pos(320,307)}Đã bảo không phải vậy mà.
+Dialogue: 0,0:04:51.75,0:04:54.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:51.75,0:04:54.50,Default,HISAKO,0,0,0,,{\pos(320,307)}Tớ chỉ đi du lịch cùng các thành viên\NHội học sinh thôi.
+Dialogue: 0,0:04:54.50,0:04:56.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:54.50,0:04:56.25,Default,SETSU,0,0,0,,{\pos(320,307)}Ồ, là cậu kia à?
+Dialogue: 0,0:04:56.75,0:04:57.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:56.75,0:04:57.50,Default,AINA,0,0,0,,{\pos(320,307)}Ohara bên CLB bóng đá sao?
+Dialogue: 0,0:04:57.50,0:04:59.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:57.50,0:04:59.25,Default,HISAKO,0,0,0,,{\pos(320,307)}Không phải!
+Dialogue: 0,0:04:59.25,0:05:02.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:04:59.25,0:05:02.25,Default,HISAKO,0,0,0,,{\pos(320,307)}Cậu ấy đứng đắn hơn nhiều!\NChẳng giống tên kia chút nào!
+Dialogue: 0,0:05:02.25,0:05:03.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:05:02.25,0:05:03.50,Default,AINA,0,0,0,,{\pos(320,307)}À, ra thế, ra thế.
+Dialogue: 0,0:05:03.75,0:05:06.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:05:03.75,0:05:06.75,Default,SETSU,0,0,0,,{\pos(320,307)}Vậy chắc là kiểu mọt sách còn zin rồi nhỉ?
+Dialogue: 0,0:05:07.50,0:05:10.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:05:07.50,0:05:10.00,Default,SETSU,0,0,0,,{\pos(320,307)}Chuẩn luôn, nhìn mặt cậu là lộ hết rồi.
+Dialogue: 0,0:05:10.00,0:05:11.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:05:10.00,0:05:11.75,Default,HISAKO,0,0,0,,{\pos(320,307)}Chết tiệt! Bị lừa rồi.
+Dialogue: 0,0:05:16.75,0:05:18.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:05:16.75,0:05:18.00,Default,HISAKO,0,0,0,,{\pos(320,307)}Tớ không nói đâu.
+Dialogue: 0,0:05:18.00,0:05:19.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:05:18.00,0:05:19.25,Default,SETSU,0,0,0,,{\pos(320,307)}Rồi, rồi.
+Dialogue: 0,0:05:24.25,0:05:26.50,Mask,MASK_TOP,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 46 28 l 594 28 594 84 46 84
+Dialogue: 1,0:05:24.25,0:05:26.50,TopBox,SETSU,0,0,0,,{\pos(320,56)}Yeah! Tớ vừa tóm gọn được\Nmột anh sinh viên đại học đẹp trai đấy.
+Dialogue: 0,0:05:29.25,0:05:31.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:05:29.25,0:05:31.75,Default,SETSU,0,0,0,,{\pos(320,307)}Lúc anh ấy kèm tớ học, tớ mặc bộ đồ siêu quyến rũ.
+Dialogue: 0,0:05:31.75,0:05:35.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:05:31.75,0:05:35.00,Default,SETSU/AINA,0,0,0,,{\pos(320,307)}- Chi hẳn 20.000 yên là anh ấy đổ đứ đừ luôn!\N- Ra giơ hai ngón tay là chỉ số tiền cậu chi à?
+Dialogue: 0,0:05:35.00,0:05:39.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:05:35.00,0:05:39.75,Default,AINA,0,0,0,,{\pos(320,307)}Còn tớ hiện giờ vẫn độc thân toàn tập.
+Dialogue: 0,0:05:39.75,0:05:42.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:05:39.75,0:05:42.75,Default,AINA,0,0,0,,{\pos(320,307)}Nhưng tớ đang để ý một người rồi đấy.
+Dialogue: 0,0:05:42.75,0:05:45.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:05:42.75,0:05:45.00,Default,HISAKO,0,0,0,,{\pos(320,307)}Thật sao?
+Dialogue: 0,0:05:45.00,0:05:50.75,Mask,MASK_TOP,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 46 28 l 594 28 594 84 46 84
+Dialogue: 1,0:05:45.00,0:05:50.75,TopBox,AINA,0,0,0,,{\pos(320,56)}À, thật ra thì anh ấy hơi lớn tuổi hơn một chút...
+Dialogue: 0,0:05:51.00,0:05:52.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:05:51.00,0:05:52.75,Default,AINA,0,0,0,,{\pos(320,307)}Ừ. Người đã đi làm rồi.
+Dialogue: 0,0:05:52.75,0:05:53.60,Mask,MASK_TOP,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 46 28 l 594 28 594 84 46 84
+Dialogue: 1,0:05:52.75,0:05:53.60,TopBox,SETSU,0,0,0,,{\pos(320,56)}Lại nữa rồi đấy!
+Dialogue: 0,0:05:53.75,0:05:56.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:05:53.75,0:05:56.00,Default,HISAKO,0,0,0,,{\pos(320,307)}Như thế là phạm pháp! Vi phạm sắc lệnh đấy!
+Dialogue: 0,0:05:58.75,0:06:01.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:05:58.75,0:06:01.00,Default,AINA,0,0,0,,{\pos(320,307)}Lần này tớ nghiêm túc thật mà.
+Dialogue: 0,0:06:01.00,0:06:04.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:06:01.00,0:06:04.50,Default,AINA,0,0,0,,{\pos(320,307)}Không cảnh sát hay chính trị gia nào\Ncớ quyền ngăn cản tớ đâu.
+Dialogue: 0,0:06:06.00,0:06:08.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:06:06.00,0:06:08.00,Default,AINA,0,0,0,,{\pos(320,307)}Bởi vậy, mùa hè này...
+Dialogue: 0,0:06:13.25,0:06:15.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:06:13.25,0:06:15.00,Default,HISAKO,0,0,0,,{\pos(320,307)}Cậu ấy đi quá xa rồi đấy!
+Dialogue: 0,0:06:15.00,0:06:16.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:06:15.00,0:06:16.75,Default,SETSU,0,0,0,,{\pos(320,307)}Ừ, hơi quá đà thật... Ừ.
+Dialogue: 0,0:06:16.75,0:06:17.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:06:16.75,0:06:17.75,Default,AINA,0,0,0,,{\pos(320,307)}Cái gì?!
+Dialogue: 0,0:06:18.00,0:06:20.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:06:18.00,0:06:20.50,Default,AINA,0,0,0,,{\pos(320,307)}Cậu là người cuối cùng có tư cách\Nnói câu đó đấy nhé!
+Dialogue: 0,0:06:21.50,0:06:23.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:06:21.50,0:06:23.75,Default,SETSU,0,0,0,,{\pos(320,307)}Chứ làm thật luôn là vượt quá giới hạn rồi.
+Dialogue: 0,0:06:26.25,0:06:28.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:06:26.25,0:06:28.50,Default,AINA,0,0,0,,{\pos(320,307)}Thôi kệ, cứ mặc xác Setsu đi
+Dialogue: 0,0:06:28.50,0:06:30.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:06:28.50,0:06:30.75,Default,AINA,0,0,0,,{\pos(320,307)}và hai đứa mình cùng cố gắng với tư cách\Nnhững cô gái đang yêu nhé, Hisako!
+Dialogue: 0,0:06:36.25,0:06:39.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:06:36.25,0:06:39.25,Default,AINA,0,0,0,,{\pos(320,307)}Này! Thôi nào! Đừng có nhát gan thế chứ!
+Dialogue: 0,0:06:39.25,0:06:41.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:06:39.25,0:06:41.50,Default,SETSU,0,0,0,,{\pos(320,307)}Tớ hiểu cảm giác của Hisako mà.
+Dialogue: 0,0:06:42.00,0:06:44.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:06:42.00,0:06:44.75,Default,SETSU,0,0,0,,{\pos(320,307)}Tớ cũng đâu có muốn dùng "cửa trước"\Ntrước khi kết hôn đâu.
+Dialogue: 0,0:06:45.50,0:06:49.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:06:45.50,0:06:49.00,Default,AINA/HISAKO,0,0,0,,{\pos(320,307)}- Ý cậu là cậu dùng "cửa sau" rồi hả?!\N- Cậu đang nói cái gì thế?!
+Dialogue: 0,0:06:54.00,0:06:56.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:06:54.00,0:06:56.50,Default,STAFF,0,0,0,,{\pos(320,307)}Xin quý khách vui lòng nói nhỏ lại\Nđể tránh ảnh hưởng các bàn khác ạ.
+Dialogue: 0,0:06:58.00,0:07:01.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:06:58.00,0:07:01.00,Default,ALL,0,0,0,,{\pos(320,307)}Chúng em xin lỗi ạ...
+Dialogue: 0,0:07:01.00,0:07:03.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:07:01.00,0:07:03.25,Default,AINA,0,0,0,,{\pos(320,307)}Này, anh nhân viên vừa nãy đẹp trai phết nhỉ?
+Dialogue: 0,0:07:03.25,0:07:04.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:07:03.25,0:07:04.75,Default,HISAKO,0,0,0,,{\pos(320,307)}Mới đó đã đổi mục tiêu rồi à?!
+Dialogue: 0,0:07:05.00,0:07:07.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:07:05.00,0:07:07.50,Italics,AINA,0,0,0,,{\pos(320,307)}Học sinh cấp ba năm ba,\Ncựu thành viên CLB Quần vợt,
+Dialogue: 0,0:07:07.50,0:07:08.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:07:07.50,0:07:08.75,Italics,AINA,0,0,0,,{\pos(320,307)}Aina Kawajiri!
+Dialogue: 0,0:07:08.75,0:07:12.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:07:08.75,0:07:12.75,Italics,AINA,0,0,0,,{\pos(320,307)}Gu của tôi là những quý ông trưởng thành, chín chắn,\Ncó văn hóa, điềm đạm,
+Dialogue: 0,0:07:13.00,0:07:14.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:07:13.00,0:07:14.75,Italics,AINA,0,0,0,,{\pos(320,307)}và hợp với hương thơm của cà phê!
+Dialogue: 0,0:07:15.25,0:07:19.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:07:15.25,0:07:19.00,Italics,SETSU,0,0,0,,{\pos(320,307)}Tôi là học sinh cấp ba năm ba,\Ncựu thành viên CLB Judo, Setsu Goki.
+Dialogue: 0,0:07:19.00,0:07:20.60,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:07:19.00,0:07:20.60,Italics,SETSU,0,0,0,,{\pos(320,307)}Tôi thích tư thế cưỡi ngựa ngược.
+Dialogue: 0,0:07:20.75,0:07:23.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:07:20.75,0:07:23.00,Italics,HISAKO,0,0,0,,{\pos(320,307)}Học sinh cấp ba năm ba,\Ncựu thành viên CLB Điền kinh,
+Dialogue: 0,0:07:23.25,0:07:24.40,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:07:23.25,0:07:24.40,Italics,HISAKO,0,0,0,,{\pos(320,307)}Hisako Kotobuki.
+Dialogue: 0,0:07:24.50,0:07:28.90,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:07:24.50,0:07:28.90,Italics,HISAKO,0,0,0,,{\pos(320,307)}Gu của tôi à? Chắc là người chân thành thôi.
+Dialogue: 0,0:07:29.00,0:07:30.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:07:29.00,0:07:30.25,Default,SETSU,0,0,0,,{\pos(320,307)}Nhạt nhẽo quá!
+Dialogue: 0,0:07:33.25,0:07:35.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:07:33.25,0:07:35.00,Default,UME,0,0,0,,{\pos(320,307)}Sắp đến ngày đi du lịch rồi.
+Dialogue: 0,0:07:35.25,0:07:37.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:07:35.25,0:07:37.75,Default,UME,0,0,0,,{\pos(320,307)}Mọi người ai cũng hào hứng ghê.
+Dialogue: 0,0:07:38.00,0:07:41.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:07:38.00,0:07:41.50,Default,UME,0,0,0,,{\pos(320,307)}Được rồi, vậy là tối đó sẽ nướng BBQ.
+Dialogue: 0,0:07:42.00,0:07:44.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:07:42.00,0:07:44.50,Default,UME,0,0,0,,{\pos(320,307)}Mình đã chuẩn bị hơi bị nhiều đồ rồi đấy.
+Dialogue: 0,0:07:45.00,0:07:46.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:07:45.00,0:07:46.25,Default,UME,0,0,0,,{\pos(320,307)}Mà kệ đi!
+Dialogue: 0,0:07:47.00,0:07:48.80,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:07:47.00,0:07:48.80,Default,UME,0,0,0,,{\pos(320,307)}Chơi hết mình luôn!
+Dialogue: 0,0:07:49.25,0:07:51.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:07:49.25,0:07:51.25,Default,UME,0,0,0,,{\pos(320,307)}Nào, đi mua sắm thôi, Tan!
+Dialogue: 0,0:07:51.50,0:07:52.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:07:51.50,0:07:52.75,Default,TAN,0,0,0,,{\pos(320,307)}Buồn ngủ quá đi.
+Dialogue: 0,0:07:52.75,0:07:57.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:07:52.75,0:07:57.50,Default,TAN,0,0,0,,{\pos(320,307)}Chẳng phải tới nơi rồi hãy mua nguyên liệu\Nđồ nướng cũng được sao?
+Dialogue: 0,0:07:57.75,0:08:00.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:07:57.75,0:08:00.25,Default,UME,0,0,0,,{\pos(320,307)}Không, ở đây có nhiều lựa chọn ngon hơn.
+Dialogue: 0,0:08:00.25,0:08:02.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:08:00.25,0:08:02.50,Default,UME,0,0,0,,{\pos(320,307)}Với lại, ai mà chẳng thích bất ngờ chứ?
+Dialogue: 0,0:08:02.50,0:08:04.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:08:02.50,0:08:04.00,Default,TAN,0,0,0,,{\pos(320,307)}Thế còn tớ thì sao?
+Dialogue: 0,0:08:04.25,0:08:07.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:08:04.25,0:08:07.00,Default,TAN,0,0,0,,{\pos(320,307)}Sao lại phải kéo nhau tới đây sớm thế này?
+Dialogue: 0,0:08:07.50,0:08:10.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:08:07.50,0:08:10.50,Default,UME,0,0,0,,{\pos(320,307)}Thôi nào, hôm nay có đợt giảm giá đặc biệt mà!
+Dialogue: 0,0:08:10.50,0:08:12.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:08:10.50,0:08:12.75,Default,UME,0,0,0,,{\pos(320,307)}Cậu sống một mình thì phải biết chuyện này chứ.
+Dialogue: 0,0:08:12.75,0:08:15.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:08:12.75,0:08:15.50,Default,TAN,0,0,0,,{\pos(320,307)}Đó đâu phải chuyện mà học sinh năm ba\Ncấp hai phải quan tâm đâu.
+Dialogue: 0,0:08:15.75,0:08:18.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:08:15.75,0:08:18.00,Default,UME,0,0,0,,{\pos(320,307)}Có mấy món giới hạn mỗi hộ chỉ được mua một phần.
+Dialogue: 0,0:08:18.50,0:08:20.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:08:18.50,0:08:20.50,Default,UME,0,0,0,,{\pos(320,307)}Nên tớ mới phải nhờ cả cậu phụ một tay đấy!
+Dialogue: 0,0:08:25.75,0:08:28.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:08:25.75,0:08:28.50,Default,UME,0,0,0,,{\pos(320,307)}À, mấy món cần sơ chế cầu kỳ một chút ấy.
+Dialogue: 0,0:08:28.50,0:08:31.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:08:28.50,0:08:31.25,Default,TAN/UME,0,0,0,,{\pos(320,307)}- Ví dụ như món gì?\N- Chẳng hạn như sườn nướng nguyên tảng.
+Dialogue: 0,0:08:31.25,0:08:32.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:08:31.25,0:08:32.50,Default,TAN,0,0,0,,{\pos(320,307)}Sườn nướng luôn á?!
+Dialogue: 0,0:08:32.50,0:08:35.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:08:32.50,0:08:35.25,Default,UME,0,0,0,,{\pos(320,307)}Thêm cả thịt gà bít tết tự ướp,\Nxúc xích tạo hình bạch tuộc,
+Dialogue: 0,0:08:35.25,0:08:37.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:08:35.25,0:08:37.50,Default,UME,0,0,0,,{\pos(320,307)}với gạch cua nướng ngay trong mai cua nữa.
+Dialogue: 0,0:08:39.25,0:08:40.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:08:39.25,0:08:40.50,Default,TAN,0,0,0,,{\pos(320,307)}Nghe món nào cũng đỉnh hết.
+Dialogue: 0,0:08:40.75,0:08:42.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:08:40.75,0:08:42.25,Default,TAN,0,0,0,,{\pos(320,307)}Nhưng gạch cua thì tớ xin kiếu nhé.
+Dialogue: 0,0:08:42.50,0:08:44.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:08:42.50,0:08:44.75,Default,UME,0,0,0,,{\pos(320,307)}Đúng không? Thấy háo hức lên rồi đấy.
+Dialogue: 0,0:08:47.00,0:08:48.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:08:47.00,0:08:48.75,Default,UME,0,0,0,,{\pos(320,307)}Đầu tiên, đi chọn thịt trước đã.
+Dialogue: 0,0:08:49.00,0:08:51.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:08:49.00,0:08:51.00,Default,TAN,0,0,0,,{\pos(320,307)}Chà! Nhiều thịt quá trời luôn!
+Dialogue: 0,0:08:51.50,0:08:54.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:08:51.50,0:08:54.00,Default,UME,0,0,0,,{\pos(320,307)}Hay quá, vẫn còn sườn giảm giá kìa.
+Dialogue: 0,0:08:54.00,0:08:56.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:08:54.00,0:08:56.25,Default,UME,0,0,0,,{\pos(320,307)}Tan, cậu có muốn mua thêm gì không?
+Dialogue: 0,0:08:56.50,0:08:57.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:08:56.50,0:08:57.75,Default,TAN,0,0,0,,{\pos(320,307)}Thật á?! Chắc chắn nhé?!
+Dialogue: 0,0:08:58.00,0:09:02.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:08:58.00,0:09:02.00,Default,TAN,0,0,0,,{\pos(320,307)}Vậy cho cháu thăn ngoại bò Wagyu này nhé.\NLấy hẳn hai cân luôn.
+Dialogue: 0,0:09:02.00,0:09:03.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:09:02.00,0:09:03.25,Default,STAFF,0,0,0,,{\pos(320,307)}Có ngay đây!
+Dialogue: 0,0:09:03.50,0:09:06.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:09:03.50,0:09:06.75,Default,TAN,0,0,0,,{\pos(320,307)}Gì thế? Cậu hỏi tớ muốn gì mà.\NKeo kiệt thế!
+Dialogue: 0,0:09:07.00,0:09:09.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:09:07.00,0:09:09.00,Default,UME,0,0,0,,{\pos(320,307)}Cậu cũng dám lợi dụng lòng tốt của người khác thật đấy!
+Dialogue: 0,0:09:09.00,0:09:11.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:09:09.00,0:09:11.00,Default,UME,0,0,0,,{\pos(320,307)}Cháu xin lỗi. Chú cất lại giúp cháu với ạ.
+Dialogue: 0,0:09:11.00,0:09:12.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:09:11.00,0:09:12.25,Default,STAFF,0,0,0,,{\pos(320,307)}Được thôi!
+Dialogue: 0,0:09:12.25,0:09:13.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:09:12.25,0:09:13.75,Default,TAN,0,0,0,,{\pos(320,307)}Đồ keo kiệt.
+Dialogue: 0,0:09:14.00,0:09:16.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:09:14.00,0:09:16.25,Default,UME,0,0,0,,{\pos(320,307)}Để xem nào...\NGạch cua ở đâu nhỉ?
+Dialogue: 0,0:09:16.25,0:09:17.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:09:16.25,0:09:17.50,Default,TAN,0,0,0,,{\pos(320,307)}Nhìn này, Ume!
+Dialogue: 0,0:09:18.50,0:09:20.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:09:18.50,0:09:20.25,Default,TAN,0,0,0,,{\pos(320,307)}Cua hoàng đế!
+Dialogue: 0,0:09:20.25,0:09:22.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:09:20.25,0:09:22.50,Default,UME,0,0,0,,{\pos(320,307)}Này! Đừng có sờ vào hàng hóa chứ!
+Dialogue: 0,0:09:22.50,0:09:25.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:09:22.50,0:09:25.00,Default,TAN,0,0,0,,{\pos(320,307)}Cậu không thấy tội nghiệp con cua nhìn thảm thế này à?!
+Dialogue: 0,0:09:26.75,0:09:28.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:09:26.75,0:09:28.75,Default,UME,0,0,0,,{\pos(320,307)}Xin lỗi chú. Cháu mua con này ạ.
+Dialogue: 0,0:09:29.00,0:09:30.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:09:29.00,0:09:30.25,Default,STAFF,0,0,0,,{\pos(320,307)}Vâng, có ngay đây!
+Dialogue: 0,0:09:30.50,0:09:32.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:09:30.50,0:09:32.25,Default,UME,0,0,0,,{\pos(320,307)}Tự dưng tốn khoản ngoài dự kiến rồi.
+Dialogue: 0,0:09:32.25,0:09:34.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:09:32.25,0:09:34.75,Default,UME,0,0,0,,{\pos(320,307)}Chà! Nhưng rau củ ở đây rẻ phết nhỉ.
+Dialogue: 0,0:09:35.00,0:09:37.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:09:35.00,0:09:37.50,Default,UME,0,0,0,,{\pos(320,307)}Tan, nhìn cây nấm kỳ lạ này xem.
+Dialogue: 0,0:09:38.00,0:09:39.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:09:38.00,0:09:39.50,Default,UME,0,0,0,,{\pos(320,307)}Cậu nghĩ chị Terui có thích nó không?
+Dialogue: 0,0:09:39.50,0:09:42.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:09:39.50,0:09:42.00,Default,TAN/UME,0,0,0,,{\pos(320,307)}- Trả lại chỗ cũ đây.\N- Này! Đừng có tự tiện bỏ đồ ra!
+Dialogue: 0,0:09:42.25,0:09:45.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:09:42.25,0:09:45.25,Default,UME,0,0,0,,{\pos(320,307)}Cậu không thể chỉ ăn mỗi thịt được,\Nkhông thì đổ bệnh đấy!
+Dialogue: 0,0:09:45.25,0:09:48.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:09:45.25,0:09:48.25,Default,TAN,0,0,0,,{\pos(320,307)}Người tớ toàn là thịt! Không cần rau củ đâu!
+Dialogue: 0,0:09:49.00,0:09:50.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:09:49.00,0:09:50.50,Default,TAN,0,0,0,,{\pos(320,307)}Kẹo dẻo marshmallow! Marshmallow kìa!
+Dialogue: 0,0:09:50.50,0:09:53.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:09:50.50,0:09:53.50,Default,UME,0,0,0,,{\pos(320,307)}Thiếu món đó thì đâu ra chất BBQ nữa.\NCứ cho vào giỏ đi.
+Dialogue: 0,0:09:54.00,0:09:56.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:09:54.00,0:09:56.25,Default,UME,0,0,0,,{\pos(320,307)}Không biết chị Hội trưởng\Nthích ăn vặt món gì nhỉ.
+Dialogue: 0,0:09:56.25,0:09:58.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:09:56.25,0:09:58.25,Default,TAN,0,0,0,,{\pos(320,307)}Tớ chịu thôi.
+Dialogue: 0,0:09:58.25,0:10:02.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:09:58.25,0:10:02.25,Default,TAN,0,0,0,,{\pos(320,307)}À, hình như có lần chị ấy từng nói\Nchị ấy thích đồ ngọt truyền thống Nhật Bản.
+Dialogue: 0,0:10:02.25,0:10:03.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:10:02.25,0:10:03.50,Default,UME,0,0,0,,{\pos(320,307)}Ra vậy.
+Dialogue: 0,0:10:03.50,0:10:06.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:10:03.50,0:10:06.00,Default,UME,0,0,0,,{\pos(320,307)}Vậy để tớ mua ít thạch đậu đỏ lạnh.
+Dialogue: 0,0:10:06.00,0:10:09.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:10:06.00,0:10:09.50,Default,TAN,0,0,0,,{\pos(320,307)}Tớ không thích đồ ngọt truyền thống đâu,\Nnên khỏi tốn công mua cho tớ.
+Dialogue: 0,0:10:09.50,0:10:11.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:10:09.50,0:10:11.50,Default,UME,0,0,0,,{\pos(320,307)}Thì cậu cứ nhét đầy mồm\Nkẹo dẻo marshmallow đi!
+Dialogue: 0,0:10:14.75,0:10:18.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:10:14.75,0:10:18.75,Italics,UME,0,0,0,,{\pos(320,307)}Một món lạ miệng, một món đậm đà...\NMột món kiểu phần ăn trẻ em...
+Dialogue: 0,0:10:19.00,0:10:20.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:10:19.00,0:10:20.75,Default,UME,0,0,0,,{\pos(320,307)}Xong, đủ cả rồi.
+Dialogue: 0,0:10:20.75,0:10:23.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:10:20.75,0:10:23.00,Default,TAN,0,0,0,,{\pos(320,307)}Ume, đừng nói là...
+Dialogue: 0,0:10:23.25,0:10:27.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:10:23.25,0:10:27.00,Default,TAN,0,0,0,,{\pos(320,307)}Cậu đang chọn toàn món yêu thích\Ncủa từng người đấy à?
+Dialogue: 0,0:10:27.00,0:10:29.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:10:27.00,0:10:29.25,Default,UME,0,0,0,,{\pos(320,307)}Thì đúng rồi. Sao lại không chứ?
+Dialogue: 0,0:10:29.25,0:10:30.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:10:29.25,0:10:30.50,Default,UME,0,0,0,,{\pos(320,307)}Làm bất ngờ cho mọi người mà.
+Dialogue: 0,0:10:30.50,0:10:32.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:10:30.50,0:10:32.25,Default,TAN,0,0,0,,{\pos(320,307)}Chà, đáng ngưỡng mộ thật đấy.
+Dialogue: 0,0:10:32.75,0:10:37.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:10:32.75,0:10:37.50,Default,UME,0,0,0,,{\pos(320,307)}Trước đây nhà tớ cũng hay nướng BBQ,\Nnên tớ nghĩ mình có thể giúp ích được chút.
+Dialogue: 0,0:10:37.75,0:10:41.80,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:10:37.75,0:10:41.80,Default,TAN,0,0,0,,{\pos(320,307)}Đúng thật! Tinh thần cống hiến thật đáng khen!
+Dialogue: 0,0:10:42.00,0:10:47.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:10:42.00,0:10:47.50,Default,TAN,0,0,0,,{\pos(320,307)}Nhưng mà thôi, đừng có căng thẳng quá.
+Dialogue: 0,0:10:48.75,0:10:50.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:10:48.75,0:10:50.25,Default,UME,0,0,0,,{\pos(320,307)}Tớ cũng mong vậy.
+Dialogue: 0,0:10:50.75,0:10:52.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:10:50.75,0:10:52.25,Default,CASHIER,0,0,0,,{\pos(320,307)}Cảm ơn quý khách đã chờ đợi.
+Dialogue: 0,0:10:52.50,0:10:55.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:10:52.50,0:10:55.25,Default,UME,0,0,0,,{\pos(320,307)}À, hôm nay để tớ khao hết cho.
+Dialogue: 0,0:11:05.50,0:11:08.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:11:05.50,0:11:08.00,Default,UME/TAN,0,0,0,,{\pos(320,307)}- Tại cậu cả đấy, đúng không hả?!\N- Chính cậu bảo cậu khao mà!
+Dialogue: 0,0:11:08.00,0:11:10.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:11:08.00,0:11:10.25,Default,TAN,0,0,0,,{\pos(320,307)}Tự thưởng bất ngờ cho bản thân\Nvì quá tốt bụng thôi mà.
+Dialogue: 0,0:11:10.50,0:11:13.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:11:10.50,0:11:13.50,Default,UME,0,0,0,,{\pos(320,307)}Đó là toàn bộ tiền ăn cả tháng của tớ đấy!
+Dialogue: 0,0:11:19.75,0:11:21.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:11:19.75,0:11:21.75,Default,UME,0,0,0,,{\pos(320,307)}Sáng ngày khởi hành.
+Dialogue: 0,0:11:22.00,0:11:23.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:11:22.00,0:11:23.75,Default,UME,0,0,0,,{\pos(320,307)}Được rồi! Đến nơi rồi đây!
+Dialogue: 0,0:11:24.00,0:11:27.25,Mask,MASK_TOP,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 46 28 l 594 28 594 84 46 84
+Dialogue: 1,0:11:24.00,0:11:27.25,TopBox,UME,0,0,0,,{\pos(320,56)}Nhưng mà...\Nmình có tới sớm quá không nhỉ?
+Dialogue: 0,0:11:27.75,0:11:31.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:11:27.75,0:11:31.25,Default,UME,0,0,0,,{\pos(320,307)}Háo hức quá đà rồi.\NChắc giờ này chưa có ai tới đâu—
+Dialogue: 0,0:11:36.50,0:11:37.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:11:36.50,0:11:37.50,Default,UME,0,0,0,,{\pos(320,307)}Chị Hội trưởng!
+Dialogue: 0,0:11:38.25,0:11:40.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:11:38.25,0:11:40.00,Default,HISAKO,0,0,0,,{\pos(320,307)}Ồ, Mizunoe!
+Dialogue: 0,0:11:40.00,0:11:41.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:11:40.00,0:11:41.75,Default,UME,0,0,0,,{\pos(320,307)}Chào buổi sáng chị!
+Dialogue: 0,0:11:41.75,0:11:43.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:11:41.75,0:11:43.25,Default,HISAKO,0,0,0,,{\pos(320,307)}Em cũng tới sớm ghê nhỉ.
+Dialogue: 0,0:11:43.25,0:11:47.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:11:43.25,0:11:47.25,Default,HISAKO,0,0,0,,{\pos(320,307)}May quá em tới rồi.\NKhông thì chị lại phải ngồi đợi một mình.
+Dialogue: 0,0:11:47.25,0:11:49.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:11:47.25,0:11:49.25,Default,UME,0,0,0,,{\pos(320,307)}Chị Hội trưởng cũng mới tới thôi ạ?
+Dialogue: 0,0:11:49.25,0:11:50.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:11:49.25,0:11:50.75,Default,HISAKO,0,0,0,,{\pos(320,307)}Ừ...
+Dialogue: 0,0:11:50.75,0:11:52.75,Mask,MASK_TOP,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 46 28 l 594 28 594 84 46 84
+Dialogue: 1,0:11:50.75,0:11:52.75,TopBox,HISAKO,0,0,0,,{\pos(320,56)}Cũng đại khái thế. (Chị ấy tới từ trước 6 giờ)
+Dialogue: 0,0:11:52.75,0:11:55.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:11:52.75,0:11:55.00,Default,HISAKO,0,0,0,,{\pos(320,307)}Em đặt đồ xuống đi chứ?
+Dialogue: 0,0:11:55.00,0:11:56.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:11:55.00,0:11:56.25,Default,UME,0,0,0,,{\pos(320,307)}À, vâng ạ!
+Dialogue: 0,0:11:56.25,0:11:57.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:11:56.25,0:11:57.75,Default,UME,0,0,0,,{\pos(320,307)}Mà công nhận, chị Hội trưởng ơi.
+Dialogue: 0,0:11:58.50,0:12:01.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:11:58.50,0:12:01.25,Default,UME,0,0,0,,{\pos(320,307)}Hôm nay trông chị sành điệu thật đấy.
+Dialogue: 0,0:12:02.25,0:12:03.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:12:02.25,0:12:03.75,Default,HISAKO,0,0,0,,{\pos(320,307)}Thật vậy sao?!
+Dialogue: 0,0:12:03.75,0:12:05.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:12:03.75,0:12:05.75,Default,HISAKO,0,0,0,,{\pos(320,307)}Vậy thì bõ công chị chuẩn bị rồi.
+Dialogue: 0,0:12:05.75,0:12:08.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:12:05.75,0:12:08.50,Italics,NARRATOR,0,0,0,,{\pos(320,307)}Bộ đồ đám bạn chọn giúp trúng phóc rồi!
+Dialogue: 0,0:12:08.50,0:12:14.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:12:08.50,0:12:14.00,Default,HISAKO,0,0,0,,{\pos(320,307)}Mizunoe, trông em chuẩn bị\Nđồ đạc kỹ càng ghê nhỉ.
+Dialogue: 0,0:12:19.75,0:12:23.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:12:19.75,0:12:23.50,Default,UME,0,0,0,,{\pos(320,307)}Em nghĩ mang thêm bếp gas mini với đèn lồng\Nđể nướng BBQ sẽ tiện hơn ạ.
+Dialogue: 0,0:12:23.75,0:12:26.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:12:23.75,0:12:26.50,Default,HISAKO,0,0,0,,{\pos(320,307)}Ồ! Ra vậy! Ừ, em nói đúng đấy.
+Dialogue: 0,0:12:30.50,0:12:32.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:12:30.50,0:12:32.00,Default,ARISU,0,0,0,,{\pos(320,307)}Chào buổi sáng!
+Dialogue: 0,0:12:32.25,0:12:33.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:12:32.25,0:12:33.50,Default,UME,0,0,0,,{\pos(320,307)}Đồ nghề hạng siêu nặng luôn!
+Dialogue: 0,0:12:33.50,0:12:36.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:12:33.50,0:12:36.25,Default,HISAKO,0,0,0,,{\pos(320,307)}Terui, em ăn diện kiểu gì hoành tráng thế!
+Dialogue: 0,0:12:36.50,0:12:38.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:12:36.50,0:12:38.00,Default,ARISU,0,0,0,,{\pos(320,307)}À, bộ này ấy ạ?
+Dialogue: 0,0:12:38.50,0:12:42.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:12:38.50,0:12:42.75,Default,ARISU,0,0,0,,{\pos(320,307)}Em định ra cầu cảng câu ít cá đáy\Ncho vui ấy mà.
+Dialogue: 0,0:12:42.75,0:12:43.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:12:42.75,0:12:43.75,Default,UME,0,0,0,,{\pos(320,307)}Chị ấy là dân câu cá chuyên nghiệp à?!
+Dialogue: 0,0:12:44.25,0:12:47.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:12:44.25,0:12:47.25,Default,ARISU,0,0,0,,{\pos(320,307)}Còn... đống hành lý này là Komaro.
+Dialogue: 0,0:12:47.50,0:12:48.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:12:47.50,0:12:48.50,Default,UME,0,0,0,,{\pos(320,307)}"Đống hành lý này" cơ á?!
+Dialogue: 0,0:12:48.75,0:12:51.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:12:48.75,0:12:51.25,Default,ARISU,0,0,0,,{\pos(320,307)}Con bé háo hức quá nên không ngủ được.
+Dialogue: 0,0:12:51.25,0:12:52.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:12:51.25,0:12:52.75,Default,ARISU,0,0,0,,{\pos(320,307)}Trông đáng yêu quá đúng không?
+Dialogue: 0,0:12:52.75,0:12:54.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:12:52.75,0:12:54.75,Default,HISAKO,0,0,0,,{\pos(320,307)}Chắc em ấy cũng mệt vì đi làm thêm nữa.
+Dialogue: 0,0:12:54.75,0:12:57.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:12:54.75,0:12:57.50,Italics,UME,0,0,0,,{\pos(320,307)}Chị ấy kéo nguyên đống đó chỉ bằng một tay sao?!
+Dialogue: 0,0:12:57.50,0:13:01.75,Mask,MASK_TOP,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 46 28 l 594 28 594 84 46 84
+Dialogue: 1,0:12:57.50,0:13:01.75,TopBox,ARISU,0,0,0,,{\pos(320,56)}Giờ chỉ còn thiếu mỗi chủ xị thôi.
+Dialogue: 0,0:13:01.75,0:13:04.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:13:01.75,0:13:04.50,Default,UME,0,0,0,,{\pos(320,307)}Cậu ta là người dậy sớm nhất,\Nlại còn hớn hở nhắn tin tùm lum...
+Dialogue: 0,0:13:04.50,0:13:05.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:13:04.50,0:13:05.75,Default,HISAKO,0,0,0,,{\pos(320,307)}Không biết có chuyện gì không nhỉ.
+Dialogue: 0,0:13:05.75,0:13:08.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:13:05.75,0:13:08.75,Default,ARISU,0,0,0,,{\pos(320,307)}Biết đâu cậu ta đang đi mua quà lưu niệm rồi.
+Dialogue: 0,0:13:08.75,0:13:10.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:13:08.75,0:13:10.75,Default,UME,0,0,0,,{\pos(320,307)}Về chuyện đó thì...
+Dialogue: 0,0:13:11.75,0:13:14.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:13:11.75,0:13:14.25,Default,UME,0,0,0,,{\pos(320,307)}Em vừa nhắn vào nhóm xong,
+Dialogue: 0,0:13:18.25,0:13:20.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:13:18.25,0:13:20.25,Default,HISAKO,0,0,0,,{\pos(320,307)}Không lẽ nào...
+Dialogue: 0,0:13:20.25,0:13:22.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:13:20.25,0:13:22.50,Default,ALL,0,0,0,,{\pos(320,307)}Cậu ta ngủ quên lại rồi!
+Dialogue: 0,0:13:23.50,0:13:24.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:13:23.50,0:13:24.75,Default,UME,0,0,0,,{\pos(320,307)}A lô, nghe đây?
+Dialogue: 0,0:13:25.50,0:13:27.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:13:25.50,0:13:27.00,Default,UME,0,0,0,,{\pos(320,307)}Ồ...\NCái gì?!
+Dialogue: 0,0:13:27.25,0:13:29.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:13:27.25,0:13:29.50,Default,UME,0,0,0,,{\pos(320,307)}À, ừ. Được rồi.
+Dialogue: 0,0:13:30.00,0:13:31.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:13:30.00,0:13:31.50,Default,UME,0,0,0,,{\pos(320,307)}Ừ, đi cẩn thận nhé.
+Dialogue: 0,0:13:32.75,0:13:35.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:13:32.75,0:13:35.00,Default,UME,0,0,0,,{\pos(320,307)}Cậu ta bảo vừa mới tỉnh dậy\Nvà giờ mới đang xếp đồ,
+Dialogue: 0,0:13:35.00,0:13:37.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:13:35.00,0:13:37.25,Default,UME,0,0,0,,{\pos(320,307)}nên sẽ đi chuyến phà sau.
+Dialogue: 0,0:13:37.25,0:13:39.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:13:37.25,0:13:39.25,Default,UME,0,0,0,,{\pos(320,307)}Còn dặn em bịa một cái cớ thật hay\Ngiúp cậu ta nữa.
+Dialogue: 0,0:13:39.25,0:13:40.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:13:39.25,0:13:40.75,Default,ARISU,0,0,0,,{\pos(320,307)}Đúng là đẳng cấp thật!
+Dialogue: 0,0:13:44.00,0:13:47.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:13:44.00,0:13:47.50,Default,ARISU,0,0,0,,{\pos(320,307)}À, thật ra thì,\Ncòn có một vị khách nữa đi cùng chúng ta đấy...
+Dialogue: 0,0:13:47.50,0:13:48.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:13:47.50,0:13:48.50,Default,UME,0,0,0,,{\pos(320,307)}Hả?
+Dialogue: 0,0:13:48.50,0:13:52.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:13:48.50,0:13:52.00,Default,ARISU,0,0,0,,{\pos(320,307)}Em nghĩ nên có một người lớn\Nđi giám hộ cùng tụi mình thì hơn.
+Dialogue: 0,0:13:52.00,0:13:54.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:13:52.00,0:13:54.50,Default,HISAKO,0,0,0,,{\pos(320,307)}Ồ, đúng rồi! Chị quên mất chuyện đó.
+Dialogue: 0,0:13:54.75,0:13:56.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:13:54.75,0:13:56.50,Default,UME,0,0,0,,{\pos(320,307)}Nhưng là ai thế ạ?
+Dialogue: 0,0:13:58.75,0:14:00.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:13:58.75,0:14:00.50,Default,ARISU,0,0,0,,{\pos(320,307)}Được rồi...
+Dialogue: 0,0:14:25.00,0:14:27.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:14:25.00,0:14:27.25,Default,SAEGUSA,0,0,0,,{\pos(320,307)}Này! Cái quái gì thế... Terui?!
+Dialogue: 0,0:14:27.30,0:14:28.60,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:14:27.30,0:14:28.60,Default,SAEGUSA,0,0,0,,{\pos(320,307)}Đâu có giống như em hứa đâu!
+Dialogue: 0,0:14:28.70,0:14:32.10,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:14:28.70,0:14:32.10,Default,SAEGUSA,0,0,0,,{\pos(320,307)}Chuyến đi biển thưởng toàn trai đẹp\Ncủa tôi đâu mất rồi hả?!
+Dialogue: 0,0:14:32.20,0:14:34.80,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:14:32.20,0:14:34.80,Default,ARISU,0,0,0,,{\pos(320,307)}Thì như em đã nói, cậu ấy là mối ngon lắm mà.
+Dialogue: 0,0:14:35.00,0:14:37.60,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:14:35.00,0:14:37.60,Default,SAEGUSA,0,0,0,,{\pos(320,307)}Đùa tôi đấy à! Cậu ta mới chỉ là trẻ con thôi!
+Dialogue: 0,0:14:38.00,0:14:39.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:14:38.00,0:14:39.00,Default,UME,0,0,0,,{\pos(320,307)}Là cô này sao?
+Dialogue: 0,0:14:39.25,0:14:42.60,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:14:39.25,0:14:42.60,Default,SAEGUSA,0,0,0,,{\pos(320,307)}Tôi muốn đàn ông! Đàn ông trưởng thành cơ!
+Dialogue: 0,0:14:43.75,0:14:46.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:14:43.75,0:14:46.25,Default,ARISU/HISAKO,0,0,0,,{\pos(320,307)}- Được rồi, đi thôi nhỉ?\N- Ừ.
+Dialogue: 0,0:14:46.25,0:14:47.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:14:46.25,0:14:47.75,Default,KOMARO,0,0,0,,{\pos(320,307)}Háo hức quá đi mất.
+Dialogue: 0,0:14:47.75,0:14:50.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:14:47.75,0:14:50.50,Default,SAEGUSA,0,0,0,,{\pos(320,307)}Không! Kỳ nghỉ hè của tôi!
+Dialogue: 0,0:14:50.50,0:14:52.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:14:50.50,0:14:52.25,Default,NARRATOR,0,0,0,,{\pos(320,307)}Chuyến đi biển chính thức bắt đầu.
+Dialogue: 0,0:15:05.75,0:15:07.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:15:05.75,0:15:07.00,Default,KOMARO,0,0,0,,{\pos(320,307)}Tới nơi rồi!
+Dialogue: 0,0:15:07.00,0:15:08.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:15:07.00,0:15:08.50,Default,HISAKO,0,0,0,,{\pos(320,307)}Bình tĩnh nào!
+Dialogue: 0,0:15:09.25,0:15:11.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:15:09.25,0:15:11.75,Default,ARISU,0,0,0,,{\pos(320,307)}Rồi em sẽ ngắm đến chán chê luôn cho xem.
+Dialogue: 0,0:15:11.75,0:15:13.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:15:11.75,0:15:13.50,Default,PA,0,0,0,,{\pos(320,307)}Tàu sắp cập bến Đảo Hahama.
+Dialogue: 0,0:15:13.75,0:15:15.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:15:13.75,0:15:15.50,Default,KOMARO/HISAKO,0,0,0,,{\pos(320,307)}- Này! Sắp xuống tàu rồi!\N- Khoan đã!
+Dialogue: 0,0:15:15.75,0:15:18.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:15:15.75,0:15:18.75,Default,HISAKO,0,0,0,,{\pos(320,307)}Đừng đứng dậy trước khi tàu thông báo\Nđược phép xuống chứ!
+Dialogue: 0,0:15:18.75,0:15:21.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:15:18.75,0:15:21.50,Default,HISAKO,0,0,0,,{\pos(320,307)}Nhìn đường cẩn thận kẻo ngã bị thương đấy!
+Dialogue: 0,0:15:27.75,0:15:29.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:15:27.75,0:15:29.75,Default,UME,0,0,0,,{\pos(320,307)}Tới đảo rồi!
+Dialogue: 0,0:15:30.25,0:15:33.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:15:30.25,0:15:33.25,Default,KOMARO,0,0,0,,{\pos(320,307)}Bầu trời bao la và biển cả mênh mông!\NĐẹp quá đi mất!
+Dialogue: 0,0:15:33.25,0:15:34.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:15:33.25,0:15:34.25,Default,UME,0,0,0,,{\pos(320,307)}Đẹp thật đấy.
+Dialogue: 0,0:15:34.25,0:15:36.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:15:34.25,0:15:36.00,Default,SAEGUSA,0,0,0,,{\pos(320,307)}Nhưng đằng kia trông gớm quá.
+Dialogue: 0,0:15:37.75,0:15:39.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:15:37.75,0:15:39.75,Default,KOMARO,0,0,0,,{\pos(320,307)}Này, có cá kìa!
+Dialogue: 0,0:15:40.00,0:15:41.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:15:40.00,0:15:41.50,Default,UME,0,0,0,,{\pos(320,307)}Ồ, đúng thật.
+Dialogue: 0,0:15:41.50,0:15:43.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:15:41.50,0:15:43.75,Default,HISAKO,0,0,0,,{\pos(320,307)}Hòn đảo này trù phú thật đấy.
+Dialogue: 0,0:15:44.00,0:15:45.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:15:44.00,0:15:45.75,Italics,ALL,0,0,0,,{\pos(320,307)}Hòa mình vào thiên nhiên.
+Dialogue: 0,0:15:48.75,0:15:51.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:15:48.75,0:15:51.25,Italics,UME,0,0,0,,{\pos(320,307)}Mái tóc đen của chị ấy khẽ bay trong gió biển.
+Dialogue: 0,0:15:51.50,0:15:52.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:15:51.50,0:15:52.50,Italics,UME,0,0,0,,{\pos(320,307)}Đẹp quá.
+Dialogue: 0,0:15:52.75,0:15:54.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:15:52.75,0:15:54.25,Default,ARISU,0,0,0,,{\pos(320,307)}Mizunoe, nhìn đằng kia kìa.
+Dialogue: 0,0:15:55.25,0:15:58.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:15:55.25,0:15:58.25,Default,ARISU,0,0,0,,{\pos(320,307)}Thấy chỗ mặt nước đang gợn sóng kia không?
+Dialogue: 0,0:15:58.50,0:16:00.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:15:58.50,0:16:00.00,Default,ARISU,0,0,0,,{\pos(320,307)}Đó là luồng giao dòng đấy.
+Dialogue: 0,0:16:00.00,0:16:04.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:16:00.00,0:16:04.75,Default,ARISU,0,0,0,,{\pos(320,307)}Nếu quăng mồi giả ra chỗ đó...\Ncó khi câu được cả cá lưng xanh đấy.
+Dialogue: 0,0:16:04.75,0:16:06.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:16:04.75,0:16:06.75,Italics,UME,0,0,0,,{\pos(320,307)}Thôi xong, chị ấy bật chế độ thợ săn rồi.
+Dialogue: 0,0:16:06.75,0:16:12.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:16:06.75,0:16:12.00,Default,ARISU,0,0,0,,{\pos(320,307)}Giết...
+Dialogue: 0,0:16:14.00,0:16:15.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:16:14.00,0:16:15.75,Default,TAN,0,0,0,,{\pos(320,307)}Này, chỗ tụi mình ở đây này!
+Dialogue: 0,0:16:15.75,0:16:17.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:16:15.75,0:16:17.00,Default,UME,0,0,0,,{\pos(320,307)}Chỗ này đây sao?!
+Dialogue: 0,0:16:17.00,0:16:21.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:16:17.00,0:16:21.00,Default,HISAKO,0,0,0,,{\pos(320,307)}Hoành tráng thật đấy. Không thể tin là miễn phí luôn.
+Dialogue: 0,0:16:22.75,0:16:27.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:16:22.75,0:16:27.25,Default,TAN,0,0,0,,{\pos(320,307)}Nếu muốn tớ mở khóa cửa,\Nthì đấm lưng bóp vai cho tớ đi nào?
+Dialogue: 0,0:16:27.25,0:16:28.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:16:27.25,0:16:28.75,Default,ARISU/KOMARO,0,0,0,,{\pos(320,307)}- Im đi.\N- Chỗ này đúng không?
+Dialogue: 0,0:16:29.50,0:16:31.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:16:29.50,0:16:31.00,Default,KOMARO/TAN,0,0,0,,{\pos(320,307)}- Đây! Đây nữa!\N- Đau quá!
+Dialogue: 0,0:16:31.00,0:16:33.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:16:31.00,0:16:33.00,Default,TAN,0,0,0,,{\pos(320,307)}Cảm giác cứ như cậu đang đâm xuyên qua da tớ vậy!
+Dialogue: 0,0:16:35.00,0:16:37.75,Mask,MASK_TOP,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 46 28 l 594 28 594 84 46 84
+Dialogue: 1,0:16:35.00,0:16:37.75,TopBox,ALL,0,0,0,,{\pos(320,56)}Chà, rộng quá trời luôn!
+Dialogue: 0,0:16:42.25,0:16:44.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:16:42.25,0:16:44.25,Default,UME,0,0,0,,{\pos(320,307)}Michinoku, nhiệt độ thế nào rồi?
+Dialogue: 0,0:16:44.75,0:16:46.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:16:44.75,0:16:46.00,Default,KOMARO,0,0,0,,{\pos(320,307)}Mát rượi luôn.
+Dialogue: 0,0:16:46.00,0:16:47.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:16:46.00,0:16:47.25,Default,UME,0,0,0,,{\pos(320,307)}Tốt quá rồi.
+Dialogue: 0,0:16:50.50,0:16:51.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:16:50.50,0:16:51.75,Default,HISAKO,0,0,0,,{\pos(320,307)}Mát mẻ thật đấy.
+Dialogue: 0,0:16:51.75,0:16:55.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:16:51.75,0:16:55.25,Default,HISAKO,0,0,0,,{\pos(320,307)}Có hai phòng ngủ riêng.\NMột phòng lớn và một phòng nhỏ.
+Dialogue: 0,0:16:55.25,0:17:01.25,Mask,MASK_TOP,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 46 28 l 594 28 594 84 46 84
+Dialogue: 1,0:16:55.25,0:17:01.25,TopBox,HISAKO,0,0,0,,{\pos(320,56)}Vậy bên nữ ở phòng lớn,\Ncòn bên nam ở phòng nhỏ nhé?
+Dialogue: 0,0:17:01.50,0:17:04.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:17:01.50,0:17:04.75,Default,SAEGUSA,0,0,0,,{\pos(320,307)}Hay là biến phòng nhỏ\Nthành phòng cho người lớn đi?
+Dialogue: 0,0:17:04.75,0:17:07.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:17:04.75,0:17:07.25,Default,ARISU,0,0,0,,{\pos(320,307)}Cô định đòi ít hơn,\Ngiờ lại chuyển sang tham lam rồi à?
+Dialogue: 0,0:17:08.00,0:17:09.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:17:08.00,0:17:09.00,Default,SAEGUSA,0,0,0,,{\pos(320,307)}Không hề nhé!
+Dialogue: 0,0:17:09.00,0:17:12.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:17:09.00,0:17:12.00,Default,SAEGUSA,0,0,0,,{\pos(320,307)}Tôi bị kẹt chung với một lũ nhóc.\NCũng phải cho tôi chút phần thưởng chứ!
+Dialogue: 0,0:17:12.25,0:17:14.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:17:12.25,0:17:14.00,Default,HISAKO,0,0,0,,{\pos(320,307)}Nhưng thế thì con trai sẽ ở chung với con gái mất.
+Dialogue: 0,0:17:14.00,0:17:16.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:17:14.00,0:17:16.50,Default,SAEGUSA,0,0,0,,{\pos(320,307)}Thì có sao đâu?\NTrải nghiệm thanh xuân có một không hai đấy!
+Dialogue: 0,0:17:16.75,0:17:19.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:17:16.75,0:17:19.00,Default,SAEGUSA,0,0,0,,{\pos(320,307)}Có tôi ở chung phòng,\Ncác em cũng đâu có thoải mái được.
+Dialogue: 0,0:17:19.00,0:17:21.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:17:19.00,0:17:21.25,Default,SAEGUSA,0,0,0,,{\pos(320,307)}Cứ tự nhiên mà tán tỉnh nhau\Nthỏa thích đi nhé!
+Dialogue: 0,0:17:21.25,0:17:22.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:17:21.25,0:17:22.25,Default,HISAKO,0,0,0,,{\pos(320,307)}Tán tỉnh cơ á?!
+Dialogue: 0,0:17:23.25,0:17:25.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:17:23.25,0:17:25.50,Default,UME,0,0,0,,{\pos(320,307)}Rốt cuộc bọn em lại làm theo\Ný kiến của cô Saegusa.
+Dialogue: 0,0:17:25.50,0:17:28.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:17:25.50,0:17:28.25,Default,HISAKO/KOMARO,0,0,0,,{\pos(320,307)}- Đúng thế thật.\N- Tớ không tháo nút này ra được.
+Dialogue: 0,0:17:28.25,0:17:29.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:17:28.25,0:17:29.50,Default,UME,0,0,0,,{\pos(320,307)}Cũng căng phết đấy.
+Dialogue: 0,0:17:29.50,0:17:32.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:17:29.50,0:17:32.00,Default,TAN,0,0,0,,{\pos(320,307)}Không sao đâu mà.\NChắc chắn sẽ vui lắm đấy.
+Dialogue: 0,0:17:32.00,0:17:35.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:17:32.00,0:17:35.25,Default,HISAKO,0,0,0,,{\pos(320,307)}Thôi được. Miễn là mọi người đều thấy ổn.
+Dialogue: 0,0:17:39.75,0:17:41.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:17:39.75,0:17:41.25,Default,TAN,0,0,0,,{\pos(320,307)}Được rồi! Hết giờ nghỉ ngơi rồi!
+Dialogue: 0,0:17:41.75,0:17:43.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:17:41.75,0:17:43.25,Default,TAN,0,0,0,,{\pos(320,307)}Ra biển thôi!
+Dialogue: 0,0:17:45.00,0:17:47.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:17:45.00,0:17:47.25,Default,UME,0,0,0,,{\pos(320,307)}Chỉ cần mang theo đồ bơi\Nvới một bộ đồ thay là đủ nhỉ?
+Dialogue: 0,0:17:47.25,0:17:47.85,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:17:47.25,0:17:47.85,Default,ARISU,0,0,0,,{\pos(320,307)}Chị nghĩ thế.
+Dialogue: 0,0:17:50.00,0:17:51.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:17:50.00,0:17:51.75,Default,UME,0,0,0,,{\pos(320,307)}Chị Hội trưởng, có chuyện gì thế ạ?
+Dialogue: 0,0:17:52.00,0:17:53.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:17:52.00,0:17:53.75,Default,HISAKO,0,0,0,,{\pos(320,307)}À, không. Không có gì đâu.
+Dialogue: 0,0:17:53.75,0:17:55.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:17:53.75,0:17:55.25,Default,HISAKO,0,0,0,,{\pos(320,307)}Chỉ là chút việc gia đình thôi...
+Dialogue: 0,0:17:55.50,0:17:57.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:17:55.50,0:17:57.50,Default,HISAKO,0,0,0,,{\pos(320,307)}Chị gọi điện về nhà chút, mọi người cứ ra trước đi!
+Dialogue: 0,0:17:57.50,0:17:59.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:17:57.50,0:17:59.25,Default,UME,0,0,0,,{\pos(320,307)}À, vâng ạ.
+Dialogue: 0,0:17:59.25,0:18:01.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:17:59.25,0:18:01.75,Default,TAN,0,0,0,,{\pos(320,307)}Tớ tưởng chị quên mang đồ bơi cơ—
+Dialogue: 0,0:18:01.75,0:18:03.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:18:01.75,0:18:03.50,Default,HISAKO,0,0,0,,{\pos(320,307)}Làm gì có chuyện đó!
+Dialogue: 0,0:18:03.75,0:18:05.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:18:03.75,0:18:05.50,Default,UME,0,0,0,,{\pos(320,307)}Vậy hẹn gặp lại chị sau nhé!
+Dialogue: 0,0:18:09.00,0:18:10.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:18:09.00,0:18:10.25,Default,HISAKO,0,0,0,,{\pos(320,307)}Thì... đúng là...
+Dialogue: 0,0:18:11.00,0:18:12.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:18:11.00,0:18:12.50,Default,HISAKO,0,0,0,,{\pos(320,307)}mình có mang đồ bơi.
+Dialogue: 0,0:18:12.75,0:18:14.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:18:12.75,0:18:14.25,Default,HISAKO,0,0,0,,{\pos(320,307)}Có mang thật, nhưng mà...
+Dialogue: 0,0:18:14.75,0:18:16.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:18:14.75,0:18:16.50,Default,HISAKO,0,0,0,,{\pos(320,307)}Cái quái gì thế này?!
+Dialogue: 0,0:18:16.75,0:18:18.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:18:16.75,0:18:18.50,Default,HISAKO,0,0,0,,{\pos(320,307)}Rõ ràng mình nhớ đã bỏ vào túi rồi mà!
+Dialogue: 0,0:18:18.75,0:18:20.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:18:18.75,0:18:20.50,Default,HISAKO,0,0,0,,{\pos(320,307)}Bộ đồ bơi dễ thương mình đã chọn kỹ càng!
+Dialogue: 0,0:18:20.50,0:18:23.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:18:20.50,0:18:23.50,Default,HISAKO,0,0,0,,{\pos(320,307)}Sao trong này lại là cái thứ hở hang...\Nchi chít lỗ thế này hả?!
+Dialogue: 0,0:18:24.25,0:18:26.50,Mask,MASK_TOP,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 46 28 l 594 28 594 84 46 84
+Dialogue: 1,0:18:24.25,0:18:26.50,TopBox,SIGN,0,0,0,,{\pos(320,56)}CHÚC MAY MẮN
+Dialogue: 0,0:18:26.75,0:18:29.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:18:26.75,0:18:29.75,Default,HISAKO,0,0,0,,{\pos(320,307)}Sao hai cậu nỡ làm thế hả?!
+Dialogue: 0,0:18:29.75,0:18:31.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:18:29.75,0:18:31.25,Default,SETSU/AINA,0,0,0,,{\pos(320,307)}Cố lên nhé! Cố lên nhé!
+Dialogue: 0,0:18:31.25,0:18:33.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:18:31.25,0:18:33.25,Default,HISAKO,0,0,0,,{\pos(320,307)}Giờ phải làm sao đây, Hisako Kotobuki?!
+Dialogue: 0,0:18:42.00,0:18:43.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:18:42.00,0:18:43.25,Default,KOMARO,0,0,0,,{\pos(320,307)}Tới bãi biển rồi!
+Dialogue: 0,0:18:43.25,0:18:45.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:18:43.25,0:18:45.75,Default,ALL,0,0,0,,{\pos(320,307)}Biển kìa!
+Dialogue: 0,0:18:45.75,0:18:48.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:18:45.75,0:18:48.00,Default,KOMARO,0,0,0,,{\pos(320,307)}Nước biển xanh thẫm luôn!
+Dialogue: 0,0:18:48.00,0:18:50.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:18:48.00,0:18:50.75,Default,UME/SAEGUSA,0,0,0,,{\pos(320,307)}- Ít người hơn tớ tưởng đấy.\N- Đàn ông đâu hết cả rồi?
+Dialogue: 0,0:18:51.00,0:18:53.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:18:51.00,0:18:53.25,Default,TAN,0,0,0,,{\pos(320,307)}Nào! Ai xuống biển đầu tiên được 1.000 yên!
+Dialogue: 0,0:18:53.25,0:18:54.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:18:53.25,0:18:54.25,Default,UME,0,0,0,,{\pos(320,307)}Ối! Này!
+Dialogue: 0,0:18:54.50,0:18:56.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:18:54.50,0:18:56.75,Default,KOMARO,0,0,0,,{\pos(320,307)}Chơi ăn gian thế! Cậu chạy trước rồi!
+Dialogue: 0,0:18:59.25,0:19:00.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:18:59.25,0:19:00.75,Default,SAEGUSA,0,0,0,,{\pos(320,307)}Này, đừng có chạy!
+Dialogue: 0,0:19:00.75,0:19:03.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:19:00.75,0:19:03.75,Default,SAEGUSA,0,0,0,,{\pos(320,307)}Chết tiệt. Tôi đã khổ công tập luyện\Nđể giữ dáng đẹp thế này cơ mà.
+Dialogue: 0,0:19:03.75,0:19:06.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:19:03.75,0:19:06.00,Default,ARISU,0,0,0,,{\pos(320,307)}Cô tập hiệu quả lắm đấy ạ!
+Dialogue: 0,0:19:10.75,0:19:12.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:19:10.75,0:19:12.25,Default,TAN,0,0,0,,{\pos(320,307)}Komaro, sao biển kìa!
+Dialogue: 0,0:19:12.25,0:19:13.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:19:12.25,0:19:13.00,Default,KOMARO,0,0,0,,{\pos(320,307)}Ồ!
+Dialogue: 0,0:19:13.50,0:19:15.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:19:13.50,0:19:15.75,Default,UME,0,0,0,,{\pos(320,307)}Chị Terui bơi giỏi thật đấy.
+Dialogue: 0,0:19:15.75,0:19:16.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:19:15.75,0:19:16.75,Default,TAN,0,0,0,,{\pos(320,307)}Thì đúng rồi.
+Dialogue: 0,0:19:17.00,0:19:19.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:19:17.00,0:19:19.00,Default,TAN,0,0,0,,{\pos(320,307)}Chắc tại lực cản của nước\Nít hơn bình thường ấy mà.
+Dialogue: 0,0:19:19.00,0:19:21.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:19:19.00,0:19:21.25,Default,TAN/UME,0,0,0,,{\pos(320,307)}- Trồi lên lặn xuống.\N- Ra thế.
+Dialogue: 0,0:19:21.25,0:19:23.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:19:21.25,0:19:23.25,Default,ARISU,0,0,0,,{\pos(320,307)}Chị nghe thấy hết đấy nhé!
+Dialogue: 0,0:19:23.75,0:19:25.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:19:23.75,0:19:25.75,Default,ARISU,0,0,0,,{\pos(320,307)}Cô Saegusa không xuống bơi sao ạ?
+Dialogue: 0,0:19:27.25,0:19:28.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:19:27.25,0:19:28.50,Default,SAEGUSA,0,0,0,,{\pos(320,307)}Tôi đâu phải con nít.
+Dialogue: 0,0:19:28.75,0:19:31.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:19:28.75,0:19:31.00,Default,SAEGUSA,0,0,0,,{\pos(320,307)}Tôi chẳng phấn khích lên\Nchỉ vì ra biển đâu.
+Dialogue: 0,0:19:31.00,0:19:32.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:19:31.00,0:19:32.00,Default,ARISU,0,0,0,,{\pos(320,307)}Ôi chà.
+Dialogue: 0,0:19:32.25,0:19:38.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:19:32.25,0:19:38.75,Default,ARISU,0,0,0,,{\pos(320,307)}Cô Saegusa,\Ncô không biết bơi đúng không ạ?
+Dialogue: 0,0:19:39.00,0:19:40.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:19:39.00,0:19:40.50,Default,SAEGUSA/UME,0,0,0,,{\pos(320,307)}- Em đúng là...\N- Hai người họ thân nhau ghê.
+Dialogue: 0,0:19:42.25,0:19:44.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:19:42.25,0:19:44.25,Default,KOMARO,0,0,0,,{\pos(320,307)}Nhột chân quá đi!
+Dialogue: 0,0:19:44.25,0:19:45.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:19:44.25,0:19:45.50,Default,UME,0,0,0,,{\pos(320,307)}Sóng rút ra à?
+Dialogue: 0,0:19:47.75,0:19:49.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:19:47.75,0:19:49.00,Default,KOMARO,0,0,0,,{\pos(320,307)}Cảm giác thích thật đấy.
+Dialogue: 0,0:19:49.25,0:19:51.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:19:49.25,0:19:51.00,Default,UME,0,0,0,,{\pos(320,307)}Cậu ấy có sao không đấy?
+Dialogue: 0,0:19:51.75,0:19:53.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:19:51.75,0:19:53.75,Default,KOMARO,0,0,0,,{\pos(320,307)}Công sức đi làm thêm không uổng phí chút nào!
+Dialogue: 0,0:19:54.00,0:19:55.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:19:54.00,0:19:55.00,Default,UME,0,0,0,,{\pos(320,307)}Liên quan gì vậy trời?!
+Dialogue: 0,0:19:56.25,0:19:57.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:19:56.25,0:19:57.75,Default,KOMARO,0,0,0,,{\pos(320,307)}Nhìn tớ này, Ume!
+Dialogue: 0,0:19:58.25,0:20:00.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:19:58.25,0:20:00.25,Default,KOMARO,0,0,0,,{\pos(320,307)}Tư thế Gia tộc Inugami kinh điển!
+Dialogue: 0,0:20:00.25,0:20:01.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:20:00.25,0:20:01.25,Default,UME,0,0,0,,{\pos(320,307)}Đỉnh thật đấy.
+Dialogue: 0,0:20:02.75,0:20:04.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:20:02.75,0:20:04.25,Default,UME,0,0,0,,{\pos(320,307)}Mà sao cậu nói chuyện được trong tư thế đó thế?
+Dialogue: 0,0:20:05.50,0:20:08.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:20:05.50,0:20:08.00,Default,UME,0,0,0,,{\pos(320,307)}Khoan đã, có cái gì đang nằm ngay\Ntrên đũng quần cậu kìa!
+Dialogue: 0,0:20:08.25,0:20:09.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:20:08.25,0:20:09.50,Default,KOMARO,0,0,0,,{\pos(320,307)}Hả?!
+Dialogue: 0,0:20:09.50,0:20:11.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:20:09.50,0:20:11.00,Default,KOMARO,0,0,0,,{\pos(320,307)}Ôi, là con hải sâm!
+Dialogue: 0,0:20:17.75,0:20:20.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:20:17.75,0:20:20.50,Default,HISAKO/UME,0,0,0,,{\pos(320,307)}- Xin lỗi vì để mọi người đợi lâu!\N- Ồ! Chị Hội trưởng tới rồi!
+Dialogue: 0,0:20:21.00,0:20:22.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:20:21.00,0:20:22.50,Default,TAN,0,0,0,,{\pos(320,307)}Chị đi lâu thật đấy.
+Dialogue: 0,0:20:24.75,0:20:26.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:20:24.75,0:20:26.50,Default,UME,0,0,0,,{\pos(320,307)}Chị mặc áo phông đi biển luôn ạ?
+Dialogue: 0,0:20:29.25,0:20:31.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:20:29.25,0:20:31.25,Default,HISAKO/UME,0,0,0,,{\pos(320,307)}- Chống cháy nắng luôn mà.\N- À, ra thế ạ.
+Dialogue: 0,0:20:32.00,0:20:34.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:20:32.00,0:20:34.50,Default,HISAKO,0,0,0,,{\pos(320,307)}Ngoài kia sâu lắm đấy, cẩn thận nhé!
+Dialogue: 0,0:20:35.00,0:20:36.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:20:35.00,0:20:36.50,Default,KOMARO,0,0,0,,{\pos(320,307)}Nhanh lên! Nhanh lên!
+Dialogue: 0,0:20:36.50,0:20:38.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:20:36.50,0:20:38.00,Default,UME,0,0,0,,{\pos(320,307)}Sắp xong rồi đây.
+Dialogue: 0,0:20:38.75,0:20:42.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:20:38.75,0:20:42.50,Default,UME,0,0,0,,{\pos(320,307)}Chị Hội trưởng không xuống bơi sao?\NChị ấy chỉ lo chăm sóc mọi người thôi.
+Dialogue: 0,0:20:42.75,0:20:44.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:20:42.75,0:20:44.00,Default,TAN,0,0,0,,{\pos(320,307)}Công nhận nhỉ.
+Dialogue: 0,0:20:45.00,0:20:48.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:20:45.00,0:20:48.00,Default,TAN,0,0,0,,{\pos(320,307)}Không phải cậu rất háo hức\Nmuốn ngắm chị ấy mặc đồ bơi sao?
+Dialogue: 0,0:20:48.00,0:20:51.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:20:48.00,0:20:51.75,Default,UME,0,0,0,,{\pos(320,307)}Không phải! À thì cũng có chút,\Nnhưng tớ chỉ lo cho chị ấy thôi mà!
+Dialogue: 0,0:20:52.00,0:20:54.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:20:52.00,0:20:54.50,Default,KOMARO,0,0,0,,{\pos(320,307)}Được rồi! Tớ sẵn sàng rồi!
+Dialogue: 0,0:20:54.75,0:20:55.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:20:54.75,0:20:55.75,Default,KOMARO,0,0,0,,{\pos(320,307)}Quăng đi!
+Dialogue: 0,0:20:59.75,0:21:01.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:20:59.75,0:21:01.25,Default,HISAKO,0,0,0,,{\pos(320,307)}Mấy đứa đang làm trò gì thế?!
+Dialogue: 0,0:21:01.50,0:21:03.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:21:01.50,0:21:03.00,Default,UME,0,0,0,,{\pos(320,307)}Trò ném người xuống biển đấy ạ.
+Dialogue: 0,0:21:03.25,0:21:05.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:21:03.25,0:21:05.75,Default,HISAKO/TAN,0,0,0,,{\pos(320,307)}- Đáng sợ quá!\N- Khoan, vụ ném người là tiết mục chính à?
+Dialogue: 0,0:21:05.75,0:21:07.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:21:05.75,0:21:07.00,Default,ARISU,0,0,0,,{\pos(320,307)}Tới lượt chị nhé!
+Dialogue: 0,0:21:07.25,0:21:08.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:21:07.25,0:21:08.25,Default,UME,0,0,0,,{\pos(320,307)}Vâng!
+Dialogue: 0,0:21:11.50,0:21:13.50,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:21:11.50,0:21:13.50,Default,HISAKO,0,0,0,,{\pos(320,307)}Mấy đứa nghĩ ra lắm trò thật đấy.
+Dialogue: 0,0:21:13.50,0:21:15.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:21:13.50,0:21:15.75,Default,UME/HISAKO,0,0,0,,{\pos(320,307)}- Chị Hội trưởng có muốn chơi thử không?\N- Hả?!
+Dialogue: 0,0:21:18.25,0:21:21.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:21:18.25,0:21:21.00,Italics,HISAKO,0,0,0,,{\pos(320,307)}Mình lỡ gật đầu vì muốn được\NMizunoe bế ném xuống biển.
+Dialogue: 0,0:21:22.50,0:21:25.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:21:22.50,0:21:25.25,Default,HISAKO/UME,0,0,0,,{\pos(320,307)}- Được rồi! Sẵn sàng chưa, Mizunoe?\N- Vâng ạ!
+Dialogue: 0,0:21:25.25,0:21:27.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:21:25.25,0:21:27.00,Default,UME,0,0,0,,{\pos(320,307)}Sẵn sàng!
+Dialogue: 0,0:21:33.75,0:21:35.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:21:33.75,0:21:35.00,Default,ALL,0,0,0,,{\pos(320,307)}Đỉnh thật đấy!
+Dialogue: 0,0:21:41.25,0:21:43.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:21:41.25,0:21:43.25,Default,HISAKO,0,0,0,,{\pos(320,307)}Chà... Tuyệt vời thật...
+Dialogue: 0,0:21:44.00,0:21:45.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:21:44.00,0:21:45.25,Default,HISAKO,0,0,0,,{\pos(320,307)}Cảm giác vừa rồi đúng là...
+Dialogue: 0,0:21:48.50,0:21:50.75,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:21:48.50,0:21:50.75,Default,HISAKO,0,0,0,,{\pos(320,307)}Sảng khoái quá đi mất!
+Dialogue: 0,0:21:52.00,0:21:53.00,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:21:52.00,0:21:53.00,Default,UME,0,0,0,,{\pos(320,307)}Chị sao thế ạ?
+Dialogue: 0,0:21:53.25,0:21:59.50,Mask,MASK_TOP,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 46 28 l 594 28 594 84 46 84
+Dialogue: 1,0:21:53.25,0:21:59.50,TopBox,NARRATOR,0,0,0,,{\pos(320,56)}{\i1}Sau đó, chị ấy sụp đổ tinh thần\Nmất khoảng một tiếng đồng hồ.{\i0}
+Dialogue: 0,0:22:00.00,0:22:01.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:22:00.00,0:22:01.25,Default,HISAKO,0,0,0,,{\pos(320,307)}Ôi trời ơi.
+Dialogue: 0,0:22:01.25,0:22:04.25,Mask,MASK_BOT,0,0,0,,{\an7\pos(0,0)\p1\1c&H0F0B0B&\1a&H00&\bord0\shad0\blur0.8}m 36 278 l 604 278 604 336 36 336
+Dialogue: 1,0:22:01.25,0:22:04.25,Default,HISAKO,0,0,0,,{\pos(320,307)}Mình mà ủ rũ là phá hỏng\Nhết không khí của mọi người mất!
+Dialogue: 1,0:22:18.00,0:22:28.00,Credits,CREDITS,0,0,0,,Phụ đề Việt ngữ (VietSub): Amtia(NOFACE)\NDịch thuật, Biên tập & QC: Amtia(NOFACE)
+Dialogue: 1,0:23:35.00,0:23:39.50,Preview,PREVIEW,0,0,0,,TẬP TIẾP THEO CŨNG CÓ HỘI HỌC SINH!

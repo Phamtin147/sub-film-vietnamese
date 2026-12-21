@@ -55,6 +55,11 @@
    - *Vai trò*: Người thân/họ hàng nhà Taiki, chuyển dạ sinh con đúng ngày sinh nhật 16 tuổi của Taiki (15/1), khiến gia đình Taiki về muộn và tạo nên buổi tối riêng tư đầu tiên giữa Taiki và Chinatsu.
    - *Xưng hô*: Gia đình Taiki gọi là **dì Misaki**.
    - *Ghi chú tập 35*: Ayame Moriya gọi Taiki bằng biệt danh **`Inota`** (`いのた`); Chinatsu bắt đầu tập gọi thẳng tên **`Taiki`** (đôi lúc quen miệng gọi lại `Taiki-kun`) và trêu Taiki tập bỏ dần tiếng `"senpai"` (gọi `Chii` / `Chinatsu`).
+13. **Saki, Yusa, Mochizuki & Kishi (Tập 36 / S02E11)**:
+    - **Saki**: Cô bạn hàng xóm thanh mai trúc mã mà **Kyo** từng thầm thích hơn 10 năm; sau khi thấy Saki thật sự hạnh phúc bên bạn trai mới, Kyo nhẹ nhàng buông bỏ.
+    - **Yusa (THPT Sazikawa)**: Thiên tài cầu lông năm nhất của trường THPT Sazikawa (được Ayame gọi là *anh chàng đầu nấm*), rút khỏi Giải Đấu Năm Nhất vì được chọn đi tập huấn nước ngoài cùng đội hình chủ lực Sazikawa.
+    - **Mochizuki (THPT Sazikawa)**: Tay vợt năm nhất nổi bật khác của Sazikawa, ứng viên vô địch khi Yusa vắng mặt.
+    - **Kishi**: Bạn/đối thủ cầu lông cùng lứa từng đấu với Taiki (`Tớ - Cậu`, gọi `Taiki` / `Kishi`).
 
 ---
 
@@ -82,6 +87,8 @@
 - **Morning Practice (Asaren)**: Luyện tập buổi sáng.
 - **Shiga Kogen / Lake Konami / Kurofushi / Yudanaka**: Cao nguyên Shiga (Shiga Kogen), Hồ Konami, ga Kurofushi, ga Yudanaka (tỉnh Nagano).
 - **Sinh nhật Taiki**: Ngày 15 tháng 1.
+- **Saisho High / San High / Sazikawa High**: Trường THPT Saisho (trường của Yumeka) / Trường THPT San / Trường THPT Sazikawa (trường của Yusa & Mochizuki).
+- **Saitama Prefecture High School First-Year Tournament Boys' Badminton**: Giải Cầu Lông Nam Năm Nhất Cấp THPT Tỉnh Saitama.
 
 ---
 

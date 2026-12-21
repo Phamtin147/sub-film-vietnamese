@@ -58,6 +58,8 @@
    - **Romando Kestrel**: Hạm phó (Thiếu tá) Thiết giáp hạm **Vestall**, tiếp quản chỉ huy và đầu hàng Thiếu tá Serena (`Tôi / Chúng tôi - Ngài`).
 13. **Lễ tân xưởng Tập đoàn Công nghiệp Orient (Tập 11)**:
    - Người máy lễ tân tại chi nhánh trực thuộc của **Orient Industry** trên Cierra Prime, thực dụng và thẳng thắn (`Tôi - Quý khách / Anh`).
+14. **Bá tước Abraham Dalenwald (Tập 12)**:
+   - Gia chủ nhà Bá tước Dalenwald, ông nội của **Christina (Chris)**, cha của cố Bá tước Friedrich và **Balthazar**. Uy nghiêm, hào phóng (trả 8 triệu Enel cùng phí hộ tống 250.000 Enel/ngày) và hết lòng yêu thương cháu gái (`Ta - Các vị / Các ngươi`, với Chris: `Ông - Cháu / Christina`).
 
 ---
 
@@ -103,6 +105,8 @@
 - **Orient Industry / Belbellum Federation**: Tập đoàn Công nghiệp Orient / Liên Bang Belbellum
 - **Gold Star (First-Class Cross-Star Medal) / Platinum Rank**: Sao Vàng (Huân chương Thập Tự Tinh Hạng Nhất) / Hạng Bạch Kim
 - **Power Armor / Beam Weapons / ECM / Torpedoes**: Giáp Chiến Đấu / Vũ Khí Chùm Tia / Gây Nhiễu Điện Tử (ECM) / Ngư Lôi
+- **Gateway / Cormat Star System / Suppression Ship / Portable Shield (Tập 12)**: Cổng Dịch Chuyển / Hệ Sao Cormat (lãnh địa nhà Dalenwald) / Tàu Khống Chế (tàu húc xuyên giáp đổ bộ) / Khiên Năng Lượng Cầm Tay
+- **The Unfettered Emperor / Bio-tofu (Tập 12)**: Loạt phim *Hoàng Đế Tự Tại* (đến mùa thứ 2.406) / Đậu phụ sinh học
 
 ---
 

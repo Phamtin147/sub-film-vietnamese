@@ -1,0 +1,320 @@
+﻿[Script Info]
+Title: Vietnamese Fansub (VietSub by Amtia(NOFACE))
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,22,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,1.6,0.6,2,18,18,18,1
+Style: Italique,Segoe UI,22,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,0,-1,0,0,100,100,0,0,1,1.6,0.6,2,18,18,18,1
+Style: Sign,Segoe UI,20,&H00FFFFFF,&H000000FF,&H00181818,&H64000000,-1,0,0,0,100,100,0,0,1,1.6,0.6,8,20,20,16,1
+Style: TiretsDefault,Segoe UI,22,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,1.6,0.6,2,18,18,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.98,0:00:05.02,Default,Fujiyan,0,0,0,,Đúng vậy,
+Dialogue: 0,0:00:05.35,0:00:07.15,Default,Fujiyan,0,0,0,,chuyện đó không nghi ngờ gì là rất mờ ám.
+Dialogue: 0,0:00:11.36,0:00:13.82,Italique,Clown,0,0,0,,Mọi thứ đều diễn ra đúng kế hoạch chứ?
+Dialogue: 0,0:00:13.90,0:00:16.28,Italique,Homme mystère,0,0,0,,Vâng, không hề có chút trục trặc nào.
+Dialogue: 0,0:00:16.70,0:00:18.87,Italique,Clown,0,0,0,,Tuyệt lắm. Cứ tiếp tục giữ vững như vậy.
+Dialogue: 0,0:00:19.20,0:00:22.54,Italique,Clown,0,0,0,,Ta nóng lòng muốn thấy vẻ mặt kinh hoàng\Ncủa khán giả chúng ta lắm rồi!
+Dialogue: 0,0:00:23.46,0:00:27.84,Default,Makoto,0,0,0,,Nữ thần Noah cũng bảo rằng\NNgài có linh cảm chẳng lành,
+Dialogue: 0,0:00:27.96,0:00:29.30,Default,Makoto,0,0,0,,nên mình thấy hơi lo.
+Dialogue: 0,0:00:29.38,0:00:30.38,Default,Fujiyan,0,0,0,,Tôi hiểu rồi.
+Dialogue: 0,0:00:30.46,0:00:33.55,Default,Fujiyan,0,0,0,,Vậy phía tôi cũng sẽ tự điều tra thêm xem sao.
+Dialogue: 0,0:00:33.63,0:00:34.76,Default,Makoto,0,0,0,,Cảm ơn cậu nhé, Fujiyan.
+Dialogue: 0,0:00:36.18,0:00:39.51,Default,Fujiyan,0,0,0,,Dù sao thì tôi cũng rất mong chờ\Nbữa tiệc tối nay đấy.
+Dialogue: 0,0:00:39.81,0:00:42.81,Default,Fujiyan,0,0,0,,Đồ ăn chắc chắn sẽ tuyệt ngon luôn.
+Dialogue: 0,0:00:43.39,0:00:46.19,Default,Makoto,0,0,0,,Tiệc sao?\NChẳng phải chỉ là một bữa tối thôi à?
+Dialogue: 0,0:00:46.27,0:00:48.11,Default,Fujiyan,0,0,0,,Ôi dào, Tackie-dono à,
+Dialogue: 0,0:00:48.23,0:00:50.73,Default,Fujiyan,0,0,0,,đã là bữa tối ở trong lâu đài\Nthì chắc chắn là yến tiệc rồi.
+Dialogue: 0,0:00:50.82,0:00:54.11,Default,Makoto,0,0,0,,Thật thế à?\NNghe càng thêm căng thẳng hơn rồi đấy.
+Dialogue: 0,0:00:54.20,0:00:57.99,Default,Fujiyan,0,0,0,,Theo như tôi nghe được thì\Ncô Sasaki và Lucy đang háo hức lắm đấy.
+Dialogue: 0,0:01:01.24,0:01:02.20,Default,Makoto,0,0,0,,Ủa?
+Dialogue: 0,0:01:02.29,0:01:03.91,Default,Makoto,0,0,0,,Mà hai cậu ấy đâu rồi nhỉ?
+Dialogue: 0,0:02:35.94,0:02:39.07,Sign,SIGN,0,0,0,,{\pos(222.667,285.333)}TAKATSUKI MAKOTO THAM DỰ TIỆC
+Dialogue: 0,0:02:40.03,0:02:42.89,Default,Sasaki,0,0,0,,Tớ chưa từng có lúc nào được thư giãn\Nnhư thế này cả.
+Dialogue: 0,0:02:42.97,0:02:45.97,Default,Lucie,0,0,0,,Cũng phải thôi.\NCậu đã bận rộn không ngừng nghỉ
+Dialogue: 0,0:02:46.06,0:02:48.52,Default,Lucie,0,0,0,,kể từ khi thoát khỏi\NĐại mê cung Labyrinthos còn gì.
+Dialogue: 0,0:02:52.06,0:02:54.86,Default,Sasaki,0,0,0,,Chiếc bánh ngọt này\Nngon tuyệt cú mèo luôn!
+Dialogue: 0,0:02:58.11,0:02:59.53,Default,Sasaki,0,0,0,,Á, tớ ăn dính hết ra miệng à?
+Dialogue: 0,0:03:00.45,0:03:01.78,Default,Lucie,0,0,0,,Cậu dễ thương quá đi mất, Aya.
+Dialogue: 0,0:03:01.91,0:03:03.28,Default,Sasaki,0,0,0,,Cậu nói gì kỳ thế, Lucy.
+Dialogue: 0,0:03:03.41,0:03:06.49,Default,Sasaki,0,0,0,,Cậu xinh đẹp gấp ngàn lần tớ ấy chứ.
+Dialogue: 0,0:03:06.58,0:03:08.41,Default,Lucie,0,0,0,,Cậu mới là người nói quá đấy.
+Dialogue: 0,0:03:08.54,0:03:09.50,Default,Sasaki,0,0,0,,Không hề nhé!
+Dialogue: 0,0:03:09.58,0:03:12.37,Default,Sasaki,0,0,0,,Tóc cậu vừa đẹp lại vừa biết cách ăn mặc nữa.
+Dialogue: 0,0:03:12.46,0:03:15.42,Default,Lucie,0,0,0,,Làm gì có.\NGu thời trang của cậu đỉnh hơn nhiều.
+Dialogue: 0,0:03:15.50,0:03:17.84,Default,Sasaki,0,0,0,,Hả? Tớ không nghĩ thế đâu...
+Dialogue: 0,0:03:24.05,0:03:25.01,Default,Sasaki,0,0,0,,Này Lucy,
+Dialogue: 0,0:03:25.85,0:03:29.52,Default,Sasaki,0,0,0,,cậu sẽ làm thế nào nếu bạn thân của cậu\Ncũng thích chung một chàng trai với cậu?
+Dialogue: 0,0:03:31.56,0:03:32.90,Default,Lucie,0,0,0,,Tớ chẳng biết nữa.
+Dialogue: 0,0:03:34.02,0:03:34.94,Default,Sasaki,0,0,0,,Cậu cũng đoán ra rồi,
+Dialogue: 0,0:03:35.40,0:03:37.44,Default,Sasaki,0,0,0,,tớ đang nói về hai đứa mình đấy.
+Dialogue: 0,0:03:44.74,0:03:47.74,Default,Sasaki,0,0,0,,Nói theo một cách nào đó,\Nbọn mình là tình địch của nhau nhỉ.
+Dialogue: 0,0:03:48.45,0:03:49.95,Default,Lucie,0,0,0,,Cậu thẳng thắn thật đấy.
+Dialogue: 0,0:03:50.33,0:03:52.87,Default,Sasaki,0,0,0,,Cậu thích Takatsuki-kun đúng không?
+Dialogue: 0,0:03:53.75,0:03:57.17,Default,Lucie,0,0,0,,Cậu cũng thế còn gì, Aya,\Ncậu cũng thích Makoto phải không?
+Dialogue: 0,0:03:59.57,0:04:00.81,TiretsDefault,Lucie / Sasaki,262,0,0,,– Makoto...\N– Takatsuki-kun...
+Dialogue: 0,0:04:03.30,0:04:07.22,Default,Lucie,0,0,0,,Cậu thân với Makoto\Ntừ lâu lắm rồi đúng không?
+Dialogue: 0,0:04:07.60,0:04:11.35,Default,Sasaki,0,0,0,,Còn cậu lại là người đồng đội\Nđầu tiên trong nhóm của cậu ấy.
+Dialogue: 0,0:04:11.68,0:04:14.35,Default,Sasaki,0,0,0,,Hai người còn cùng nhau luyện tập\Nrất nhiều nữa.
+Dialogue: 0,0:04:14.98,0:04:16.81,Default,Sasaki,0,0,0,,Thật lòng thì tớ ghen tị lắm đấy.
+Dialogue: 0,0:04:18.44,0:04:20.23,Default,Lucie,0,0,0,,Cậu đang làm trò gì thế?
+Dialogue: 0,0:04:20.65,0:04:22.99,Default,Sasaki,0,0,0,,Tại cậu xinh đẹp quá đi mất chứ sao!
+Dialogue: 0,0:04:25.36,0:04:26.82,Default,Lucie,0,0,0,,Cậu mới phải nói câu đó đấy!
+Dialogue: 0,0:04:30.37,0:04:32.54,Default,Lucie,0,0,0,,Suy cho cùng thì, chuyện đó có quan trọng gì đâu nhỉ?
+Dialogue: 0,0:04:32.62,0:04:34.46,Default,Sasaki,0,0,0,,Ừ, cậu nói đúng.
+Dialogue: 0,0:04:38.96,0:04:41.34,Default,Lucie,0,0,0,,Này, bọn mình đi mua sắm tiếp nhé?
+Dialogue: 0,0:04:41.42,0:04:43.09,Default,Sasaki,0,0,0,,Được luôn! Tớ thích lắm!
+Dialogue: 0,0:04:46.39,0:04:48.47,Italique,Sasaki,0,0,0,,Chuyện đó cứ để sau rồi tính.
+Dialogue: 0,0:04:49.81,0:04:51.60,Italique,Lucie,0,0,0,,Mình trân trọng tình bạn này hơn tất cả.
+Dialogue: 0,0:05:22.92,0:05:23.80,Default,Marchand,0,0,0,,Chúng ta chẳng việc gì phải lo,
+Dialogue: 0,0:05:23.88,0:05:27.30,Default,Marchand,0,0,0,,vì thành phố này đã được bảo vệ\Nbởi kết giới ma thuật rồi.
+Dialogue: 0,0:05:27.43,0:05:29.14,Default,Fujiyan,0,0,0,,Vâng, điều đó thì đương nhiên,
+Dialogue: 0,0:05:29.47,0:05:34.02,Default,Fujiyan,0,0,0,,nhưng có tin đồn rằng\Nngười ta đã trông thấy
+Dialogue: 0,0:05:34.10,0:05:36.31,Default,Fujiyan,0,0,0,,tín đồ của Ma Vương lảng vảng quanh đây.
+Dialogue: 0,0:05:37.52,0:05:40.56,Default,Marchand,0,0,0,,Vương đô Horn nằm dưới sự bảo hộ\Ncủa Nữ Thần Nước Eir.
+Dialogue: 0,0:05:40.65,0:05:43.73,Default,Marchand,0,0,0,,Chẳng cần phải bận tâm đến mấy lời đồn nhảm đâu.
+Dialogue: 0,0:05:44.49,0:05:47.07,Default,Marchand,0,0,0,,Đây là vùng đất thánh.\NTheo truyền thuyết kể lại,
+Dialogue: 0,0:05:47.15,0:05:49.91,Default,Marchand,0,0,0,,chính tại nơi này\NĐại Ma Vương đã từng bị phong ấn.
+Dialogue: 0,0:05:51.37,0:05:54.79,Default,Marchand,0,0,0,,Thôi, chuyển sang chuyện khác nhé,\Ncậu thấy món đồ này thế nào?
+Dialogue: 0,0:05:54.95,0:05:58.08,Default,Fujiyan,0,0,0,,Chà, tôi xin mua món này\Nvới giá 300.000 đồng vàng.
+Dialogue: 0,0:05:59.33,0:06:01.84,Default,Marchand,0,0,0,,Cậu đúng là có con mắt tinh tường đấy, bạn hiền!
+Dialogue: 0,0:06:01.93,0:06:03.09,Default,Fujiyan,0,0,0,,Ông quá khen rồi.
+Dialogue: 0,0:06:03.38,0:06:06.92,Default,Marchand,0,0,0,,Cảm ơn cậu nhiều!\NTôi quay lại ngay đây.
+Dialogue: 0,0:06:07.80,0:06:09.09,Default,Nina,0,0,0,,Ông chủ?
+Dialogue: 0,0:06:09.18,0:06:13.06,Default,Fujiyan,0,0,0,,Xét cho cùng thì thông tin ông ấy vừa cung cấp\Ncũng đáng giá chừng đó mà.
+Dialogue: 0,0:06:13.14,0:06:14.52,Default,Nina,0,0,0,,Em hiểu rồi ạ.
+Dialogue: 0,0:06:15.93,0:06:17.77,Default,Makoto,0,0,0,,Tôi chưa từng nghe truyền thuyết đó bao giờ.
+Dialogue: 0,0:06:18.02,0:06:19.19,Default,Fujiyan,0,0,0,,Thú vị thật đấy.
+Dialogue: 0,0:06:19.27,0:06:22.98,Default,Fujiyan,0,0,0,,Điều đó có nghĩa là chúng ta có thể tìm thêm\Nnhiều thông tin về Ma Vương tại đây.
+Dialogue: 0,0:06:23.07,0:06:24.23,Default,Makoto,0,0,0,,Về phần tôi,
+Dialogue: 0,0:06:24.57,0:06:27.40,Default,Makoto,0,0,0,,tôi đã đích thân tới xem\Nđoàn xiếc biểu diễn,
+Dialogue: 0,0:06:27.65,0:06:30.16,Default,Makoto,0,0,0,,nhưng chẳng thấy dấu hiệu gì khả nghi cả.
+Dialogue: 0,0:06:30.57,0:06:33.12,Default,Makoto,0,0,0,,Buổi diễn trông hoàn toàn bình thường.
+Dialogue: 0,0:06:33.20,0:06:34.79,Default,Fujiyan,0,0,0,,Ra vậy.
+Dialogue: 0,0:06:35.12,0:06:36.29,Default,Lucie,0,0,0,,Bọn tớ về rồi đây!
+Dialogue: 0,0:06:36.58,0:06:38.50,Default,Sasaki,0,0,0,,Xin lỗi vì về hơi muộn nhé.
+Dialogue: 0,0:06:38.62,0:06:41.71,Default,Lucie,0,0,0,,Tại bọn tớ chơi vui quá\Nnên quên mất cả thời gian.
+Dialogue: 0,0:06:41.96,0:06:43.00,Default,Lucie / Sasaki,0,0,0,,Đúng thế đấy!
+Dialogue: 0,0:06:43.21,0:06:45.88,Default,Makoto,0,0,0,,Hai cậu thân nhau lên hẳn rồi nhỉ.
+Dialogue: 0,0:06:48.34,0:06:51.39,Default,Fujiyan,0,0,0,,Ồ, sắp đến giờ phải tới lâu đài rồi đấy.
+Dialogue: 0,0:06:51.47,0:06:54.93,Default,Nina,0,0,0,,Ăn tối ở hoàng cung\Nthì chắc chắn là toàn sơn hào hải vị rồi!
+Dialogue: 0,0:06:55.01,0:06:57.31,Default,Sasaki,0,0,0,,Tớ nóng lòng được nếm thử hết mọi món quá!
+Dialogue: 0,0:06:57.43,0:06:59.23,Default,Lucie,0,0,0,,Cậu vẫn còn thấy đói cơ à?
+Dialogue: 0,0:07:14.41,0:07:16.79,TiretsDefault,Clown / Homme mystère,212,0,0,,– Tuyệt lắm, bắt đầu thôi.\N– Vâng.
+Dialogue: 0,0:07:35.64,0:07:37.64,Default,Sasaki,0,0,0,,Ngon thật đấy.
+Dialogue: 0,0:07:37.76,0:07:40.60,Default,Sasaki,0,0,0,,Từ trước tới giờ\Ntớ chưa từng ăn món nào ngon thế này.
+Dialogue: 0,0:07:40.68,0:07:41.56,Default,Makoto,0,0,0,,Tôi cũng vậy.
+Dialogue: 0,0:07:43.31,0:07:46.82,Default,Lucie,0,0,0,,Mọi người nhìn xem!\NLại nếm thử món tuyệt phẩm này với tớ đi!
+Dialogue: 0,0:07:46.98,0:07:48.36,Default,Sasaki,0,0,0,,Hả? Sushi sao?
+Dialogue: 0,0:07:48.44,0:07:50.44,Default,Makoto,0,0,0,,Thế giới này cũng có sushi nữa à?
+Dialogue: 0,0:07:50.53,0:07:54.03,Default,Fujiyan,0,0,0,,Không hẳn đâu.\NLà những người từ thế giới chúng ta sang đây
+Dialogue: 0,0:07:54.11,0:07:57.33,Default,Fujiyan,0,0,0,,đã truyền lại công thức nấu ăn\Ncho vương quốc này đấy.
+Dialogue: 0,0:07:57.41,0:07:58.79,Default,Sasaki,0,0,0,,Ra là vậy.
+Dialogue: 0,0:07:58.87,0:08:03.58,Default,Fujiyan,0,0,0,,Và các món này được chuẩn bị tối nay\Ntheo yêu cầu của Công chúa Sophia.
+Dialogue: 0,0:08:03.79,0:08:05.67,Default,Makoto,0,0,0,,Là để chiêu đãi chúng ta sao?
+Dialogue: 0,0:08:06.00,0:08:08.05,Default,Lucie,0,0,0,,Mấy cậu chơi kỳ quá đấy!
+Dialogue: 0,0:08:08.13,0:08:11.22,Default,Lucie,0,0,0,,Có món ngon thế này sao không cho tớ\Năn thử từ sớm hơn chứ!
+Dialogue: 0,0:08:11.63,0:08:14.47,Default,Léonardo,0,0,0,,Thưa các vị khách quý,\Nmọi người có hài lòng với bữa tiệc không?
+Dialogue: 0,0:08:14.55,0:08:16.14,Default,Sasaki,0,0,0,,Có chứ ạ, tuyệt lắm!
+Dialogue: 0,0:08:16.30,0:08:20.31,Default,Sasaki,0,0,0,,Cảm ơn sự chu đáo của ngài dành cho chúng tôi.\NChúng tôi vô cùng cảm kích.
+Dialogue: 0,0:08:20.43,0:08:22.68,Default,Léonardo,0,0,0,,Nghe vậy tôi vui lắm!
+Dialogue: 0,0:08:23.06,0:08:24.98,Default,Léonardo,0,0,0,,Anh Makoto... À hừm...
+Dialogue: 0,0:08:25.15,0:08:27.98,Default,Léonardo,0,0,0,,Thật ra thì,\Nem muốn được nói chuyện thêm với anh nữa.
+Dialogue: 0,0:08:28.52,0:08:29.53,Default,Makoto,0,0,0,,Tôi rất sẵn lòng.
+Dialogue: 0,0:08:29.73,0:08:33.07,Default,Léonardo,0,0,0,,Tuyệt quá!\NEm có cả tá câu hỏi về ma thuật muốn hỏi anh!
+Dialogue: 0,0:08:33.36,0:08:34.28,Default,Makoto,0,0,0,,Về ma thuật sao?
+Dialogue: 0,0:08:34.40,0:08:36.16,Default,Sasaki,0,0,0,,Đúng rồi đấy, chỉ dạy cho em ấy đi!
+Dialogue: 0,0:08:36.24,0:08:37.66,Default,Lucie,0,0,0,,Ý hay đấy chứ!
+Dialogue: 0,0:08:39.08,0:08:40.04,Default,Makoto,0,0,0,,Được thôi.
+Dialogue: 0,0:08:46.46,0:08:48.13,Default,Sofia,0,0,0,,Leo lại bắt đầu rồi.
+Dialogue: 0,0:08:48.71,0:08:53.76,Italique,Sofia,0,0,0,,Tại sao thằng bé lại thích trò chuyện\Nvới gã pháp sư tập sự đó đến thế nhỉ?
+Dialogue: 0,0:08:54.93,0:08:56.47,Italique,Sofia,0,0,0,,Là vì cậu ta từng giúp nó sao?
+Dialogue: 0,0:08:57.80,0:08:58.93,Italique,Makoto,0,0,0,,Xin phép một chút.
+Dialogue: 0,0:09:05.26,0:09:06.27,Italique,Makoto,0,0,0,,Đồng bộ hóa.
+Dialogue: 0,0:09:17.95,0:09:18.90,Italique,Sofia,0,0,0,,Không chỉ có thế.
+Dialogue: 0,0:09:36.26,0:09:37.22,Italique,Sakurai,0,0,0,,Thưa Công chúa Noelle,
+Dialogue: 0,0:09:37.47,0:09:39.72,Italique,Sakurai,0,0,0,,cậu ấy là một người cực kỳ tài năng.
+Dialogue: 0,0:09:39.97,0:09:43.14,Italique,Sakurai,0,0,0,,Ngài có muốn mời cậu ấy\Nđến Cao Nguyên Highland không?
+Dialogue: 0,0:09:44.02,0:09:48.48,Italique,Sofia,0,0,0,,Ngay cả Anh Hùng Ánh Sáng\Ncũng đánh giá rất cao cậu ta.
+Dialogue: 0,0:09:48.81,0:09:51.32,Italique,Sofia,0,0,0,,Thật lòng thì,\Nta chẳng thể nào hiểu nổi họ.
+Dialogue: 0,0:09:52.19,0:09:57.11,Italique,Sofia,0,0,0,,Chẳng lẽ chỉ có các Anh Hùng\Nmới nhìn thấu được tiềm năng của cậu ta sao?
+Dialogue: 0,0:10:01.95,0:10:04.24,Default,Makoto,0,0,0,,Và đây là phép thuật\NVũ Điệu Hồ Điệp.
+Dialogue: 0,0:10:04.33,0:10:05.58,Default,Léonardo,0,0,0,,Đỉnh quá!
+Dialogue: 0,0:10:06.91,0:10:10.38,Default,Léonardo,0,0,0,,Anh đã phải luyện tập bao lâu\Nmới làm được như vậy thế?
+Dialogue: 0,0:10:10.50,0:10:14.42,Default,Makoto,0,0,0,,Vì tôi thiếu ma lực,\Nnên chủ yếu là cày điểm kinh nghiệm thôi.
+Dialogue: 0,0:10:14.55,0:10:18.09,Default,Léonardo,0,0,0,,Hiện tại cấp độ của anh\Nlà bao nhiêu rồi ạ?
+Dialogue: 0,0:10:18.43,0:10:19.38,Default,Makoto,0,0,0,,À ừm...
+Dialogue: 0,0:10:19.47,0:10:20.64,Italique,Noa,0,0,0,,Là 105, đúng không nào?
+Dialogue: 0,0:10:20.76,0:10:22.80,Italique,Makoto,0,0,0,,Nói ra là tôi bị treo cổ mất đấy!
+Dialogue: 0,0:10:23.64,0:10:24.85,Default,Makoto,0,0,0,,Tôi đang ở cấp 99.
+Dialogue: 0,0:10:24.93,0:10:26.68,Default,Léonardo,0,0,0,,Anh đã đạt đến cấp độ tối đa rồi sao!
+Dialogue: 0,0:10:26.81,0:10:28.52,Default,Makoto,0,0,0,,À, ừ thì...
+Dialogue: 0,0:10:28.94,0:10:30.90,Default,Léonardo,0,0,0,,Em không còn chút nghi ngờ nào nữa.
+Dialogue: 0,0:10:32.40,0:10:36.78,Default,Léonardo,0,0,0,,Anh Makoto, xin anh hãy dạy ma thuật\Ncho em đi ạ!
+Dialogue: 0,0:10:39.28,0:10:46.79,Sign,SIGN,0,0,0,,CHẤP NHẬN LỜI ĐỀ NGHỊ CỦA HOÀNG TỬ?\NCÓ / KHÔNG
+Dialogue: 0,0:10:39.99,0:10:43.20,Italique,Makoto,0,0,0,,Nếu nhận lời thì mình sẽ phải ở lại đây\Nmột thời gian dài,
+Dialogue: 0,0:10:43.53,0:10:46.58,Italique,Makoto,0,0,0,,nhưng liệu mình có dám\Ntừ chối một vị hoàng tử không chứ?
+Dialogue: 0,0:10:47.25,0:10:49.21,Italique,Makoto,0,0,0,,Bản thân mình cũng quý cậu nhóc,
+Dialogue: 0,0:10:49.33,0:10:51.71,Italique,Makoto,0,0,0,,và được cậu ấy ngưỡng mộ cũng vui thật,\Nnhưng mà...
+Dialogue: 0,0:10:52.21,0:10:54.04,Default,Léonardo,0,0,0,,Chị Sophia, chị tới đúng lúc quá!
+Dialogue: 0,0:10:55.46,0:10:56.71,Default,Léonardo,0,0,0,,Em vừa mới...
+Dialogue: 0,0:10:56.84,0:11:00.09,Default,Léonardo,0,0,0,,định nhờ anh ấy dạy ma thuật\Ncho em đấy.
+Dialogue: 0,0:11:03.72,0:11:04.93,Default,Makoto,0,0,0,,À ừm...
+Dialogue: 0,0:11:05.06,0:11:07.93,Default,Léonardo,0,0,0,,Anh ấy giỏi cực kỳ luôn chị ạ!
+Dialogue: 0,0:11:08.10,0:11:10.77,Default,Léonardo,0,0,0,,Những cánh bướm nước của anh ấy\Nsống động y như thật vậy!
+Dialogue: 0,0:11:11.73,0:11:13.81,Default,Makoto,0,0,0,,Không đâu,\Nchỉ là trò nhỏ thôi mà...
+Dialogue: 0,0:11:14.44,0:11:16.48,Default,Sofia,0,0,0,,Cậu ấy là mạo hiểm giả đấy, Leo.
+Dialogue: 0,0:11:16.57,0:11:18.74,Default,Sofia,0,0,0,,Em không thể đòi hỏi cậu ấy làm vậy được.
+Dialogue: 0,0:11:18.82,0:11:19.78,Default,Léonardo,0,0,0,,Nhưng mà...
+Dialogue: 0,0:11:20.70,0:11:23.70,Default,Sofia,0,0,0,,Chúng ta có thể sắp xếp một đại pháp sư hoàng gia
+Dialogue: 0,0:11:24.32,0:11:26.37,Default,Sofia,0,0,0,,dạy dỗ cho em thay thế.
+Dialogue: 0,0:11:26.74,0:11:28.58,Default,Léonardo,0,0,0,,Chị chẳng hiểu gì cả!
+Dialogue: 0,0:11:28.66,0:11:30.96,Default,Léonardo,0,0,0,,Anh ấy điều khiển nước giỏi hơn bất kỳ ai!
+Dialogue: 0,0:11:31.04,0:11:33.83,TiretsDefault,Sofia / Léonardo,173,0,0,,– Leo.\N– Chị thực sự chẳng hiểu gì hết!
+Dialogue: 0,0:11:33.92,0:11:36.63,Default,Léonardo,0,0,0,,Ma thuật đòi hỏi sự tinh tế\Nvà cả cảm quan nghệ thuật nữa!
+Dialogue: 0,0:11:36.75,0:11:38.34,Default,Makoto,0,0,0,,Khoan đã, thưa Hoàng tử,
+Dialogue: 0,0:11:38.71,0:11:41.09,Default,Makoto,0,0,0,,ngài đang đánh giá tôi quá cao rồi đấy.
+Dialogue: 0,0:11:41.34,0:11:43.59,Italique,Noa,0,0,0,,Thôi đừng có làm bộ khiêm tốn nữa!
+Dialogue: 0,0:11:44.39,0:11:45.35,Italique,Makoto,0,0,0,,Nữ thần Noah?
+Dialogue: 0,0:11:45.43,0:11:49.06,Default,Sofia,0,0,0,,Leo, sự tinh tế không thể giúp chúng ta\Ntiêu diệt lũ ma tộc đâu.
+Dialogue: 0,0:11:49.27,0:11:50.35,Default,Léonardo,0,0,0,,Nhưng mà...
+Dialogue: 0,0:11:53.77,0:11:56.73,Default,Garde 1,0,0,0,,Báo cáo khẩn!\NQuái vật đang tấn công thành phố!
+Dialogue: 0,0:12:12.79,0:12:15.04,Default,Sofia,0,0,0,,Kết giới đã bị phá vỡ rồi sao?
+Dialogue: 0,0:12:15.29,0:12:17.88,Default,Garde 2,0,0,0,,Thưa không, kết giới vẫn hoàn toàn nguyên vẹn.
+Dialogue: 0,0:12:18.17,0:12:20.76,Default,Sofia,0,0,0,,Vậy làm sao chúng có thể đột nhập vào đây?
+Dialogue: 0,0:12:20.88,0:12:22.84,Default,Garde 2,0,0,0,,Hiện tại chúng tôi vẫn chưa rõ.
+Dialogue: 0,0:12:23.22,0:12:25.30,Default,Garde 2,0,0,0,,Chúng tôi đang cho người điều tra.
+Dialogue: 0,0:12:27.55,0:12:28.64,Default,Sofia,0,0,0,,Ta hiểu rồi.
+Dialogue: 0,0:12:29.39,0:12:31.77,Default,Sofia,0,0,0,,An toàn của người dân là ưu tiên hàng đầu.
+Dialogue: 0,0:12:31.85,0:12:34.90,Default,Sofia,0,0,0,,Mau hướng dẫn bách tính\Nđến các khu vực trú ẩn.
+Dialogue: 0,0:12:35.81,0:12:39.61,Default,Sofia,0,0,0,,Liên hệ ngay với Công hội Mạo hiểm giả\Nđể tiêu diệt lũ quái vật.
+Dialogue: 0,0:12:40.03,0:12:43.32,Default,Sofia,0,0,0,,Báo với họ rằng\Ntiền thưởng sẽ được trả gấp đôi.
+Dialogue: 0,0:12:43.40,0:12:44.53,Default,Garde 3,0,0,0,,Rõ!
+Dialogue: 0,0:12:44.95,0:12:47.53,Default,Sofia,0,0,0,,Đội cận vệ hoàng cung,\Nhãy canh gác lâu đài cẩn mật.
+Dialogue: 0,0:12:47.70,0:12:48.58,Default,Gardes,0,0,0,,Tuân lệnh!
+Dialogue: 0,0:12:49.24,0:12:51.58,Default,Sofia,0,0,0,,Tất cả những người còn lại, đi theo ta.
+Dialogue: 0,0:12:51.66,0:12:53.66,Default,Sofia,0,0,0,,Chúng ta sẽ ra nghênh chiến lũ quái vật.
+Dialogue: 0,0:12:53.75,0:12:54.62,Default,Tous,0,0,0,,Rõ!
+Dialogue: 0,0:12:55.62,0:12:58.21,Italique,Makoto,0,0,0,,Hả? Cô ấy cũng tự mình ra trận sao?
+Dialogue: 0,0:12:59.71,0:13:00.67,Default,Léonardo,0,0,0,,Chị Sophia!
+Dialogue: 0,0:13:01.71,0:13:02.88,Default,Léonardo,0,0,0,,Em cũng sẽ đi cùng chị.
+Dialogue: 0,0:13:03.22,0:13:04.84,Default,Léonardo,0,0,0,,Em cũng chiến đấu được mà!
+Dialogue: 0,0:13:09.85,0:13:11.06,Default,Sofia,0,0,0,,Được rồi,
+Dialogue: 0,0:13:11.85,0:13:14.68,Default,Sofia,0,0,0,,với điều kiện là em phải luôn ở sát bên chị.
+Dialogue: 0,0:13:14.77,0:13:15.64,Default,Léonardo,0,0,0,,Em hứa đấy!
+Dialogue: 0,0:13:16.02,0:13:17.40,Default,Makoto,0,0,0,,Hãy để bọn tôi góp sức nữa.
+Dialogue: 0,0:13:22.82,0:13:24.40,Default,Sofia,0,0,0,,Ta vô cùng cảm kích.
+Dialogue: 0,0:13:24.65,0:13:26.03,Default,Léonardo,0,0,0,,Cảm ơn mọi người rất nhiều!
+Dialogue: 0,0:13:26.45,0:13:27.32,Default,Sofia,0,0,0,,Xuất phát thôi.
+Dialogue: 0,0:13:27.61,0:13:29.45,Default,Makoto,0,0,0,,Được rồi, đừng chần chừ nữa.
+Dialogue: 0,0:13:29.53,0:13:30.41,Default,Tous,0,0,0,,Đi thôi!
+Dialogue: 0,0:13:39.84,0:13:41.04,Default,Sasaki,0,0,0,,Đường phố bốc cháy cả rồi.
+Dialogue: 0,0:13:41.25,0:13:42.80,Default,Lucie,0,0,0,,Thành phố xinh đẹp thế này mà...
+Dialogue: 0,0:13:44.55,0:13:45.47,Default,Makoto,0,0,0,,Nhanh lên nào!
+Dialogue: 0,0:14:12.74,0:14:14.83,TiretsDefault,Lucie / Sasaki,263,0,0,,– Làm tốt lắm!\N– Cảm ơn cậu.
+Dialogue: 0,0:14:20.88,0:14:23.42,Default,Makoto,0,0,0,,Lucy, Sasan,\Nhai cậu xử lý đám bên kia nhé.
+Dialogue: 0,0:14:23.50,0:14:25.34,TiretsDefault,Lucie / Sasaki,258,0,0,,– Được thôi!\N– OK!
+Dialogue: 0,0:14:25.46,0:14:27.13,Default,Makoto,0,0,0,,Mọi người còn lại, đi theo tôi!
+Dialogue: 0,0:14:30.30,0:14:32.26,Default,Lucie,0,0,0,,Các ngươi đã phá phách quá đủ rồi.
+Dialogue: 0,0:14:32.43,0:14:33.56,Default,Lucie,0,0,0,,Dừng lại ngay tại đây đi!
+Dialogue: 0,0:14:33.72,0:14:36.14,Default,Sasaki,0,0,0,,Các ngươi sẽ phải trả giá,\Nlũ quái vật khốn kiếp!
+Dialogue: 0,0:14:42.52,0:14:43.86,Default,Fujiyan,0,0,0,,Tới nơi an toàn rồi đấy!
+Dialogue: 0,0:14:43.98,0:14:46.11,Default,Nina,0,0,0,,Mọi người giữ bình tĩnh đi tiếp vào trong nhé!
+Dialogue: 0,0:14:47.44,0:14:48.86,Default,Makoto,0,0,0,,Nhiều quái vật thế này...
+Dialogue: 0,0:14:50.28,0:14:51.78,Italique,Noa,0,0,0,,Makoto, bên trái cậu kìa!
+Dialogue: 0,0:14:53.33,0:14:54.49,Default,Makoto,0,0,0,,Viễn Thị!
+Dialogue: 0,0:14:56.66,0:14:57.87,Default,Makoto,0,0,0,,Đám người của đoàn xiếc...
+Dialogue: 0,0:14:57.95,0:14:59.83,Italique,Noa,0,0,0,,Bọn chúng rất nguy hiểm đấy.
+Dialogue: 0,0:15:00.00,0:15:00.87,Default,Makoto,0,0,0,,Fujiyan,
+Dialogue: 0,0:15:00.96,0:15:03.29,Default,Makoto,0,0,0,,cậu cùng Nina bám theo bọn chúng\Ngiúp tôi được không?
+Dialogue: 0,0:15:03.38,0:15:05.63,Default,Makoto,0,0,0,,Chính là đám người\Ntôi đã kể với cậu sáng nay đấy.
+Dialogue: 0,0:15:05.71,0:15:07.13,Default,Makoto,0,0,0,,Bọn chúng đang hướng về phía lâu đài.
+Dialogue: 0,0:15:07.34,0:15:09.76,Default,Fujiyan,0,0,0,,Lâu đài sao? Tôi hiểu rồi...
+Dialogue: 0,0:15:09.97,0:15:12.01,Default,Makoto,0,0,0,,Tôi sẽ cùng hai cô gái tới hội quân sau.
+Dialogue: 0,0:15:12.18,0:15:14.68,Default,Fujiyan,0,0,0,,Nhất trí. Cứ giao cho chúng tôi.
+Dialogue: 0,0:15:14.97,0:15:15.89,Default,Makoto,0,0,0,,Hẹn gặp lại sau.
+Dialogue: 0,0:15:16.22,0:15:18.52,TiretsDefault,Fujiyan / Nina,270,0,0,,– Nina!\N– Em tới ngay!
+Dialogue: 0,0:15:18.64,0:15:20.35,Italique,Makoto,0,0,0,,Nếu nghi ngờ của mình là đúng...
+Dialogue: 0,0:15:38.33,0:15:41.54,Default,Léonardo,0,0,0,,Thủy Ma Pháp: Băng Nhận!
+Dialogue: 0,0:15:46.09,0:15:47.30,Default,Sofia,0,0,0,,Cảm ơn em, Leo.
+Dialogue: 0,0:15:47.71,0:15:48.63,Default,Léonardo,0,0,0,,Không có gì đâu chị!
+Dialogue: 0,0:15:57.60,0:16:00.18,Default,Makoto,0,0,0,,Đây là gã pháp sư\Nthuần thú của đoàn xiếc.
+Dialogue: 0,0:16:00.89,0:16:02.48,Default,Sasaki,0,0,0,,Hắn bị đâm chết rồi.
+Dialogue: 0,0:16:02.56,0:16:04.35,Default,Makoto,0,0,0,,Là do con người ra tay.
+Dialogue: 0,0:16:04.60,0:16:06.52,Default,Lucie,0,0,0,,Này Makoto, nhìn kìa!
+Dialogue: 0,0:16:07.15,0:16:09.69,Default,Lucie,0,0,0,,Lũ quái vật biến mất hết rồi.
+Dialogue: 0,0:16:13.20,0:16:14.32,Default,Makoto,0,0,0,,Quả nhiên đúng như mình đoán.
+Dialogue: 0,0:16:15.87,0:16:18.91,Default,Makoto,0,0,0,,Lũ quái vật đang tàn phá thành phố\Nđều xuất phát từ đoàn xiếc.
+Dialogue: 0,0:16:20.91,0:16:22.00,Default,Makoto,0,0,0,,Hai kẻ kia...
+Dialogue: 0,0:16:40.22,0:16:42.52,Default,Clown,0,0,0,,Lâu đài gần như chẳng còn mấy lính canh.
+Dialogue: 0,0:16:42.64,0:16:44.14,Default,Homme mystère,0,0,0,,Đúng như chúng ta đã dự tính.
+Dialogue: 0,0:16:47.27,0:16:49.27,Default,Garde 4,0,0,0,,Này, hai kẻ kia! Các ngươi làm gì ở đây?
+Dialogue: 0,0:16:49.36,0:16:52.86,Default,Clown,0,0,0,,Ôi trời ơi! Tôi bị lạc đường mất rồi,\Nthành thật xin lỗi!
+Dialogue: 0,0:16:52.94,0:16:54.45,Default,Garde 4,0,0,0,,Không, khoan đã!
+Dialogue: 0,0:17:00.54,0:17:02.41,Default,Clown,0,0,0,,Dễ như trở bàn tay ấy mà!
+Dialogue: 0,0:17:08.04,0:17:09.88,Default,Homme mystère,0,0,0,,Nó nằm ở tận sâu bên trong.
+Dialogue: 0,0:17:21.31,0:17:23.31,Default,Clown,0,0,0,,Cuối cùng cũng tìm thấy rồi!
+Dialogue: 0,0:17:35.07,0:17:37.07,Default,Clown,0,0,0,,Đẹp làm sao...
+Dialogue: 0,0:17:38.41,0:17:40.49,Default,Clown,0,0,0,,Thời khắc sắp điểm rồi.
+Dialogue: 0,0:17:40.58,0:17:44.66,Default,Clown,0,0,0,,Sự chờ đợi của Ngài sắp chấm dứt rồi,\Nhỡi Đại Ma Vương vĩ đại!
+Dialogue: 0,0:17:45.29,0:17:47.33,TiretsDefault,Homme mystère / Clown,253,0,0,,– Nhanh tay lên.\N– Vâng.
+Dialogue: 0,0:18:05.48,0:18:07.31,Default,Makoto,0,0,0,,Ông... Ông không sao chứ?
+Dialogue: 0,0:18:08.27,0:18:09.48,Default,Osmande,0,0,0,,Đương nhiên là ta ổn rồi!
+Dialogue: 0,0:18:09.90,0:18:11.44,Default,Makoto,0,0,0,,May quá rồi.
+Dialogue: 0,0:18:17.24,0:18:18.36,Default,Makoto,0,0,0,,Cái quái gì thế kia?
+Dialogue: 0,0:18:26.12,0:18:27.37,Default,Lucie,0,0,0,,Lại thêm quái vật mới sao?
+Dialogue: 0,0:18:27.50,0:18:28.67,Default,Sasaki,0,0,0,,Nó to khổng lồ luôn.
+Dialogue: 0,0:18:28.79,0:18:30.79,Default,Makoto,0,0,0,,Nó trốn ở đâu từ nãy đến giờ thế?
+Dialogue: 0,0:18:33.17,0:18:36.38,Default,Osmande,0,0,0,,Này, đừng hoảng loạn! Cấm bỏ chạy!
+Dialogue: 0,0:18:37.55,0:18:39.05,Default,Makoto,0,0,0,,Được rồi, tới lượt chúng ta ra tay.
+Dialogue: 0,0:18:39.88,0:18:40.97,Default,Makoto,0,0,0,,Sasan,
+Dialogue: 0,0:18:41.14,0:18:43.26,Default,Makoto,0,0,0,,cậu tấn công để làm chậm\Nchuyển động của nó được không?
+Dialogue: 0,0:18:43.43,0:18:44.68,Default,Makoto,0,0,0,,Tôi sẽ yểm trợ cậu.
+Dialogue: 0,0:18:44.93,0:18:46.47,Default,Sasaki,0,0,0,,Được, để tớ thử xem!
+Dialogue: 0,0:18:46.81,0:18:50.69,Default,Makoto,0,0,0,,Lucy, cậu niệm chú đi.\NDốc toàn lực luôn nhé.
+Dialogue: 0,0:18:50.81,0:18:52.23,Default,Lucie,0,0,0,,Rõ rồi, cứ để tớ lo!
+Dialogue: 0,0:18:52.73,0:18:54.27,Default,Makoto,0,0,0,,Được, lên thôi!
+Dialogue: 0,0:18:54.40,0:18:55.28,Default,Lucie / Sasaki,0,0,0,,Rõ!
+Dialogue: 0,0:18:58.15,0:19:01.87,Default,Lucie,0,0,0,,Hỡi Nữ Thần Đất Mẹ,\Nxin hãy lắng nghe lời cầu nguyện của con.
+Dialogue: 0,0:19:15.04,0:19:18.42,Default,Makoto,0,0,0,,Ngay bây giờ.\NThủy Ma Pháp: Băng Địa!
+Dialogue: 0,0:19:23.18,0:19:25.35,Default,Makoto,0,0,0,,Tốt lắm! Lucy, tới lượt cậu!
+Dialogue: 0,0:19:26.31,0:19:27.31,Default,Lucie,0,0,0,,Lên nào.
+Dialogue: 0,0:19:27.64,0:19:30.48,Default,Lucie,0,0,0,,Thổ Ma Pháp:\NThổ Đạn!
+Dialogue: 0,0:19:35.23,0:19:36.65,Default,Makoto,0,0,0,,Sasan, tung đòn kết liễu đi!
+Dialogue: 0,0:19:41.57,0:19:44.41,Default,Sasaki,0,0,0,,Nhận lấy này!
+Dialogue: 0,0:20:12.64,0:20:13.65,Default,Lucie,0,0,0,,Thành công rồi.
+Dialogue: 0,0:20:22.36,0:20:24.70,Default,Lucie,0,0,0,,Với nhóm tụi mình thì dễ như ăn kẹo!
+Dialogue: 0,0:20:24.99,0:20:26.20,Default,Sasaki,0,0,0,,Chuẩn không cần chỉnh!
+Dialogue: 0,0:20:27.78,0:20:29.62,Default,Makoto,0,0,0,,Chúng ta xoay xở ổn phết đấy.
+Dialogue: 0,0:20:53.35,0:20:55.23,Italique,Makoto,0,0,0,,Mình không còn cảm nhận thấy con quái vật nào nữa.
+Dialogue: 0,0:20:55.81,0:20:56.98,Default,Makoto,0,0,0,,Có vẻ mọi chuyện đã xong xuôi rồi.
+Dialogue: 0,0:20:57.36,0:20:58.69,Default,Osmande,0,0,0,,Các cậu đã cứu chúng ta một bàn thua trông thấy.
+Dialogue: 0,0:20:59.94,0:21:02.24,Default,Osmande,0,0,0,,Mấy đứa đúng là một bộ ba đáng gờm đấy.
+Dialogue: 0,0:21:02.36,0:21:04.82,Default,Makoto,0,0,0,,Vâng, tôi rất tự hào\Nvề hai người đồng đội của mình.
+Dialogue: 0,0:21:07.45,0:21:12.08,Default,Osmande,0,0,0,,Cậu cũng nên tự hào về bản thân đi.\NCậu đã tìm cách hạ gục được nó đấy.
+Dialogue: 0,0:21:12.16,0:21:13.58,Default,Osmande,0,0,0,,Chiến thuật rất khôn ngoan.
+Dialogue: 0,0:21:13.79,0:21:15.37,Default,Makoto,0,0,0,,Ông quá khen rồi.
+Dialogue: 0,0:21:17.54,0:21:20.25,Default,Osmande,0,0,0,,Công chúa Sophia! Hoàng tử Leonard!
+Dialogue: 0,0:21:20.42,0:21:21.75,Default,Sofia,0,0,0,,Có thương vong nào không?
+Dialogue: 0,0:21:21.84,0:21:24.63,Default,Osmande,0,0,0,,Có vài người bị thương,\Nnhưng không ai nguy hiểm tính mạng.
+Dialogue: 0,0:21:24.76,0:21:28.80,Default,Osmande,0,0,0,,Nhờ có các đồng minh đây, toàn bộ quái vật\Nđều đã bị tiêu diệt sạch sẽ.
+Dialogue: 0,0:21:29.10,0:21:30.22,Default,Sofia,0,0,0,,Ta hiểu rồi.
+Dialogue: 0,0:21:30.56,0:21:32.93,Default,Sofia,0,0,0,,Ta vô cùng biết ơn sự trợ giúp của các vị.
+Dialogue: 0,0:21:33.06,0:21:36.06,Default,Léonardo,0,0,0,,Em ước gì cũng được chiến đấu\Nsát cánh cùng mọi người!
+Dialogue: 0,0:21:36.14,0:21:37.06,Default,Makoto,0,0,0,,Cảm ơn cậu.
+Dialogue: 0,0:21:37.90,0:21:40.32,Italique,Makoto,0,0,0,,Hy vọng Fujiyan và Nina\Nđều bình an vô sự.
+Dialogue: 0,0:21:41.69,0:21:43.69,Italique,Noa,0,0,0,,Makoto, chuyện vẫn chưa kết thúc đâu.
+Dialogue: 0,0:21:45.07,0:21:46.11,Default,Osmande,0,0,0,,Có chuyện gì thế?
+Dialogue: 0,0:21:46.65,0:21:49.91,Default,Makoto,0,0,0,,Tôi cảm nhận thấy một con quái vật\Ncực kỳ nguy hiểm đang ở rất gần đây.
+Dialogue: 0,0:23:30.88,0:23:32.89,Default,Credits,0,0,0,,Phụ đề Việt ngữ (VietSub): Amtia(NOFACE)\NDịch thuật & Biên tập: Amtia(NOFACE)
+Dialogue: 0,0:23:33.01,0:23:35.01,Default,Credits,0,0,0,,Timing & Kỹ thuật: Amtia(NOFACE)\NKiểm định chất lượng (QC): Amtia(NOFACE)
+Dialogue: 0,0:23:35.45,0:23:39.92,Sign,SIGN,0,0,0,,TẬP TIẾP THEO:\NTAKATSUKI MAKOTO ĐƯA RA QUYẾT ĐỊNH

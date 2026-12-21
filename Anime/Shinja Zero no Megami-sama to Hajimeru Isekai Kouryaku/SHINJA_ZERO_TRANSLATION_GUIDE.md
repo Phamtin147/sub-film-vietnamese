@@ -114,7 +114,8 @@ Cả lớp học của Takatsuki Makoto bị chuyển sinh sang dị giới. Kh�
 * **White Grandsage / Elementalist / Apostle of an Evil God**: Bạch Đại Hiền Giả / Tinh Linh Sư / Sứ Đồ Của Tà Thần
 * **Hero of Ice and Snow / Goddess of Water, Eir**: Anh Hùng Băng Tuyết / Nữ Thần Nước Eir
 * **Water Magic: Water Dragon (King-rank)**: Thủy Ma Pháp: Thủy Long (Ma thuật Cấp Vương)
-* **Ophidia Carnival**: Đoàn xiếc Ophidia
+* **Ophidia Carnival**: Đoàn xiếc Ophidia *(Tập 10–11; lợi dụng quái vật trong đoàn tấn công Vương đô Horn làm nghi binh để đột nhập lâu đài tìm phong ấn Đại Ma Vương)*
+* **Far Sight / Water Magic: Dancing Butterflies / Ice Blade / Ice Floor / Earth Magic: Earth Bullets**: Viễn Thị / Thủy Ma Pháp: Vũ Điệu Hồ Điệp / Băng Nhận / Băng Địa / Thổ Ma Pháp: Thổ Đạn *(Tập 11)*
 
 ---
 
