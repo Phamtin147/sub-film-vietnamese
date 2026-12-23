@@ -35,20 +35,22 @@
 8. **Genesis (ジェネシス — Đấng Sáng Thế / Mẹ của Izyz, Tập 09)**:
    - *Vai trò*: Thực thể cổ xưa mang kỹ năng **Genesis** (mỗi lần chết sẽ chuyển sinh thành một chủng tộc mới và trở thành thủy tổ của giống loài đó; hiện tại là rồng — **Mẹ (`Mẹ` / `Momma`)** của Izyz). Tự nhận giống "thiên sứ" do Thượng Đế tạo ra.
    - *Xưng hô*: Với Izyz: `Mẹ - Con`; với Akira: `Ta - Ngươi / Cậu`; Izyz gọi `Mẹ - Con`.
-9. **Kasijas / Công tước Pisces (Philip) / Bá tước Kignas & Nigel (Tập 09–11)**:
+9. **Kasijas / Công tước Pisces (Philip Martin) / Bá tước Kignas & Nigel (Tập 09–12)**:
    - **Kasijas**: Công Tước Ma Tộc (*Duke of Fiends*), từng đánh bại Izyz 200 năm trước.
-   - **Công tước Pisces (Philip) & Bá tước Kignas**: Giới đại quý tộc loài người phản đối việc Phiên Hầu Simon phong Akira làm **Nam tước Rikuzen**; Kignas thuộc phe Công tước Pisces, dùng thuộc hạ **Nigel** (`Tôi/Thần - Ngài`) cùng kỹ năng tẩy não goblin và vũ khí *Goblin Slayer* để quấy rối Akira (`Ta - Ngươi`).
+   - **Công tước Pisces (Philip Martin)**: Đại quý tộc sắc sảo, thẳng thắn, đối thủ chính trị 21 năm của Phiên Hầu Simon (`Tôi/Ta - Cậu / Lão già`; yêu cầu Akira gọi thẳng tên **Philip**). Ở Tập 12 trực tiếp đình chiến với Akira, bàn tiền bồi thường và ký kết **liên minh quý tộc kèm hôn ước chính trị** (gả con gái cho Akira).
+   - **Bá tước Kignas & Nigel**: Thuộc phe Công tước Pisces, dùng thuộc hạ **Nigel** (`Tôi/Thần - Ngài`) cùng kỹ năng tẩy não goblin và vũ khí *Goblin Slayer* để quấy rối Akira (`Ta - Ngươi`), nhưng bị quân đoàn bất tử của Akira làm dân chúng sợ ánh nắng nổi dậy và bị Philip ép dừng tay.
 
 ---
 
 ## 3. BẢNG THUẬT NGỮ CHUẨN (LORE)
-- **Goblin**: Yêu tinh Goblin (`Mayor`: Thôn trưởng; `Baron Rikuzen`: Nam tước Rikuzen; `Goblin Lord / Goblin King`: Chúa tể Goblin / Vua Goblin)
+- **Goblin**: Yêu tinh Goblin (`Mayor`: Thôn trưởng; `Baron Rikuzen`: Nam tước Rikuzen; `Goblin Lord / Goblin King`: Chúa tể Goblin / Vua Goblin; `Invulnerable Goblin Army`: Quân Đoàn Goblin Bất Khả Xâm Phạm)
+- **Last One (Tập 12)**: Thực thể tai họa cổ xưa được Albert, Simon và Philip lấy làm thước đo so sánh với Akira.
 - **Archfiend**: Ma Vương (`Duke of Fiends`: Công Tước Ma Tộc)
 - **Margrave / Count / Baron / Duke**: Phiên Hầu / Bá tước / Nam tước / Công tước
 - **Dragoons**: Long Kỵ Sĩ
 - **Noble Triad**: Tam Đại Quý Tộc *(Dark-Sky Lord / Hắc Thiên Long, Paradise Demon, Spirit Marvel)*
 - **Octogenarian**: Bát Tuần Trường Thọ
-- **Kỹ năng tiêu biểu**: `Quá Tam Bát Bận` (Eighth Time's the Charm), `Khởi động lại` (Restart), `Tửu Thần` (Boozer), `Cưỡi Thú` (Mount), `Giả Kim Thuật` (Alchemy), `Liệt Hỏa` (Fiery Blaze), `Băng Châm` (Icicle), `Thạch Bạo` (Stone Blast), `Tia Điện` (Sparker), `Lôi Đình` (Thunder), `Thám Thị Nhãn` (Search Eye), `Thiên Lý Nhãn` (Horizon Sight), `Viễn Thị` (Far Sight), `Cảnh Báo` (Alert), `Không Có Kỹ Năng` (No Skills), `Hắc Diễm` (Darkblaze), `Đại Trị Liệu` (Great Heal), `Phân Thân Bóng Tối` (Shadow Clone), `Genesis` (Sáng Thế), `Kẻ Mạnh Sinh Tồn` (Survival of the Fittest), `Cuồng Phong Thôi Miên` (Hypnotic Gale), `Vô Hình` (Unseen), `Phản Trọng Lực` (Antigrav), `Một Người Vì Mọi Người, Mọi Người Vì Một Người` (Unus Pro Omnibus, Omnes Pro Uno — kỹ năng tiến hóa Vua Goblin chia sẻ giác quan, ý chí, chiến thắng và bất tử theo bầy đàn).
+- **Kỹ năng tiêu biểu**: `Quá Tam Bát Bận` (Eighth Time's the Charm), `Khởi động lại` (Restart), `Tửu Thần` (Boozer), `Cưỡi Thú` (Mount), `Giả Kim Thuật` (Alchemy), `Liệt Hỏa` (Fiery Blaze), `Băng Châm` (Icicle), `Thạch Bạo` (Stone Blast), `Tia Điện` (Sparker), `Lôi Đình` (Thunder), `Thám Thị Nhãn` (Search Eye), `Thiên Lý Nhãn` (Horizon Sight), `Viễn Thị` (Far Sight), `Cảnh Báo` (Alert), `Không Có Kỹ Năng` (No Skills), `Hắc Diễm` (Darkblaze), `Đại Trị Liệu` (Great Heal), `Phân Thân Bóng Tối` (Shadow Clone), `Genesis` (Sáng Thế), `Kẻ Mạnh Sinh Tồn` (Survival of the Fittest), `Cuồng Phong Thôi Miên` (Hypnotic Gale), `Vô Hình` (Unseen), `Phản Trọng Lực` (Antigrav), `Cường Lực` (Brute Force), `Một Người Vì Mọi Người, Mọi Người Vì Một Người` (Unus Pro Omnibus, Omnes Pro Uno — xuất phát từ gia huy của đại danh **Ishida Mitsunari**, kỹ năng tiến hóa Vua Goblin san sẻ sát thương, kháng cả *Goblin Slayer* và ghi đè mệnh lệnh tẩy não).
 - **Vật phẩm & Địa danh (Tập 11)**: `Goblin Slayer` (vũ khí nguyền rủa khắc chế goblin), `Rừng Rikuzen` (Rikuzen Woods — lãnh địa của Nam tước Rikuzen / Vua Goblin Akira).
 - **Adventurer**: Mạo hiểm giả / Phiêu lưu giả
 - **Guild**: Công hội Mạo hiểm giả

@@ -21,9 +21,9 @@
    - Hội trưởng công hội Tinh Thể Xanh (Elsie, chị cả cựu mạo hiểm giả hạng S, `Chị - Mấy đứa / Em`; `Tôi - Anh` với CEO Khiên Đế Quốc) và Nina (`Em - Anh Rein / Chị Elsie`).
 5. **Mirabelle (ミラベル)** & **Acorn**:
    - Mirabelle (xuất thân từ gia tộc sát thủ, gia nhập Tinh Thể Xanh, đang nỗ lực vượt qua bóng ma quá khứ để trở thành người tốt, `Em - Anh Rein / Chị Lily / Chị Margaret`). Acorn là chú chó của chị gái Margaret đang sống cùng Margaret.
-6. **Gia đình sát thủ của Mirabelle (Mẹ & 6 người anh trai)**:
-   - Đại gia đình sát thủ 8 người điên cuồng nhưng cực kỳ đoàn kết, yêu thích món *Cơm trứng cuộn (Omurice)*. Người mẹ tự xưng là **Sát thủ hạng X**, sở hữu tuyệt kỹ *Dịch chuyển Siêu Lôi Điện* và *Búa Lôi Điện Siêu Cấp*.
-   - *Xưng hô*: Mẹ xưng `Mẹ / Ta - Con / Ngươi / Bọn mi`; 6 anh trai gọi `Em gái / Mirabelle - Các anh / Bọn anh`.
+6. **Gia đình sát thủ của Mirabelle (Mẹ & 6 người anh trai — Miratarou, Mirajirou, Mirakichi, Mirazou, Miranori...)**:
+   - Đại gia đình sát thủ 8 người điên cuồng nhưng cực kỳ đoàn kết, yêu thích món *Cơm trứng cuộn (Omurice)*. Người mẹ tự xưng là **Sát thủ hạng X** / **Nữ Hoàng Thế Giới Ngầm** (*Mẹ Của Các Sát Thủ*), sở hữu tuyệt kỹ *Dịch chuyển Siêu Lôi Điện* và *Búa Lôi Điện Siêu Cấp*, treo biển *"Ta Sẽ Giết Chúng"* khắp nơi để không ai được quên mình (Tập 12).
+   - *Xưng hô*: Mẹ xưng `Mẹ / Ta - Con / Ngươi / Bọn mi`; các anh trai gọi `Em gái / Mirabelle - Các anh / Bọn anh` và `Con - Mẹ`.
 7. **Half (ハーフ)**, **Glenda** & **Cornelius**:
    - **Half**: Mạo hiểm giả giàu nghĩa khí, từng rời công hội Nanh Vuốt Dã Thú cùng nhóm **The THUGs (Băng Du Côn)** sau cái chết của cố Phó hội trưởng **Glenda** (người anh kính trọng như cha ruột).
    - **Cornelius**: Kẻ đứng sau cái chết của Glenda, lỡ miệng tự khai trước mặt Half.

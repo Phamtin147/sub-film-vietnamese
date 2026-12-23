@@ -67,8 +67,10 @@
 16. **Quốc vương Hyurence Altoire (Tập 11)**:
    - *Vai trò*: Quốc vương Vương quốc Altoire, cha của Vương nữ Hildetaura. Quyết đoán khi bàn chuyện tổ chức Đại hội Võ thuật Toàn quốc (cần 1 tỷ cram), nhưng đời thường khi đi nghỉ dưỡng lại thích tự tay nướng thịt BBQ cho bọn trẻ.
    - *Xưng hô*: Với Nia Liston: `Ta - Ngươi / Nia Liston` (khi gọi 3 cô bé: `Mấy nhóc kia`); với con gái Hildetaura: `Ta / Cha - Con`. Nia gọi lại: `Thần / Cháu - Bệ hạ` (`Thưa Bệ hạ`).
-17. **Lynette (Tập 11)**:
-   - *Vai trò*: Hầu gái hỗ trợ chăm sóc Nia tại ký túc xá Học viện trong lúc Rinokis đi làm mạo hiểm giả kiếm tiền và danh tiếng.
+17. **Lynette Blanc (Tập 11–12)**:
+   - *Vai trò*: Hầu gái của Neal Liston, hỗ trợ chăm sóc và giám sát Nia làm bài tập tại ký túc xá Học viện trong lúc Rinokis đi làm mạo hiểm giả; đồng thời xin Nia huấn luyện võ học vào buổi tối (`Em / Tôi - Tiểu thư`, gọi Neal là `Cậu chủ Neal`).
+18. **Julian Lordheart & Lucida Lordheart (Tập 12)**:
+   - *Vai trò*: Cặp nghệ sĩ nổi tiếng mà Rinokis cực kỳ hâm mộ; quen biết Sharro White.
 
 ---
 
@@ -92,7 +94,8 @@
 
 ## 4. THUẬT NGỮ CHUẨN (LORE & ACTION)
 - **Khí (Ki / Chi / 氣)**: Nguồn năng lượng võ học tối thượng mà Nia sử dụng.
-- **Rinokis Funk**: Tên chính thức của hầu gái (ADN sub ghi Lynokis).
+- **Rinokis Funk / Leeno (Tập 12)**: Tên chính thức của hầu gái (ADN sub ghi Lynokis); **Leeno** là bí danh mạo hiểm giả tân binh của Rinokis.
+- **Đảo Đầm Lầy Metra / Rùa Đá (Tập 12)**: `Île Marécageuse de Metra` / `Tortue des roches` — bãi săn đầu tiên của Rinokis (giá chuyến tàu 5 ngày 1 triệu cram, thu về 1,2 triệu cram, lãi ròng 200.000 cram).
 - **Lily**: Bí danh thế giới ngầm của Nia Liston.
 - **Miss Servant**: Bí danh đấu sĩ đeo mặt nạ của Rinokis tại Đấu Trường Hắc Ám.
 - **Altoire**: Vương quốc Altoire / Hoàng đô Altoire.
