@@ -29,6 +29,7 @@
 | **Suzu (Tập 09)** | Con gái chủ tiệm *Yagyu-do* | Nữ (~8–10, bé xíu mặc kimono hồng tạp dề xanh) | Tinh ranh, chèo kéo khách cực gắt bán hàng Viễn Đông (`Bố - Con` với Rindou; gọi khách `Quý cô / Anh trai`, Lent gọi `em / nhóc`). |
 | **Rindou (Tập 09–10)** | Nghệ nhân / Chủ tiệm đời thứ 21 của *Yagyu-do* | Nam (~55–65, tóc bạc râu ngắn) | Lão nghệ nhân Viễn Đông khó tính nhưng kiếm thuật rất cao, sở hữu Thiên phú Hỏa ma pháp (`Bố - Con` với Suzu; `Ta - Cháu / Cô bé / Cậu` với Linka/Lent). |
 | **Duke & Salulu (Tập 10)** | Gã côn đồ / Sát thủ ngầm ở quán rượu | Nam | Khước từ hợp đồng ám sát Lent của Guy & Misa vì không dám đắc tội *Meteor Shower*, lột sạch 100.000 gol tiền cọc và bêu riếu Skypiercers (`Bọn tao / Tao - Mày / Bọn mày`). |
+| **Vange (Tập 12)** | Nhân vật bí ẩn tại thị trấn khai phá Willard | Nam | Đọc được tờ rơi cho vay MP của Lent ở cuối mùa 1, nuôi lại hy vọng theo đuổi ước mơ. |
 
 ---
 
@@ -73,7 +74,10 @@
 * **Rite of Adulthood**: Lễ Thành Nhân *(Tập 10)*
 * **All Boost / Wind Cutter / Water Flow**: Toàn Diện Cường Hóa / Phong Trảm / Thủy Lưu *(Kỹ năng mới của Lent — Tập 10)*
 * **Taunt (Willpower Enhancement Lv.1) / Earth Wall (Earth Magic Lv.1)**: Khiêu Khích (Cường Hóa Ý Chí Cấp 1 — 5.000 MP) / Thổ Bích (Thổ Ma Pháp Cấp 1 — 1.000 MP) *(Kỹ năng mới của Lent — Tập 11)*
-* **Stigma of Seven Sins (SSS-rank Gifts)**: Dấu Ấn Của Thất Đại Tội *(Tập 11 — Bản chất thật của Thiên phú cấp SSS: Tham Lam/Lent, Phẫn Nộ/Linka, Phàm Ăn, Lười Biếng, Dục Vọng, Đố Kỵ, Kiêu Ngạo)*
+* **Stigma of Seven Sins (SSS-rank Gifts)**: Dấu Ấn Của Thất Đại Tội *(Tập 11–12 — Bản chất thật của Thiên phú cấp SSS: Tham Lam/Lent, Phẫn Nộ/Linka, Phàm Ăn, Lười Biếng, Dục Vọng, Đố Kỵ, Kiêu Ngạo)*
+* **Loan Magic Lv.3 (Tập 12)**: Cho Vay Ma Lực Cấp 3 *(mở khóa quyền cho vay MP tới tất cả mọi người ngoài tổ đội trên toàn thế giới)*
+* **Giftless / Count Willard / Willard Pioneer Town (Tập 12)**: Người Vô Thiên Phú *(không nhận Thiên phú tại Lễ Thành Nhân)* / Bá tước Willard / Thị trấn khai phá Willard
+* **Alto Village (Tập 12)**: Làng Alto *(quê cũ của Lent và Misa)*
 * **Creator God / Yggdrasil**: Đấng Sáng Thế / Yggdrasil *(Tập 11)*
 * **Unique Gift**: Thiên phú Độc nhất
 * **Raging Bull**: Cuồng Ngưu *(Tập 10)*
