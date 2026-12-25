@@ -53,5 +53,5 @@
 ## 3. TIÊU CHUẨN KỸ THUẬT FANSUB
 - **Font chữ**: `Segoe UI`, `Encoding: 1`, chuẩn Unicode NFC, lưu `UTF-8 with BOM`.
 - **Bảo toàn Typesetting ASS**: Giữ nguyên hệ thống biển hiệu `screen` từ bản gốc (`\move`, `\pos`, `\fad`, `\frz`, màu chữ).
-- **Hardsub Masking (Tập 03 — `[Doomdos]`)**: Lớp nền Layer 0 che gọn dải hardsub tiếng Trung ở đáy màn hình, Layer 1 hiển thị chữ Việt `Segoe UI` sắc nét, kiểm định trực quan bằng Visual QA.
+- **Xử lý Hardsub (Tập 03 — `[Doomdos]`)**: Không vẽ dải đen che phim; đặt phụ đề Việt `Segoe UI` đậm viền đen trong suốt (`BorderStyle: 1`, `Alignment: 2`, `MarginV: 122`) dời gọn lên ngay phía trên dải hardsub tiếng Trung (`y ≈ 986–1054`), kiểm định trực quan bằng Visual QA.
 - **Credit**: Bản địa hóa sang **`Amtia(NOFACE)`**.

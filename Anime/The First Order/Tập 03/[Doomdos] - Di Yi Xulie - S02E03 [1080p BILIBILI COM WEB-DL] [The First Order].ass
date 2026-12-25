@@ -10,8 +10,7 @@ YCbCr Matrix: TV.709
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: screen,Segoe UI,80,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,96,96,32,1
-Style: Default,Segoe UI,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2.2,0.8,5,60,60,30,1
-Style: Mask,Segoe UI,20,&H000C0C10,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Default,Segoe UI,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3.5,1.5,2,96,96,122,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -22,441 +21,333 @@ Dialogue: 1,0:02:14.86,0:02:17.78,screen,,0,0,0,,{\fad(500,500)\an8\fs36\pos(960
 Dialogue: 1,0:02:29.22,0:02:34.62,screen,,0,0,0,,{\fad(660,0)\an5\c&H060205&\b1\pos(970,310)}Tập 03
 Dialogue: 1,0:02:30.54,0:02:34.62,screen,,0,0,0,,{\fad(330,0)\an5\c&H060205&\b1\pos(970,380)\fs60}Phải Có Người Hy Sinh
 Dialogue: 1,0:02:34.66,0:02:36.62,screen,,0,0,0,,{\fad(300,300)\an2\fs54\pos(960,450)\c&HF8F8F8&\b0}Tình tiết được xây dựng phục vụ cốt truyện,\Nvui lòng không bắt chước hành vi nguy hiểm.\NHãy xem phim tỉnh táo và tuân thủ pháp luật.
-Dialogue: 0,0:02:19.06,0:02:27.58,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:02:48.66,0:02:50.74,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:02:53.06,0:02:53.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:02:56.26,0:02:57.14,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:03:11.26,0:03:12.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:03:14.86,0:03:18.14,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:03:19.06,0:03:24.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:03:27.06,0:03:28.14,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:03:38.26,0:03:39.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:04:05.66,0:04:07.14,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:04:12.06,0:04:31.54,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:04:32.26,0:04:37.54,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:04:38.06,0:04:38.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:04:39.46,0:04:43.74,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:04:49.66,0:04:58.74,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:05:01.46,0:05:07.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:05:11.06,0:05:16.14,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:05:31.26,0:05:33.14,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:05:41.06,0:05:42.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:05:43.66,0:05:46.34,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:06:06.46,0:06:08.14,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:06:21.26,0:06:27.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:06:28.46,0:06:30.34,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:06:47.66,0:06:52.74,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:07:07.26,0:07:10.14,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:07:16.26,0:07:16.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:07:29.66,0:07:35.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:07:37.86,0:07:43.34,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:07:44.26,0:07:46.54,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:07:55.46,0:08:01.14,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:08:12.06,0:08:13.74,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:08:15.86,0:08:19.14,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:08:20.26,0:08:21.14,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:08:29.86,0:08:31.34,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:09:00.46,0:09:06.14,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:09:07.46,0:09:12.74,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:09:43.66,0:09:49.54,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:09:53.86,0:09:55.14,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:09:59.26,0:10:02.34,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:10:02.86,0:10:04.14,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:10:04.86,0:10:06.74,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:10:07.26,0:10:09.34,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:10:19.86,0:10:20.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:10:21.46,0:10:22.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:10:23.46,0:10:25.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:10:28.66,0:10:30.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:10:31.46,0:10:33.34,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:10:34.06,0:10:40.34,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:10:41.46,0:10:46.54,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:10:47.26,0:10:52.34,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:10:53.46,0:10:56.54,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:10:57.06,0:11:00.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:11:02.66,0:11:03.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:11:06.46,0:11:10.34,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:11:12.26,0:11:20.74,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:11:21.66,0:11:22.74,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:11:24.46,0:11:25.54,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:11:26.06,0:11:27.34,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:11:28.26,0:11:33.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:11:35.46,0:11:38.34,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:11:39.26,0:11:41.74,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:11:42.86,0:11:47.74,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:11:49.26,0:11:50.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:11:53.26,0:11:54.34,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:12:12.26,0:12:13.34,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:12:16.86,0:12:22.34,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:12:24.26,0:12:26.54,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:12:27.46,0:12:29.34,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:12:30.06,0:12:37.34,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:12:40.66,0:12:42.54,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:12:59.06,0:13:05.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:13:07.06,0:13:24.74,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:13:25.66,0:13:26.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:13:27.66,0:13:28.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:13:29.66,0:13:31.14,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:13:32.86,0:13:34.54,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:13:38.46,0:13:42.54,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:13:43.26,0:13:46.14,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:13:54.86,0:13:58.34,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:13:58.86,0:13:59.74,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:14:10.26,0:14:11.54,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:14:15.46,0:14:20.14,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:14:21.86,0:14:22.74,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:14:26.66,0:14:29.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:14:30.86,0:14:32.74,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:14:33.86,0:14:46.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:14:48.06,0:14:51.14,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:14:51.66,0:14:56.74,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:14:57.26,0:15:08.74,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:15:09.26,0:15:17.14,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:15:18.26,0:15:36.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:15:37.66,0:15:47.14,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:15:47.66,0:15:49.34,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:15:52.26,0:15:54.54,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:15:55.26,0:16:06.74,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:16:07.46,0:16:11.14,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:16:11.86,0:16:25.14,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:16:26.66,0:16:27.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:16:28.86,0:16:35.54,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:16:36.46,0:16:38.74,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:16:39.46,0:16:47.54,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:16:48.06,0:16:49.74,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:16:51.26,0:16:59.74,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:17:04.06,0:17:05.94,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:17:10.26,0:17:18.14,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:17:18.66,0:17:23.14,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:17:27.66,0:17:36.14,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 0,0:17:36.86,0:17:46.54,Mask,MASK,0,0,0,,{\an7\pos(180,974)\bord0\shad0\c&H0C0C10&\alpha&H00&\p1}m 0 0 l 1560 0 1560 96 0 96
-Dialogue: 1,0:02:19.20,0:02:20.56,Default,,0,0,0,,{\an5\pos(960,1022)}Các bạn khán giả thân mến ơi,
-Dialogue: 1,0:02:20.56,0:02:21.80,Default,,0,0,0,,{\an5\pos(960,1022)}đừng quên bộ ba thao tác nhé!
-Dialogue: 1,0:02:21.92,0:02:22.40,Default,,0,0,0,,{\an5\pos(960,1022)}Nhấn thích,
-Dialogue: 1,0:02:22.40,0:02:22.88,Default,,0,0,0,,{\an5\pos(960,1022)}tặng xu,
-Dialogue: 1,0:02:23.16,0:02:24.16,Default,,0,0,0,,{\an5\pos(960,1022)}và theo dõi bộ phim nào!
-Dialogue: 1,0:02:24.44,0:02:26.04,Default,,0,0,0,,{\an5\pos(960,1022)}Hãy cùng ta sang Tây Thiên
-Dialogue: 1,0:02:26.04,0:02:27.44,Default,,0,0,0,,{\an5\pos(960,1022)}thỉnh chân kinh nhé!
-Dialogue: 1,0:02:48.80,0:02:49.60,Default,,0,0,0,,{\an5\pos(960,1022)}Quái vật tới rồi!
-Dialogue: 1,0:02:49.60,0:02:50.60,Default,,0,0,0,,{\an5\pos(960,1022)}Chạy mau lên!
-Dialogue: 1,0:02:53.20,0:02:53.80,Default,,0,0,0,,{\an5\pos(960,1022)}Cứu mạng!
-Dialogue: 1,0:02:56.40,0:02:57.00,Default,,0,0,0,,{\an5\pos(960,1022)}Chạy mau!
-Dialogue: 1,0:03:11.40,0:03:12.80,Default,,0,0,0,,{\an5\pos(960,1022)}Bám sát vào, đừng để tụt lại!
-Dialogue: 1,0:03:15.00,0:03:15.60,Default,,0,0,0,,{\an5\pos(960,1022)}Nguy hiểm!
-Dialogue: 1,0:03:16.00,0:03:16.60,Default,,0,0,0,,{\an5\pos(960,1022)}Đừng nổ súng!
-Dialogue: 1,0:03:16.80,0:03:18.00,Default,,0,0,0,,{\an5\pos(960,1022)}Cùng chạy mau!
-Dialogue: 1,0:03:19.20,0:03:21.00,Default,,0,0,0,,{\an5\pos(960,1022)}Kiếp này sát khí của Sư phụ nặng thật đấy,
-Dialogue: 1,0:03:21.60,0:03:23.60,Default,,0,0,0,,{\an5\pos(960,1022)}nhưng xem ra khá hơn hẳn dáng vẻ do dự kiếp trước.
-Dialogue: 1,0:03:23.60,0:03:24.80,Default,,0,0,0,,{\an5\pos(960,1022)}Thứ gì thế kia?!
-Dialogue: 1,0:03:27.20,0:03:28.00,Default,,0,0,0,,{\an5\pos(960,1022)}Có biến!
-Dialogue: 1,0:03:38.40,0:03:39.00,Default,,0,0,0,,{\an5\pos(960,1022)}Yêu quái!
-Dialogue: 1,0:03:39.00,0:03:39.80,Default,,0,0,0,,{\an5\pos(960,1022)}Xem chiêu đây!
-Dialogue: 1,0:04:05.80,0:04:07.00,Default,,0,0,0,,{\an5\pos(960,1022)}Sao đông lúc nhúc thế này?!
-Dialogue: 1,0:04:12.20,0:04:12.80,Default,,0,0,0,,{\an5\pos(960,1022)}Thôi bỏ đi.
-Dialogue: 1,0:04:13.00,0:04:14.80,Default,,0,0,0,,{\an5\pos(960,1022)}Ta lên Thiên Đình gọi cứu binh vẫn hơn.
-Dialogue: 1,0:04:15.00,0:04:16.20,Default,,0,0,0,,{\an5\pos(960,1022)}Sư phụ đợi con với!
-Dialogue: 1,0:04:16.40,0:04:17.20,Default,,0,0,0,,{\an5\pos(960,1022)}Tất cả rút lui!
-Dialogue: 1,0:04:17.60,0:04:18.60,Default,,0,0,0,,{\an5\pos(960,1022)}Thương binh lên xe rút trước!
-Dialogue: 1,0:04:18.80,0:04:19.60,Default,,0,0,0,,{\an5\pos(960,1022)}Những người còn lại
-Dialogue: 1,0:04:19.80,0:04:21.00,Default,,0,0,0,,{\an5\pos(960,1022)}ở lại cùng tôi chặn lũ quái vật!
-Dialogue: 1,0:04:21.40,0:04:21.80,Default,,0,0,0,,{\an5\pos(960,1022)}Không được!
-Dialogue: 1,0:04:22.00,0:04:22.80,Default,,0,0,0,,{\an5\pos(960,1022)}Chúng tôi không thể bỏ mặc ngài!
-Dialogue: 1,0:04:23.20,0:04:24.40,Default,,0,0,0,,{\an5\pos(960,1022)}Cút mau! Biến đi, cút ngay!
-Dialogue: 1,0:04:24.60,0:04:26.40,Default,,0,0,0,,{\an5\pos(960,1022)}Một lũ thương binh còn bày đặt sướt mướt với ông đây à?!
-Dialogue: 1,0:04:26.40,0:04:27.20,Default,,0,0,0,,{\an5\pos(960,1022)}Tất cả nghe lệnh!
-Dialogue: 1,0:04:27.20,0:04:28.60,Default,,0,0,0,,{\an5\pos(960,1022)}Dỡ hết đạn dược trên xe xuống,
-Dialogue: 1,0:04:28.80,0:04:29.60,Default,,0,0,0,,{\an5\pos(960,1022)}lập phòng tuyến ngay tại chỗ!
-Dialogue: 1,0:04:29.60,0:04:30.00,Default,,0,0,0,,{\an5\pos(960,1022)}Rõ!
-Dialogue: 1,0:04:30.00,0:04:30.40,Default,,0,0,0,,{\an5\pos(960,1022)}Hai cậu,
-Dialogue: 1,0:04:30.40,0:04:31.40,Default,,0,0,0,,{\an5\pos(960,1022)}hộ tống Ông chủ lên xe rời đi ngay!
-Dialogue: 1,0:04:32.40,0:04:33.20,Default,,0,0,0,,{\an5\pos(960,1022)}Thả ông đây ra!
-Dialogue: 1,0:04:33.60,0:04:34.60,Default,,0,0,0,,{\an5\pos(960,1022)}Chúng mày định làm phản đấy à?!
-Dialogue: 1,0:04:34.60,0:04:35.20,Default,,0,0,0,,{\an5\pos(960,1022)}Bao năm nay,
-Dialogue: 1,0:04:35.20,0:04:35.80,Default,,0,0,0,,{\an5\pos(960,1022)}La Lam tao chưa từng làm kẻ đào ngũ!
-Dialogue: 1,0:04:35.80,0:04:37.40,Default,,0,0,0,,{\an5\pos(960,1022)}đa tạ ngài và Ông chủ Khánh đã chiếu cố.
-Dialogue: 1,0:04:38.20,0:04:38.80,Default,,0,0,0,,{\an5\pos(960,1022)}Đi mau lên!
-Dialogue: 1,0:04:39.60,0:04:40.20,Default,,0,0,0,,{\an5\pos(960,1022)}Đường Chu!
-Dialogue: 1,0:04:40.60,0:04:41.60,Default,,0,0,0,,{\an5\pos(960,1022)}Đường Chu!
-Dialogue: 1,0:04:42.00,0:04:42.60,Default,,0,0,0,,{\an5\pos(960,1022)}Bỏ tay ra!
-Dialogue: 1,0:04:42.60,0:04:43.60,Default,,0,0,0,,{\an5\pos(960,1022)}Đường Chu!
-Dialogue: 1,0:04:49.80,0:04:51.40,Default,,0,0,0,,{\an5\pos(960,1022)}Tiểu đội tác chiến 1 đến 5 chuẩn bị khai hỏa!
-Dialogue: 1,0:04:51.60,0:04:53.20,Default,,0,0,0,,{\an5\pos(960,1022)}Tiểu đội 6 sẵn sàng trám chỗ bất cứ lúc nào!
-Dialogue: 1,0:04:53.40,0:04:54.60,Default,,0,0,0,,{\an5\pos(960,1022)}Thương binh phụ trách tiếp đạn!
-Dialogue: 1,0:04:54.80,0:04:55.60,Default,,0,0,0,,{\an5\pos(960,1022)}Ai còn thở được
-Dialogue: 1,0:04:55.60,0:04:56.60,Default,,0,0,0,,{\an5\pos(960,1022)}thì đều cử động hết cho tôi!
-Dialogue: 1,0:04:56.80,0:04:58.60,Default,,0,0,0,,{\an5\pos(960,1022)}May mà chuyến này có mang theo món đồ chơi này.
-Dialogue: 1,0:05:01.60,0:05:02.20,Default,,0,0,0,,{\an5\pos(960,1022)}Khai hỏa!
-Dialogue: 1,0:05:02.40,0:05:03.00,Default,,0,0,0,,{\an5\pos(960,1022)}Nhào vô đi!
-Dialogue: 1,0:05:03.40,0:05:04.20,Default,,0,0,0,,{\an5\pos(960,1022)}Hạ một con là hòa vốn,
-Dialogue: 1,0:05:04.60,0:05:05.60,Default,,0,0,0,,{\an5\pos(960,1022)}hạ hai con là lời một con!
-Dialogue: 1,0:05:06.00,0:05:07.80,Default,,0,0,0,,{\an5\pos(960,1022)}Ông đây liều mạng với chúng mày!
-Dialogue: 1,0:05:11.20,0:05:11.80,Default,,0,0,0,,{\an5\pos(960,1022)}Dừng xe!
-Dialogue: 1,0:05:12.00,0:05:12.60,Default,,0,0,0,,{\an5\pos(960,1022)}Tôi phải quay lại!
-Dialogue: 1,0:05:13.20,0:05:13.60,Default,,0,0,0,,{\an5\pos(960,1022)}Ông chủ!
-Dialogue: 1,0:05:14.00,0:05:14.60,Default,,0,0,0,,{\an5\pos(960,1022)}Ngài ngồi yên xuống!
-Dialogue: 1,0:05:14.60,0:05:15.20,Default,,0,0,0,,{\an5\pos(960,1022)}Ông chủ La!
-Dialogue: 1,0:05:15.20,0:05:16.00,Default,,0,0,0,,{\an5\pos(960,1022)}Tránh ra!
-Dialogue: 1,0:05:31.40,0:05:33.00,Default,,0,0,0,,{\an5\pos(960,1022)}Chân của tôi...!
-Dialogue: 1,0:05:41.20,0:05:42.80,Default,,0,0,0,,{\an5\pos(960,1022)}Tuyệt đối không được để chúng vượt qua!
-Dialogue: 1,0:05:43.80,0:05:44.80,Default,,0,0,0,,{\an5\pos(960,1022)}Mặc kệ tôi đi!
-Dialogue: 1,0:05:45.00,0:05:46.20,Default,,0,0,0,,{\an5\pos(960,1022)}Khai hỏa!
-Dialogue: 1,0:06:06.60,0:06:07.20,Default,,0,0,0,,{\an5\pos(960,1022)}Trần Vô Địch!
-Dialogue: 1,0:06:07.40,0:06:08.00,Default,,0,0,0,,{\an5\pos(960,1022)}Đồ nhi bọc cánh phải!
-Dialogue: 1,0:06:21.40,0:06:22.20,Default,,0,0,0,,{\an5\pos(960,1022)}Tiểu Túc,
-Dialogue: 1,0:06:22.80,0:06:24.20,Default,,0,0,0,,{\an5\pos(960,1022)}cậu thật sự là Siêu Phàm Giả sao?!
-Dialogue: 1,0:06:24.20,0:06:24.80,Default,,0,0,0,,{\an5\pos(960,1022)}Lão Vương,
-Dialogue: 1,0:06:25.20,0:06:26.20,Default,,0,0,0,,{\an5\pos(960,1022)}ông dẫn mọi người chạy trước đi!
-Dialogue: 1,0:06:26.60,0:06:27.80,Default,,0,0,0,,{\an5\pos(960,1022)}Tôi với Vô Địch ở lại chặn bọn này!
-Dialogue: 1,0:06:28.60,0:06:30.20,Default,,0,0,0,,{\an5\pos(960,1022)}Đừng ở lại làm vướng chân anh tôi nữa!
-Dialogue: 1,0:06:47.80,0:06:49.40,Default,,0,0,0,,{\an5\pos(960,1022)}Từ nay về sau suốt một vạn năm,
-Dialogue: 1,0:06:49.40,0:06:51.00,Default,,0,0,0,,{\an5\pos(960,1022)}các ngươi đều sẽ khắc cốt ghi tâm tên của ta!
-Dialogue: 1,0:06:51.40,0:06:52.00,Default,,0,0,0,,{\an5\pos(960,1022)}Ta tên là—
-Dialogue: 1,0:06:52.00,0:06:52.60,Default,,0,0,0,,{\an5\pos(960,1022)}Bớt lề mề đi!
-Dialogue: 1,0:07:07.40,0:07:08.60,Default,,0,0,0,,{\an5\pos(960,1022)}Dám đánh Sư phụ ta à?!
-Dialogue: 1,0:07:08.80,0:07:10.00,Default,,0,0,0,,{\an5\pos(960,1022)}Ngươi chán sống rồi đấy!
-Dialogue: 1,0:07:16.40,0:07:16.80,Default,,0,0,0,,{\an5\pos(960,1022)}Cứu...!
-Dialogue: 1,0:07:29.80,0:07:30.60,Default,,0,0,0,,{\an5\pos(960,1022)}Người anh em,
-Dialogue: 1,0:07:30.80,0:07:31.60,Default,,0,0,0,,{\an5\pos(960,1022)}giúp tôi một tay với.
-Dialogue: 1,0:07:31.80,0:07:32.80,Default,,0,0,0,,{\an5\pos(960,1022)}Tôi tự chui ra không nổi.
-Dialogue: 1,0:07:33.20,0:07:33.80,Default,,0,0,0,,{\an5\pos(960,1022)}Chạy mau đi.
-Dialogue: 1,0:07:34.20,0:07:35.80,Default,,0,0,0,,{\an5\pos(960,1022)}Vật Thí Nghiệm sắp chọc thủng phòng tuyến rồi.
-Dialogue: 1,0:07:38.00,0:07:38.80,Default,,0,0,0,,{\an5\pos(960,1022)}Bọn họ hết cứu rồi.
-Dialogue: 1,0:07:39.40,0:07:40.60,Default,,0,0,0,,{\an5\pos(960,1022)}Nếu giờ anh quay lại,
-Dialogue: 1,0:07:41.20,0:07:42.00,Default,,0,0,0,,{\an5\pos(960,1022)}họ sẽ chết uổng đấy.
-Dialogue: 1,0:07:42.60,0:07:43.20,Default,,0,0,0,,{\an5\pos(960,1022)}Không được.
-Dialogue: 1,0:07:44.40,0:07:45.20,Default,,0,0,0,,{\an5\pos(960,1022)}Cảm ơn cậu đã cứu tôi,
-Dialogue: 1,0:07:45.80,0:07:46.40,Default,,0,0,0,,{\an5\pos(960,1022)}nhưng tôi không thể bỏ đi.
-Dialogue: 1,0:07:55.60,0:07:56.80,Default,,0,0,0,,{\an5\pos(960,1022)}Anh em trụ vững lên!
-Dialogue: 1,0:07:56.80,0:07:58.60,Default,,0,0,0,,{\an5\pos(960,1022)}Câu thêm thời gian cho Ông chủ La thoát thân!
-Dialogue: 1,0:07:58.60,0:07:59.20,Default,,0,0,0,,{\an5\pos(960,1022)}Vững vàng lên!
-Dialogue: 1,0:07:59.40,0:08:00.20,Default,,0,0,0,,{\an5\pos(960,1022)}Giữ nguyên đội hình!
-Dialogue: 1,0:08:00.20,0:08:01.00,Default,,0,0,0,,{\an5\pos(960,1022)}Coi chừng sau lưng!
-Dialogue: 1,0:08:12.20,0:08:13.60,Default,,0,0,0,,{\an5\pos(960,1022)}Hôm nay ông đây sống đáng đồng tiền rồi!
-Dialogue: 1,0:08:16.00,0:08:17.40,Default,,0,0,0,,{\an5\pos(960,1022)}Bát Giới với mọi người chạy xa cả rồi.
-Dialogue: 1,0:08:17.80,0:08:19.00,Default,,0,0,0,,{\an5\pos(960,1022)}Giờ tụi mình tính sao đây?
-Dialogue: 1,0:08:20.40,0:08:21.00,Default,,0,0,0,,{\an5\pos(960,1022)}Mình rút thôi.
-Dialogue: 1,0:08:30.00,0:08:31.20,Default,,0,0,0,,{\an5\pos(960,1022)}Bầy sói sắp kéo tới rồi sao?
-Dialogue: 1,0:09:00.60,0:09:02.20,Default,,0,0,0,,{\an5\pos(960,1022)}Vật Thí Nghiệm rút lui rồi.
-Dialogue: 1,0:09:02.60,0:09:03.40,Default,,0,0,0,,{\an5\pos(960,1022)}Xem ra...
-Dialogue: 1,0:09:03.80,0:09:04.80,Default,,0,0,0,,{\an5\pos(960,1022)}Vật Thí Nghiệm
-Dialogue: 1,0:09:05.20,0:09:06.00,Default,,0,0,0,,{\an5\pos(960,1022)}sợ lũ sói.
-Dialogue: 1,0:09:07.60,0:09:08.00,Default,,0,0,0,,{\an5\pos(960,1022)}Vô Địch,
-Dialogue: 1,0:09:08.40,0:09:09.60,Default,,0,0,0,,{\an5\pos(960,1022)}con chạy đi gọi Bát Giới và mọi người lại.
-Dialogue: 1,0:09:09.80,0:09:10.80,Default,,0,0,0,,{\an5\pos(960,1022)}Bảo họ đứng yên đó chờ một lát.
-Dialogue: 1,0:09:11.00,0:09:11.60,Default,,0,0,0,,{\an5\pos(960,1022)}Ta quay lại ngay.
-Dialogue: 1,0:09:12.20,0:09:12.60,Default,,0,0,0,,{\an5\pos(960,1022)}Rõ thưa Sư phụ!
-Dialogue: 1,0:09:43.80,0:09:44.60,Default,,0,0,0,,{\an5\pos(960,1022)}Ông chủ...
-Dialogue: 1,0:09:45.20,0:09:46.20,Default,,0,0,0,,{\an5\pos(960,1022)}Sao ngài lại quay về đây?
-Dialogue: 1,0:09:46.80,0:09:47.60,Default,,0,0,0,,{\an5\pos(960,1022)}Ngài mau đi đi,
-Dialogue: 1,0:09:48.20,0:09:49.40,Default,,0,0,0,,{\an5\pos(960,1022)}chúng có thể quay lại bất cứ lúc nào.
-Dialogue: 1,0:09:54.00,0:09:55.00,Default,,0,0,0,,{\an5\pos(960,1022)}Còn đi nổi không?
-Dialogue: 1,0:09:59.40,0:10:00.60,Default,,0,0,0,,{\an5\pos(960,1022)}Cậu có lời nào muốn trăn trối không?
-Dialogue: 1,0:10:01.00,0:10:02.20,Default,,0,0,0,,{\an5\pos(960,1022)}Tôi không hề hối hận.
-Dialogue: 1,0:10:03.00,0:10:04.00,Default,,0,0,0,,{\an5\pos(960,1022)}Cả đời này,
-Dialogue: 1,0:10:05.00,0:10:06.60,Default,,0,0,0,,{\an5\pos(960,1022)}được đi theo ngài và Ông chủ Khánh
-Dialogue: 1,0:10:07.40,0:10:09.20,Default,,0,0,0,,{\an5\pos(960,1022)}là điều khiến tôi tự hào nhất.
-Dialogue: 1,0:10:20.00,0:10:20.80,Default,,0,0,0,,{\an5\pos(960,1022)}À này,
-Dialogue: 1,0:10:21.60,0:10:22.80,Default,,0,0,0,,{\an5\pos(960,1022)}xin phép cắt ngang chút.
-Dialogue: 1,0:10:23.60,0:10:24.80,Default,,0,0,0,,{\an5\pos(960,1022)}Thật ra mấy người bọn họ
-Dialogue: 1,0:10:25.00,0:10:25.80,Default,,0,0,0,,{\an5\pos(960,1022)}đều không cần phải chết đâu.
-Dialogue: 1,0:10:28.80,0:10:30.80,Default,,0,0,0,,{\an5\pos(960,1022)}Cậu em đừng đùa nữa.
-Dialogue: 1,0:10:31.60,0:10:33.20,Default,,0,0,0,,{\an5\pos(960,1022)}Máu tôi chảy không cầm nổi nữa rồi.
-Dialogue: 1,0:10:34.20,0:10:36.20,Default,,0,0,0,,{\an5\pos(960,1022)}Thuốc này của tôi trị ngoại thương thần kỳ lắm.
-Dialogue: 1,0:10:36.40,0:10:37.20,Default,,0,0,0,,{\an5\pos(960,1022)}Yên tâm đi,
-Dialogue: 1,0:10:37.20,0:10:38.40,Default,,0,0,0,,{\an5\pos(960,1022)}các người chắc chắn không chết nổi đâu.
-Dialogue: 1,0:10:38.60,0:10:39.40,Default,,0,0,0,,{\an5\pos(960,1022)}Nhưng tôi không thể cứu không...
-Dialogue: 1,0:10:39.40,0:10:40.20,Default,,0,0,0,,{\an5\pos(960,1022)}Bao nhiêu tiền?
-Dialogue: 1,0:10:41.60,0:10:42.40,Default,,0,0,0,,{\an5\pos(960,1022)}Tôi muốn ông hứa với tôi,
-Dialogue: 1,0:10:42.80,0:10:44.20,Default,,0,0,0,,{\an5\pos(960,1022)}đưa chúng tôi vào Bích Lũy 109,
-Dialogue: 1,0:10:44.60,0:10:46.40,Default,,0,0,0,,{\an5\pos(960,1022)}cấp thân phận cư dân Bích Lũy hợp pháp.
-Dialogue: 1,0:10:47.40,0:10:48.20,Default,,0,0,0,,{\an5\pos(960,1022)}Cậu là...
-Dialogue: 1,0:10:48.60,0:10:50.40,Default,,0,0,0,,{\an5\pos(960,1022)}"Diệu Thủ Hồi Xuân" Nhậm Tiểu Túc?
-Dialogue: 1,0:10:51.00,0:10:52.20,Default,,0,0,0,,{\an5\pos(960,1022)}Thuốc đó trị được cả ngoại thương cơ à?
-Dialogue: 1,0:10:53.60,0:10:54.20,Default,,0,0,0,,{\an5\pos(960,1022)}Cậu cứ yên tâm.
-Dialogue: 1,0:10:54.40,0:10:55.20,Default,,0,0,0,,{\an5\pos(960,1022)}Chỉ cần thuốc của cậu hiệu nghiệm,
-Dialogue: 1,0:10:55.20,0:10:56.40,Default,,0,0,0,,{\an5\pos(960,1022)}với mối quan hệ giữa đôi ta,
-Dialogue: 1,0:10:57.20,0:10:58.60,Default,,0,0,0,,{\an5\pos(960,1022)}cậu muốn đưa bao nhiêu người vào Bích Lũy cũng được.
-Dialogue: 1,0:10:58.60,0:10:59.60,Default,,0,0,0,,{\an5\pos(960,1022)}Đôi ta...
-Dialogue: 1,0:10:59.80,0:11:00.80,Default,,0,0,0,,{\an5\pos(960,1022)}có quan hệ gì cơ?
-Dialogue: 1,0:11:02.80,0:11:03.80,Default,,0,0,0,,{\an5\pos(960,1022)}Quan hệ bác sĩ - bệnh nhân!
-Dialogue: 1,0:11:06.60,0:11:07.80,Default,,0,0,0,,{\an5\pos(960,1022)}Cậu mau bôi thuốc cho họ đi.
-Dialogue: 1,0:11:08.00,0:11:09.00,Default,,0,0,0,,{\an5\pos(960,1022)}Lát nữa bầy sói kéo tới
-Dialogue: 1,0:11:09.20,0:11:10.20,Default,,0,0,0,,{\an5\pos(960,1022)}thì chẳng ai sống nổi đâu.
-Dialogue: 1,0:11:12.40,0:11:13.80,Default,,0,0,0,,{\an5\pos(960,1022)}Đợi các người lành vết thương xong,
-Dialogue: 1,0:11:14.00,0:11:15.20,Default,,0,0,0,,{\an5\pos(960,1022)}chắc không trở mặt bắt tôi đấy chứ?
-Dialogue: 1,0:11:15.60,0:11:16.60,Default,,0,0,0,,{\an5\pos(960,1022)}Không đời nào, không đời nào.
-Dialogue: 1,0:11:17.20,0:11:19.40,Default,,0,0,0,,{\an5\pos(960,1022)}Thật ra mục tiêu chính bọn tôi truy bắt là Hứa Hiển Sở,
-Dialogue: 1,0:11:19.60,0:11:20.60,Default,,0,0,0,,{\an5\pos(960,1022)}cậu chỉ là tiện tay tóm kèm thôi.
-Dialogue: 1,0:11:21.80,0:11:22.60,Default,,0,0,0,,{\an5\pos(960,1022)}Thế thì tốt.
-Dialogue: 1,0:11:24.60,0:11:25.40,Default,,0,0,0,,{\an5\pos(960,1022)}Lão Hứa à,
-Dialogue: 1,0:11:26.20,0:11:27.20,Default,,0,0,0,,{\an5\pos(960,1022)}thứ lỗi cho tôi nhé.
-Dialogue: 1,0:11:28.40,0:11:29.40,Default,,0,0,0,,{\an5\pos(960,1022)}Máu cầm lại rồi!
-Dialogue: 1,0:11:29.60,0:11:30.80,Default,,0,0,0,,{\an5\pos(960,1022)}Vết thương cũng bắt đầu khép miệng rồi!
-Dialogue: 1,0:11:31.20,0:11:32.20,Default,,0,0,0,,{\an5\pos(960,1022)}Thứ thuốc này thần kỳ quá!
-Dialogue: 1,0:11:32.20,0:11:33.80,Default,,0,0,0,,{\an5\pos(960,1022)}Cảm ơn! Cảm ơn! Cảm ơn cậu nhiều lắm!
-Dialogue: 1,0:11:35.60,0:11:36.80,Default,,0,0,0,,{\an5\pos(960,1022)}Hiệu nghiệm tới mức này sao?!
-Dialogue: 1,0:11:37.40,0:11:38.20,Default,,0,0,0,,{\an5\pos(960,1022)}Cảm ơn cậu nhé!
-Dialogue: 1,0:11:39.40,0:11:40.60,Default,,0,0,0,,{\an5\pos(960,1022)}Mọi người mau thu dọn trang bị,
-Dialogue: 1,0:11:40.80,0:11:41.60,Default,,0,0,0,,{\an5\pos(960,1022)}chuẩn bị rút lui!
-Dialogue: 1,0:11:43.00,0:11:44.80,Default,,0,0,0,,{\an5\pos(960,1022)}Không ngờ thứ thuốc này lại có kỳ hiệu tới vậy.
-Dialogue: 1,0:11:45.20,0:11:45.80,Default,,0,0,0,,{\an5\pos(960,1022)}Người anh em,
-Dialogue: 1,0:11:46.00,0:11:46.80,Default,,0,0,0,,{\an5\pos(960,1022)}đại ân không nói lời cảm ơn.
-Dialogue: 1,0:11:47.00,0:11:47.60,Default,,0,0,0,,{\an5\pos(960,1022)}Không được.
-Dialogue: 1,0:11:49.40,0:11:50.80,Default,,0,0,0,,{\an5\pos(960,1022)}Anh vẫn cứ nói một câu cảm ơn đi.
-Dialogue: 1,0:11:53.40,0:11:54.20,Default,,0,0,0,,{\an5\pos(960,1022)}À... cảm ơn cậu nhé.
-Dialogue: 1,0:12:12.40,0:12:13.20,Default,,0,0,0,,{\an5\pos(960,1022)}Lên xe thôi!
-Dialogue: 1,0:12:17.00,0:12:18.40,Default,,0,0,0,,{\an5\pos(960,1022)}Có thể cho chúng tôi lên cùng được không?
-Dialogue: 1,0:12:18.80,0:12:19.40,Default,,0,0,0,,{\an5\pos(960,1022)}Hoặc là...
-Dialogue: 1,0:12:19.60,0:12:21.00,Default,,0,0,0,,{\an5\pos(960,1022)}cho các em học sinh lên cũng được,
-Dialogue: 1,0:12:21.20,0:12:22.20,Default,,0,0,0,,{\an5\pos(960,1022)}không cần lo cho tôi đâu.
-Dialogue: 1,0:12:24.40,0:12:26.40,Default,,0,0,0,,{\an5\pos(960,1022)}Vốn dĩ là bảo cả nhóm cô lên xe cùng mà.
-Dialogue: 1,0:12:27.60,0:12:29.20,Default,,0,0,0,,{\an5\pos(960,1022)}Cảm ơn, cảm ơn anh nhiều lắm!
-Dialogue: 1,0:12:30.20,0:12:31.20,Default,,0,0,0,,{\an5\pos(960,1022)}Các em mau lên xe đi,
-Dialogue: 1,0:12:31.40,0:12:32.60,Default,,0,0,0,,{\an5\pos(960,1022)}nhớ phải cảm ơn người ta đấy!
-Dialogue: 1,0:12:32.80,0:12:34.00,Default,,0,0,0,,{\an5\pos(960,1022)}Đây là ân cứu mạng đấy!
-Dialogue: 1,0:12:34.20,0:12:35.20,Default,,0,0,0,,{\an5\pos(960,1022)}Cảm ơn! Cảm ơn anh!
-Dialogue: 1,0:12:35.20,0:12:36.00,Default,,0,0,0,,{\an5\pos(960,1022)}Cảm ơn cậu nhiều lắm!
-Dialogue: 1,0:12:36.60,0:12:37.20,Default,,0,0,0,,{\an5\pos(960,1022)}Cảm ơn anh!
-Dialogue: 1,0:12:40.80,0:12:42.40,Default,,0,0,0,,{\an5\pos(960,1022)}Này, đây chẳng phải xe của tôi sao?!
-Dialogue: 1,0:12:59.20,0:13:00.20,Default,,0,0,0,,{\an5\pos(960,1022)}Tôi nhớ ra rồi!
-Dialogue: 1,0:13:00.60,0:13:02.40,Default,,0,0,0,,{\an5\pos(960,1022)}Cậu chẳng phải tên điên ở Bệnh Viện Tâm Thần Số 3 sao?!
-Dialogue: 1,0:13:03.00,0:13:04.00,Default,,0,0,0,,{\an5\pos(960,1022)}Cậu tên là...
-Dialogue: 1,0:13:04.00,0:13:04.60,Default,,0,0,0,,{\an5\pos(960,1022)}À đúng rồi!
-Dialogue: 1,0:13:04.80,0:13:05.80,Default,,0,0,0,,{\an5\pos(960,1022)}Cậu tên Trần Vô Địch!
-Dialogue: 1,0:13:07.20,0:13:08.20,Default,,0,0,0,,{\an5\pos(960,1022)}Là ngươi...
-Dialogue: 1,0:13:08.40,0:13:09.40,Default,,0,0,0,,{\an5\pos(960,1022)}Bôn Ba Nhi Bá!
-Dialogue: 1,0:13:09.80,0:13:11.00,Default,,0,0,0,,{\an5\pos(960,1022)}Ai là Bôn Ba Nhi Bá hả?!
-Dialogue: 1,0:13:11.00,0:13:12.40,Default,,0,0,0,,{\an5\pos(960,1022)}Thằng điên nhà cậu đừng ăn nói hàm hồ!
-Dialogue: 1,0:13:12.80,0:13:13.80,Default,,0,0,0,,{\an5\pos(960,1022)}Vậy phiền ngươi,
-Dialogue: 1,0:13:13.80,0:13:16.20,Default,,0,0,0,,{\an5\pos(960,1022)}từ nay về sau hãy gọi ta là Tề Thiên Đại Thánh.
-Dialogue: 1,0:13:16.80,0:13:17.80,Default,,0,0,0,,{\an5\pos(960,1022)}Hơn nữa ta cũng không phải kẻ điên.
-Dialogue: 1,0:13:18.00,0:13:20.00,Default,,0,0,0,,{\an5\pos(960,1022)}Thằng điên nào chẳng bảo mình không điên.
-Dialogue: 1,0:13:20.40,0:13:21.60,Default,,0,0,0,,{\an5\pos(960,1022)}Nếu cậu là Tề Thiên Đại Thánh,
-Dialogue: 1,0:13:21.80,0:13:23.80,Default,,0,0,0,,{\an5\pos(960,1022)\fs46}vậy cậu phải hộ tống Sư phụ sang Tây Thiên thỉnh kinh chứ.
-Dialogue: 1,0:13:23.80,0:13:24.60,Default,,0,0,0,,{\an5\pos(960,1022)}Sư phụ cậu đâu?
-Dialogue: 1,0:13:25.80,0:13:26.80,Default,,0,0,0,,{\an5\pos(960,1022)}Tôi chính là Sư phụ của cậu ấy.
-Dialogue: 1,0:13:27.80,0:13:28.80,Default,,0,0,0,,{\an5\pos(960,1022)}Tôi là Bát Giới.
-Dialogue: 1,0:13:29.80,0:13:31.00,Default,,0,0,0,,{\an5\pos(960,1022)}Còn cháu là Sa Tăng.
-Dialogue: 1,0:13:33.00,0:13:34.40,Default,,0,0,0,,{\an5\pos(960,1022)}Mấy người nghiêm túc đấy à?!
-Dialogue: 1,0:13:38.60,0:13:39.40,Default,,0,0,0,,{\an5\pos(960,1022)}Phía trước có tình huống!
-Dialogue: 1,0:13:40.00,0:13:40.60,Default,,0,0,0,,{\an5\pos(960,1022)}Chuyện gì thế?
-Dialogue: 1,0:13:41.20,0:13:42.40,Default,,0,0,0,,{\an5\pos(960,1022)}Có mấy chiếc xe bị hỏng.
-Dialogue: 1,0:13:43.40,0:13:44.20,Default,,0,0,0,,{\an5\pos(960,1022)}Mọi người cứ ở yên trên xe.
-Dialogue: 1,0:13:44.60,0:13:45.00,Default,,0,0,0,,{\an5\pos(960,1022)}Vô Địch,
-Dialogue: 1,0:13:45.20,0:13:46.00,Default,,0,0,0,,{\an5\pos(960,1022)}con xuống xem cùng ta.
-Dialogue: 1,0:13:55.00,0:13:57.00,Default,,0,0,0,,{\an5\pos(960,1022)}Đây là xe của Lý Thị ở Bích Lũy 109 mà.
-Dialogue: 1,0:13:57.20,0:13:58.20,Default,,0,0,0,,{\an5\pos(960,1022)}Sao lại chạy tới tận đây?
-Dialogue: 1,0:13:59.00,0:13:59.60,Default,,0,0,0,,{\an5\pos(960,1022)}Người đâu hết rồi?
-Dialogue: 1,0:14:10.40,0:14:11.40,Default,,0,0,0,,{\an5\pos(960,1022)}Lông sói.
-Dialogue: 1,0:14:15.60,0:14:16.20,Default,,0,0,0,,{\an5\pos(960,1022)}Sao thế?
-Dialogue: 1,0:14:16.80,0:14:18.00,Default,,0,0,0,,{\an5\pos(960,1022)}Là bầy sói đã lôi họ đi,
-Dialogue: 1,0:14:18.20,0:14:19.40,Default,,0,0,0,,{\an5\pos(960,1022)}chúng có thể quay lại bất cứ lúc nào.
-Dialogue: 1,0:14:19.60,0:14:20.00,Default,,0,0,0,,{\an5\pos(960,1022)}Đi mau!
-Dialogue: 1,0:14:22.00,0:14:22.60,Default,,0,0,0,,{\an5\pos(960,1022)}Đợi tôi một chút.
-Dialogue: 1,0:14:26.80,0:14:28.40,Default,,0,0,0,,{\an5\pos(960,1022)}Ông lục tìm thứ gì trên xe bọn họ thế?
-Dialogue: 1,0:14:28.80,0:14:29.80,Default,,0,0,0,,{\an5\pos(960,1022)}Điện thoại vệ tinh.
-Dialogue: 1,0:14:31.00,0:14:32.00,Default,,0,0,0,,{\an5\pos(960,1022)}Ông định liên lạc với ai à?
-Dialogue: 1,0:14:32.20,0:14:32.60,Default,,0,0,0,,{\an5\pos(960,1022)}Em trai tôi.
-Dialogue: 1,0:14:34.00,0:14:35.00,Default,,0,0,0,,{\an5\pos(960,1022)}Alo, ai đấy ạ?
-Dialogue: 1,0:14:35.00,0:14:35.60,Default,,0,0,0,,{\an5\pos(960,1022)}Tôi là La Lam.
-Dialogue: 1,0:14:36.00,0:14:37.00,Default,,0,0,0,,{\an5\pos(960,1022)}Bảo em trai tôi nghe máy.
-Dialogue: 1,0:14:37.20,0:14:37.80,Default,,0,0,0,,{\an5\pos(960,1022)}Anh đang ở đâu?
-Dialogue: 1,0:14:38.00,0:14:39.40,Default,,0,0,0,,{\an5\pos(960,1022)}Anh đang trên đường chạy nạn,
-Dialogue: 1,0:14:39.60,0:14:41.60,Default,,0,0,0,,{\an5\pos(960,1022)}chắc chậm nhất một ngày rưỡi nữa sẽ tới Bích Lũy 109.
-Dialogue: 1,0:14:41.80,0:14:42.40,Default,,0,0,0,,{\an5\pos(960,1022)}Bên chú sao rồi?
-Dialogue: 1,0:14:42.60,0:14:43.20,Default,,0,0,0,,{\an5\pos(960,1022)}Chạy thoát ra được chưa?
-Dialogue: 1,0:14:43.60,0:14:44.80,Default,,0,0,0,,{\an5\pos(960,1022)}Em vẫn còn ở trong Cảnh Sơn.
-Dialogue: 1,0:14:45.40,0:14:46.80,Default,,0,0,0,,{\an5\pos(960,1022)}Cái thằng khốn Hứa Hiển Sở...
-Dialogue: 1,0:14:48.20,0:14:49.40,Default,,0,0,0,,{\an5\pos(960,1022)}Cái điện thoại vệ tinh anh đang cầm là của ai?
-Dialogue: 1,0:14:50.00,0:14:51.00,Default,,0,0,0,,{\an5\pos(960,1022)}Người của Lục Viễn đón được anh rồi à?
-Dialogue: 1,0:14:51.80,0:14:53.40,Default,,0,0,0,,{\an5\pos(960,1022)}Là chú bảo người của Lục Viễn ra đón anh à?
-Dialogue: 1,0:14:53.80,0:14:55.00,Default,,0,0,0,,{\an5\pos(960,1022)}Bọn họ gặp chuyện dọc đường rồi.
-Dialogue: 1,0:14:55.40,0:14:56.60,Default,,0,0,0,,{\an5\pos(960,1022)}Anh lục thấy điện thoại trên xe bọn họ.
-Dialogue: 1,0:14:57.40,0:14:59.20,Default,,0,0,0,,{\an5\pos(960,1022)}Tới Bích Lũy 109 rồi thì nghỉ ngơi chấn chỉnh đi.
-Dialogue: 1,0:14:59.60,0:15:00.60,Default,,0,0,0,,{\an5\pos(960,1022)}Tạm thời anh đừng quay về Khánh Thị.
-Dialogue: 1,0:15:01.20,0:15:03.00,Default,,0,0,0,,{\an5\pos(960,1022)}Mấy lão già trong Hội đồng Chủ tịch định phạt chú à?
-Dialogue: 1,0:15:03.60,0:15:05.00,Default,,0,0,0,,{\an5\pos(960,1022)}Em chỉ bị giam lỏng tạm thời thôi.
-Dialogue: 1,0:15:05.60,0:15:07.00,Default,,0,0,0,,{\an5\pos(960,1022)}Cơ mà anh đắc tội nhiều người hơn em nhiều,
-Dialogue: 1,0:15:07.40,0:15:08.60,Default,,0,0,0,,{\an5\pos(960,1022)}anh cứ ở bên đó chờ tin của em đã.
-Dialogue: 1,0:15:09.40,0:15:10.00,Default,,0,0,0,,{\an5\pos(960,1022)}Ngoài ra,
-Dialogue: 1,0:15:10.40,0:15:12.20,Default,,0,0,0,,{\an5\pos(960,1022)}tới Bích Lũy 109 rồi thì nhắn Lục Viễn
-Dialogue: 1,0:15:12.40,0:15:13.60,Default,,0,0,0,,{\an5\pos(960,1022)}cho người truy nã Lạc Hinh Vũ,
-Dialogue: 1,0:15:13.60,0:15:15.00,Default,,0,0,0,,{\an5\pos(960,1022)}Dương Tiểu Cẩn và Nhậm Tiểu Túc.
-Dialogue: 1,0:15:15.40,0:15:17.00,Default,,0,0,0,,{\an5\pos(960,1022)}Em nghi bọn họ cũng sẽ tới Bích Lũy 109.
-Dialogue: 1,0:15:18.40,0:15:20.80,Default,,0,0,0,,{\an5\pos(960,1022)}Nhậm Tiểu Túc đang ngồi ngay cạnh anh đây.
-Dialogue: 1,0:15:20.80,0:15:21.60,Default,,0,0,0,,{\an5\pos(960,1022)}Anh bắt được cậu ta rồi à?
-Dialogue: 1,0:15:21.60,0:15:23.00,Default,,0,0,0,,{\an5\pos(960,1022)}Xét tình hình hiện tại thì...
-Dialogue: 1,0:15:23.20,0:15:24.60,Default,,0,0,0,,{\an5\pos(960,1022)}có vẻ là cậu ta bắt anh thì đúng hơn.
-Dialogue: 1,0:15:24.80,0:15:25.60,Default,,0,0,0,,{\an5\pos(960,1022)}Cái gì?!
-Dialogue: 1,0:15:25.80,0:15:27.00,Default,,0,0,0,,{\an5\pos(960,1022)}À không không không,
-Dialogue: 1,0:15:27.00,0:15:27.80,Default,,0,0,0,,{\an5\pos(960,1022)}chuyện là thế này.
-Dialogue: 1,0:15:28.20,0:15:30.20,Default,,0,0,0,,{\an5\pos(960,1022)}Trên đường chạy nạn bọn anh bị Vật Thí Nghiệm tập kích,
-Dialogue: 1,0:15:30.20,0:15:31.80,Default,,0,0,0,,{\an5\pos(960,1022)}chính Nhậm Tiểu Túc với đồ đệ cậu ta đã cứu bọn anh.
-Dialogue: 1,0:15:32.40,0:15:34.20,Default,,0,0,0,,{\an5\pos(960,1022)}Vết thương của Đường Chu cũng do cậu ta chữa khỏi.
-Dialogue: 1,0:15:34.60,0:15:35.60,Default,,0,0,0,,{\an5\pos(960,1022)}Nếu không gặp cậu ta,
-Dialogue: 1,0:15:35.80,0:15:36.80,Default,,0,0,0,,{\an5\pos(960,1022)}chắc anh đã bỏ mạng rồi.
-Dialogue: 1,0:15:37.80,0:15:38.40,Default,,0,0,0,,{\an5\pos(960,1022)}Anh nhắn với cậu ta:
-Dialogue: 1,0:15:39.00,0:15:41.20,Default,,0,0,0,,{\an5\pos(960,1022)\fs46}mọi chuyện cậu ta đắc tội Khánh Thị trước đây xóa bỏ hết,
-Dialogue: 1,0:15:41.60,0:15:43.20,Default,,0,0,0,,{\an5\pos(960,1022)}hơn nữa Khánh Chẩn tôi nợ cậu ta một ân tình.
-Dialogue: 1,0:15:43.40,0:15:44.00,Default,,0,0,0,,{\an5\pos(960,1022)}Một mạng người.
-Dialogue: 1,0:15:44.20,0:15:45.80,Default,,0,0,0,,{\an5\pos(960,1022)}Họ muốn vào Bích Lũy 109
-Dialogue: 1,0:15:46.00,0:15:47.00,Default,,0,0,0,,{\an5\pos(960,1022)}làm cư dân Bích Lũy.
-Dialogue: 1,0:15:47.80,0:15:49.20,Default,,0,0,0,,{\an5\pos(960,1022)}Anh cứ nói thẳng với Lục Viễn là được.
-Dialogue: 1,0:15:52.40,0:15:53.80,Default,,0,0,0,,{\an5\pos(960,1022)}Được, tới 109 rồi anh liên lạc lại với chú.
-Dialogue: 1,0:15:53.80,0:15:54.40,Default,,0,0,0,,{\an5\pos(960,1022)}Cúp máy đây.
-Dialogue: 1,0:15:55.40,0:15:57.60,Default,,0,0,0,,{\an5\pos(960,1022)}Có những chuyện với tụi tôi khó như lên trời,
-Dialogue: 1,0:15:57.80,0:15:58.80,Default,,0,0,0,,{\an5\pos(960,1022)}nhưng với mấy ông
-Dialogue: 1,0:15:58.80,0:16:00.20,Default,,0,0,0,,{\an5\pos(960,1022)}thì chỉ là một câu nói thôi nhỉ.
-Dialogue: 1,0:16:00.20,0:16:01.60,Default,,0,0,0,,{\an5\pos(960,1022)}Chuyện đã hứa với các cậu,
-Dialogue: 1,0:16:01.80,0:16:03.40,Default,,0,0,0,,{\an5\pos(960,1022)}Khánh Thị chắc chắn sẽ giữ lời.
-Dialogue: 1,0:16:04.00,0:16:06.60,Default,,0,0,0,,{\an5\pos(960,1022)\fs46}Tập đoàn lớn thế này lại thèm đi lừa mấy dân lưu vong như các cậu à?
-Dialogue: 1,0:16:07.60,0:16:10.00,Default,,0,0,0,,{\an5\pos(960,1022)}Tiểu Túc đã cứu mạng ông, đúng không?
-Dialogue: 1,0:16:10.40,0:16:11.00,Default,,0,0,0,,{\an5\pos(960,1022)}Đúng thế.
-Dialogue: 1,0:16:12.00,0:16:13.60,Default,,0,0,0,,{\an5\pos(960,1022)}Ông chủ La là nhân vật tầm cỡ,
-Dialogue: 1,0:16:13.60,0:16:15.40,Default,,0,0,0,,{\an5\pos(960,1022)}mạng của ngài vô cùng quý giá,
-Dialogue: 1,0:16:15.60,0:16:17.40,Default,,0,0,0,,{\an5\pos(960,1022)}chỉ cho vào Bích Lũy thôi thì sao xứng tầm được.
-Dialogue: 1,0:16:17.80,0:16:19.00,Default,,0,0,0,,{\an5\pos(960,1022)}Chuyện này mà đồn ra ngoài,
-Dialogue: 1,0:16:19.20,0:16:21.80,Default,,0,0,0,,{\an5\pos(960,1022)}người ta lại tưởng Khánh Thị nhà mình keo kiệt đấy.
-Dialogue: 1,0:16:22.20,0:16:23.20,Default,,0,0,0,,{\an5\pos(960,1022)}Ông còn muốn đòi gì nữa?
-Dialogue: 1,0:16:23.60,0:16:25.00,Default,,0,0,0,,{\an5\pos(960,1022)}Đừng có há miệng đòi quá trớn đấy nhé!
-Dialogue: 1,0:16:26.80,0:16:27.80,Default,,0,0,0,,{\an5\pos(960,1022)}Một căn cửa tiệm.
-Dialogue: 1,0:16:29.00,0:16:32.20,Default,,0,0,0,,{\an5\pos(960,1022)\fs46}Khánh Thị của ngài ở Bích Lũy 109 chắc chắn có không ít bất động sản,
-Dialogue: 1,0:16:32.60,0:16:35.40,Default,,0,0,0,,{\an5\pos(960,1022)\fs46}cấp cho chúng tôi một căn cửa tiệm chắc chẳng thành vấn đề đâu.
-Dialogue: 1,0:16:36.60,0:16:38.60,Default,,0,0,0,,{\an5\pos(960,1022)}Mạng của tôi không đáng giá tới một căn cửa tiệm đâu.
-Dialogue: 1,0:16:39.60,0:16:41.20,Default,,0,0,0,,{\an5\pos(960,1022)}Lúc nãy em trai ngài vừa nói
-Dialogue: 1,0:16:41.80,0:16:43.80,Default,,0,0,0,,{\an5\pos(960,1022)}hắn nợ Nhậm Tiểu Túc một ân tình,
-Dialogue: 1,0:16:44.00,0:16:44.60,Default,,0,0,0,,{\an5\pos(960,1022)}đúng không?
-Dialogue: 1,0:16:44.60,0:16:45.40,Default,,0,0,0,,{\an5\pos(960,1022)}Ông muốn nói gì?
-Dialogue: 1,0:16:45.80,0:16:47.40,Default,,0,0,0,,{\an5\pos(960,1022)}Thế một ân tình của em trai ngài
-Dialogue: 1,0:16:48.20,0:16:49.60,Default,,0,0,0,,{\an5\pos(960,1022)}có đáng giá một căn cửa tiệm không?
-Dialogue: 1,0:16:51.40,0:16:52.00,Default,,0,0,0,,{\an5\pos(960,1022)}Được thôi.
-Dialogue: 1,0:16:52.60,0:16:53.40,Default,,0,0,0,,{\an5\pos(960,1022)}Nể mặt em trai tôi,
-Dialogue: 1,0:16:53.60,0:16:54.40,Default,,0,0,0,,{\an5\pos(960,1022)}một căn cửa tiệm,
-Dialogue: 1,0:16:54.40,0:16:55.20,Default,,0,0,0,,{\an5\pos(960,1022)}chúng ta sòng phẳng.
-Dialogue: 1,0:16:55.40,0:16:57.20,Default,,0,0,0,,{\an5\pos(960,1022)}Từ nay về sau Khánh Thị không còn nợ các người gì nữa.
-Dialogue: 1,0:16:57.60,0:16:58.40,Default,,0,0,0,,{\an5\pos(960,1022)}Quyết định thế đi.
-Dialogue: 1,0:16:58.60,0:16:59.60,Default,,0,0,0,,{\an5\pos(960,1022)}Nhất ngôn cửu đỉnh!
-Dialogue: 1,0:17:04.20,0:17:05.00,Default,,0,0,0,,{\an5\pos(960,1022)}Cầm lấy đi.
-Dialogue: 1,0:17:05.00,0:17:05.80,Default,,0,0,0,,{\an5\pos(960,1022)}Sư phụ...
-Dialogue: 1,0:17:10.40,0:17:11.20,Default,,0,0,0,,{\an5\pos(960,1022)}Vô Địch,
-Dialogue: 1,0:17:11.40,0:17:12.60,Default,,0,0,0,,{\an5\pos(960,1022)}trên đầu con là vòng Kim Cô đấy à?
-Dialogue: 1,0:17:13.00,0:17:13.60,Default,,0,0,0,,{\an5\pos(960,1022)}Kiếm đâu ra thế?
-Dialogue: 1,0:17:13.80,0:17:14.80,Default,,0,0,0,,{\an5\pos(960,1022)}Hôm qua hình như đâu có.
-Dialogue: 1,0:17:15.40,0:17:16.80,Default,,0,0,0,,{\an5\pos(960,1022)}Kim Cô là do Bồ Tát ban cho mà.
-Dialogue: 1,0:17:17.00,0:17:18.00,Default,,0,0,0,,{\an5\pos(960,1022)}Sư phụ không biết sao?
-Dialogue: 1,0:17:18.80,0:17:20.00,Default,,0,0,0,,{\an5\pos(960,1022)}À, ta biết chứ.
-Dialogue: 1,0:17:20.60,0:17:21.00,Default,,0,0,0,,{\an5\pos(960,1022)}Sư phụ,
-Dialogue: 1,0:17:21.40,0:17:23.00,Default,,0,0,0,,{\an5\pos(960,1022)}người còn nhớ Khẩn Cô Chú đọc thế nào không?
-Dialogue: 1,0:17:27.80,0:17:30.60,Default,,0,0,0,,{\an5\pos(960,1022)}Tám trăm tiêu binh băng bắc dốc,
-Dialogue: 1,0:17:30.80,0:17:33.40,Default,,0,0,0,,{\an5\pos(960,1022)}pháo binh nối gót chạy về bắc,
-Dialogue: 1,0:17:33.60,0:17:36.00,Default,,0,0,0,,{\an5\pos(960,1022)}pháo binh sợ đụng phải tiêu binh...
-Dialogue: 1,0:17:37.00,0:17:37.60,Default,,0,0,0,,{\an5\pos(960,1022)}Tám trăm—
-Dialogue: 1,0:17:38.00,0:17:38.40,Default,,0,0,0,,{\an5\pos(960,1022)}Tiêu binh—
-Dialogue: 1,0:17:38.60,0:17:40.20,Default,,0,0,0,,{\an5\pos(960,1022)}Băng bắc dốc—
-Dialogue: 1,0:17:40.20,0:17:40.80,Default,,0,0,0,,{\an5\pos(960,1022)}Sư phụ!
-Dialogue: 1,0:17:40.80,0:17:41.20,Default,,0,0,0,,{\an5\pos(960,1022)}Pháo binh—
-Dialogue: 1,0:17:41.20,0:17:41.80,Default,,0,0,0,,{\an5\pos(960,1022)}Đừng niệm nữa!
-Dialogue: 1,0:17:41.80,0:17:42.40,Default,,0,0,0,,{\an5\pos(960,1022)}Nối gót—
-Dialogue: 1,0:17:42.40,0:17:44.00,Default,,0,0,0,,{\an5\pos(960,1022)}Chạy về bắc—
-Dialogue: 1,0:17:44.00,0:17:46.40,Default,,0,0,0,,{\an5\pos(960,1022)}Sư phụ đừng niệm nữa mà!
+Dialogue: 1,0:02:19.20,0:02:20.56,Default,,0,0,0,,Các bạn khán giả thân mến ơi,
+Dialogue: 1,0:02:20.56,0:02:21.80,Default,,0,0,0,,đừng quên bộ ba thao tác nhé!
+Dialogue: 1,0:02:21.92,0:02:22.40,Default,,0,0,0,,Nhấn thích,
+Dialogue: 1,0:02:22.40,0:02:22.88,Default,,0,0,0,,tặng xu,
+Dialogue: 1,0:02:23.16,0:02:24.16,Default,,0,0,0,,và theo dõi bộ phim nào!
+Dialogue: 1,0:02:24.44,0:02:26.04,Default,,0,0,0,,Hãy cùng ta sang Tây Thiên
+Dialogue: 1,0:02:26.04,0:02:27.44,Default,,0,0,0,,thỉnh chân kinh nhé!
+Dialogue: 1,0:02:48.80,0:02:49.60,Default,,0,0,0,,Quái vật tới rồi!
+Dialogue: 1,0:02:49.60,0:02:50.60,Default,,0,0,0,,Chạy mau lên!
+Dialogue: 1,0:02:53.20,0:02:53.80,Default,,0,0,0,,Cứu mạng!
+Dialogue: 1,0:02:56.40,0:02:57.00,Default,,0,0,0,,Chạy mau!
+Dialogue: 1,0:03:11.40,0:03:12.80,Default,,0,0,0,,Bám sát vào, đừng để tụt lại!
+Dialogue: 1,0:03:15.00,0:03:15.60,Default,,0,0,0,,Nguy hiểm!
+Dialogue: 1,0:03:16.00,0:03:16.60,Default,,0,0,0,,Đừng nổ súng!
+Dialogue: 1,0:03:16.80,0:03:18.00,Default,,0,0,0,,Cùng chạy mau!
+Dialogue: 1,0:03:19.20,0:03:21.00,Default,,0,0,0,,Kiếp này sát khí của Sư phụ nặng thật đấy,
+Dialogue: 1,0:03:21.60,0:03:23.60,Default,,0,0,0,,nhưng xem ra khá hơn hẳn dáng vẻ do dự kiếp trước.
+Dialogue: 1,0:03:23.60,0:03:24.80,Default,,0,0,0,,Thứ gì thế kia?!
+Dialogue: 1,0:03:27.20,0:03:28.00,Default,,0,0,0,,Có biến!
+Dialogue: 1,0:03:38.40,0:03:39.00,Default,,0,0,0,,Yêu quái!
+Dialogue: 1,0:03:39.00,0:03:39.80,Default,,0,0,0,,Xem chiêu đây!
+Dialogue: 1,0:04:05.80,0:04:07.00,Default,,0,0,0,,Sao đông lúc nhúc thế này?!
+Dialogue: 1,0:04:12.20,0:04:12.80,Default,,0,0,0,,Thôi bỏ đi.
+Dialogue: 1,0:04:13.00,0:04:14.80,Default,,0,0,0,,Ta lên Thiên Đình gọi cứu binh vẫn hơn.
+Dialogue: 1,0:04:15.00,0:04:16.20,Default,,0,0,0,,Sư phụ đợi con với!
+Dialogue: 1,0:04:16.40,0:04:17.20,Default,,0,0,0,,Tất cả rút lui!
+Dialogue: 1,0:04:17.60,0:04:18.60,Default,,0,0,0,,Thương binh lên xe rút trước!
+Dialogue: 1,0:04:18.80,0:04:19.60,Default,,0,0,0,,Những người còn lại
+Dialogue: 1,0:04:19.80,0:04:21.00,Default,,0,0,0,,ở lại cùng tôi chặn lũ quái vật!
+Dialogue: 1,0:04:21.40,0:04:21.80,Default,,0,0,0,,Không được!
+Dialogue: 1,0:04:22.00,0:04:22.80,Default,,0,0,0,,Chúng tôi không thể bỏ mặc ngài!
+Dialogue: 1,0:04:23.20,0:04:24.40,Default,,0,0,0,,Cút mau! Biến đi, cút ngay!
+Dialogue: 1,0:04:24.60,0:04:26.40,Default,,0,0,0,,Một lũ thương binh còn bày đặt sướt mướt với ông đây à?!
+Dialogue: 1,0:04:26.40,0:04:27.20,Default,,0,0,0,,Tất cả nghe lệnh!
+Dialogue: 1,0:04:27.20,0:04:28.60,Default,,0,0,0,,Dỡ hết đạn dược trên xe xuống,
+Dialogue: 1,0:04:28.80,0:04:29.60,Default,,0,0,0,,lập phòng tuyến ngay tại chỗ!
+Dialogue: 1,0:04:29.60,0:04:30.00,Default,,0,0,0,,Rõ!
+Dialogue: 1,0:04:30.00,0:04:30.40,Default,,0,0,0,,Hai cậu,
+Dialogue: 1,0:04:30.40,0:04:31.40,Default,,0,0,0,,hộ tống Ông chủ lên xe rời đi ngay!
+Dialogue: 1,0:04:32.40,0:04:33.20,Default,,0,0,0,,Thả ông đây ra!
+Dialogue: 1,0:04:33.60,0:04:34.60,Default,,0,0,0,,Chúng mày định làm phản đấy à?!
+Dialogue: 1,0:04:34.60,0:04:35.20,Default,,0,0,0,,Bao năm nay,
+Dialogue: 1,0:04:35.20,0:04:35.80,Default,,0,0,0,,La Lam tao chưa từng làm kẻ đào ngũ!
+Dialogue: 1,0:04:35.80,0:04:37.40,Default,,0,0,0,,đa tạ ngài và Ông chủ Khánh đã chiếu cố.
+Dialogue: 1,0:04:38.20,0:04:38.80,Default,,0,0,0,,Đi mau lên!
+Dialogue: 1,0:04:39.60,0:04:40.20,Default,,0,0,0,,Đường Chu!
+Dialogue: 1,0:04:40.60,0:04:41.60,Default,,0,0,0,,Đường Chu!
+Dialogue: 1,0:04:42.00,0:04:42.60,Default,,0,0,0,,Bỏ tay ra!
+Dialogue: 1,0:04:42.60,0:04:43.60,Default,,0,0,0,,Đường Chu!
+Dialogue: 1,0:04:49.80,0:04:51.40,Default,,0,0,0,,Tiểu đội tác chiến 1 đến 5 chuẩn bị khai hỏa!
+Dialogue: 1,0:04:51.60,0:04:53.20,Default,,0,0,0,,Tiểu đội 6 sẵn sàng trám chỗ bất cứ lúc nào!
+Dialogue: 1,0:04:53.40,0:04:54.60,Default,,0,0,0,,Thương binh phụ trách tiếp đạn!
+Dialogue: 1,0:04:54.80,0:04:55.60,Default,,0,0,0,,Ai còn thở được
+Dialogue: 1,0:04:55.60,0:04:56.60,Default,,0,0,0,,thì đều cử động hết cho tôi!
+Dialogue: 1,0:04:56.80,0:04:58.60,Default,,0,0,0,,May mà chuyến này có mang theo món đồ chơi này.
+Dialogue: 1,0:05:01.60,0:05:02.20,Default,,0,0,0,,Khai hỏa!
+Dialogue: 1,0:05:02.40,0:05:03.00,Default,,0,0,0,,Nhào vô đi!
+Dialogue: 1,0:05:03.40,0:05:04.20,Default,,0,0,0,,Hạ một con là hòa vốn,
+Dialogue: 1,0:05:04.60,0:05:05.60,Default,,0,0,0,,hạ hai con là lời một con!
+Dialogue: 1,0:05:06.00,0:05:07.80,Default,,0,0,0,,Ông đây liều mạng với chúng mày!
+Dialogue: 1,0:05:11.20,0:05:11.80,Default,,0,0,0,,Dừng xe!
+Dialogue: 1,0:05:12.00,0:05:12.60,Default,,0,0,0,,Tôi phải quay lại!
+Dialogue: 1,0:05:13.20,0:05:13.60,Default,,0,0,0,,Ông chủ!
+Dialogue: 1,0:05:14.00,0:05:14.60,Default,,0,0,0,,Ngài ngồi yên xuống!
+Dialogue: 1,0:05:14.60,0:05:15.20,Default,,0,0,0,,Ông chủ La!
+Dialogue: 1,0:05:15.20,0:05:16.00,Default,,0,0,0,,Tránh ra!
+Dialogue: 1,0:05:31.40,0:05:33.00,Default,,0,0,0,,Chân của tôi...!
+Dialogue: 1,0:05:41.20,0:05:42.80,Default,,0,0,0,,Tuyệt đối không được để chúng vượt qua!
+Dialogue: 1,0:05:43.80,0:05:44.80,Default,,0,0,0,,Mặc kệ tôi đi!
+Dialogue: 1,0:05:45.00,0:05:46.20,Default,,0,0,0,,Khai hỏa!
+Dialogue: 1,0:06:06.60,0:06:07.20,Default,,0,0,0,,Trần Vô Địch!
+Dialogue: 1,0:06:07.40,0:06:08.00,Default,,0,0,0,,Đồ nhi bọc cánh phải!
+Dialogue: 1,0:06:21.40,0:06:22.20,Default,,0,0,0,,Tiểu Túc,
+Dialogue: 1,0:06:22.80,0:06:24.20,Default,,0,0,0,,cậu thật sự là Siêu Phàm Giả sao?!
+Dialogue: 1,0:06:24.20,0:06:24.80,Default,,0,0,0,,Lão Vương,
+Dialogue: 1,0:06:25.20,0:06:26.20,Default,,0,0,0,,ông dẫn mọi người chạy trước đi!
+Dialogue: 1,0:06:26.60,0:06:27.80,Default,,0,0,0,,Tôi với Vô Địch ở lại chặn bọn này!
+Dialogue: 1,0:06:28.60,0:06:30.20,Default,,0,0,0,,Đừng ở lại làm vướng chân anh tôi nữa!
+Dialogue: 1,0:06:47.80,0:06:49.40,Default,,0,0,0,,Từ nay về sau suốt một vạn năm,
+Dialogue: 1,0:06:49.40,0:06:51.00,Default,,0,0,0,,các ngươi đều sẽ khắc cốt ghi tâm tên của ta!
+Dialogue: 1,0:06:51.40,0:06:52.00,Default,,0,0,0,,Ta tên là—
+Dialogue: 1,0:06:52.00,0:06:52.60,Default,,0,0,0,,Bớt lề mề đi!
+Dialogue: 1,0:07:07.40,0:07:08.60,Default,,0,0,0,,Dám đánh Sư phụ ta à?!
+Dialogue: 1,0:07:08.80,0:07:10.00,Default,,0,0,0,,Ngươi chán sống rồi đấy!
+Dialogue: 1,0:07:16.40,0:07:16.80,Default,,0,0,0,,Cứu...!
+Dialogue: 1,0:07:29.80,0:07:30.60,Default,,0,0,0,,Người anh em,
+Dialogue: 1,0:07:30.80,0:07:31.60,Default,,0,0,0,,giúp tôi một tay với.
+Dialogue: 1,0:07:31.80,0:07:32.80,Default,,0,0,0,,Tôi tự chui ra không nổi.
+Dialogue: 1,0:07:33.20,0:07:33.80,Default,,0,0,0,,Chạy mau đi.
+Dialogue: 1,0:07:34.20,0:07:35.80,Default,,0,0,0,,Vật Thí Nghiệm sắp chọc thủng phòng tuyến rồi.
+Dialogue: 1,0:07:38.00,0:07:38.80,Default,,0,0,0,,Bọn họ hết cứu rồi.
+Dialogue: 1,0:07:39.40,0:07:40.60,Default,,0,0,0,,Nếu giờ anh quay lại,
+Dialogue: 1,0:07:41.20,0:07:42.00,Default,,0,0,0,,họ sẽ chết uổng đấy.
+Dialogue: 1,0:07:42.60,0:07:43.20,Default,,0,0,0,,Không được.
+Dialogue: 1,0:07:44.40,0:07:45.20,Default,,0,0,0,,Cảm ơn cậu đã cứu tôi,
+Dialogue: 1,0:07:45.80,0:07:46.40,Default,,0,0,0,,nhưng tôi không thể bỏ đi.
+Dialogue: 1,0:07:55.60,0:07:56.80,Default,,0,0,0,,Anh em trụ vững lên!
+Dialogue: 1,0:07:56.80,0:07:58.60,Default,,0,0,0,,Câu thêm thời gian cho Ông chủ La thoát thân!
+Dialogue: 1,0:07:58.60,0:07:59.20,Default,,0,0,0,,Vững vàng lên!
+Dialogue: 1,0:07:59.40,0:08:00.20,Default,,0,0,0,,Giữ nguyên đội hình!
+Dialogue: 1,0:08:00.20,0:08:01.00,Default,,0,0,0,,Coi chừng sau lưng!
+Dialogue: 1,0:08:12.20,0:08:13.60,Default,,0,0,0,,Hôm nay ông đây sống đáng đồng tiền rồi!
+Dialogue: 1,0:08:16.00,0:08:17.40,Default,,0,0,0,,Bát Giới với mọi người chạy xa cả rồi.
+Dialogue: 1,0:08:17.80,0:08:19.00,Default,,0,0,0,,Giờ tụi mình tính sao đây?
+Dialogue: 1,0:08:20.40,0:08:21.00,Default,,0,0,0,,Mình rút thôi.
+Dialogue: 1,0:08:30.00,0:08:31.20,Default,,0,0,0,,Bầy sói sắp kéo tới rồi sao?
+Dialogue: 1,0:09:00.60,0:09:02.20,Default,,0,0,0,,Vật Thí Nghiệm rút lui rồi.
+Dialogue: 1,0:09:02.60,0:09:03.40,Default,,0,0,0,,Xem ra...
+Dialogue: 1,0:09:03.80,0:09:04.80,Default,,0,0,0,,Vật Thí Nghiệm
+Dialogue: 1,0:09:05.20,0:09:06.00,Default,,0,0,0,,sợ lũ sói.
+Dialogue: 1,0:09:07.60,0:09:08.00,Default,,0,0,0,,Vô Địch,
+Dialogue: 1,0:09:08.40,0:09:09.60,Default,,0,0,0,,con chạy đi gọi Bát Giới và mọi người lại.
+Dialogue: 1,0:09:09.80,0:09:10.80,Default,,0,0,0,,Bảo họ đứng yên đó chờ một lát.
+Dialogue: 1,0:09:11.00,0:09:11.60,Default,,0,0,0,,Ta quay lại ngay.
+Dialogue: 1,0:09:12.20,0:09:12.60,Default,,0,0,0,,Rõ thưa Sư phụ!
+Dialogue: 1,0:09:43.80,0:09:44.60,Default,,0,0,0,,Ông chủ...
+Dialogue: 1,0:09:45.20,0:09:46.20,Default,,0,0,0,,Sao ngài lại quay về đây?
+Dialogue: 1,0:09:46.80,0:09:47.60,Default,,0,0,0,,Ngài mau đi đi,
+Dialogue: 1,0:09:48.20,0:09:49.40,Default,,0,0,0,,chúng có thể quay lại bất cứ lúc nào.
+Dialogue: 1,0:09:54.00,0:09:55.00,Default,,0,0,0,,Còn đi nổi không?
+Dialogue: 1,0:09:59.40,0:10:00.60,Default,,0,0,0,,Cậu có lời nào muốn trăn trối không?
+Dialogue: 1,0:10:01.00,0:10:02.20,Default,,0,0,0,,Tôi không hề hối hận.
+Dialogue: 1,0:10:03.00,0:10:04.00,Default,,0,0,0,,Cả đời này,
+Dialogue: 1,0:10:05.00,0:10:06.60,Default,,0,0,0,,được đi theo ngài và Ông chủ Khánh
+Dialogue: 1,0:10:07.40,0:10:09.20,Default,,0,0,0,,là điều khiến tôi tự hào nhất.
+Dialogue: 1,0:10:20.00,0:10:20.80,Default,,0,0,0,,À này,
+Dialogue: 1,0:10:21.60,0:10:22.80,Default,,0,0,0,,xin phép cắt ngang chút.
+Dialogue: 1,0:10:23.60,0:10:24.80,Default,,0,0,0,,Thật ra mấy người bọn họ
+Dialogue: 1,0:10:25.00,0:10:25.80,Default,,0,0,0,,đều không cần phải chết đâu.
+Dialogue: 1,0:10:28.80,0:10:30.80,Default,,0,0,0,,Cậu em đừng đùa nữa.
+Dialogue: 1,0:10:31.60,0:10:33.20,Default,,0,0,0,,Máu tôi chảy không cầm nổi nữa rồi.
+Dialogue: 1,0:10:34.20,0:10:36.20,Default,,0,0,0,,Thuốc này của tôi trị ngoại thương thần kỳ lắm.
+Dialogue: 1,0:10:36.40,0:10:37.20,Default,,0,0,0,,Yên tâm đi,
+Dialogue: 1,0:10:37.20,0:10:38.40,Default,,0,0,0,,các người chắc chắn không chết nổi đâu.
+Dialogue: 1,0:10:38.60,0:10:39.40,Default,,0,0,0,,Nhưng tôi không thể cứu không...
+Dialogue: 1,0:10:39.40,0:10:40.20,Default,,0,0,0,,Bao nhiêu tiền?
+Dialogue: 1,0:10:41.60,0:10:42.40,Default,,0,0,0,,Tôi muốn ông hứa với tôi,
+Dialogue: 1,0:10:42.80,0:10:44.20,Default,,0,0,0,,đưa chúng tôi vào Bích Lũy 109,
+Dialogue: 1,0:10:44.60,0:10:46.40,Default,,0,0,0,,cấp thân phận cư dân Bích Lũy hợp pháp.
+Dialogue: 1,0:10:47.40,0:10:48.20,Default,,0,0,0,,Cậu là...
+Dialogue: 1,0:10:48.60,0:10:50.40,Default,,0,0,0,,"Diệu Thủ Hồi Xuân" Nhậm Tiểu Túc?
+Dialogue: 1,0:10:51.00,0:10:52.20,Default,,0,0,0,,Thuốc đó trị được cả ngoại thương cơ à?
+Dialogue: 1,0:10:53.60,0:10:54.20,Default,,0,0,0,,Cậu cứ yên tâm.
+Dialogue: 1,0:10:54.40,0:10:55.20,Default,,0,0,0,,Chỉ cần thuốc của cậu hiệu nghiệm,
+Dialogue: 1,0:10:55.20,0:10:56.40,Default,,0,0,0,,với mối quan hệ giữa đôi ta,
+Dialogue: 1,0:10:57.20,0:10:58.60,Default,,0,0,0,,cậu muốn đưa bao nhiêu người vào Bích Lũy cũng được.
+Dialogue: 1,0:10:58.60,0:10:59.60,Default,,0,0,0,,Đôi ta...
+Dialogue: 1,0:10:59.80,0:11:00.80,Default,,0,0,0,,có quan hệ gì cơ?
+Dialogue: 1,0:11:02.80,0:11:03.80,Default,,0,0,0,,Quan hệ bác sĩ - bệnh nhân!
+Dialogue: 1,0:11:06.60,0:11:07.80,Default,,0,0,0,,Cậu mau bôi thuốc cho họ đi.
+Dialogue: 1,0:11:08.00,0:11:09.00,Default,,0,0,0,,Lát nữa bầy sói kéo tới
+Dialogue: 1,0:11:09.20,0:11:10.20,Default,,0,0,0,,thì chẳng ai sống nổi đâu.
+Dialogue: 1,0:11:12.40,0:11:13.80,Default,,0,0,0,,Đợi các người lành vết thương xong,
+Dialogue: 1,0:11:14.00,0:11:15.20,Default,,0,0,0,,chắc không trở mặt bắt tôi đấy chứ?
+Dialogue: 1,0:11:15.60,0:11:16.60,Default,,0,0,0,,Không đời nào, không đời nào.
+Dialogue: 1,0:11:17.20,0:11:19.40,Default,,0,0,0,,Thật ra mục tiêu chính bọn tôi truy bắt là Hứa Hiển Sở,
+Dialogue: 1,0:11:19.60,0:11:20.60,Default,,0,0,0,,cậu chỉ là tiện tay tóm kèm thôi.
+Dialogue: 1,0:11:21.80,0:11:22.60,Default,,0,0,0,,Thế thì tốt.
+Dialogue: 1,0:11:24.60,0:11:25.40,Default,,0,0,0,,Lão Hứa à,
+Dialogue: 1,0:11:26.20,0:11:27.20,Default,,0,0,0,,thứ lỗi cho tôi nhé.
+Dialogue: 1,0:11:28.40,0:11:29.40,Default,,0,0,0,,Máu cầm lại rồi!
+Dialogue: 1,0:11:29.60,0:11:30.80,Default,,0,0,0,,Vết thương cũng bắt đầu khép miệng rồi!
+Dialogue: 1,0:11:31.20,0:11:32.20,Default,,0,0,0,,Thứ thuốc này thần kỳ quá!
+Dialogue: 1,0:11:32.20,0:11:33.80,Default,,0,0,0,,Cảm ơn! Cảm ơn! Cảm ơn cậu nhiều lắm!
+Dialogue: 1,0:11:35.60,0:11:36.80,Default,,0,0,0,,Hiệu nghiệm tới mức này sao?!
+Dialogue: 1,0:11:37.40,0:11:38.20,Default,,0,0,0,,Cảm ơn cậu nhé!
+Dialogue: 1,0:11:39.40,0:11:40.60,Default,,0,0,0,,Mọi người mau thu dọn trang bị,
+Dialogue: 1,0:11:40.80,0:11:41.60,Default,,0,0,0,,chuẩn bị rút lui!
+Dialogue: 1,0:11:43.00,0:11:44.80,Default,,0,0,0,,Không ngờ thứ thuốc này lại có kỳ hiệu tới vậy.
+Dialogue: 1,0:11:45.20,0:11:45.80,Default,,0,0,0,,Người anh em,
+Dialogue: 1,0:11:46.00,0:11:46.80,Default,,0,0,0,,đại ân không nói lời cảm ơn.
+Dialogue: 1,0:11:47.00,0:11:47.60,Default,,0,0,0,,Không được.
+Dialogue: 1,0:11:49.40,0:11:50.80,Default,,0,0,0,,Anh vẫn cứ nói một câu cảm ơn đi.
+Dialogue: 1,0:11:53.40,0:11:54.20,Default,,0,0,0,,À... cảm ơn cậu nhé.
+Dialogue: 1,0:12:12.40,0:12:13.20,Default,,0,0,0,,Lên xe thôi!
+Dialogue: 1,0:12:17.00,0:12:18.40,Default,,0,0,0,,Có thể cho chúng tôi lên cùng được không?
+Dialogue: 1,0:12:18.80,0:12:19.40,Default,,0,0,0,,Hoặc là...
+Dialogue: 1,0:12:19.60,0:12:21.00,Default,,0,0,0,,cho các em học sinh lên cũng được,
+Dialogue: 1,0:12:21.20,0:12:22.20,Default,,0,0,0,,không cần lo cho tôi đâu.
+Dialogue: 1,0:12:24.40,0:12:26.40,Default,,0,0,0,,Vốn dĩ là bảo cả nhóm cô lên xe cùng mà.
+Dialogue: 1,0:12:27.60,0:12:29.20,Default,,0,0,0,,Cảm ơn, cảm ơn anh nhiều lắm!
+Dialogue: 1,0:12:30.20,0:12:31.20,Default,,0,0,0,,Các em mau lên xe đi,
+Dialogue: 1,0:12:31.40,0:12:32.60,Default,,0,0,0,,nhớ phải cảm ơn người ta đấy!
+Dialogue: 1,0:12:32.80,0:12:34.00,Default,,0,0,0,,Đây là ân cứu mạng đấy!
+Dialogue: 1,0:12:34.20,0:12:35.20,Default,,0,0,0,,Cảm ơn! Cảm ơn anh!
+Dialogue: 1,0:12:35.20,0:12:36.00,Default,,0,0,0,,Cảm ơn cậu nhiều lắm!
+Dialogue: 1,0:12:36.60,0:12:37.20,Default,,0,0,0,,Cảm ơn anh!
+Dialogue: 1,0:12:40.80,0:12:42.40,Default,,0,0,0,,Này, đây chẳng phải xe của tôi sao?!
+Dialogue: 1,0:12:59.20,0:13:00.20,Default,,0,0,0,,Tôi nhớ ra rồi!
+Dialogue: 1,0:13:00.60,0:13:02.40,Default,,0,0,0,,Cậu chẳng phải tên điên ở Bệnh Viện Tâm Thần Số 3 sao?!
+Dialogue: 1,0:13:03.00,0:13:04.00,Default,,0,0,0,,Cậu tên là...
+Dialogue: 1,0:13:04.00,0:13:04.60,Default,,0,0,0,,À đúng rồi!
+Dialogue: 1,0:13:04.80,0:13:05.80,Default,,0,0,0,,Cậu tên Trần Vô Địch!
+Dialogue: 1,0:13:07.20,0:13:08.20,Default,,0,0,0,,Là ngươi...
+Dialogue: 1,0:13:08.40,0:13:09.40,Default,,0,0,0,,Bôn Ba Nhi Bá!
+Dialogue: 1,0:13:09.80,0:13:11.00,Default,,0,0,0,,Ai là Bôn Ba Nhi Bá hả?!
+Dialogue: 1,0:13:11.00,0:13:12.40,Default,,0,0,0,,Thằng điên nhà cậu đừng ăn nói hàm hồ!
+Dialogue: 1,0:13:12.80,0:13:13.80,Default,,0,0,0,,Vậy phiền ngươi,
+Dialogue: 1,0:13:13.80,0:13:16.20,Default,,0,0,0,,từ nay về sau hãy gọi ta là Tề Thiên Đại Thánh.
+Dialogue: 1,0:13:16.80,0:13:17.80,Default,,0,0,0,,Hơn nữa ta cũng không phải kẻ điên.
+Dialogue: 1,0:13:18.00,0:13:20.00,Default,,0,0,0,,Thằng điên nào chẳng bảo mình không điên.
+Dialogue: 1,0:13:20.40,0:13:21.60,Default,,0,0,0,,Nếu cậu là Tề Thiên Đại Thánh,
+Dialogue: 1,0:13:21.80,0:13:23.80,Default,,0,0,0,,vậy cậu phải hộ tống Sư phụ sang Tây Thiên thỉnh kinh chứ.
+Dialogue: 1,0:13:23.80,0:13:24.60,Default,,0,0,0,,Sư phụ cậu đâu?
+Dialogue: 1,0:13:25.80,0:13:26.80,Default,,0,0,0,,Tôi chính là Sư phụ của cậu ấy.
+Dialogue: 1,0:13:27.80,0:13:28.80,Default,,0,0,0,,Tôi là Bát Giới.
+Dialogue: 1,0:13:29.80,0:13:31.00,Default,,0,0,0,,Còn cháu là Sa Tăng.
+Dialogue: 1,0:13:33.00,0:13:34.40,Default,,0,0,0,,Mấy người nghiêm túc đấy à?!
+Dialogue: 1,0:13:38.60,0:13:39.40,Default,,0,0,0,,Phía trước có tình huống!
+Dialogue: 1,0:13:40.00,0:13:40.60,Default,,0,0,0,,Chuyện gì thế?
+Dialogue: 1,0:13:41.20,0:13:42.40,Default,,0,0,0,,Có mấy chiếc xe bị hỏng.
+Dialogue: 1,0:13:43.40,0:13:44.20,Default,,0,0,0,,Mọi người cứ ở yên trên xe.
+Dialogue: 1,0:13:44.60,0:13:45.00,Default,,0,0,0,,Vô Địch,
+Dialogue: 1,0:13:45.20,0:13:46.00,Default,,0,0,0,,con xuống xem cùng ta.
+Dialogue: 1,0:13:55.00,0:13:57.00,Default,,0,0,0,,Đây là xe của Lý Thị ở Bích Lũy 109 mà.
+Dialogue: 1,0:13:57.20,0:13:58.20,Default,,0,0,0,,Sao lại chạy tới tận đây?
+Dialogue: 1,0:13:59.00,0:13:59.60,Default,,0,0,0,,Người đâu hết rồi?
+Dialogue: 1,0:14:10.40,0:14:11.40,Default,,0,0,0,,Lông sói.
+Dialogue: 1,0:14:15.60,0:14:16.20,Default,,0,0,0,,Sao thế?
+Dialogue: 1,0:14:16.80,0:14:18.00,Default,,0,0,0,,Là bầy sói đã lôi họ đi,
+Dialogue: 1,0:14:18.20,0:14:19.40,Default,,0,0,0,,chúng có thể quay lại bất cứ lúc nào.
+Dialogue: 1,0:14:19.60,0:14:20.00,Default,,0,0,0,,Đi mau!
+Dialogue: 1,0:14:22.00,0:14:22.60,Default,,0,0,0,,Đợi tôi một chút.
+Dialogue: 1,0:14:26.80,0:14:28.40,Default,,0,0,0,,Ông lục tìm thứ gì trên xe bọn họ thế?
+Dialogue: 1,0:14:28.80,0:14:29.80,Default,,0,0,0,,Điện thoại vệ tinh.
+Dialogue: 1,0:14:31.00,0:14:32.00,Default,,0,0,0,,Ông định liên lạc với ai à?
+Dialogue: 1,0:14:32.20,0:14:32.60,Default,,0,0,0,,Em trai tôi.
+Dialogue: 1,0:14:34.00,0:14:35.00,Default,,0,0,0,,Alo, ai đấy ạ?
+Dialogue: 1,0:14:35.00,0:14:35.60,Default,,0,0,0,,Tôi là La Lam.
+Dialogue: 1,0:14:36.00,0:14:37.00,Default,,0,0,0,,Bảo em trai tôi nghe máy.
+Dialogue: 1,0:14:37.20,0:14:37.80,Default,,0,0,0,,Anh đang ở đâu?
+Dialogue: 1,0:14:38.00,0:14:39.40,Default,,0,0,0,,Anh đang trên đường chạy nạn,
+Dialogue: 1,0:14:39.60,0:14:41.60,Default,,0,0,0,,chắc chậm nhất một ngày rưỡi nữa sẽ tới Bích Lũy 109.
+Dialogue: 1,0:14:41.80,0:14:42.40,Default,,0,0,0,,Bên chú sao rồi?
+Dialogue: 1,0:14:42.60,0:14:43.20,Default,,0,0,0,,Chạy thoát ra được chưa?
+Dialogue: 1,0:14:43.60,0:14:44.80,Default,,0,0,0,,Em vẫn còn ở trong Cảnh Sơn.
+Dialogue: 1,0:14:45.40,0:14:46.80,Default,,0,0,0,,Cái thằng khốn Hứa Hiển Sở...
+Dialogue: 1,0:14:48.20,0:14:49.40,Default,,0,0,0,,Cái điện thoại vệ tinh anh đang cầm là của ai?
+Dialogue: 1,0:14:50.00,0:14:51.00,Default,,0,0,0,,Người của Lục Viễn đón được anh rồi à?
+Dialogue: 1,0:14:51.80,0:14:53.40,Default,,0,0,0,,Là chú bảo người của Lục Viễn ra đón anh à?
+Dialogue: 1,0:14:53.80,0:14:55.00,Default,,0,0,0,,Bọn họ gặp chuyện dọc đường rồi.
+Dialogue: 1,0:14:55.40,0:14:56.60,Default,,0,0,0,,Anh lục thấy điện thoại trên xe bọn họ.
+Dialogue: 1,0:14:57.40,0:14:59.20,Default,,0,0,0,,Tới Bích Lũy 109 rồi thì nghỉ ngơi chấn chỉnh đi.
+Dialogue: 1,0:14:59.60,0:15:00.60,Default,,0,0,0,,Tạm thời anh đừng quay về Khánh Thị.
+Dialogue: 1,0:15:01.20,0:15:03.00,Default,,0,0,0,,Mấy lão già trong Hội đồng Chủ tịch định phạt chú à?
+Dialogue: 1,0:15:03.60,0:15:05.00,Default,,0,0,0,,Em chỉ bị giam lỏng tạm thời thôi.
+Dialogue: 1,0:15:05.60,0:15:07.00,Default,,0,0,0,,Cơ mà anh đắc tội nhiều người hơn em nhiều,
+Dialogue: 1,0:15:07.40,0:15:08.60,Default,,0,0,0,,anh cứ ở bên đó chờ tin của em đã.
+Dialogue: 1,0:15:09.40,0:15:10.00,Default,,0,0,0,,Ngoài ra,
+Dialogue: 1,0:15:10.40,0:15:12.20,Default,,0,0,0,,tới Bích Lũy 109 rồi thì nhắn Lục Viễn
+Dialogue: 1,0:15:12.40,0:15:13.60,Default,,0,0,0,,cho người truy nã Lạc Hinh Vũ,
+Dialogue: 1,0:15:13.60,0:15:15.00,Default,,0,0,0,,Dương Tiểu Cẩn và Nhậm Tiểu Túc.
+Dialogue: 1,0:15:15.40,0:15:17.00,Default,,0,0,0,,Em nghi bọn họ cũng sẽ tới Bích Lũy 109.
+Dialogue: 1,0:15:18.40,0:15:20.80,Default,,0,0,0,,Nhậm Tiểu Túc đang ngồi ngay cạnh anh đây.
+Dialogue: 1,0:15:20.80,0:15:21.60,Default,,0,0,0,,Anh bắt được cậu ta rồi à?
+Dialogue: 1,0:15:21.60,0:15:23.00,Default,,0,0,0,,Xét tình hình hiện tại thì...
+Dialogue: 1,0:15:23.20,0:15:24.60,Default,,0,0,0,,có vẻ là cậu ta bắt anh thì đúng hơn.
+Dialogue: 1,0:15:24.80,0:15:25.60,Default,,0,0,0,,Cái gì?!
+Dialogue: 1,0:15:25.80,0:15:27.00,Default,,0,0,0,,À không không không,
+Dialogue: 1,0:15:27.00,0:15:27.80,Default,,0,0,0,,chuyện là thế này.
+Dialogue: 1,0:15:28.20,0:15:30.20,Default,,0,0,0,,Trên đường chạy nạn bọn anh bị Vật Thí Nghiệm tập kích,
+Dialogue: 1,0:15:30.20,0:15:31.80,Default,,0,0,0,,chính Nhậm Tiểu Túc với đồ đệ cậu ta đã cứu bọn anh.
+Dialogue: 1,0:15:32.40,0:15:34.20,Default,,0,0,0,,Vết thương của Đường Chu cũng do cậu ta chữa khỏi.
+Dialogue: 1,0:15:34.60,0:15:35.60,Default,,0,0,0,,Nếu không gặp cậu ta,
+Dialogue: 1,0:15:35.80,0:15:36.80,Default,,0,0,0,,chắc anh đã bỏ mạng rồi.
+Dialogue: 1,0:15:37.80,0:15:38.40,Default,,0,0,0,,Anh nhắn với cậu ta:
+Dialogue: 1,0:15:39.00,0:15:41.20,Default,,0,0,0,,mọi chuyện cậu ta đắc tội Khánh Thị trước đây xóa bỏ hết,
+Dialogue: 1,0:15:41.60,0:15:43.20,Default,,0,0,0,,hơn nữa Khánh Chẩn tôi nợ cậu ta một ân tình.
+Dialogue: 1,0:15:43.40,0:15:44.00,Default,,0,0,0,,Một mạng người.
+Dialogue: 1,0:15:44.20,0:15:45.80,Default,,0,0,0,,Họ muốn vào Bích Lũy 109
+Dialogue: 1,0:15:46.00,0:15:47.00,Default,,0,0,0,,làm cư dân Bích Lũy.
+Dialogue: 1,0:15:47.80,0:15:49.20,Default,,0,0,0,,Anh cứ nói thẳng với Lục Viễn là được.
+Dialogue: 1,0:15:52.40,0:15:53.80,Default,,0,0,0,,Được, tới 109 rồi anh liên lạc lại với chú.
+Dialogue: 1,0:15:53.80,0:15:54.40,Default,,0,0,0,,Cúp máy đây.
+Dialogue: 1,0:15:55.40,0:15:57.60,Default,,0,0,0,,Có những chuyện với tụi tôi khó như lên trời,
+Dialogue: 1,0:15:57.80,0:15:58.80,Default,,0,0,0,,nhưng với mấy ông
+Dialogue: 1,0:15:58.80,0:16:00.20,Default,,0,0,0,,thì chỉ là một câu nói thôi nhỉ.
+Dialogue: 1,0:16:00.20,0:16:01.60,Default,,0,0,0,,Chuyện đã hứa với các cậu,
+Dialogue: 1,0:16:01.80,0:16:03.40,Default,,0,0,0,,Khánh Thị chắc chắn sẽ giữ lời.
+Dialogue: 1,0:16:04.00,0:16:06.60,Default,,0,0,0,,Tập đoàn lớn thế này lại thèm đi lừa mấy dân lưu vong như các cậu à?
+Dialogue: 1,0:16:07.60,0:16:10.00,Default,,0,0,0,,Tiểu Túc đã cứu mạng ông, đúng không?
+Dialogue: 1,0:16:10.40,0:16:11.00,Default,,0,0,0,,Đúng thế.
+Dialogue: 1,0:16:12.00,0:16:13.60,Default,,0,0,0,,Ông chủ La là nhân vật tầm cỡ,
+Dialogue: 1,0:16:13.60,0:16:15.40,Default,,0,0,0,,mạng của ngài vô cùng quý giá,
+Dialogue: 1,0:16:15.60,0:16:17.40,Default,,0,0,0,,chỉ cho vào Bích Lũy thôi thì sao xứng tầm được.
+Dialogue: 1,0:16:17.80,0:16:19.00,Default,,0,0,0,,Chuyện này mà đồn ra ngoài,
+Dialogue: 1,0:16:19.20,0:16:21.80,Default,,0,0,0,,người ta lại tưởng Khánh Thị nhà mình keo kiệt đấy.
+Dialogue: 1,0:16:22.20,0:16:23.20,Default,,0,0,0,,Ông còn muốn đòi gì nữa?
+Dialogue: 1,0:16:23.60,0:16:25.00,Default,,0,0,0,,Đừng có há miệng đòi quá trớn đấy nhé!
+Dialogue: 1,0:16:26.80,0:16:27.80,Default,,0,0,0,,Một căn cửa tiệm.
+Dialogue: 1,0:16:29.00,0:16:32.20,Default,,0,0,0,,Khánh Thị của ngài ở Bích Lũy 109 chắc chắn có không ít bất động sản,
+Dialogue: 1,0:16:32.60,0:16:35.40,Default,,0,0,0,,cấp cho chúng tôi một căn cửa tiệm chắc chẳng thành vấn đề đâu.
+Dialogue: 1,0:16:36.60,0:16:38.60,Default,,0,0,0,,Mạng của tôi không đáng giá tới một căn cửa tiệm đâu.
+Dialogue: 1,0:16:39.60,0:16:41.20,Default,,0,0,0,,Lúc nãy em trai ngài vừa nói
+Dialogue: 1,0:16:41.80,0:16:43.80,Default,,0,0,0,,hắn nợ Nhậm Tiểu Túc một ân tình,
+Dialogue: 1,0:16:44.00,0:16:44.60,Default,,0,0,0,,đúng không?
+Dialogue: 1,0:16:44.60,0:16:45.40,Default,,0,0,0,,Ông muốn nói gì?
+Dialogue: 1,0:16:45.80,0:16:47.40,Default,,0,0,0,,Thế một ân tình của em trai ngài
+Dialogue: 1,0:16:48.20,0:16:49.60,Default,,0,0,0,,có đáng giá một căn cửa tiệm không?
+Dialogue: 1,0:16:51.40,0:16:52.00,Default,,0,0,0,,Được thôi.
+Dialogue: 1,0:16:52.60,0:16:53.40,Default,,0,0,0,,Nể mặt em trai tôi,
+Dialogue: 1,0:16:53.60,0:16:54.40,Default,,0,0,0,,một căn cửa tiệm,
+Dialogue: 1,0:16:54.40,0:16:55.20,Default,,0,0,0,,chúng ta sòng phẳng.
+Dialogue: 1,0:16:55.40,0:16:57.20,Default,,0,0,0,,Từ nay về sau Khánh Thị không còn nợ các người gì nữa.
+Dialogue: 1,0:16:57.60,0:16:58.40,Default,,0,0,0,,Quyết định thế đi.
+Dialogue: 1,0:16:58.60,0:16:59.60,Default,,0,0,0,,Nhất ngôn cửu đỉnh!
+Dialogue: 1,0:17:04.20,0:17:05.00,Default,,0,0,0,,Cầm lấy đi.
+Dialogue: 1,0:17:05.00,0:17:05.80,Default,,0,0,0,,Sư phụ...
+Dialogue: 1,0:17:10.40,0:17:11.20,Default,,0,0,0,,Vô Địch,
+Dialogue: 1,0:17:11.40,0:17:12.60,Default,,0,0,0,,trên đầu con là vòng Kim Cô đấy à?
+Dialogue: 1,0:17:13.00,0:17:13.60,Default,,0,0,0,,Kiếm đâu ra thế?
+Dialogue: 1,0:17:13.80,0:17:14.80,Default,,0,0,0,,Hôm qua hình như đâu có.
+Dialogue: 1,0:17:15.40,0:17:16.80,Default,,0,0,0,,Kim Cô là do Bồ Tát ban cho mà.
+Dialogue: 1,0:17:17.00,0:17:18.00,Default,,0,0,0,,Sư phụ không biết sao?
+Dialogue: 1,0:17:18.80,0:17:20.00,Default,,0,0,0,,À, ta biết chứ.
+Dialogue: 1,0:17:20.60,0:17:21.00,Default,,0,0,0,,Sư phụ,
+Dialogue: 1,0:17:21.40,0:17:23.00,Default,,0,0,0,,người còn nhớ Khẩn Cô Chú đọc thế nào không?
+Dialogue: 1,0:17:27.80,0:17:30.60,Default,,0,0,0,,Tám trăm tiêu binh băng bắc dốc,
+Dialogue: 1,0:17:30.80,0:17:33.40,Default,,0,0,0,,pháo binh nối gót chạy về bắc,
+Dialogue: 1,0:17:33.60,0:17:36.00,Default,,0,0,0,,pháo binh sợ đụng phải tiêu binh...
+Dialogue: 1,0:17:37.00,0:17:37.60,Default,,0,0,0,,Tám trăm—
+Dialogue: 1,0:17:38.00,0:17:38.40,Default,,0,0,0,,Tiêu binh—
+Dialogue: 1,0:17:38.60,0:17:40.20,Default,,0,0,0,,Băng bắc dốc—
+Dialogue: 1,0:17:40.20,0:17:40.80,Default,,0,0,0,,Sư phụ!
+Dialogue: 1,0:17:40.80,0:17:41.20,Default,,0,0,0,,Pháo binh—
+Dialogue: 1,0:17:41.20,0:17:41.80,Default,,0,0,0,,Đừng niệm nữa!
+Dialogue: 1,0:17:41.80,0:17:42.40,Default,,0,0,0,,Nối gót—
+Dialogue: 1,0:17:42.40,0:17:44.00,Default,,0,0,0,,Chạy về bắc—
+Dialogue: 1,0:17:44.00,0:17:46.40,Default,,0,0,0,,Sư phụ đừng niệm nữa mà!
 Dialogue: 1,0:18:05.00,0:18:20.00,Default,CREDITS,0,0,0,,{\an7\pos(48,40)\fs40\bord3\fad(300,300)}Phụ đề Việt ngữ (VietSub): Amtia(NOFACE)\NDịch thuật, Biên tập & QC: Amtia(NOFACE)
