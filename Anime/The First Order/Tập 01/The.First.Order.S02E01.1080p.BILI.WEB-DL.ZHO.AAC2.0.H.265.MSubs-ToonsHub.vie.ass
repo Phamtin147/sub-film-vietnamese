@@ -1,0 +1,383 @@
+﻿[Script Info]
+; Edited by ToonsHub
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+ScriptType: v4.00+
+Title: Vietnamese Fansub (VietSub by Amtia(NOFACE))
+WrapStyle: 0
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: screen,Segoe UI,80,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,96,96,32,1
+Style: Default,Segoe UI,68,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,3.5,1.5,2,96,96,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:02:08.54,0:02:11.78,screen,,0,0,0,,{\fad(750,660)\an5\pos(960,301.614)\b1\c&HF7F7F7&}Đệ Nhất Danh Sách {\c&H28089B&}2
+Dialogue: 0,0:02:11.82,0:02:14.70,screen,,0,0,0,,{\an5\pos(960,405)\fad(500,540)\fs52\c&HF2F3F3&}Chuyển thể từ tiểu thuyết "Đệ Nhất Danh Sách"\Ncủa tác giả Hội Thuyết Thoại Đích Trửu Tử trên {\c&H411DDE&}Khởi Điểm Độc Thư
+Dialogue: 0,0:02:14.86,0:02:17.78,screen,,0,0,0,,{\fad(500,500)\an5\fs52\pos(960,155)\b1}Thông Báo Bản Quyền
+Dialogue: 0,0:02:14.86,0:02:17.78,screen,,0,0,0,,{\fad(500,500)\an8\fs36\pos(960,728.13)\b1}Công ty TNHH Công nghệ Kỹ thuật số Khoan Ngu Thượng Hải độc quyền phát hành trực tuyến tác phẩm này trên toàn cầu.\NTác phẩm được chuyển thể từ tiểu thuyết "Đệ Nhất Danh Sách" của tác giả Hội Thuyết Thoại Đích Trửu Tử trên Khởi Điểm Độc Thư.\NCông ty TNHH Công nghệ Kỹ thuật số Khoan Ngu Thượng Hải và Công ty TNHH Truyền thông Văn hóa Duyệt Văn (Quảng Đông)\Ncùng nắm giữ toàn bộ bản quyền mọi yếu tố của tác phẩm, bao gồm nhưng không giới hạn ở văn bản, mỹ thuật, kiến trúc và đồ họa.\NNghiêm cấm mọi cá nhân, tổ chức sao chép, chỉnh sửa, ghi hình hay phát tán khi chưa có văn bản cho phép.\NMọi hành vi xâm phạm sẽ bị truy cứu trách nhiệm pháp lý và yêu cầu bồi thường thiệt hại.
+Dialogue: 0,0:02:29.22,0:02:34.62,screen,,0,0,0,,{\fad(660,0)\an5\c&H060205&\b1\pos(970,310)}Tập 01
+Dialogue: 0,0:02:30.54,0:02:34.62,screen,,0,0,0,,{\fad(330,0)\an5\c&H060205&\b1\pos(970,380)\fs60}Ơn Giọt Nước, Báo Dòng Suối
+Dialogue: 0,0:02:34.66,0:02:36.62,screen,,0,0,0,,{\fad(300,300)\an2\fs54\pos(960,450)\c&HF8F8F8&\b0}Tình tiết được xây dựng phục vụ cốt truyện,\Nvui lòng không bắt chước hành vi nguy hiểm.\NHãy xem phim tỉnh táo và tuân thủ pháp luật.
+Dialogue: 0,0:09:03.82,0:09:05.66,screen,,0,0,0,,{\c&H646494&\fs72\b1\an5\shad3\move(950.213,180,933.86,180,20,1820)\4c&H261E31&}Xưởng Đá
+Dialogue: 0,0:10:10.90,0:10:12.38,screen,,0,0,0,,{\fs52\an5\bord3\c&HF0FEFC&\b1\move(915.325,450.234,922.515,467.789,20,1460)\3c&H724134&}Cách nhau 209 km
+Dialogue: 0,0:10:10.90,0:10:12.38,screen,,0,0,0,,{\fs40\an5\bord3\b1\3c&H724134&\move(709.233,726.538,693.124,781.535,20,1460)}Bích Lũy 109
+Dialogue: 0,0:10:10.90,0:10:12.38,screen,,0,0,0,,{\fs40\bord3\an5\b1\3c&H724134&\move(1204.537,316.504,1243.763,314.315,20,1460)}Bích Lũy 113
+Dialogue: 0,0:12:10.82,0:12:12.90,screen,,0,0,0,,{\b1\an5\fs72\shad3\c&HCFAE98&\frz354.9\pos(1033.51,184.795)\4c&H352222&}Xưởng Đá
+Dialogue: 0,0:13:42.82,0:13:45.02,screen,,0,0,0,,{\fs48\an5\c&H493F46&\b1\move(960,480,960,460,20,2180)}Nhiệm Vụ Phụ 2: Thu thập 1.000 Xu Cảm Tạ\Nđể mở khóa hình thái trung cấp của vũ khí.
+Dialogue: 0,0:16:25.86,0:16:27.58,screen,,0,0,0,,{\shad0\bord3\an5\fs58\c&H695F5D&\b1\move(1003.739,511.276,961.709,573.55,20,1660)\3c&H1A100D&\frz359.4}Trường THPT Số 2 Bích Lũy
+Dialogue: 0,0:18:48.50,0:18:50.66,screen,,0,0,0,,{\fs60\fad(210,210)\an5\b1\bord4\c&H423742&\3c&H0F060A&\frz5.287\pos(929.334,834.666)}Bệnh Viện Tâm Thần Số 3
+Dialogue: 0,0:02:19.20,0:02:20.56,Default,,0,0,0,,Các bạn khán giả thân mến ơi,
+Dialogue: 0,0:02:20.56,0:02:21.80,Default,,0,0,0,,đừng quên bộ ba thao tác nhé!
+Dialogue: 0,0:02:21.92,0:02:22.40,Default,,0,0,0,,Nhấn thích,
+Dialogue: 0,0:02:22.40,0:02:22.88,Default,,0,0,0,,tặng xu,
+Dialogue: 0,0:02:23.16,0:02:24.16,Default,,0,0,0,,và theo dõi bộ phim nào!
+Dialogue: 0,0:02:24.44,0:02:26.04,Default,,0,0,0,,Hãy cùng ta sang Tây Thiên
+Dialogue: 0,0:02:26.04,0:02:27.44,Default,,0,0,0,,thỉnh chân kinh nhé!
+Dialogue: 0,0:02:44.92,0:02:45.67,Default,,0,0,0,,Sao ở đâu ra lắm bọ thế này?!
+Dialogue: 0,0:02:45.67,0:02:46.56,Default,,0,0,0,,Đừng hoảng! Bắn đi!
+Dialogue: 0,0:02:46.56,0:02:47.80,Default,,0,0,0,,Gọi thêm chi viện!
+Dialogue: 0,0:02:53.36,0:02:54.60,Default,,0,0,0,,Cứu tôi với!
+Dialogue: 0,0:02:57.64,0:02:58.44,Default,,0,0,0,,Chạy mau!
+Dialogue: 0,0:02:58.44,0:02:59.33,Default,,0,0,0,,Đợi tôi với!
+Dialogue: 0,0:02:59.33,0:02:59.84,Default,,0,0,0,,Tỉnh dậy đi!
+Dialogue: 0,0:03:00.13,0:03:01.26,Default,,0,0,0,,Cứu mạng với!
+Dialogue: 0,0:03:30.23,0:03:31.00,Default,,0,0,0,,Đó là...
+Dialogue: 0,0:03:31.84,0:03:32.68,Default,,0,0,0,,Siêu Phàm Giả!
+Dialogue: 0,0:03:32.68,0:03:33.76,Default,,0,0,0,,Lợi hại thật!
+Dialogue: 0,0:03:34.12,0:03:35.40,Default,,0,0,0,,Chúng ta được cứu rồi!
+Dialogue: 0,0:03:42.32,0:03:43.24,Default,,0,0,0,,Chào buổi sáng mọi người.
+Dialogue: 0,0:03:43.80,0:03:45.64,Default,,0,0,0,,Hôm nay thời tiết đẹp nhỉ?
+Dialogue: 0,0:04:19.72,0:04:20.64,Default,,0,0,0,,Lại động đất nữa rồi!
+Dialogue: 0,0:04:29.88,0:04:30.41,Default,,0,0,0,,Đi mau!
+Dialogue: 0,0:04:43.10,0:04:45.35,Default,,0,0,0,,Tiểu Túc, mọi người không sao chứ?
+Dialogue: 0,0:04:45.92,0:04:46.40,Default,,0,0,0,,Không sao.
+Dialogue: 0,0:04:51.16,0:04:54.59,Default,,0,0,0,,Tiểu Túc, những người trong Bích Lũy\Ncòn sống sót nổi không?
+Dialogue: 0,0:04:55.00,0:04:56.61,Default,,0,0,0,,Chúng ta giữ được mạng là may lắm rồi.
+Dialogue: 0,0:04:57.40,0:04:58.12,Default,,0,0,0,,Mọi người nhìn kìa!
+Dialogue: 0,0:04:58.16,0:05:00.04,Default,,0,0,0,,Trong Bích Lũy hình như có luồng sáng lạ!
+Dialogue: 0,0:05:01.52,0:05:02.36,Default,,0,0,0,,Siêu Phàm Giả!
+Dialogue: 0,0:05:02.36,0:05:04.32,Default,,0,0,0,,Có Siêu Phàm Giả đang ra tay trong Bích Lũy kìa!
+Dialogue: 0,0:05:23.60,0:05:24.56,Default,,0,0,0,,Chuyện gì thế?
+Dialogue: 0,0:05:24.60,0:05:25.96,Default,,0,0,0,,Đó là cái quái gì vậy?!
+Dialogue: 0,0:05:26.60,0:05:28.24,Default,,0,0,0,,Mau rời khỏi đây!
+Dialogue: 0,0:05:34.16,0:05:35.96,Default,,0,0,0,,Quái vật!
+Dialogue: 0,0:06:21.06,0:06:21.71,Default,,0,0,0,,Chạy mau!
+Dialogue: 0,0:06:23.23,0:06:23.56,Default,,0,0,0,,Anh ơi...
+Dialogue: 0,0:06:23.62,0:06:24.15,Default,,0,0,0,,Đừng nói nhảm nữa.
+Dialogue: 0,0:06:24.15,0:06:24.68,Default,,0,0,0,,Mau đi đi!
+Dialogue: 0,0:06:25.33,0:06:26.33,Default,,0,0,0,,Chạy mau lên, Đại Long!
+Dialogue: 0,0:07:01.93,0:07:02.50,Default,,0,0,0,,Lại đây.
+Dialogue: 0,0:07:03.73,0:07:04.94,Default,,0,0,0,,Vừa nãy em ước nguyện phải không?
+Dialogue: 0,0:07:06.64,0:07:08.20,Default,,0,0,0,,Tảng đá rơi xuống lúc nãy
+Dialogue: 0,0:07:08.20,0:07:09.20,Default,,0,0,0,,bị lệch đi một chút.
+Dialogue: 0,0:07:09.40,0:07:10.62,Default,,0,0,0,,Có phải em dùng năng lực làm thế không?
+Dialogue: 0,0:07:12.16,0:07:12.98,Default,,0,0,0,,Vâng.
+Dialogue: 0,0:07:13.40,0:07:14.44,Default,,0,0,0,,Em cuống quá nên...
+Dialogue: 0,0:07:14.56,0:07:15.84,Default,,0,0,0,,Vậy mặt đất nứt toác lúc nãy
+Dialogue: 0,0:07:16.12,0:07:17.00,Default,,0,0,0,,cũng là do em làm sao?
+Dialogue: 0,0:07:17.60,0:07:18.64,Default,,0,0,0,,Cái đó thật sự không phải em.
+Dialogue: 0,0:07:18.76,0:07:20.32,Default,,0,0,0,,Em đâu có bản lĩnh lớn tới thế.
+Dialogue: 0,0:07:21.60,0:07:23.84,Default,,0,0,0,,Lục Nguyên, đám quái vật vừa nãy
+Dialogue: 0,0:07:23.92,0:07:25.32,Default,,0,0,0,,anh cũng từng gặp trong Cảnh Sơn rồi.
+Dialogue: 0,0:07:25.92,0:07:27.04,Default,,0,0,0,,Không hiểu sao
+Dialogue: 0,0:07:27.20,0:07:28.08,Default,,0,0,0,,anh cứ có linh cảm
+Dialogue: 0,0:07:28.12,0:07:29.60,Default,,0,0,0,,chúng đang nhắm vào chúng ta.
+Dialogue: 0,0:07:30.60,0:07:32.44,Default,,0,0,0,,Cho nên tiếp theo chúng ta phải dốc sức lên đường.
+Dialogue: 0,0:07:32.76,0:07:33.72,Default,,0,0,0,,Đi thêm được một đoạn,
+Dialogue: 0,0:07:33.92,0:07:35.54,Default,,0,0,0,,- thì càng tránh xa nguy hiểm được một chút.\N- Đi mau lên.
+Dialogue: 0,0:07:36.12,0:07:37.44,Default,,0,0,0,,Em đều nghe theo anh hết.
+Dialogue: 0,0:07:37.44,0:07:38.36,Default,,0,0,0,,Nghe theo anh à?
+Dialogue: 0,0:07:39.00,0:07:40.16,Default,,0,0,0,,Cái năng lực ước nguyện của em,
+Dialogue: 0,0:07:40.16,0:07:41.64,Default,,0,0,0,,tuy mang lại may mắn cho người khác,
+Dialogue: 0,0:07:41.84,0:07:43.84,Default,,0,0,0,,nhưng bản thân em lại phải hứng chịu phản phệ.
+Dialogue: 0,0:07:44.04,0:07:45.76,Default,,0,0,0,,Nhẹ thì cũng sốt cao suốt mấy tiếng liền.
+Dialogue: 0,0:07:46.20,0:07:47.72,Default,,0,0,0,,Lúc này cả nhà đang vội vã chạy nạn,
+Dialogue: 0,0:07:47.92,0:07:48.84,Default,,0,0,0,,lỡ em ngã bệnh,
+Dialogue: 0,0:07:48.84,0:07:49.84,Default,,0,0,0,,ai chăm sóc cho em?
+Dialogue: 0,0:07:49.84,0:07:50.92,Default,,0,0,0,,Em còn đi đường kiểu gì nữa?
+Dialogue: 0,0:07:51.76,0:07:53.16,Default,,0,0,0,,Anh đã dặn em bao nhiêu lần rồi,
+Dialogue: 0,0:07:53.20,0:07:54.40,Default,,0,0,0,,tuyệt đối đừng dùng năng lực bừa bãi!
+Dialogue: 0,0:07:54.60,0:07:55.40,Default,,0,0,0,,Em...
+Dialogue: 0,0:07:56.32,0:07:58.00,Default,,0,0,0,,Em không nghĩ được nhiều thế,
+Dialogue: 0,0:07:58.44,0:07:59.72,Default,,0,0,0,,chỉ muốn giúp anh thôi.
+Dialogue: 0,0:08:01.20,0:08:02.00,Default,,0,0,0,,Em cứ yên tâm.
+Dialogue: 0,0:08:02.20,0:08:03.28,Default,,0,0,0,,Chuyến đi Cảnh Sơn vừa rồi,
+Dialogue: 0,0:08:03.40,0:08:04.68,Default,,0,0,0,,năng lực của anh đã mạnh lên rất nhiều.
+Dialogue: 0,0:08:05.12,0:08:06.28,Default,,0,0,0,,Mấy chuyện này anh lo liệu được.
+Dialogue: 0,0:08:06.60,0:08:08.08,Default,,0,0,0,,Em chỉ cần chăm lo tốt cho bản thân là đủ.
+Dialogue: 0,0:08:09.76,0:08:11.12,Default,,0,0,0,,Biến cố của thế giới này
+Dialogue: 0,0:08:11.56,0:08:13.20,Default,,0,0,0,,có lẽ sẽ vượt xa trí tưởng tượng của chúng ta.
+Dialogue: 0,0:08:14.00,0:08:15.88,Default,,0,0,0,,Về sau hiểm nguy phải đối mặt sẽ ngày càng nhiều.
+Dialogue: 0,0:08:16.36,0:08:17.44,Default,,0,0,0,,Em nhất định phải ghi nhớ:
+Dialogue: 0,0:08:17.64,0:08:19.68,Default,,0,0,0,,Tuyệt đối không được tùy tiện dùng năng lực.
+Dialogue: 0,0:08:21.40,0:08:22.28,Default,,0,0,0,,Anh cứ yên tâm.
+Dialogue: 0,0:08:22.40,0:08:23.56,Default,,0,0,0,,Em sẽ nghe lời anh hết.
+Dialogue: 0,0:08:23.72,0:08:24.76,Default,,0,0,0,,Dù sau này có đi đâu,
+Dialogue: 0,0:08:24.76,0:08:25.56,Default,,0,0,0,,gặp phải chuyện gì,
+Dialogue: 0,0:08:25.65,0:08:26.40,Default,,0,0,0,,chỉ cần anh em mình ở bên nhau
+Dialogue: 0,0:08:26.40,0:08:27.46,Default,,0,0,0,,thì chẳng có gì phải sợ cả.
+Dialogue: 0,0:08:29.20,0:08:30.00,Default,,0,0,0,,Tiểu Túc à,
+Dialogue: 0,0:08:30.60,0:08:32.40,Default,,0,0,0,,lần này thật sự may mà có cậu.
+Dialogue: 0,0:08:32.56,0:08:33.40,Default,,0,0,0,,Nếu không nhờ cậu,
+Dialogue: 0,0:08:33.44,0:08:35.40,Default,,0,0,0,,chắc tôi với Đại Long chẳng thoát ra nổi đâu.
+Dialogue: 0,0:08:35.40,0:08:36.52,Default,,0,0,0,,Ơn giọt nước,
+Dialogue: 0,0:08:37.00,0:08:38.64,Default,,0,0,0,,ắt lấy dòng suối báo đáp.
+Dialogue: 0,0:08:48.40,0:08:49.20,Default,,0,0,0,,Mau nhìn kìa!
+Dialogue: 0,0:08:49.36,0:08:50.88,Default,,0,0,0,,Phía trước là Xưởng Đá của thị trấn đấy!
+Dialogue: 0,0:08:51.00,0:08:52.28,Default,,0,0,0,,Tôi từng làm việc ở đó rồi!
+Dialogue: 0,0:08:52.32,0:08:53.52,Default,,0,0,0,,Trong xưởng có người không?
+Dialogue: 0,0:08:53.76,0:08:55.24,Default,,0,0,0,,Chúng ta ghé đó nghỉ một lát được không?
+Dialogue: 0,0:08:55.24,0:08:56.18,Default,,0,0,0,,Đương nhiên là có chứ.
+Dialogue: 0,0:08:56.40,0:08:57.80,Default,,0,0,0,,Bên trong còn có cả vườn rau nữa.
+Dialogue: 0,0:08:58.26,0:08:58.84,Default,,0,0,0,,Tiểu Túc,
+Dialogue: 0,0:08:59.24,0:09:01.04,Default,,0,0,0,,chúng ta có nên vào Xưởng Đá nghỉ một chút không?
+Dialogue: 0,0:09:01.20,0:09:01.62,Default,,0,0,0,,Không.
+Dialogue: 0,0:09:02.00,0:09:03.28,Default,,0,0,0,,Ban đêm lúc dừng chân nghỉ ngơi,
+Dialogue: 0,0:09:03.52,0:09:04.84,Default,,0,0,0,,chúng ta phải tránh xa đám người này ra.
+Dialogue: 0,0:09:05.56,0:09:07.28,Default,,0,0,0,,Thứ nhất, khi nguy hiểm ập tới,
+Dialogue: 0,0:09:07.40,0:09:09.08,Default,,0,0,0,,chắc chắn nó sẽ nhằm vào đám đông lớn nhất.
+Dialogue: 0,0:09:09.48,0:09:10.28,Default,,0,0,0,,Thứ hai,
+Dialogue: 0,0:09:10.96,0:09:12.00,Default,,0,0,0,,chính bản thân những người này
+Dialogue: 0,0:09:12.00,0:09:13.41,Default,,0,0,0,,cũng có thể biến thành mối nguy mới.
+Dialogue: 0,0:09:14.36,0:09:15.60,Default,,0,0,0,,Chúng ta có mang theo lương thực rồi,
+Dialogue: 0,0:09:15.81,0:09:16.95,Default,,0,0,0,,tạm thời không cần lo chuyện cái ăn.
+Dialogue: 0,0:09:18.24,0:09:19.99,Default,,0,0,0,,Tôi quá hiểu đám người trong thị trấn này rồi.
+Dialogue: 0,0:09:20.60,0:09:22.12,Default,,0,0,0,,Chuyện gì bọn họ cũng dám làm hết.
+Dialogue: 0,0:09:22.91,0:09:23.48,Default,,0,0,0,,Tất nhiên,
+Dialogue: 0,0:09:23.69,0:09:24.84,Default,,0,0,0,,cũng không cần quá lo lắng.
+Dialogue: 0,0:09:25.84,0:09:27.36,Default,,0,0,0,,Chỉ là một đám ô hợp thôi.
+Dialogue: 0,0:09:28.36,0:09:29.24,Default,,0,0,0,,Cất súng cho kỹ vào.
+Dialogue: 0,0:09:31.64,0:09:33.33,Default,,0,0,0,,Sao mình không nghỉ ngơi một lát đã?
+Dialogue: 0,0:09:33.33,0:09:34.28,Default,,0,0,0,,Bảo đi thì cứ đi đi!
+Dialogue: 0,0:09:34.28,0:09:35.20,Default,,0,0,0,,Lắm lời thế hả?!
+Dialogue: 0,0:09:35.44,0:09:36.16,Default,,0,0,0,,Thiệt tình.
+Dialogue: 0,0:09:37.04,0:09:38.08,Default,,0,0,0,,Trẻ con chưa hiểu chuyện,
+Dialogue: 0,0:09:38.08,0:09:39.16,Default,,0,0,0,,cậu đừng để bụng nhé.
+Dialogue: 0,0:09:39.33,0:09:39.81,Default,,0,0,0,,Không sao đâu.
+Dialogue: 0,0:09:40.88,0:09:42.17,Default,,0,0,0,,Chúng ta đi qua vùng hoang dã này,
+Dialogue: 0,0:09:42.44,0:09:44.00,Default,,0,0,0,,băng qua bụi gai bên kia
+Dialogue: 0,0:09:44.04,0:09:45.24,Default,,0,0,0,,rồi tìm chỗ nghỉ chân.
+Dialogue: 0,0:10:00.16,0:10:00.96,Default,,0,0,0,,Ông chủ La!
+Dialogue: 0,0:10:01.04,0:10:03.56,Default,,0,0,0,,Tôi là Vương Nhất Hằng, xưởng trưởng Xưởng Đá đây!
+Dialogue: 0,0:10:04.04,0:10:05.24,Default,,0,0,0,,Ngài cho chúng tôi đi cùng với!
+Dialogue: 0,0:10:05.24,0:10:06.52,Default,,0,0,0,,Chúng ta từng gặp nhau rồi mà!
+Dialogue: 0,0:10:11.48,0:10:12.72,Default,,0,0,0,,Trong xe còn bao nhiêu xăng?
+Dialogue: 0,0:10:13.80,0:10:14.84,Default,,0,0,0,,Còn một phần ba bình,
+Dialogue: 0,0:10:14.91,0:10:16.48,Default,,0,0,0,,chạy được tầm 130 cây số nữa.
+Dialogue: 0,0:10:17.38,0:10:18.84,Default,,0,0,0,,Đủ chạy tới Bích Lũy 109 không?
+Dialogue: 0,0:10:19.13,0:10:21.04,Default,,0,0,0,,Tới Bích Lũy 109 còn hơn 200 cây số nữa.
+Dialogue: 0,0:10:21.16,0:10:22.40,Default,,0,0,0,,Chừng này xăng chắc chắn không đủ.
+Dialogue: 0,0:10:22.64,0:10:23.80,Default,,0,0,0,,Nhưng nếu hút xăng từ xe tải
+Dialogue: 0,0:10:23.80,0:10:24.84,Default,,0,0,0,,đổ sang xe chúng ta,
+Dialogue: 0,0:10:24.84,0:10:25.96,Default,,0,0,0,,thì chắc vừa vặn đủ chạy.
+Dialogue: 0,0:10:26.04,0:10:27.24,Default,,0,0,0,,Thế còn chiếc xe tải tính sao?
+Dialogue: 0,0:10:27.68,0:10:29.12,Default,,0,0,0,,Trên xe toàn là binh lính bình thường.
+Dialogue: 0,0:10:29.40,0:10:31.08,Default,,0,0,0,,Chỉ cần để lại đủ nước uống và lương khô,
+Dialogue: 0,0:10:31.20,0:10:33.00,Default,,0,0,0,,họ đi bộ tới Bích Lũy 109 cũng không thành vấn đề.
+Dialogue: 0,0:10:33.00,0:10:33.88,Default,,0,0,0,,Thôi bỏ đi.
+Dialogue: 0,0:10:34.24,0:10:35.88,Default,,0,0,0,,Hơn nửa số người trên xe đều là thương binh.
+Dialogue: 0,0:10:36.20,0:10:37.52,Default,,0,0,0,,E là họ không cuốc bộ nổi đâu.
+Dialogue: 0,0:10:38.24,0:10:39.04,Default,,0,0,0,,Thưa chỉ huy,
+Dialogue: 0,0:10:39.36,0:10:41.12,Default,,0,0,0,,ngài với chỉ huy Khánh Chẩn đều đối xử rất tốt với anh em,
+Dialogue: 0,0:10:41.40,0:10:43.24,Default,,0,0,0,,khác hẳn mấy tay tai to mặt lớn trong tài phiệt.
+Dialogue: 0,0:10:43.40,0:10:44.72,Default,,0,0,0,,Chúng tôi chịu khổ chút cũng chẳng sao.
+Dialogue: 0,0:10:44.96,0:10:46.68,Default,,0,0,0,,Thôi được rồi, đừng nói mấy câu đó nữa.
+Dialogue: 0,0:10:46.80,0:10:48.36,Default,,0,0,0,,Nghe cứ như tôi là người tốt thật không bằng.
+Dialogue: 0,0:10:48.60,0:10:50.08,Default,,0,0,0,,Tôi chẳng phải người tốt lành gì đâu.
+Dialogue: 0,0:10:50.44,0:10:52.04,Default,,0,0,0,,Người tốt không sống thọ được, hiểu chưa?
+Dialogue: 0,0:11:00.84,0:11:02.01,Default,,0,0,0,,Thằng Nhậm Tiểu Túc kia
+Dialogue: 0,0:11:02.35,0:11:04.40,Default,,0,0,0,,không sợ hành đám người đi cùng mệt chết à?
+Dialogue: 0,0:11:04.40,0:11:06.80,Default,,0,0,0,,Bình thường trông Vương Phú Quý lanh lợi thế,
+Dialogue: 0,0:11:06.96,0:11:09.16,Default,,0,0,0,,giờ lại đi bám đuôi mấy thằng nhãi ranh.
+Dialogue: 0,0:11:09.20,0:11:10.24,Default,,0,0,0,,Đúng là vô dụng.
+Dialogue: 0,0:11:11.52,0:11:13.04,Default,,0,0,0,,Chắc trên người lão găm không ít tiền đâu nhỉ?
+Dialogue: 0,0:11:13.28,0:11:15.17,Default,,0,0,0,,Lão mở tiệm tạp hóa bao nhiêu năm trời,
+Dialogue: 0,0:11:15.17,0:11:17.12,Default,,0,0,0,,giờ chắc chắn vác hết cả gia sản trên lưng rồi.
+Dialogue: 0,0:11:17.64,0:11:19.16,Default,,0,0,0,,Còn cả cô ả Lý Tiểu Ngọc kia nữa...
+Dialogue: 0,0:11:19.24,0:11:20.20,Default,,0,0,0,,Dẹp cái ý nghĩ đó đi.
+Dialogue: 0,0:11:20.80,0:11:22.90,Default,,0,0,0,,Cả Nhậm Tiểu Túc lẫn Nhan Lục Nguyên đều có súng,
+Dialogue: 0,0:11:23.22,0:11:24.12,Default,,0,0,0,,các người không biết à?
+Dialogue: 0,0:11:24.16,0:11:25.20,Default,,0,0,0,,Sợ cái quái gì?
+Dialogue: 0,0:11:25.20,0:11:26.15,Default,,0,0,0,,Bên mình đông thế này,
+Dialogue: 0,0:11:26.15,0:11:27.08,Default,,0,0,0,,lại đi ngán một khẩu súng à?
+Dialogue: 0,0:11:27.24,0:11:28.64,Default,,0,0,0,,Hắn có được mấy viên đạn chứ?
+Dialogue: 0,0:11:30.40,0:11:31.32,Default,,0,0,0,,Giỏi thì mày xông lên trước đi.
+Dialogue: 0,0:11:45.73,0:11:46.39,Default,,0,0,0,,Lão Vương,
+Dialogue: 0,0:11:46.84,0:11:48.16,Default,,0,0,0,,phiền ông trông chừng Lục Nguyên nhé.
+Dialogue: 0,0:11:48.56,0:11:49.76,Default,,0,0,0,,Em ấy tái phát bệnh cũ thôi,
+Dialogue: 0,0:11:49.84,0:11:51.48,Default,,0,0,0,,chắc nghỉ một đêm là khỏi.
+Dialogue: 0,0:11:52.08,0:11:53.44,Default,,0,0,0,,Cậu nói khách sáo thế làm gì.
+Dialogue: 0,0:11:53.56,0:11:55.96,Default,,0,0,0,,Mạng sống của chúng tôi đều do Tiểu Túc cứu cả.
+Dialogue: 0,0:11:56.04,0:11:57.28,Default,,0,0,0,,Có việc gì cần giúp,
+Dialogue: 0,0:11:57.28,0:11:58.08,Default,,0,0,0,,cậu cứ mở lời.
+Dialogue: 0,0:12:00.24,0:12:01.04,Default,,0,0,0,,À phải rồi,
+Dialogue: 0,0:12:01.36,0:12:02.48,Default,,0,0,0,,lúc nào rảnh mọi người nhớ
+Dialogue: 0,0:12:03.20,0:12:05.48,Default,,0,0,0,,xoa bóp cơ chân như tôi đang làm đây này.
+Dialogue: 0,0:12:06.16,0:12:07.08,Default,,0,0,0,,Chị Tiểu Ngọc cũng làm đi nhé.
+Dialogue: 0,0:12:07.56,0:12:09.60,Default,,0,0,0,,Sau khi vận động mạnh, axit lactic sẽ tích tụ trong cơ.
+Dialogue: 0,0:12:09.80,0:12:10.68,Default,,0,0,0,,Nếu không xoa cho giãn cơ ra,
+Dialogue: 0,0:12:10.68,0:12:12.16,Default,,0,0,0,,ngày mai chân sẽ đau nhức tới mức không bước nổi đâu.
+Dialogue: 0,0:12:12.40,0:12:13.52,Default,,0,0,0,,Lúc đó chẳng ai đi tiếp được,
+Dialogue: 0,0:12:14.44,0:12:16.20,Default,,0,0,0,,gặp nguy hiểm cũng khỏi chạy luôn.
+Dialogue: 0,0:12:28.52,0:12:29.32,Default,,0,0,0,,Chạy mau!
+Dialogue: 0,0:12:29.52,0:12:30.48,Default,,0,0,0,,Bầy sói kìa!
+Dialogue: 0,0:12:34.78,0:12:35.45,Default,,0,0,0,,Chạy mau!
+Dialogue: 0,0:12:43.00,0:12:43.92,Default,,0,0,0,,Cháo chín rồi đây.
+Dialogue: 0,0:12:44.04,0:12:45.12,Default,,0,0,0,,Mọi người lại ăn đi.
+Dialogue: 0,0:12:47.84,0:12:48.64,Default,,0,0,0,,Thơm quá đi mất!
+Dialogue: 0,0:12:53.96,0:12:54.76,Default,,0,0,0,,Lục Nguyên,
+Dialogue: 0,0:12:55.32,0:12:55.80,Default,,0,0,0,,nào,
+Dialogue: 0,0:12:56.24,0:12:57.40,Default,,0,0,0,,ngồi dậy ăn chút gì đi em.
+Dialogue: 0,0:13:06.00,0:13:07.28,Default,,0,0,0,,Từ nay mọi người đều cùng chạy nạn trên một thuyền,
+Dialogue: 0,0:13:07.28,0:13:08.28,Default,,0,0,0,,không cần câu nệ thế đâu.
+Dialogue: 0,0:13:11.24,0:13:12.56,Default,,0,0,0,,Chạy nạn thì phải có sức,
+Dialogue: 0,0:13:12.91,0:13:13.96,Default,,0,0,0,,mọi người ăn thêm chút thịt đi.
+Dialogue: 0,0:13:16.64,0:13:17.52,Default,,0,0,0,,Từ từ thôi.
+Dialogue: 0,0:13:18.24,0:13:20.08,Default,,0,0,0,,Quả nhiên tôi không nhìn nhầm hai anh em cậu.
+Dialogue: 0,0:13:20.08,0:13:21.32,Default,,0,0,0,,Chú Phú Quý cứ yên tâm.
+Dialogue: 0,0:13:21.52,0:13:22.84,Default,,0,0,0,,Đợi tới được Bích Lũy 109,
+Dialogue: 0,0:13:22.84,0:13:24.92,Default,,0,0,0,,bọn cháu sẽ giúp chú mở lại tiệm tạp hóa.
+Dialogue: 0,0:13:26.00,0:13:27.76,Default,,0,0,0,,Sắp phải lưu lạc chân trời góc bể rồi,
+Dialogue: 0,0:13:28.00,0:13:29.32,Default,,0,0,0,,nhắc chuyện ngày xưa làm gì nữa.
+Dialogue: 0,0:13:30.28,0:13:31.52,Default,,0,0,0,,Thế đạo loạn lạc thế này,
+Dialogue: 0,0:13:32.08,0:13:34.00,Default,,0,0,0,,cứ lo giữ được cái mạng trước đã.
+Dialogue: 0,0:13:34.84,0:13:35.64,Default,,0,0,0,,Giữ mạng à...
+Dialogue: 0,0:13:36.68,0:13:38.21,Default,,0,0,0,,Thế thì phải trông vào năng lực siêu phàm rồi.
+Dialogue: 0,0:13:45.28,0:13:47.39,Default,,0,0,0,,Hắc Đao hình thái sơ cấp đã bá đạo thế này,
+Dialogue: 0,0:13:48.06,0:13:49.64,Default,,0,0,0,,không biết hình thái trung cấp sẽ ra sao nhỉ?
+Dialogue: 0,0:13:50.56,0:13:51.04,Default,,0,0,0,,Tôi...
+Dialogue: 0,0:13:51.43,0:13:52.20,Default,,0,0,0,,cảm ơn chính bản thân mình
+Dialogue: 0,0:13:52.20,0:13:53.22,Default,,0,0,0,,vì đã không lạm sát kẻ vô tội!
+Dialogue: 0,0:14:00.60,0:14:01.53,Default,,0,0,0,,Cảm ơn chính bản thân mình
+Dialogue: 0,0:14:01.53,0:14:03.08,Default,,0,0,0,,vì đã một tay nuôi Nhan Lục Nguyên khôn lớn.
+Dialogue: 0,0:14:03.68,0:14:04.64,Default,,0,0,0,,Cảm ơn chính bản thân mình
+Dialogue: 0,0:14:04.64,0:14:05.96,Default,,0,0,0,,vì ăn nho không nhả vỏ.
+Dialogue: 0,0:14:06.96,0:14:07.66,Default,,0,0,0,,Tiểu Túc,
+Dialogue: 0,0:14:07.92,0:14:08.64,Default,,0,0,0,,cậu không sao chứ?
+Dialogue: 0,0:14:12.72,0:14:13.21,Default,,0,0,0,,Nhanh lên!
+Dialogue: 0,0:14:13.24,0:14:13.96,Default,,0,0,0,,Theo sát vào!
+Dialogue: 0,0:14:14.60,0:14:15.40,Default,,0,0,0,,Có người đang tới.
+Dialogue: 0,0:14:24.48,0:14:25.02,Default,,0,0,0,,Lão Vương,
+Dialogue: 0,0:14:25.56,0:14:26.68,Default,,0,0,0,,tôi thấy đám người này
+Dialogue: 0,0:14:26.82,0:14:28.37,Default,,0,0,0,,không giống nhóm lúc nãy đi phía sau chúng ta.
+Dialogue: 0,0:14:29.00,0:14:30.76,Default,,0,0,0,,Trông như dân chạy thoát từ trong Bích Lũy ra vậy.
+Dialogue: 0,0:14:30.76,0:14:31.26,Default,,0,0,0,,Đúng thế.
+Dialogue: 0,0:14:31.80,0:14:33.44,Default,,0,0,0,,Họ đều mặc đồ của người trong Bích Lũy.
+Dialogue: 0,0:14:33.44,0:14:34.28,Default,,0,0,0,,Tôi nhìn là nhận ra ngay.
+Dialogue: 0,0:14:35.08,0:14:36.33,Default,,0,0,0,,Chúng ta cũng nghỉ chân ở đây chút đi.
+Dialogue: 0,0:14:36.74,0:14:37.48,Default,,0,0,0,,Được đấy.
+Dialogue: 0,0:14:37.64,0:14:39.32,Default,,0,0,0,,Tôi thật sự lê bước hết nổi rồi.
+Dialogue: 0,0:14:42.80,0:14:43.60,Default,,0,0,0,,Cho tôi xin một ngụm!
+Dialogue: 0,0:14:44.88,0:14:45.72,Default,,0,0,0,,Ông thấy
+Dialogue: 0,0:14:46.08,0:14:47.28,Default,,0,0,0,,mình có trà trộn theo họ vào trong được không?
+Dialogue: 0,0:14:47.28,0:14:49.60,Default,,0,0,0,,Dân Bích Lũy đều có giấy tờ tùy thân,
+Dialogue: 0,0:14:49.68,0:14:50.68,Default,,0,0,0,,chúng ta thì làm gì có.
+Dialogue: 0,0:14:50.84,0:14:52.44,Default,,0,0,0,,Cứ bảo là đánh rơi mất chẳng được sao?
+Dialogue: 0,0:14:52.60,0:14:53.96,Default,,0,0,0,,Chạy nạn hơn hai trăm cây số,
+Dialogue: 0,0:14:54.00,0:14:55.28,Default,,0,0,0,,làm rơi mấy thứ đó cũng bình thường mà.
+Dialogue: 0,0:14:55.28,0:14:56.28,Default,,0,0,0,,Nghe cũng có lý.
+Dialogue: 0,0:14:56.68,0:14:58.64,Default,,0,0,0,,Nhưng vẫn còn một khả năng khác.
+Dialogue: 0,0:14:58.64,0:14:59.36,Default,,0,0,0,,Gì cơ?
+Dialogue: 0,0:14:59.88,0:15:01.76,Default,,0,0,0,,Bích Lũy 109 rất có thể
+Dialogue: 0,0:15:01.76,0:15:03.17,Default,,0,0,0,,sẽ chẳng mở cửa cho bất kỳ ai vào.
+Dialogue: 0,0:15:03.52,0:15:05.37,Default,,0,0,0,,Tới lúc đó, dù anh có là
+Dialogue: 0,0:15:05.37,0:15:06.92,Default,,0,0,0,,nhân vật máu mặt ở Bích Lũy 113,
+Dialogue: 0,0:15:07.36,0:15:08.48,Default,,0,0,0,,thì cũng hóa dân lưu vong tất.
+Dialogue: 0,0:15:08.48,0:15:09.20,Default,,0,0,0,,Không sao chứ?
+Dialogue: 0,0:15:09.28,0:15:10.52,Default,,0,0,0,,Cũng đúng thật.
+Dialogue: 0,0:15:10.60,0:15:11.61,Default,,0,0,0,,Đưa đây! Mau lên!
+Dialogue: 0,0:15:12.03,0:15:12.92,Default,,0,0,0,,Mọi người cứ ở yên đây.
+Dialogue: 0,0:15:13.04,0:15:14.20,Default,,0,0,0,,Tôi ra xem có chuyện gì.
+Dialogue: 0,0:15:14.20,0:15:15.54,Default,,0,0,0,,Tao bảo đưa đồ ăn đây!
+Dialogue: 0,0:15:16.19,0:15:17.35,Default,,0,0,0,,Mày không hiểu tiếng người à?!
+Dialogue: 0,0:15:18.44,0:15:19.96,Default,,0,0,0,,Nhưng tôi cũng đói lắm mà.
+Dialogue: 0,0:15:20.16,0:15:21.08,Default,,0,0,0,,Lục soát người nó!
+Dialogue: 0,0:15:21.47,0:15:22.56,Default,,0,0,0,,Cả hai đứa đằng kia nữa.
+Dialogue: 0,0:15:22.68,0:15:24.29,Default,,0,0,0,,Túi áo chúng phồng tướng lên kìa.
+Dialogue: 0,0:15:25.38,0:15:26.07,Default,,0,0,0,,Sao hả?
+Dialogue: 0,0:15:26.72,0:15:29.36,Default,,0,0,0,,Lời tao nói không có trọng lượng à?
+Dialogue: 0,0:15:29.52,0:15:31.36,Default,,0,0,0,,Giờ tao cầm súng, tao là người quyết định!
+Dialogue: 0,0:15:31.52,0:15:32.52,Default,,0,0,0,,Cứ yên tâm mà lục soát.
+Dialogue: 0,0:15:32.52,0:15:33.32,Default,,0,0,0,,Bọn chúng chẳng có súng đâu.
+Dialogue: 0,0:15:33.60,0:15:34.40,Default,,0,0,0,,Vương Nhất Hằng,
+Dialogue: 0,0:15:34.48,0:15:35.60,Default,,0,0,0,,bỏ súng xuống.
+Dialogue: 0,0:15:35.84,0:15:37.00,Default,,0,0,0,,Ở đây chưa tới lượt mày làm càn đâu.
+Dialogue: 0,0:15:37.00,0:15:37.88,Default,,0,0,0,,Mã Ty trưởng,
+Dialogue: 0,0:15:38.28,0:15:39.40,Default,,0,0,0,,sao ngài lại ở đây?
+Dialogue: 0,0:15:40.04,0:15:40.84,Default,,0,0,0,,Sao nào?
+Dialogue: 0,0:15:41.40,0:15:43.16,Default,,0,0,0,,Mày tưởng bọn tao chết sạch cả rồi à?
+Dialogue: 0,0:15:43.64,0:15:44.80,Default,,0,0,0,,Đưa khẩu súng đây.
+Dialogue: 0,0:16:01.64,0:16:03.92,Default,,0,0,0,,Bích Lũy 113 tiêu tùng rồi.
+Dialogue: 0,0:16:04.68,0:16:08.44,Default,,0,0,0,,Tới Bích Lũy 109, ai cũng phải làm lại từ đầu cả thôi.
+Dialogue: 0,0:16:10.80,0:16:12.48,Default,,0,0,0,,Kẻ nào còn dám trái lệnh tao,
+Dialogue: 0,0:16:13.20,0:16:15.13,Default,,0,0,0,,thì đừng trách tao không khách sáo!
+Dialogue: 0,0:16:17.53,0:16:19.48,Default,,0,0,0,,Hai đứa mày bắt đầu từ bên kia.
+Dialogue: 0,0:16:19.52,0:16:20.32,Default,,0,0,0,,Lục soát từng đứa một!
+Dialogue: 0,0:16:20.48,0:16:20.96,Default,,0,0,0,,Đưa đây!
+Dialogue: 0,0:16:21.72,0:16:22.16,Default,,0,0,0,,Nhanh cái tay lên!
+Dialogue: 0,0:16:23.52,0:16:24.28,Default,,0,0,0,,Cô ơi,
+Dialogue: 0,0:16:24.32,0:16:25.00,Default,,0,0,0,,em sợ quá.
+Dialogue: 0,0:16:26.41,0:16:27.28,Default,,0,0,0,,Đừng sợ.
+Dialogue: 0,0:16:27.44,0:16:28.77,Default,,0,0,0,,Có chuyện gì cứ để cô lo.
+Dialogue: 0,0:16:29.04,0:16:30.32,Default,,0,0,0,,Chúng ta đã thoát ra ngoài rồi.
+Dialogue: 0,0:16:33.34,0:16:34.25,Default,,0,0,0,,Này, mấy người kia!
+Dialogue: 0,0:16:47.96,0:16:50.12,Default,,0,0,0,,Họ có kéo sang cướp đồ của chúng ta không?
+Dialogue: 0,0:16:50.12,0:16:50.84,Default,,0,0,0,,Yên tâm đi.
+Dialogue: 0,0:16:51.24,0:16:52.24,Default,,0,0,0,,Bọn chúng chẳng cướp nổi thứ gì đâu.
+Dialogue: 0,0:17:01.68,0:17:02.88,Default,,0,0,0,,Cô Khương Vô ơi,
+Dialogue: 0,0:17:02.88,0:17:03.92,Default,,0,0,0,,em đói quá.
+Dialogue: 0,0:17:04.44,0:17:05.24,Default,,0,0,0,,Ráng chịu một chút.
+Dialogue: 0,0:17:05.48,0:17:06.92,Default,,0,0,0,,Ngày mai đi thêm một đoạn nữa,
+Dialogue: 0,0:17:06.96,0:17:08.20,Default,,0,0,0,,biết đâu sẽ tìm được cái gì đó để ăn.
+Dialogue: 0,0:17:08.84,0:17:11.36,Default,,0,0,0,,Người của Bích Lũy 109 có thể sẽ tới cứu viện.
+Dialogue: 0,0:17:11.76,0:17:14.08,Default,,0,0,0,,Cùng lắm thì cô hái ít rau dại cho các em ăn.
+Dialogue: 0,0:17:14.45,0:17:15.07,Default,,0,0,0,,Cô ơi,
+Dialogue: 0,0:17:15.48,0:17:16.88,Default,,0,0,0,,rau dại trông như thế nào ạ?
+Dialogue: 0,0:17:18.16,0:17:19.44,Default,,0,0,0,,Thấy mấy người đằng kia không?
+Dialogue: 0,0:17:19.80,0:17:21.24,Default,,0,0,0,,Nhìn qua là biết họ có kinh nghiệm sinh tồn.
+Dialogue: 0,0:17:21.84,0:17:23.20,Default,,0,0,0,,Ngày mai họ hái cây gì,
+Dialogue: 0,0:17:23.36,0:17:24.56,Default,,0,0,0,,chúng ta cứ hái theo thứ đó mà ăn.
+Dialogue: 0,0:17:25.28,0:17:27.20,Default,,0,0,0,,Hay mình qua nhờ họ giúp đỡ,
+Dialogue: 0,0:17:27.24,0:17:28.44,Default,,0,0,0,,xin họ ít đồ ăn đi cô?
+Dialogue: 0,0:17:29.35,0:17:30.16,Default,,0,0,0,,Các em phải hiểu một điều.
+Dialogue: 0,0:17:30.64,0:17:32.36,Default,,0,0,0,,Không ai có nghĩa vụ hiển nhiên phải giúp chúng ta cả.
+Dialogue: 0,0:17:33.14,0:17:34.05,Default,,0,0,0,,Chúng ta phải tự cứu lấy chính mình.
+Dialogue: 0,0:17:45.04,0:17:45.44,Default,,0,0,0,,Đi đi.
+Dialogue: 0,0:17:45.64,0:17:46.56,Default,,0,0,0,,Tìm đúng loại cây anh ta đang hái nhé.
+Dialogue: 0,0:17:48.56,0:17:49.60,Default,,0,0,0,,Thứ cây này ấy à?
+Dialogue: 0,0:17:49.64,0:17:50.92,Default,,0,0,0,,Tuyệt đối không được ăn.
+Dialogue: 0,0:17:51.44,0:17:52.80,Default,,0,0,0,,Năm kia tôi ăn thử một lần,
+Dialogue: 0,0:17:52.80,0:17:54.24,Default,,0,0,0,,bị tào tháo đuổi suốt ba ngày liền.
+Dialogue: 0,0:17:57.20,0:17:59.16,Default,,0,0,0,,Còn cây này gọi là cỏ gối,
+Dialogue: 0,0:17:59.44,0:18:00.56,Default,,0,0,0,,hay còn gọi là rau tề thái,
+Dialogue: 0,0:18:00.60,0:18:01.40,Default,,0,0,0,,ăn được đấy.
+Dialogue: 0,0:18:02.64,0:18:04.36,Default,,0,0,0,,Ăn sống thì có thể hơi đăng đắng chút.
+Dialogue: 0,0:18:04.56,0:18:06.00,Default,,0,0,0,,Nhưng so với việc giữ được cái mạng,
+Dialogue: 0,0:18:06.04,0:18:07.16,Default,,0,0,0,,đắng một tí thì có sá gì?
+Dialogue: 0,0:18:11.19,0:18:11.84,Default,,0,0,0,,Tiểu Túc,
+Dialogue: 0,0:18:12.26,0:18:13.32,Default,,0,0,0,,cậu định giúp họ à?
+Dialogue: 0,0:18:14.64,0:18:16.28,Default,,0,0,0,,Tôi chỉ mong những người thầy như cô ấy
+Dialogue: 0,0:18:16.84,0:18:18.24,Default,,0,0,0,,có thể sống lâu thêm một chút thôi.
+Dialogue: 0,0:18:18.60,0:18:20.00,Default,,0,0,0,,Thấy chưa? Tôi nói có sai đâu?
+Dialogue: 0,0:18:20.28,0:18:22.28,Default,,0,0,0,,Tôi đã bảo sẽ dẫn mọi người nhập đoàn được mà!
+Dialogue: 0,0:18:23.16,0:18:24.00,Default,,0,0,0,,Mọi người nhìn kìa!
+Dialogue: 0,0:18:25.16,0:18:27.48,Default,,0,0,0,,Các người cũng chạy thoát từ Bích Lũy ra à?
+Dialogue: 0,0:18:28.24,0:18:30.84,Default,,0,0,0,,Tôi cứ tưởng phía sau bị lũ bọ chặn hết rồi chứ?
+Dialogue: 0,0:18:30.84,0:18:32.12,Default,,0,0,0,,Đều nhờ cả vào cậu Trần Vô Địch này đấy.
+Dialogue: 0,0:18:32.40,0:18:34.00,Default,,0,0,0,,Cậu ấy đã mở một con đường máu cho chúng tôi.
+Dialogue: 0,0:18:34.00,0:18:35.28,Default,,0,0,0,,Nhờ thế chúng tôi mới thoát ra được.
+Dialogue: 0,0:18:35.48,0:18:36.68,Default,,0,0,0,,Cậu ấy là Siêu Phàm Giả đấy.
+Dialogue: 0,0:18:36.68,0:18:37.64,Default,,0,0,0,,Siêu Phàm Giả sao?
+Dialogue: 0,0:18:39.24,0:18:40.64,Default,,0,0,0,,Đều là việc ta nên làm cả thôi.
+Dialogue: 0,0:18:40.84,0:18:43.24,Default,,0,0,0,,Tề Thiên Đại Thánh vốn phải hàng yêu trừ ma,
+Dialogue: 0,0:18:43.40,0:18:45.40,Default,,0,0,0,,bảo vệ bá tánh mà!
+Dialogue: 0,0:18:56.32,0:18:57.36,Default,,0,0,0,,Tránh đường! Tránh đường nào!
+Dialogue: 0,0:18:57.36,0:18:58.84,Default,,0,0,0,,Anh ơi, anh quen người đó à?
+Dialogue: 0,0:18:58.96,0:18:59.56,Default,,0,0,0,,Không quen.
+Dialogue: 0,0:19:11.60,0:19:12.56,Default,,0,0,0,,Sư phụ!
+Dialogue: 1,0:19:30.00,0:19:45.00,Default,CREDITS,0,0,0,,{\an7\pos(48,40)\fs40\bord3\fad(300,300)}Phụ đề Việt ngữ (VietSub): Amtia(NOFACE)\NDịch thuật, Biên tập & QC: Amtia(NOFACE)

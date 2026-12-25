@@ -43,6 +43,14 @@
   - **Chúa Tể Mộng Cảnh: Skull Lord** (*Dreamlord: Skull Lord* — dạng Tiến Hóa Hiện Sinh cấp 85 của Nightbone, có khiên và tuyệt kỹ **Lôi Chấn Địa Liệt** / *Thunderous Earthshock*)
   - **Lời Thề Trọng Giáp** (*Oath of the Heavy Armor* — cây kỹ năng Trọng Kỵ Sĩ), **Kiếm Thuật Sơ Cấp** (*Beginner Swordsmanship*), **Bảo Hộ** (*Protect* — kỹ năng thông dụng tạo kết giới giảm 30% sát thương kế tiếp trong 3 phút)
   - **Tốc Chiến** (*Short Battle*), **Điểm Bắn** (*Shotpoint* — kỹ năng Thợ Săn của Kelt), **Lẩn Bóng** (*Shadow Skulk* — kỹ năng tàng hình của Kelt), **Làm Chậm** (*Slow* — phép giảm Công & Tốc độ của Maebel)
+- **Trang bị, Địa danh & Cơ chế mới (Ep 26 — Tập cuối mùa 1)**:
+  - **Khiên Tử Vong Chỉ Huy** (*Death Commander's Shield* — đồ rớt từ Skull Lord, cấp độ đề xuất 85, Phòng thủ +88, giá thị trường 55.000.000G, thay thế Khiên Quỷ Nộ)
+  - **Kelt Bowman** (họ tên đầy đủ của Kelt)
+  - **Quán Trọ Mạo Hiểm Giả, Trung Tâm Lacoryna** (*Adventurer's Inn, Heart of Lacoryna*)
+  - **Vương Quốc Nolsung** (*Kingdom of Nolsung*)
+  - **Zork** (*Zork* — giai đoạn thứ hai của Tiến Hóa Hiện Sinh: khi nuốt đủ mạng mạo hiểm giả cấp cao, Chúa Tể Mộng Cảnh phá vỡ hầm ngục dẫn bầy quái tràn ra hủy diệt cả thành phố)
+  - **Đâm Xúc Xắc** (*Dice Thrust* — kỹ năng Pierrot của Ruche)
+  - **Aizas & Malice** (hồi tưởng gia tộc Edvaughn: cha và em trai của Elymas)
 
 ## 2. Hệ thống Nhân vật & Ma trận Xưng hô chuẩn Fansub
 - **Elymas Edvaughn** (Nam chính, Trọng Kỵ Sĩ cấp D):
