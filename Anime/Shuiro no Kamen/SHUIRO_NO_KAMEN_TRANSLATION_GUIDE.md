@@ -98,7 +98,13 @@
 * **Chủ Quán / Master (*Owner of the Train*)**: **Nữ** — Người sở hữu **Mặt Nạ Giấc Mơ** (*Mask of Dreams*, chưa rõ người chế tác), kiến tạo nên thế giới Đoàn Tàu Giấc Mơ. Không tự chọn được khách mời (nhưng mọi vị khách xuất hiện đều đứng ở tâm điểm biến cố lớn sắp xảy ra); có quyền năng tuyệt đối cấm xô xát trong quán và pha trà rất ngon.
 * **Fuse**: Cha ruột quá cố của **Rinne**, một bác sĩ tài giỏi và giàu lòng chính nghĩa; đến **Noakyard** chữa trị ung thư do ô nhiễm nhà máy và cứu dân giữa đại dịch nhưng bị đám đông cuồng loạn vu oan là kẻ mang dịch bệnh rồi sát hại tàn nhẫn.
 * **Liberal**: Nhân vật bí ẩn lần đầu bước ra từ **Phòng 101** trên Đoàn Tàu Giấc Mơ (căn phòng tồn tại từ đầu nhưng chưa từng có ai ra vào).
-* **Biệt Đội Libra (*Libra Task Force*) — Chỉ huy Cho, Kaku, Suzume**: Lực lượng mới xuất hiện tại Iris sau khi Rinne qua đời, nhận nhiệm vụ truy bắt thợ làm mặt nạ **Peru**. **Chỉ huy Cho** nghiêm khắc, đặt nhiệm vụ lên trên tình cảm cá nhân; **Kaku** có lòng muốn cứu giúp dân thường; **Suzume** cộng sự điềm tĩnh.
+* **Biệt Đội Libra (*Libra Task Force / The Scales*) — Chỉ huy Cho, Đội trưởng Kaku, Phó đội trưởng Suzume**: Tổ chức cảnh sát đặc biệt bí mật quy tụ các cao thủ sử dụng mặt nạ và Masquerader toàn cầu, còn gọi tắt là **Cán Cân** (*The Scales*).
+  * **Đội trưởng Kaku (Đội 4)**: Sử dụng **Mặt Nạ Quỷ Xanh** (*Mask of the Blue Ogre*), triệu hồi chùy sắt chiến đấu; tương đối thẳng thắn nhưng tuân lệnh cấp trên (`Ta / Tôi - Ngươi / Cậu / Suzume`).
+  * **Phó đội trưởng Suzume (Đội 4)**: Nói lắp, thích nhìn nạn nhân chết dưới bầy ong, khắc nghiệt với đồng phạm của tội phạm (`Tôi - Đội trưởng / Ngươi`).
+* **Vilan (Tập 12)**: Thợ làm mặt nạ đến từ **Ipée**, sử dụng **Mặt Nạ Búp Bê Đất Sét** (*Mask of the Clay Doll* — tạo búp bê đất sét hát *Đồ Rê Mi* và sao chép thế thân) cùng một mặt nạ tàng hình khác ngoài Tắc Kè Hoa. Giả vờ cứu nhóm Peru và tặng phương tiện mặt nạ phương Nam để họ bỏ trốn ra nước ngoài, nhưng thực chất là đồng minh của **Clown** & **Zegma** và đã thủ tiêu **Thợ gỡ mặt nạ Yuu** (*Mask Remover Yuu*).
+* **Denshi & Zegma (Tập 12)**: **Denshi** là đồng minh của Clown được cử đi cầm chân Biệt Đội Libra; **Zegma** là thủ lĩnh giao nhiệm vụ tiếp theo cho nhóm Clown & Vilan.
+* **Kroaker (Tập 12)**: Tên thân mật Mok đặt cho sinh vật khói của mình.
+* **Bí ẩn Gaston Roux & Đông Quốc Botan (Tập 12)**: *Mặt Nạ Vong Linh (Aries)* tiết lộ kẻ đã đánh cắp các mặt nạ sau vụ thảm sát chính là **Gaston Roux** (dù Peru nhớ mình đã tự tay giết sư phụ). Cảnh kết mở ra bối cảnh **Đông Quốc Botan** (*The Eastern Nation of Botan*), nơi mặt nạ phương Đông cho phép điều khiển đồ vật như hạc giấy.
 
 ---
 
@@ -175,7 +181,9 @@
 * **Mask of the Cat / Kite**: Mặt Nạ Mèo / Mặt Nạ Diều *(Tập 6)*
 * **Mask of Spirits / Necromancy (*"Aries"*)**: Mặt Nạ Vong Linh (*Aries*) *(Tập 7, cấp độ nguy hiểm 4)*
 * **Mask of Dreams**: Mặt Nạ Giấc Mơ *(Tập 11, chưa rõ người chế tác; cho phép chia sẻ giấc mơ với người khác)*
-* **Libra Task Force**: Biệt Đội Libra *(Tập 11–12)*
+* **Mask of the Blue Ogre / Mask of the Clay Doll**: Mặt Nạ Quỷ Xanh *(Kaku)* / Mặt Nạ Búp Bê Đất Sét *(Vilan — Tập 12)*
+* **Libra Task Force (The Scales)**: Biệt Đội Libra / Cán Cân *(Tập 11–12)*
+* **Ipée / The Eastern Nation of Botan**: Ipée *(quê của Vilan)* / Đông Quốc Botan *(Tập 12)*
 
 ### 5.2. Địa Danh & Tổ Chức
 * **Lisblanc (リスブラン)**: Vương quốc Lisblanc

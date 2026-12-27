@@ -42,6 +42,10 @@
 | **Sekke Bronzazza (セッケ)** | Hiệp sĩ Lục Bọ Ngựa *(Tập 11)* | Nhút nhát, thích khoác lác (`Bah-ha!`), được Đức Vua ưu ái; nhưng trải qua chuyển biến nội tâm chân thành, tự vấn bản thân sâu sắc trước ý chí bất khuất của Asta. |
 | **Fuegoleon / William Vangeance / Secré (Nero)** | Đoàn trưởng & Hắc Bộc *(Tập 11)* | **Fuegoleon** (Đoàn trưởng Hồng Sư Vương, chính trực hào sảng); **William Vangeance** (Đoàn trưởng Kim Sắc Nhật Xuất, rèn *Kiếm Mistilteinn* gửi gắm cho Yami); **Secré** (lính mới Hắc Bộc, Phong Ấn Ma Pháp, phối hợp cùng Zora). |
 | **Slotos & Gimodelo** | Ác ma của Nacht *(Tập 12)* | Các ác ma khế ước với Nacht Faust. Slotos kiệt sức sau đòn đỡ cho Nacht; Gimodelo trung thành, hào hứng khi được khuếch đại sức mạnh trong *Sân Chơi Trẻ Nhỏ* (`Tôi - Ngài Nacht`). |
+| **Lucius Zogratis & Astaroth (Tập 13)** | Anh cả nhà Zogratis & Ác Ma Tối Thượng Thời Gian | Sinh ra với hai linh hồn chung một cơ thể cùng **Julius Novachrono**, khế ước với **Astaroth** (*Thời Gian Ma Pháp*), hấp thụ Trái Tim Lucifero, tự xưng Đấng Cứu Thế & Ma Pháp Vương Cuối Cùng (`Ta - Ngươi` với Asta; `Ta - Julius` trong hồi ức). |
+| **Damnatio Kira & Marx Francois (Tập 13)** | Chủ tọa Nghị viện Ma pháp & Phụ tá Ma Pháp Vương | **Damnatio** điều tra ra bí mật Astaroth và bị Lucius khống chế (`Tôi - Ngài Julius`). **Marx** chủ trì lễ phong hàm đặc biệt cho Asta. |
+| **Ciel Grinberryall, Albert & Ralph (Tập 13)** | Thái hậu Vương quốc Spade & cận thần | **Ciel** là mẹ ruột Yuno (`Mẹ - Con / Yuno`). **Albert & Ralph** kính cẩn gọi Yuno là `Điện hạ / Ngài Yuno`. |
+| **Sơ Lily (Tập 13)** | Nữ tu nhà thờ Hage | Người Asta cầu hôn lần cuối ở tuổi 18 (`Em - Sơ / Chị`; Sơ gọi Asta `Chị - Em / Asta`, xem như em trai thân yêu trong gia đình). |
 
 ---
 
@@ -136,4 +140,9 @@
 * **Demon-Slasher: Infinite Slash**: Trảm Ma Katana: Vô Hạn Trảm *(Asta — Tập 12)*
 * **Combo Spell: Doppelganger**: Ma Pháp Hợp Kích: Song Sinh Ảnh *(Yami & Nacht — Tập 12)*
 * **True Devil Union**: Hợp Thể Ác Ma Thực Sự *(Asta & Liebe — Tập 12)*
+* **Final Declaration (Tập 13 — Tập cuối mùa 2)**: Lời Tuyên Chiến Cuối Cùng
+* **Time Magic / Astaroth / Satan (Lucifero) / Beelzebub (Tập 13)**: Thời Gian Ma Pháp / Tam Đại Ác Ma cai trị Địa Ngục (*Lucifero - Satan*, *Beelzebub*, *Astaroth*)
+* **Senior Magic Knight, First Class / Grand Magic Knight (Tập 13)**: Hiệp Sĩ Ma Pháp Thượng Cấp Hạng Nhất *(hàm mới của Asta)* / Đại Hiệp Sĩ Ma Pháp *(hàm mới của Yuno)*
+* **Anti-Magic**: Phản Ma Pháp
+* **Black Clover: The Final Chapter (Tập 13)**: Black Clover — Chương Cuối: Kẻ Sẽ Trở Thành Ma Pháp Vương Mạnh Nhất
 * **Translator / Timer / QC**: **Amtia(NOFACE)**
