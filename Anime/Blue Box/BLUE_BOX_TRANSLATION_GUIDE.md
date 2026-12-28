@@ -55,11 +55,17 @@
    - *Vai trò*: Người thân/họ hàng nhà Taiki, chuyển dạ sinh con đúng ngày sinh nhật 16 tuổi của Taiki (15/1), khiến gia đình Taiki về muộn và tạo nên buổi tối riêng tư đầu tiên giữa Taiki và Chinatsu.
    - *Xưng hô*: Gia đình Taiki gọi là **dì Misaki**.
    - *Ghi chú tập 35*: Ayame Moriya gọi Taiki bằng biệt danh **`Inota`** (`いのた`); Chinatsu bắt đầu tập gọi thẳng tên **`Taiki`** (đôi lúc quen miệng gọi lại `Taiki-kun`) và trêu Taiki tập bỏ dần tiếng `"senpai"` (gọi `Chii` / `Chinatsu`).
-13. **Saki, Yusa, Mochizuki & Kishi (Tập 36 / S02E11)**:
+13. **Saki, Yusa, Yusei Mochizuki, Hyodo & Kishi (Tập 36–37 / S02E11–12)**:
     - **Saki**: Cô bạn hàng xóm thanh mai trúc mã mà **Kyo** từng thầm thích hơn 10 năm; sau khi thấy Saki thật sự hạnh phúc bên bạn trai mới, Kyo nhẹ nhàng buông bỏ.
-    - **Yusa (THPT Sazikawa)**: Thiên tài cầu lông năm nhất của trường THPT Sazikawa (được Ayame gọi là *anh chàng đầu nấm*), rút khỏi Giải Đấu Năm Nhất vì được chọn đi tập huấn nước ngoài cùng đội hình chủ lực Sazikawa.
-    - **Mochizuki (THPT Sazikawa)**: Tay vợt năm nhất nổi bật khác của Sazikawa, ứng viên vô địch khi Yusa vắng mặt.
+    - **Yusa (THPT Sazikawa)**: Thiên tài cầu lông năm nhất của trường THPT Sazikawa (được Ayame gọi là *anh chàng đầu nấm*, Chinatsu gọi *cậu chàng đầu nấm*), rút khỏi Giải Đấu Năm Nhất vì được chọn đi tập huấn nước ngoài cùng đội hình chủ lực Sazikawa.
+    - **Yusei Mochizuki (THPT Sazikawa)**: Tay vợt năm nhất nổi bật khác của Sazikawa, đối thủ của Taiki ở bán kết Giải Đấu Năm Nhất.
+    - **Hyodo (THPT Sazikawa)**: Át chủ bài khét tiếng của trường THPT Sazikawa.
     - **Kishi**: Bạn/đối thủ cầu lông cùng lứa từng đấu với Taiki (`Tớ - Cậu`, gọi `Taiki` / `Kishi`).
+14. **Nhân vật mới cuối Mùa 2 (Tập 37 / S02E12)**:
+    - **Niina**: Bạn nữ cùng lớp/nhóm bạn của Hina và Ayame.
+    - **Akari**: Thành viên năm nhất mới gia nhập CLB Bóng rổ nữ Eimei vào tháng Tư.
+    - **Em trai của Yusa**: Tân sinh viên năm nhất mới gia nhập CLB Cầu lông nam Eimei với mục tiêu vô địch giải toàn quốc.
+    - *Ghi chú Tập 37*: Tên đầy đủ của đàn anh Haryu là **Kengo Haryu** (bạn trai của Karen Moriya). Taiki vô địch Giải Đấu Năm Nhất, và Chinatsu chính thức khẳng định *"Bạn trai của chị là em mà, Taiki."* trong dịp lễ Tình Nhân (Valentine).
 
 ---
 

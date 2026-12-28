@@ -1,0 +1,303 @@
+﻿[Script Info]
+Title: Vietnamese Fansub (VietSub by Amtia(NOFACE))
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+ScaledBorderAndShadow: yes
+Video Aspect Ratio: 0
+Video Zoom: 8
+YCbCr Matrix: TV.601
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,10,10,18,1
+Style: DefaultItalics,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1,0,2,10,10,18,1
+Style: DefaultTop,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,10,10,18,1
+Style: DefaultOverlap,Segoe UI,26,&H00FFFFFF,&H000000FF,&H004E4E4F,&H004E4E4F,-1,0,0,0,100,100,0,0,1,1,0,2,10,10,18,1
+Style: Flashback,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,-1,0,0,0,100,100,0,0,1,1,0,2,10,10,18,1
+Style: Signs,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,30,30,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:10.55,0:00:14.91,Default,MEI,0,0,0,,Chắc chắn Balthazar sẽ lợi dụng lúc hỗn loạn này để trốn thoát.
+Dialogue: 0,0:00:16.08,0:00:17.15,Default,HIRO,0,0,0,,Elma.
+Dialogue: 0,0:00:17.87,0:00:19.32,Default,ELMA,0,0,0,,Sẵn sàng xuất kích bất cứ lúc nào.
+Dialogue: 0,0:00:19.59,0:00:23.87,Default,MIMI,0,0,0,,Chiến hạm cỡ nhỏ của địch đang tăng tốc\Nrời khỏi khu vực không gian này.
+Dialogue: 0,0:00:27.65,0:00:29.55,Default,HIRO,0,0,0,,Chuẩn bị cho Krishna xuất kích khẩn cấp!
+Dialogue: 0,0:00:29.55,0:00:31.29,Default,HIRO,0,0,0,,Chúng ta sẽ truy đuổi Balthazar!
+Dialogue: 0,0:00:31.29,0:00:32.62,Default,ELMA,0,0,0,,Rõ, thưa thuyền trưởng!
+Dialogue: 0,0:00:31.64,0:00:32.62,DefaultOverlap,MIMI,0,0,0,,Rõ!
+Dialogue: 1,0:02:05.72,0:02:07.72,Signs,TITLE,0,0,0,,{\an7\fad(1359,308)\bord2\fnSegoe UI\c&HFFFF91&\3c&HF8C034&\blur1\pos(200,262)\frz14.71\4c&HFFFC65&\shad2}Chuyển Sinh Thành Lính Đánh Thuê Không Gian:\NThức Tỉnh Lái Chiến Hạm Mạnh Nhất!
+Dialogue: 0,0:02:07.35,0:02:09.97,Signs,TITLE,0,0,0,,{\an7\fad(396,1)\bord2\fnSegoe UI\c&HF6FAFE&\3c&HA46B01&\frz14.71\pos(200,262)\4c&H00DFE2&\shad2}Chuyển Sinh Thành {\c&H00ECF6&\3c&H0D0812&}Lính Đánh Thuê Không Gian:\N{\c&HFEFDFB&\3c&HAFA7A8&}Thức Tỉnh Lái {\c&HFFFDFB&\3c&HC77F00&}Chiến Hạm Mạnh Nhất!
+Dialogue: 0,0:02:10.27,0:02:14.44,Signs,EPTITLE,0,0,0,,{\fad(736,888)\fnSegoe UI\c&HFFFFFF&\shad2\blur3\t(27,736,\blur0.2)\t(3072,3947,\blur3)\pos(546,267)}Hồi kết
+Dialogue: 0,0:02:20.49,0:02:21.90,Default,HIRO,0,0,0,,Hắn nhanh thật đấy.
+Dialogue: 0,0:02:21.90,0:02:24.68,Default,ELMA,0,0,0,,Đúng là tàu của bậc Bá tước có khác.
+Dialogue: 0,0:02:24.68,0:02:25.38,Default,HIRO,0,0,0,,Mimi.
+Dialogue: 0,0:02:25.63,0:02:28.26,Default,HIRO,0,0,0,,Để mắt tới động cơ tốc độ ánh sáng của hắn.
+Dialogue: 0,0:02:28.26,0:02:31.22,Default,HIRO,0,0,0,,Báo cho anh ngay lập tức nếu em phát hiện\Nbất kỳ biến động năng lượng nào.
+Dialogue: 0,0:02:31.22,0:02:32.12,Default,MIMI,0,0,0,,Vâng ạ.
+Dialogue: 0,0:02:32.76,0:02:35.42,Default,HIRO,0,0,0,,Mei, giờ Balthazar sẽ làm gì?
+Dialogue: 0,0:02:35.42,0:02:39.32,Default,MEI,0,0,0,,Hắn đã cho hải tặc không gian tập kích,
+Dialogue: 0,0:02:39.62,0:02:42.60,Default,MEI,0,0,0,,điều chiến hạm Đế Quốc mở trận thủy chiến,
+Dialogue: 0,0:02:42.60,0:02:45.15,Default,MEI,0,0,0,,rồi dùng tàu riêng húc thẳng vào tàu của Bá tước.
+Dialogue: 0,0:02:45.15,0:02:48.68,Default,MEI,0,0,0,,Mọi mưu đồ của hắn đều bị Chủ nhân đập tan.
+Dialogue: 0,0:02:49.31,0:02:53.01,Default,ELMA,0,0,0,,Trong mắt hắn, cậu đúng là cái gai lớn trong mắt đấy.
+Dialogue: 0,0:02:53.01,0:02:56.13,Default,MEI,0,0,0,,Tôi e là hắn chẳng còn nhiều lực lượng để chiến đấu nữa.
+Dialogue: 0,0:02:56.13,0:03:01.74,Default,MEI,0,0,0,,Tôi cho rằng hắn sẽ rút về vùng ảnh hưởng\Ncủa mình để tập hợp lại lực lượng.
+Dialogue: 0,0:03:02.39,0:03:05.56,Default,MIMI,0,0,0,,Nghĩa là hắn vẫn còn cơ hội trốn thoát sao?
+Dialogue: 0,0:03:05.56,0:03:08.39,Default,ELMA,0,0,0,,Không muốn thừa nhận đâu, nhưng\NBalthazar biết rõ mình đang làm gì đấy.
+Dialogue: 0,0:03:08.39,0:03:12.21,Default,ELMA,0,0,0,,Nếu không có Hiro, hắn đã thành công từ lâu rồi.
+Dialogue: 0,0:03:12.53,0:03:17.38,Default,MEI,0,0,0,,Đúng vậy. Tôi tin hắn vẫn còn không ít\Nkẻ hậu thuẫn đứng phía sau.
+Dialogue: 0,0:03:18.19,0:03:22.93,Default,HIRO,0,0,0,,Nói cách khác, nếu không kết liễu hắn ngay bây giờ,\Nchúng ta sẽ phải đón nhận hiệp hai.
+Dialogue: 0,0:03:23.95,0:03:26.07,Default,HIRO,0,0,0,,Anh sẽ không để hắn thoát đâu.
+Dialogue: 0,0:03:29.63,0:03:30.80,Default,CHRIS,0,0,0,,Cảm ơn anh.
+Dialogue: 0,0:03:31.09,0:03:33.26,Default,MIMI,0,0,0,,Tàu địch vừa đổi hướng rồi ạ.
+Dialogue: 0,0:03:33.55,0:03:36.69,Default,MIMI,0,0,0,,Hắn đang lao thẳng vào vành đai tiểu hành tinh.
+Dialogue: 0,0:03:45.86,0:03:47.07,Default,HIRO,0,0,0,,Cũng khá đấy.
+Dialogue: 0,0:03:47.36,0:03:51.04,Default,ELMA,0,0,0,,Hắn còn dùng kiếm gạt được cả tia laser cơ mà.\NChừng này tất nhiên đâu làm khó được hắn.
+Dialogue: 0,0:03:51.95,0:03:53.77,Default,HIRO,0,0,0,,Vậy thì ta cũng chơi tới bến luôn!
+Dialogue: 0,0:03:53.77,0:03:55.55,Default,HIRO,0,0,0,,Chuyển sang chế độ chiến đấu.
+Dialogue: 0,0:03:56.41,0:03:58.58,Default,HIRO,0,0,0,,Kích hoạt thiết bị làm mát khẩn cấp.
+Dialogue: 0,0:03:58.58,0:04:00.38,Default,HIRO,0,0,0,,Đẩy công suất lò phản ứng lên tối đa.
+Dialogue: 0,0:04:00.38,0:04:01.72,Default,ELMA,0,0,0,,Rõ, thưa thuyền trưởng.
+Dialogue: 0,0:04:01.72,0:04:03.53,Default,ELMA,0,0,0,,Đã kích hoạt thiết bị làm mát khẩn cấp.
+Dialogue: 0,0:04:03.53,0:04:05.35,Default,ELMA,0,0,0,,Đã đẩy công suất lò phản ứng lên tối đa.
+Dialogue: 0,0:04:05.35,0:04:08.48,Default,HIRO,0,0,0,,Elma, hỗ trợ tôi. Tôi muốn chắc chắn tóm gọn hắn.
+Dialogue: 0,0:04:08.48,0:04:09.53,Default,ELMA,0,0,0,,Rõ.
+Dialogue: 0,0:04:10.98,0:04:13.28,Default,HIRO,0,0,0,,Chúng ta tiến vào vành đai tiểu hành tinh đây!
+Dialogue: 0,0:04:32.59,0:04:36.28,Default,MIMI,0,0,0,,Khiên năng lượng suy hao 0,03%.\NMọi thứ vẫn ổn định.
+Dialogue: 0,0:04:36.28,0:04:37.60,Default,HIRO,0,0,0,,Anh đạp hết ga đây!
+Dialogue: 0,0:04:37.60,0:04:40.25,Default,ELMA,0,0,0,,Cứ tự nhiên. Tôi cũng đang thấy\Nchưa đã đâu.
+Dialogue: 0,0:04:57.96,0:05:00.18,Default,MIMI,0,0,0,,Khoảng cách tới tàu địch: 1.500.
+Dialogue: 0,0:05:00.56,0:05:01.89,Default,MIMI,0,0,0,,1.400.
+Dialogue: 0,0:05:02.54,0:05:03.91,Default,MIMI,0,0,0,,1.300.
+Dialogue: 0,0:05:04.51,0:05:06.05,Default,MIMI,0,0,0,,1.200.
+Dialogue: 0,0:05:06.05,0:05:07.07,Default,CHRIS,0,0,0,,May quá.
+Dialogue: 0,0:05:08.99,0:05:10.73,Default,MIMI,0,0,0,,Chúng ta sắp ra khỏi vành đai tiểu hành tinh rồi!
+Dialogue: 0,0:05:17.42,0:05:18.63,Default,MEI,0,0,0,,Chủ nhân!
+Dialogue: 0,0:05:33.90,0:05:35.97,Default,HIRO,0,0,0,,Cuối cùng trùm cuối cũng chịu lộ diện rồi sao?
+Dialogue: 0,0:05:44.40,0:05:46.37,Default,ELMA,0,0,0,,Tàu của hắn là loại chuyên dụng cho chiến đấu nhỉ?
+Dialogue: 0,0:05:46.37,0:05:47.49,Default,HIRO,0,0,0,,Phải.
+Dialogue: 0,0:05:47.49,0:05:50.36,Default,HIRO,0,0,0,,Mimi, mở kênh liên lạc đi.
+Dialogue: 0,0:05:50.36,0:05:51.87,Default,MIMI,0,0,0,,V-Vâng ạ.
+Dialogue: 0,0:05:53.79,0:05:56.25,Default,HIRO,0,0,0,,Chào nhé, lâu rồi không gặp.
+Dialogue: 0,0:05:56.50,0:05:57.82,DefaultItalics,BALTHAZAR,0,0,0,,Đồ hạ tiện.
+Dialogue: 0,0:05:57.82,0:06:01.08,DefaultItalics,BALTHAZAR,0,0,0,,Làm ô uế trận quyết đấu thiêng liêng\Ncủa ta vẫn chưa đủ với ngươi sao?
+Dialogue: 0,0:06:01.08,0:06:02.83,DefaultItalics,BALTHAZAR,0,0,0,,Giờ ngươi còn mò tới lấy đầu ta ư?
+Dialogue: 0,0:06:02.83,0:06:04.55,Default,CHRIS,0,0,0,,Tại sao chú lại làm chuyện này?
+Dialogue: 0,0:06:04.88,0:06:07.34,DefaultItalics,BALTHAZAR,0,0,0,,Cha cháu quá yếu đuối.
+Dialogue: 0,0:06:07.34,0:06:10.51,DefaultItalics,BALTHAZAR,0,0,0,,Nhà Dalenwald sẽ chẳng có tương lai dưới tay ông ta.
+Dialogue: 0,0:06:10.70,0:06:13.31,Default,MIMI,0,0,0,,Nhưng mọi người là người một nhà mà!
+Dialogue: 0,0:06:13.52,0:06:15.30,DefaultItalics,BALTHAZAR,0,0,0,,Thì sao chứ?
+Dialogue: 0,0:06:15.30,0:06:19.14,DefaultItalics,BALTHAZAR,0,0,0,,Kẻ mạnh thống trị kẻ yếu vốn là lẽ đương nhiên.
+Dialogue: 0,0:06:21.11,0:06:24.84,Default,HIRO,0,0,0,,Phải, ông nói đúng. Vậy nên ông sẽ bỏ mạng tại đây.
+Dialogue: 0,0:06:24.84,0:06:27.25,Default,HIRO,0,0,0,,Tôi sẽ trả thù cho cha mẹ của Chris.
+Dialogue: 0,0:06:27.25,0:06:28.56,Default,CHRIS,0,0,0,,Hiro-sama...
+Dialogue: 0,0:06:28.82,0:06:30.03,DefaultItalics,BALTHAZAR,0,0,0,,Đồ hạ tiện!
+Dialogue: 0,0:06:30.28,0:06:31.63,Default,CHRIS,0,0,0,,Hãy giết ông ta đi.
+Dialogue: 0,0:06:31.63,0:06:35.62,Default,CHRIS,0,0,0,,Em sẽ không tha thứ cho bất kỳ ai làm hại\Nnhà Dalenwald, kể cả là chú ruột của mình.
+Dialogue: 0,0:06:35.62,0:06:36.88,Default,HIRO,0,0,0,,Rõ!
+Dialogue: 0,0:06:50.98,0:06:52.70,Default,HIRO,0,0,0,,Khiên của hắn cứng phết.
+Dialogue: 0,0:06:52.70,0:06:54.84,Default,ELMA,0,0,0,,Dù là tàu của quý tộc thì với kích cỡ đó,
+Dialogue: 0,0:06:54.84,0:06:58.31,Default,ELMA,0,0,0,,cũng không đời nào chặn nổi pháo chính\Ncủa Krishna mới phải chứ.
+Dialogue: 0,0:06:58.31,0:07:00.44,Default,ELMA,0,0,0,,Mimi, kết quả phân tích thế nào?
+Dialogue: 0,0:07:00.73,0:07:04.64,Default,MIMI,0,0,0,,Công suất lò phản ứng của tàu hắn\Nbằng 60% của Krishna ạ.
+Dialogue: 0,0:07:04.90,0:07:07.60,Default,ELMA,0,0,0,,Đùa nhau đấy à? Bất công quá mức rồi đấy.
+Dialogue: 0,0:07:08.83,0:07:10.58,Default,HIRO,0,0,0,,Để thử xem hắn xoay xở thế nào.
+Dialogue: 0,0:07:29.45,0:07:31.13,Default,HIRO,0,0,0,,Ra là hắn dùng chiêu đó.
+Dialogue: 0,0:07:31.36,0:07:32.80,Default,ELMA,0,0,0,,Cậu phát hiện ra gì rồi à?
+Dialogue: 0,0:07:32.80,0:07:34.08,Default,HIRO,0,0,0,,Giống hệt cách hắn dùng kiếm.
+Dialogue: 0,0:07:34.08,0:07:39.06,Default,HIRO,0,0,0,,Hắn làm chệch hướng hỏa lực của ta bằng cách\Ntăng vọt công suất khiên ngay khoảnh khắc va chạm.
+Dialogue: 0,0:07:58.02,0:08:00.79,Default,MIMI,0,0,0,,Khiên năng lượng suy hao 10%.
+Dialogue: 0,0:08:01.08,0:08:02.74,Default,MIMI,0,0,0,,Nhưng hắn chỉ vừa đủ sượt qua thôi ạ.
+Dialogue: 0,0:08:02.74,0:08:08.61,Default,HIRO,0,0,0,,Hắn mạnh thật, nhưng ta không được phép thua!
+Dialogue: 0,0:08:17.18,0:08:18.79,Default,BALTHAZAR,0,0,0,,Ngươi đừng hòng chạy thoát!
+Dialogue: 0,0:08:22.39,0:08:23.86,Default,ELMA,0,0,0,,Hiro.
+Dialogue: 0,0:08:23.86,0:08:27.69,Default,HIRO,0,0,0,,Đừng lo. Tôi đã nhìn thấu hết đường đi nước bước của hắn rồi.
+Dialogue: 0,0:08:32.54,0:08:33.70,Default,HIRO,0,0,0,,Ngay bây giờ!
+Dialogue: 0,0:08:36.96,0:08:38.28,Default,BALTHAZAR,0,0,0,,Ngươi đừng hòng trốn!
+Dialogue: 0,0:08:48.69,0:08:50.12,Default,BALTHAZAR,0,0,0,,Chết đi!
+Dialogue: 0,0:09:07.33,0:09:09.42,Default,BALTHAZAR,0,0,0,,Tên khốn đó biến đi đâu rồi?
+Dialogue: 0,0:09:16.23,0:09:17.38,Default,HIRO,0,0,0,,Chậm quá đấy.
+Dialogue: 0,0:09:22.82,0:09:25.71,Default,BALTHAZAR,0,0,0,,Không thể nào! Ta không thể thua được!
+Dialogue: 0,0:09:39.94,0:09:41.14,Default,HIRO,0,0,0,,Làm tốt lắm, mọi người.
+Dialogue: 0,0:09:41.14,0:09:42.36,Default,MIMI,0,0,0,,Vâng ạ.
+Dialogue: 0,0:09:42.36,0:09:43.99,Default,ELMA,0,0,0,,Làm tốt lắm.
+Dialogue: 0,0:09:43.99,0:09:45.60,Default,MEI,0,0,0,,Mọi người đã vất vả rồi.
+Dialogue: 0,0:09:45.64,0:09:49.06,Signs,TITLE,0,0,0,,{\fad(901,1)\fs12\fscx88\an7\bord1.5\fnSegoe UI\c&HF6FAFE&\3c&HA46B01&\frz14.71\4c&H1FEEFA&\shad1.5\pos(462,274)}Chuyển Sinh Thành {\c&H00ECF6&\3c&H0D0812&}Lính Đánh Thuê Không Gian:\N{\c&HFEFDFB&\3c&HAFA7A8&}Thức Tỉnh Lái {\c&HFFFDFB&\3c&HC77F00&}Chiến Hạm Mạnh Nhất!
+Dialogue: 0,0:09:49.06,0:09:53.98,Signs,TITLE,0,0,0,,{\fs12\fscx88\an7\bord1.5\fnSegoe UI\c&HF6FAFE&\3c&HA46B01&\frz14.71\4c&H1FEEFA&\shad1.5\pos(452,270)}Chuyển Sinh Thành {\c&H00ECF6&\3c&H0D0812&}Lính Đánh Thuê Không Gian:\N{\c&HFEFDFB&\3c&HAFA7A8&}Thức Tỉnh Lái {\c&HFFFDFB&\3c&HC77F00&}Chiến Hạm Mạnh Nhất!
+Dialogue: 0,0:10:23.42,0:10:25.81,Default,HIRO,0,0,0,,Sau cái chết của Friedrich,
+Dialogue: 0,0:10:26.22,0:10:31.96,Default,HIRO,0,0,0,,Bá tước Dalenwald đã chính thức chỉ định cháu gái\NChristina làm người thừa kế hợp pháp...
+Dialogue: 0,0:10:32.87,0:10:35.41,Default,HIRO,0,0,0,,còn Balthazar thì được công bố là qua đời vì bạo bệnh.
+Dialogue: 0,0:10:36.19,0:10:38.84,Default,HIRO,0,0,0,,Nghe cũng là một cách dàn xếp ổn thỏa đấy.
+Dialogue: 0,0:10:44.96,0:10:47.08,Default,HIRO,0,0,0,,Anh bất ngờ vì em lẻn ra ngoài được đấy.
+Dialogue: 0,0:11:00.35,0:11:02.92,Default,CHRIS,0,0,0,,Ông nội bảo em mang thứ này đến cho anh.
+Dialogue: 0,0:11:03.24,0:11:06.88,Default,HIRO,0,0,0,,Song kiếm của Balthazar sao? Nhưng tại sao?
+Dialogue: 0,0:11:07.13,0:11:09.90,Default,CHRIS,0,0,0,,Kiếm là biểu tượng cho niềm kiêu hãnh của quý tộc.
+Dialogue: 0,0:11:09.90,0:11:13.43,Default,CHRIS,0,0,0,,Theo lệ, người thắng trong trận quyết đấu\Nsẽ lấy kiếm của kẻ bại trận
+Dialogue: 0,0:11:13.43,0:11:16.23,Default,CHRIS,0,0,0,,để gia tăng danh tiếng của mình, nhưng...
+Dialogue: 0,0:11:16.23,0:11:18.57,Default,HIRO,0,0,0,,Là anh đã giết ông ta.
+Dialogue: 0,0:11:18.57,0:11:21.19,Default,HIRO,0,0,0,,Dù sao thì anh cũng chẳng thích tranh công của Bá tước đâu.
+Dialogue: 0,0:11:21.95,0:11:23.89,Default,CHRIS,0,0,0,,Cứ coi chúng là món quà cảm ơn đi anh.
+Dialogue: 0,0:11:23.89,0:11:27.15,Default,CHRIS,0,0,0,,Ông nội đã dành cho anh rất nhiều lời khen ngợi đấy.
+Dialogue: 0,0:11:27.36,0:11:30.86,Default,HIRO,0,0,0,,Thật sao? Nếu vậy thì anh xin nhận.
+Dialogue: 0,0:11:33.78,0:11:35.29,Default,CHRIS,0,0,0,,Hãy bước lên trước, thưa Ngài Hiệp Sĩ.
+Dialogue: 0,0:11:35.29,0:11:36.35,Default,HIRO,0,0,0,,Được thôi.
+Dialogue: 0,0:11:43.40,0:11:48.77,Default,CHRIS,0,0,0,,Ngươi, Hiro, có thề sẽ phụng sự ta\Ntrọn đời với tư cách hiệp sĩ của ta không?
+Dialogue: 0,0:11:50.38,0:11:54.72,Default,HIRO,0,0,0,,Không. Nhiệm vụ hiệp sĩ của anh kết thúc tại đây,\Nthưa công chúa Christina.
+Dialogue: 0,0:11:56.46,0:11:58.34,Default,HIRO,0,0,0,,Câu chuyện cổ tích đã khép lại rồi.
+Dialogue: 0,0:12:07.48,0:12:11.82,Default,CHRIS,0,0,0,,Nhưng em yêu anh, Hiro-sama.
+Dialogue: 0,0:12:13.07,0:12:18.01,Default,HIRO,0,0,0,,Anh rất trân trọng, nhưng anh không thể\Nđáp lại tình cảm của em.
+Dialogue: 0,0:12:27.03,0:12:29.93,Default,CHRIS,0,0,0,,Kể cả khi em từ bỏ tước vị quý tộc sao?
+Dialogue: 0,0:12:30.20,0:12:31.19,Default,HIRO,0,0,0,,Đừng làm vậy.
+Dialogue: 0,0:12:31.69,0:12:35.58,Default,HIRO,0,0,0,,Giờ em là người thừa kế hợp pháp của nhà Dalenwald.
+Dialogue: 0,0:12:35.58,0:12:38.14,Default,HIRO,0,0,0,,Ngoài em ra, còn ai kế thừa di nguyện của cha mẹ em nữa?
+Dialogue: 0,0:12:41.38,0:12:46.25,Default,HIRO,0,0,0,,Hơn hết, nếu anh mang em theo,\Nanh sẽ trở thành kẻ thù của Bá tước Dalenwald.
+Dialogue: 0,0:12:46.67,0:12:49.95,Default,HIRO,0,0,0,,Và anh không muốn đẩy những người khác vào nguy hiểm vô ích.
+Dialogue: 0,0:12:54.07,0:12:55.11,Default,CHRIS,0,0,0,,Em hiểu rồi.
+Dialogue: 0,0:13:02.35,0:13:04.40,Default,HIRO,0,0,0,,Anh xin lỗi, Chris.
+Dialogue: 0,0:13:19.40,0:13:22.54,Default,HIRO,0,0,0,,Thà đánh với một trăm tên hải tặc không gian\Ncòn hơn phải trải qua chuyện đó thêm lần nữa.
+Dialogue: 0,0:13:31.39,0:13:32.66,Default,HIRO,0,0,0,,Anh ra ngay đây.
+Dialogue: 0,0:13:35.99,0:13:36.91,Default,HIRO,0,0,0,,Có chuyện gì thế?
+Dialogue: 0,0:13:46.15,0:13:47.92,Default,HIRO,0,0,0,,Em sao vậy, Mimi?
+Dialogue: 0,0:13:53.77,0:13:55.68,Default,HIRO,0,0,0,,Nói thật đi, có chuyện gì thế?
+Dialogue: 0,0:14:06.32,0:14:08.52,Default,MIMI,0,0,0,,Em xin lỗi vì đã làm phiền anh.
+Dialogue: 0,0:14:08.79,0:14:10.51,Default,HIRO,0,0,0,,Em đã sẵn sàng nói chưa?
+Dialogue: 0,0:14:10.51,0:14:11.50,Default,MIMI,0,0,0,,Vâng ạ.
+Dialogue: 0,0:14:12.24,0:14:15.56,Default,MIMI,0,0,0,,Lúc nãy Chris có ghé qua rồi rời đi.
+Dialogue: 0,0:14:15.56,0:14:20.89,Default,MIMI,0,0,0,,Chị Mei đã kể cho em nghe chuyện xảy ra,\Nvà em lại cảm thấy vui.
+Dialogue: 0,0:14:23.16,0:14:28.80,Default,MIMI,0,0,0,,Khi nghe tin anh chọn ở lại cùng bọn em\Nthay vì đi theo Chris...
+Dialogue: 0,0:14:28.80,0:14:30.38,Default,MIMI,0,0,0,,Em đã thấy rất vui.
+Dialogue: 0,0:14:30.97,0:14:34.46,Default,MIMI,0,0,0,,Em đúng là một đứa con gái xấu xa.
+Dialogue: 0,0:14:36.77,0:14:38.75,Default,HIRO,0,0,0,,Được rồi. Không sao đâu, không sao đâu.
+Dialogue: 0,0:14:46.12,0:14:50.07,DefaultItalics,HIRO/ID,0,0,0,,Hình như mình cảm thấy thư thái nhất\Nkhi làm thế này cùng Mimi.
+Dialogue: 0,0:15:13.34,0:15:14.54,Default,ELMA,0,0,0,,Mimi đâu rồi?
+Dialogue: 0,0:15:14.81,0:15:16.08,Default,HIRO,0,0,0,,Ngủ rồi.
+Dialogue: 0,0:15:16.08,0:15:17.02,Default,ELMA,0,0,0,,Một mình à?
+Dialogue: 0,0:15:18.04,0:15:19.47,Default,HIRO,0,0,0,,Ừ, đương nhiên rồi.
+Dialogue: 0,0:15:21.91,0:15:24.31,Default,HIRO,0,0,0,,Cô trông lại bình thường như mọi khi rồi đấy.
+Dialogue: 0,0:15:24.31,0:15:25.82,Default,ELMA,0,0,0,,Chắc vậy.
+Dialogue: 0,0:15:26.76,0:15:27.78,Default,ELMA,0,0,0,,Làm một lon không?
+Dialogue: 0,0:15:28.05,0:15:29.23,Default,HIRO,0,0,0,,Nếu cô không ngại uống Dr. Peppy.
+Dialogue: 0,0:15:29.58,0:15:31.64,Default,ELMA,0,0,0,,Cạn ly vì nhiệm vụ thành công.
+Dialogue: 0,0:15:31.64,0:15:33.19,Default,HIRO,0,0,0,,Cạn ly vì mọi người đều bình an.
+Dialogue: 0,0:15:41.37,0:15:42.95,Default,ELMA,0,0,0,,Sau vụ này cậu có dự định gì chưa?
+Dialogue: 0,0:15:42.95,0:15:46.00,Default,HIRO,0,0,0,,Chắc bọn tôi sẽ nhận được thù lao xứng đáng thôi.
+Dialogue: 0,0:15:46.00,0:15:47.68,Default,HIRO,0,0,0,,Như tôi đã nói trước đây ấy...
+Dialogue: 0,0:15:49.67,0:15:51.25,Default,MEI,0,0,0,,Thưa Chủ nhân,
+Dialogue: 0,0:15:51.25,0:15:55.88,Default,MEI,0,0,0,,có tin nhắn từ Bá tước Dalenwald\Nmuốn hẹn gặp ngài vào lúc khác ạ.
+Dialogue: 0,0:15:55.88,0:15:56.86,Default,HIRO,0,0,0,,Hả?
+Dialogue: 0,0:15:57.15,0:16:00.00,Default,ELMA,0,0,0,,Cậu là tên khốn đã làm cô cháu gái bé bỏng của ông ấy khóc đấy.
+Dialogue: 0,0:16:00.00,0:16:02.31,Default,ELMA,0,0,0,,Tôi cá là ông ấy đang nóng lòng muốn\Ncho cậu một trận nhớ đời lắm rồi.
+Dialogue: 0,0:16:21.20,0:16:22.84,DefaultItalics,HIRO/ID,0,0,0,,Con bé trông có vẻ vui vẻ hẳn lên rồi.
+Dialogue: 0,0:16:23.97,0:16:26.47,Default,COUNT DALENWALD,0,0,0,,Ta nghĩ mình nên bày tỏ lòng biết ơn thêm lần nữa.
+Dialogue: 0,0:16:27.21,0:16:31.52,Default,COUNT DALENWALD,0,0,0,,Ta xin chân thành cảm tạ cậu vì đã cứu Christina.
+Dialogue: 0,0:16:32.50,0:16:33.70,Default,ELMA,0,0,0,,Chà chà.
+Dialogue: 0,0:16:33.70,0:16:36.21,Default,HIRO,0,0,0,,Ngài không cần khách sáo đâu. Tôi chỉ làm tròn công việc thôi.
+Dialogue: 0,0:16:37.03,0:16:40.25,Default,COUNT DALENWALD,0,0,0,,Theo ta nhớ, cậu không màng đến địa vị hay danh vọng,
+Dialogue: 0,0:16:40.25,0:16:42.68,Default,COUNT DALENWALD,0,0,0,,vậy hãy bàn về phần thưởng thiết thực đi.
+Dialogue: 0,0:16:45.10,0:16:49.23,Default,COUNT DALENWALD,0,0,0,,Ta có cộng thêm chút tiền thưởng. Cầm lấy đi.
+Dialogue: 0,0:16:52.61,0:16:55.07,Default,ELMA,0,0,0,,Trời ơi, hào phóng thật đấy!
+Dialogue: 0,0:16:55.78,0:16:57.43,Default,HIRO,0,0,0,,Xin đa tạ ngài.
+Dialogue: 0,0:16:57.43,0:17:01.04,Default,HIRO,0,0,0,,Tôi đang tính mua một con tàu mẹ,\Nnên khoản này sẽ giúp ích rất nhiều.
+Dialogue: 0,0:17:01.29,0:17:02.91,Default,CHRIS,0,0,0,,Tàu mẹ sao ạ?
+Dialogue: 0,0:17:03.12,0:17:05.12,Default,HIRO,0,0,0,,Để hốt bạc chứ sao.
+Dialogue: 0,0:17:05.12,0:17:07.12,Default,HIRO,0,0,0,,À không, ý tôi là để gây dựng nguồn vốn, thưa tiểu thư.
+Dialogue: 0,0:17:07.58,0:17:09.85,Default,CHRIS,0,0,0,,Sao anh lại nói chuyện khách sáo thế?
+Dialogue: 0,0:17:10.37,0:17:12.75,Default,COUNT DALENWALD,0,0,0,,Cậu sắp đến Hệ Sao Vlad phải không?
+Dialogue: 0,0:17:13.12,0:17:14.80,Default,COUNT DALENWALD,0,0,0,,Cầm thứ này theo đi.
+Dialogue: 0,0:17:14.80,0:17:17.12,Default,COUNT DALENWALD,0,0,0,,Hệ sao đó nằm trong lãnh địa của ta.
+Dialogue: 0,0:17:17.12,0:17:20.25,Default,COUNT DALENWALD,0,0,0,,Cứ trình nó ra, cậu sẽ được tạo điều kiện phần nào.
+Dialogue: 0,0:17:21.49,0:17:25.18,Default,ELMA,0,0,0,,Tuyệt quá. Giờ bọn tôi có cả nhà Dalenwald chống lưng rồi.
+Dialogue: 0,0:17:25.18,0:17:27.23,Default,HIRO,0,0,0,,Thế này thì khách sáo quá mức rồi.
+Dialogue: 0,0:17:31.37,0:17:33.34,Default,COUNT DALENWALD,0,0,0,,Cậu không cần phải lo ngại đâu.
+Dialogue: 0,0:17:33.34,0:17:35.85,Default,COUNT DALENWALD,0,0,0,,Ta sẽ không trói buộc hành động của cậu.
+Dialogue: 0,0:17:35.85,0:17:37.57,Default,HIRO,0,0,0,,Ngài cũng cứng đầu thật đấy.
+Dialogue: 0,0:17:37.57,0:17:41.94,Default,COUNT DALENWALD,0,0,0,,Không thế thì ta làm sao dẫn dắt\Nđược nhà Dalenwald chứ.
+Dialogue: 0,0:17:42.93,0:17:45.04,Default,COUNT DALENWALD,0,0,0,,Chuyện của chúng ta đến đây là kết thúc.
+Dialogue: 0,0:17:46.39,0:17:47.42,Default,COUNT DALENWALD,0,0,0,,Tạm biệt.
+Dialogue: 0,0:17:52.92,0:17:55.39,Default,COUNT DALENWALD,0,0,0,,Ta với cô đã từng gặp nhau chưa nhỉ?
+Dialogue: 0,0:17:55.39,0:17:57.78,Default,MIMI,0,0,0,,Ch-Cháu sao ạ? Kh-Không có đâu.
+Dialogue: 0,0:17:57.78,0:18:00.35,Default,MIMI,0,0,0,,Ý cháu là, không phải đâu ạ, thưa ngài.
+Dialogue: 0,0:18:00.35,0:18:04.13,Default,COUNT DALENWALD,0,0,0,,Ra vậy. Thứ lỗi cho ta vì đột ngột hỏi như thế.
+Dialogue: 0,0:18:07.00,0:18:08.78,Default,CHRIS,0,0,0,,Xin phép cáo từ hai vị.
+Dialogue: 0,0:18:12.91,0:18:15.15,Default,HIRO,0,0,0,,Này, ờm, Chris...
+Dialogue: 0,0:18:16.34,0:18:17.61,Default,CHRIS,0,0,0,,Có chuyện gì sao anh?
+Dialogue: 0,0:18:17.61,0:18:19.83,Default,HIRO,0,0,0,,Sao trông em có vẻ vui thế?
+Dialogue: 0,0:18:19.83,0:18:22.04,Default,CHRIS,0,0,0,,Chị Mei đã nói với em một chuyện.
+Dialogue: 0,0:18:22.75,0:18:24.10,Default,HIRO,0,0,0,,Thật sao?
+Dialogue: 0,0:18:25.41,0:18:27.32,Default,HIRO,0,0,0,,Cô đã nói gì với Chris thế?
+Dialogue: 0,0:18:27.59,0:18:30.28,Default,MEI,0,0,0,,Không có gì quan trọng lắm đâu ạ.
+Dialogue: 0,0:18:30.83,0:18:34.00,Flashback,MEI,0,0,0,,Xin tiểu thư Chris đừng đau buồn.
+Dialogue: 0,0:18:34.36,0:18:35.37,Flashback,CHRIS,0,0,0,,Hả?
+Dialogue: 0,0:18:36.45,0:18:40.27,Flashback,MEI,0,0,0,,Nếu tiểu thư chăm chỉ học hành,\Ntrưởng thành cả về tâm trí lẫn thể chất,
+Dialogue: 0,0:18:40.27,0:18:43.84,Flashback,MEI,0,0,0,,và nắm giữ quyền lực tối cao với tư cách\Ngia chủ nhà Dalenwald,
+Dialogue: 0,0:18:44.34,0:18:47.30,Flashback,MEI,0,0,0,,thì tiểu thư vẫn có thể biến Chủ nhân của tôi thành của riêng mình.
+Dialogue: 0,0:18:48.38,0:18:51.04,Default,MEI,0,0,0,,Tôi chỉ đưa ra chút lời khuyên thôi ạ.
+Dialogue: 0,0:18:51.70,0:18:54.48,Default,HIRO,0,0,0,,Thế mà là khuyên nhủ à! Cô chẳng khác nào\Nác quỷ đang thì thầm bên tai con bé cả!
+Dialogue: 0,0:18:54.97,0:19:03.11,Default,ELMA,0,0,0,,Trí tuệ Máy của Đế Quốc đúng là mê mẩn\Nnhững cái kết có hậu nơi tình yêu chiến thắng tất cả.
+Dialogue: 0,0:19:03.28,0:19:06.57,Default,MEI,0,0,0,,Đúng vậy. Tình yêu sẽ cứu rỗi cả thiên hà.
+Dialogue: 0,0:19:06.57,0:19:10.04,Default,MIMI,0,0,0,,Ờm, em không hiểu rõ lắm,
+Dialogue: 0,0:19:10.04,0:19:13.75,Default,MIMI,0,0,0,,nhưng em rất mừng vì Chris đã cười trở lại.
+Dialogue: 0,0:19:17.92,0:19:20.37,Default,CHRIS,0,0,0,,Sao anh không ở lại thêm chút nữa?
+Dialogue: 0,0:19:20.37,0:19:23.10,Default,HIRO,0,0,0,,Anh cũng muốn lắm, nhưng anh vẫn còn\Nphải kiếm thật nhiều tiền.
+Dialogue: 0,0:19:23.33,0:19:27.18,Default,CHRIS,0,0,0,,Tiền thưởng vẫn chưa đủ sao anh?\NEm có thể nói lại với ông nội.
+Dialogue: 0,0:19:27.42,0:19:31.90,Default,HIRO,0,0,0,,Thôi khỏi. Anh muốn bọn anh tự kiếm lấy.
+Dialogue: 0,0:19:32.22,0:19:34.85,Default,CHRIS,0,0,0,,Em có thể hỏi lý do được không?
+Dialogue: 0,0:19:35.12,0:19:36.69,Default,HIRO,0,0,0,,Cũng chẳng có gì to tát đâu.
+Dialogue: 0,0:19:37.81,0:19:41.84,Default,HIRO,0,0,0,,Anh chỉ muốn mua một ngôi nhà riêng\Ncó sân vườn trên một hành tinh nào đó thôi.
+Dialogue: 0,0:19:43.01,0:19:44.87,Default,CHRIS,0,0,0,,Đó là một mục tiêu thật đẹp.
+Dialogue: 0,0:19:45.27,0:19:47.07,Default,HIRO,0,0,0,,Thôi thì, tạm biệt em nhé.
+Dialogue: 0,0:19:47.38,0:19:49.53,Default,CHRIS,0,0,0,,Chỉ là hẹn gặp lại lần sau thôi anh.
+Dialogue: 0,0:19:50.94,0:19:55.70,Default,CHRIS,0,0,0,,Hãy hứa với em là anh sẽ quay lại thăm em nhé, hiệp sĩ của em.
+Dialogue: 0,0:19:57.26,0:19:58.67,Default,HIRO,0,0,0,,Anh sẽ cố gắng hết sức.
+Dialogue: 0,0:20:00.46,0:20:02.54,Default,HIRO,0,0,0,,Khởi động lò phản ứng chính.
+Dialogue: 0,0:20:03.13,0:20:05.09,Default,ELMA,0,0,0,,Toàn bộ cảm biến hoạt động bình thường.
+Dialogue: 0,0:20:05.09,0:20:07.38,Default,MIMI,0,0,0,,Đã nhận được lệnh cho phép xuất phát ạ.
+Dialogue: 0,0:20:08.26,0:20:09.67,Default,HIRO,0,0,0,,Cho tàu rời bến đi.
+Dialogue: 0,0:20:09.67,0:20:10.83,Default,ELMA,0,0,0,,Rõ, thưa thuyền trưởng.
+Dialogue: 0,0:20:13.21,0:20:15.04,DefaultItalics,CHRIS/ID,0,0,0,,Anh ấy giống như một chú chim vậy.
+Dialogue: 0,0:20:15.98,0:20:19.78,DefaultItalics,CHRIS/ID,0,0,0,,Tự do sải cánh trên bầu trời rộng lớn của dải ngân hà này.
+Dialogue: 0,0:20:21.12,0:20:26.36,DefaultItalics,CHRIS/ID,0,0,0,,Em thậm chí còn chẳng thể trở thành chiếc lồng giam giữ anh lại.
+Dialogue: 0,0:20:27.54,0:20:32.88,DefaultItalics,CHRIS/ID,0,0,0,,Nhưng một ngày nào đó, ít nhất em sẽ trở thành\Nnơi trú ẩn để anh dừng chân nghỉ cánh.
+Dialogue: 0,0:20:33.72,0:20:37.37,DefaultItalics,CHRIS/ID,0,0,0,,Mượn lời của chị Mei...
+Dialogue: 0,0:20:38.63,0:20:42.61,Default,CHRIS,0,0,0,,Không gì có thể ngăn cản được một cô gái đang yêu!
+Dialogue: 0,0:20:44.61,0:20:49.26,Default,MIMI,0,0,0,,Hiro-sama, có tin nhắn video từ\NHạm đội Không Gian Đế Quốc ạ.
+Dialogue: 0,0:20:49.52,0:20:51.05,Default,HIRO,0,0,0,,Hạm đội Không Gian Đế Quốc á?
+Dialogue: 0,0:20:51.05,0:20:52.13,Default,MIMI,0,0,0,,Vâng ạ.
+Dialogue: 0,0:20:53.97,0:20:55.88,Default,HIRO,0,0,0,,Được rồi. Mở lên đi.
+Dialogue: 0,0:20:55.88,0:20:57.75,Default,MIMI,0,0,0,,Em sẽ chiếu lên màn hình chính ạ.
+Dialogue: 0,0:20:59.11,0:21:00.40,DefaultItalics,SERENA,0,0,0,,Chào ngày mới.
+Dialogue: 0,0:21:00.40,0:21:01.36,Default,HIRO,0,0,0,,Cái gì cơ?!
+Dialogue: 0,0:21:01.87,0:21:05.71,DefaultItalics,SERENA,0,0,0,,Cảm ơn anh đã dùng bữa tối cùng tôi hôm nọ.
+Dialogue: 0,0:21:07.12,0:21:12.52,DefaultItalics,SERENA,0,0,0,,Đơn vị săn hải tặc của chúng tôi luôn\Ntìm kiếm những phi công tài năng, và—
+Dialogue: 0,0:21:10.15,0:21:11.33,DefaultTop,HIRO,0,0,0,,Tắt đi.
+Dialogue: 0,0:21:13.09,0:21:17.84,Default,ELMA,0,0,0,,Cô ta cố tình giấu danh tính người gửi luôn kìa.
+Dialogue: 0,0:21:17.84,0:21:20.25,Default,MEI,0,0,0,,Sau này chúng ta nên kiểm tra kỹ\Ntin nhắn hơn nữa ạ.
+Dialogue: 0,0:21:23.88,0:21:27.38,Default,SERENA,0,0,0,,Anh không thoát khỏi tay tôi đâu, Thuyền trưởng Hiro.
+Dialogue: 0,0:22:20.99,0:22:23.92,Default,HIRO,0,0,0,,Nào, xốc lại tinh thần rồi bàn\Nchuyện mua tàu mẹ thôi.
+Dialogue: 0,0:22:25.66,0:22:28.39,Default,HIRO,0,0,0,,Ứng cử viên thứ nhất: Nighthawk.
+Dialogue: 0,0:22:28.39,0:22:32.55,Default,HIRO,0,0,0,,Là tàu mẹ thiên về tốc độ, nó nhanh hơn\Nhẳn bất kỳ con tàu nào cùng phân khúc.
+Dialogue: 0,0:22:32.55,0:22:35.55,Default,HIRO,0,0,0,,Tuy nhiên phòng thủ và sức chứa lại kém hơn.
+Dialogue: 0,0:22:36.08,0:22:38.81,Default,HIRO,0,0,0,,Ứng cử viên thứ hai: Skithblathnir.
+Dialogue: 0,0:22:38.81,0:22:41.48,Default,HIRO,0,0,0,,Điểm mạnh của nó là phòng thủ, sức chứa cũng rất lớn,
+Dialogue: 0,0:22:41.48,0:22:43.57,Default,HIRO,0,0,0,,nhưng lại phải đánh đổi bằng tốc độ.
+Dialogue: 0,0:22:44.04,0:22:46.59,Default,ELMA,0,0,0,,Tôi bỏ phiếu cho Nighthawk.
+Dialogue: 0,0:22:46.59,0:22:48.50,Default,ELMA,0,0,0,,Tốc độ là rất quan trọng.
+Dialogue: 0,0:22:48.91,0:22:51.69,Default,MEI,0,0,0,,Tôi đề xuất chiếc Skithblathnir.
+Dialogue: 0,0:22:52.03,0:22:57.35,Default,MEI,0,0,0,,Tôi tin lý do chính khiến Chủ nhân muốn mua\Ntàu mẹ là để tăng sức chứa hàng hóa.
+Dialogue: 0,0:22:57.59,0:23:02.31,Default,MEI,0,0,0,,Ngài có thể chiến đấu bằng Krishna,\Nrồi dùng Skithblathnir để thu gom chiến lợi phẩm.
+Dialogue: 0,0:23:02.56,0:23:07.57,Default,HIRO,0,0,0,,Ra vậy. Dù chọn con tàu nào đi nữa,\Nchúng ta vẫn cần kiếm thêm rất nhiều tiền.
+Dialogue: 0,0:23:10.05,0:23:12.62,Default,MIMI,0,0,0,,Có một con tàu không rõ danh tính đang quét chúng ta ạ.
+Dialogue: 0,0:23:13.31,0:23:18.57,DefaultItalics,PIRATE A,0,0,0,,Này ông anh. Đang ngủ gật ngoài này à?
+Dialogue: 0,0:23:18.57,0:23:19.54,Default,ELMA,0,0,0,,Hải tặc không gian kìa.
+Dialogue: 0,0:23:19.54,0:23:20.74,Default,MEI,0,0,0,,Là hải tặc không gian.
+Dialogue: 0,0:23:20.74,0:23:22.47,Default,MIMI,0,0,0,,Hải tặc không gian ạ.
+Dialogue: 0,0:23:22.47,0:23:26.16,Default,HIRO,0,0,0,,Nhìn kìa, quỹ mua tàu mẹ tự tìm đến\Ntận cửa chúng ta luôn rồi.
+Dialogue: 0,0:23:26.39,0:23:28.01,Default,HIRO,0,0,0,,Chuyển sang chế độ chiến đấu!
+Dialogue: 0,0:23:28.01,0:23:29.43,Default,ALL,0,0,0,,Rõ, thưa thuyền trưởng!
+Dialogue: 0,0:23:30.63,0:23:33.09,Default,HIRO,0,0,0,,Đi kiếm tiền thôi nào!
+

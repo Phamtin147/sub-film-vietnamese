@@ -1,0 +1,291 @@
+﻿[Script Info]
+Title: Vietnamese Fansub (VietSub by Amtia(NOFACE))
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: main,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: top,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: italics,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: italicstop,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: flashback,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashback italics,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashbacktop,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: flashbackitalicstop,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: overlap,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: overlaptop,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: overlap italics,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.53,0:00:08.90,top,SIGN,0,0,0,,MỘT NĂM NỌ, THÁNG 12
+Dialogue: 0,0:00:44.60,0:00:45.94,main,KOUKO,0,0,0,,Cậu lì đòn thật đấy.
+Dialogue: 0,0:00:46.24,0:00:48.08,main,FUUTA,0,0,0,,Im đi.
+Dialogue: 0,0:00:54.61,0:00:56.23,main,FUUTA,0,0,0,,Không phải lúc này.
+Dialogue: 0,0:00:56.23,0:00:57.62,main,RUNE,0,0,0,,Chủ nhân...
+Dialogue: 0,0:00:59.02,0:01:01.08,main,KOUKO,0,0,0,,Nghe máy đi. Tôi chờ.
+Dialogue: 0,0:01:01.08,0:01:03.83,top,SIGN,0,0,0,,BỐ
+Dialogue: 0,0:01:07.62,0:01:08.46,main,FUUTA,0,0,0,,Alo?
+Dialogue: 0,0:01:10.68,0:01:11.68,main,FUUTA,0,0,0,,Gì cơ?
+Dialogue: 0,0:01:16.01,0:01:22.10,top,SIGN,0,0,0,,VÒNG TRÒN LINH HỒN
+Dialogue: 0,0:02:43.60,0:02:46.56,top,EPTITLE,0,0,0,,VÒNG LUÂN HỒI THỨ NHẤT
+Dialogue: 0,0:03:15.25,0:03:16.59,main,FORTUNA,0,0,0,,Họ đến rồi.
+Dialogue: 0,0:03:17.62,0:03:18.64,main,FUUTA,0,0,0,,Hả?
+Dialogue: 0,0:03:21.47,0:03:22.98,main,DAIKI,0,0,0,,Sao thế, Fuuta?
+Dialogue: 0,0:03:23.46,0:03:26.22,main,FUUTA,0,0,0,,À, không có gì...
+Dialogue: 0,0:03:28.89,0:03:33.10,main,TETSU,0,0,0,,Cậu lại thấy ma nữa à?
+Dialogue: 0,0:03:35.37,0:03:39.81,main,FUUTA,0,0,0,,Không, tớ... chẳng lẽ tớ vừa đi vừa ngủ sao?
+Dialogue: 0,0:03:39.81,0:03:40.82,main,TETSU,0,0,0,,Thật luôn?
+Dialogue: 0,0:03:41.34,0:03:44.54,main,FUUTA,0,0,0,,Không phải tớ nhìn thấy nó,\Nmà là nó nhìn thấy tớ thì đúng hơn.
+Dialogue: 0,0:03:44.54,0:03:46.56,main,TETSU,0,0,0,,Nói trước là tớ không tin đâu nhé.
+Dialogue: 0,0:03:47.68,0:03:50.83,main,DAIKI,0,0,0,,Hơi đột ngột thật,
+Dialogue: 0,0:03:51.44,0:03:53.83,main,DAIKI,0,0,0,,nhưng hôm nay lớp mình\Nsẽ có học sinh chuyển trường đấy.
+Dialogue: 0,0:03:51.12,0:03:53.83,top,SIGN,0,0,0,,BA THÁNG TRƯỚC, THÁNG 9
+Dialogue: 0,0:03:53.83,0:03:56.09,main,TETSU,0,0,0,,Đột ngột thật luôn đấy.
+Dialogue: 0,0:03:56.09,0:03:57.26,main,FUUTA,0,0,0,,Ai nói cho cậu biết thế?
+Dialogue: 0,0:03:57.26,0:03:58.55,main,DAIKI,0,0,0,,Thầy Azuma.
+Dialogue: 0,0:03:58.55,0:04:01.85,main,FUUTA,0,0,0,,Hai người thân nhau ghê nhỉ.
+Dialogue: 0,0:04:16.35,0:04:18.35,main,TETSU,0,0,0,,Không biết cậu ta có mạnh không nhỉ.
+Dialogue: 0,0:04:19.46,0:04:21.85,main,DAIKI,0,0,0,,Hay là mọt sách.
+Dialogue: 0,0:04:23.07,0:04:25.68,italics,FUUTA/NA,0,0,0,,Tôi là Okeya Fuuta, 14 tuổi.
+Dialogue: 0,0:04:26.17,0:04:27.50,italics,FUUTA/NA,0,0,0,,Tôi chẳng có nỗi lo nào cả.
+Dialogue: 0,0:04:29.68,0:04:32.37,main,FUUTA,0,0,0,,Mong là người đó thấp hơn mình.
+Dialogue: 0,0:04:33.09,0:04:34.84,italics,FUUTA/NA,0,0,0,,Tôi chẳng có nỗi lo nào cả.
+Dialogue: 0,0:04:34.84,0:04:38.80,top,SIGN,0,0,0,,ISHIGAMI KOUKO
+Dialogue: 0,0:04:40.55,0:04:43.93,main,KOUKO,0,0,0,,Tôi là Ishigami Kouko. Mong được giúp đỡ.
+Dialogue: 0,0:04:48.00,0:04:50.39,italics,FUUTA/ID,0,0,0,,Trong thoáng chốc, cả lớp\Nnhư nín thở trước cậu ấy.
+Dialogue: 0,0:04:50.39,0:04:55.04,main,AZUMA,0,0,0,,Em Ishigami, em xuống ngồi\Nở bàn trống phía sau nhé.
+Dialogue: 0,0:04:55.36,0:04:56.36,main,KOUKO,0,0,0,,Vâng, thưa thầy.
+Dialogue: 0,0:05:00.49,0:05:04.86,italics,FUUTA/NA,0,0,0,,Mọi người đều sững sờ trước vết sẹo trên trán\Nmà cậu ấy thậm chí chẳng buồn che đi.
+Dialogue: 0,0:05:05.74,0:05:12.24,italics,FUUTA/NA,0,0,0,,Thế nhưng cái cách cậu ấy hiên ngang\Nđể lộ nó như một tấm huân chương...
+Dialogue: 0,0:05:13.13,0:05:14.67,italics,FUUTA/NA,0,0,0,,đã hoàn toàn thu hút tôi.
+Dialogue: 0,0:05:17.92,0:05:20.54,italics,FUUTA/NA,0,0,0,,Nhưng điều khiến tôi bất ngờ hơn cả là...
+Dialogue: 0,0:05:22.86,0:05:24.31,main,FUUTA,0,0,0,,Ờ-Ờm...
+Dialogue: 0,0:05:27.05,0:05:30.72,main,FUUTA,0,0,0,,Tớ là Okeya Fuuta. Rất vui được làm quen.
+Dialogue: 0,0:05:38.76,0:05:40.27,main,KOUKO,0,0,0,,Tên nghe quê thật.
+Dialogue: 0,0:05:42.01,0:05:45.40,italics,FUUTA/NA,0,0,0,,Điều bất ngờ hơn cả là\Ncái miệng độc địa của cậu ấy, và...
+Dialogue: 0,0:05:54.97,0:05:56.08,italics,FUUTA/ID,0,0,0,,Ma kìa!
+Dialogue: 0,0:05:58.47,0:06:00.19,main,NONO,0,0,0,,Cậu từ đâu chuyển đến thế?
+Dialogue: 0,0:06:00.85,0:06:03.17,main,UMI,0,0,0,,Sở thích của cậu là gì? Có đọc manga không?
+Dialogue: 0,0:06:03.17,0:06:04.34,main,KOUKO,0,0,0,,Hả?
+Dialogue: 0,0:06:05.34,0:06:06.97,main,KOUKO,0,0,0,,Ờm...
+Dialogue: 0,0:06:07.30,0:06:09.18,main,NONO,0,0,0,,Ôi, xin lỗi nhé.
+Dialogue: 0,0:06:09.18,0:06:13.39,main,NONO,0,0,0,,Tớ là Nonomura Miyabi. Cứ gọi là Nono.
+Dialogue: 0,0:06:13.39,0:06:15.81,main,UMI,0,0,0,,Tớ là Umishima Mizuno. Gọi là Umi nhé.
+Dialogue: 0,0:06:15.81,0:06:19.09,main,KOUKO,0,0,0,,Chào hai cậu. Tớ là Ishigami Kouko.
+Dialogue: 0,0:06:19.09,0:06:20.69,main,KOUKO,0,0,0,,Tớ chuyển từ Tokyo về.
+Dialogue: 0,0:06:21.10,0:06:24.31,main,KOUKO,0,0,0,,Ờ, thỉnh thoảng tớ cũng đọc manga.
+Dialogue: 0,0:06:24.31,0:06:26.07,main,KOUKO,0,0,0,,Chắc là tớ thích chơi game điện thoại hơn.
+Dialogue: 0,0:06:26.07,0:06:28.42,main,GIRLS,0,0,0,,Này, chơi xấu nhé!
+Dialogue: 0,0:06:28.42,0:06:30.28,top,GIRLS,0,0,0,,Cho tớ tự giới thiệu với chứ!
+Dialogue: 0,0:06:30.28,0:06:32.66,top,GIRLS,0,0,0,,Sao cậu lại chuyển đến thành phố này thế?
+Dialogue: 0,0:06:33.18,0:06:35.90,top,KOUKO,0,0,0,,Vì công việc của bố tớ.
+Dialogue: 0,0:06:28.87,0:06:32.66,main,TETSU,0,0,0,,Học sinh chuyển trường là con gái à?\NChán phèo.
+Dialogue: 0,0:06:32.66,0:06:34.66,main,DAIKI,0,0,0,,Nhưng cậu ấy dễ thương mà.
+Dialogue: 0,0:06:34.66,0:06:36.83,main,DAIKI,0,0,0,,Phải nói là xinh đẹp mới đúng.
+Dialogue: 0,0:06:37.25,0:06:39.21,main,FUUTA,0,0,0,,Con ma đứng sau cậu ấy cũng đẹp trai lắm.
+Dialogue: 0,0:06:39.21,0:06:40.32,main,TETSU,0,0,0,,Hả?
+Dialogue: 0,0:06:42.28,0:06:43.62,main,FUUTA,0,0,0,,Không có gì.
+Dialogue: 0,0:06:43.62,0:06:45.62,main,DAIKI,0,0,0,,Cậu lại thấy thứ gì nữa à?
+Dialogue: 0,0:06:46.09,0:06:49.59,main,TETSU,0,0,0,,Tớ chẳng tin đâu.\NCậu toàn làm trò thôi.
+Dialogue: 0,0:06:51.52,0:06:53.57,italics,FUUTA/NA,0,0,0,,Bố tôi từng bảo...
+Dialogue: 0,0:06:56.27,0:07:02.25,flashback,TOUKICHI,0,0,0,,Fuuta à, con nên đặt tên cho\Nnăng lực nhìn thấy ma của mình đi.
+Dialogue: 0,0:07:02.25,0:07:05.73,flashback,TOUKICHI,0,0,0,,Đó là đặc quyền chỉ học sinh\Ncấp hai mới được hưởng đấy.
+Dialogue: 0,0:07:05.73,0:07:07.42,italics,FUUTA/NA,0,0,0,,Còn lâu nhé.
+Dialogue: 0,0:07:14.66,0:07:16.87,italics,FUUTA/ID,0,0,0,,Mình đâu có muốn nhìn thấy ma chứ!
+Dialogue: 0,0:07:17.66,0:07:19.37,italics,FUUTA/ID,0,0,0,,Sợ muốn chết đi được!
+Dialogue: 0,0:07:21.17,0:07:24.72,flashback,TOUKICHI,0,0,0,,Nếu con không cần đôi mắt đó thì cho bố đi.\NBố rất muốn có nó đấy.
+Dialogue: 0,0:07:24.72,0:07:26.62,flashback,FUUTA,0,0,0,,Có ông bố nào lại đi đòi\Nmắt của con mình không chứ?!
+Dialogue: 0,0:07:34.50,0:07:36.18,top,AZUMA,0,0,0,,Học kỳ hai đã bắt đầu rồi,
+Dialogue: 0,0:07:36.18,0:07:40.55,top,AZUMA,0,0,0,,các em cũng nên bắt đầu\Nsuy nghĩ về tương lai đi...
+Dialogue: 0,0:07:40.55,0:07:43.42,top,AZUMA,0,0,0,,dù chắc phần lớn các em vẫn chưa nghĩ tới đâu.
+Dialogue: 0,0:07:37.55,0:07:40.55,italics,FUUTA/ID,0,0,0,,Học sinh cấp hai là vô đối ư?\NLàm gì có chuyện đó.
+Dialogue: 0,0:07:42.01,0:07:44.12,italics,FUUTA/ID,0,0,0,,Thật ra tôi cũng có nỗi lo đấy.
+Dialogue: 0,0:07:45.34,0:07:46.88,italics,FUUTA/ID,0,0,0,,Tôi không cao.
+Dialogue: 0,0:07:48.23,0:07:49.49,italics,FUUTA/ID,0,0,0,,Chắc chắn là không cao rồi.
+Dialogue: 0,0:07:51.56,0:07:54.35,main,EAST,0,0,0,,Fortuna. Rune.
+Dialogue: 0,0:08:09.06,0:08:11.62,flashback,EAST,0,0,0,,Hai người đang làm gì thế?
+Dialogue: 0,0:08:12.61,0:08:14.75,flashback,EAST,0,0,0,,Chúng ta sắp trễ lễ hội rồi đấy.
+Dialogue: 0,0:08:18.21,0:08:20.90,flashback,RUNE,0,0,0,,Đi thôi, Chủ nhân.
+Dialogue: 0,0:08:22.80,0:08:24.67,flashback,KOKO,0,0,0,,Fortuna.
+Dialogue: 0,0:08:35.61,0:08:40.64,main,AZUMA,0,0,0,,Định ngữ đúng như tên gọi của nó.\NNó dùng để bổ nghĩa cho từ ngữ.
+Dialogue: 0,0:08:41.04,0:08:45.50,main,AZUMA,0,0,0,,Nó không phải danh từ\Ncũng chẳng phải vị ngữ, nên...
+Dialogue: 0,0:08:43.24,0:08:44.87,italicstop,FUUTA/ID,0,0,0,,Giấc mơ kỳ lạ thật.
+Dialogue: 0,0:08:47.39,0:08:49.24,italics,FUUTA/ID,0,0,0,,Fortuna...
+Dialogue: 0,0:08:51.74,0:08:55.01,italics,FUUTA/ID,0,0,0,,Đó từng là mình sao? Hay đó chính là mình?
+Dialogue: 0,0:08:56.87,0:09:03.60,italics,FUUTA/ID,0,0,0,,Mình chỉ đang thong thả bước đi\Ncùng những người chẳng hề quen biết...
+Dialogue: 0,0:09:05.98,0:09:10.98,italics,FUUTA/ID,0,0,0,,nhưng chẳng hiểu sao,\Nmình lại thấy vừa hạnh phúc vừa buồn da diết.
+Dialogue: 0,0:09:19.72,0:09:20.98,main,KOUKO,0,0,0,,Có chuyện gì sao?
+Dialogue: 0,0:09:21.49,0:09:23.21,main,FUUTA,0,0,0,,Đừng để ý đến tớ.
+Dialogue: 0,0:09:27.98,0:09:31.05,italics,FUUTA/ID,0,0,0,,Nghĩ lại thì,\Ncô gái trong giấc mơ đó...
+Dialogue: 0,0:09:32.65,0:09:37.22,italics,FUUTA/ID,0,0,0,,Trong mơ, mình có cảm giác\Nphải chăm sóc thật tốt cho cô ấy.
+Dialogue: 0,0:09:38.20,0:09:42.56,italics,FUUTA/ID,0,0,0,,Được rồi, quyết định thế đi.\NMình sẽ kết bạn với cậu ấy.
+Dialogue: 0,0:09:44.74,0:09:47.41,italics,FUUTA/ID,0,0,0,,Biết đâu chúng mình có duyên gặp gỡ.
+Dialogue: 0,0:09:53.49,0:09:54.84,italics,FUUTA/ID,0,0,0,,Cái gì thế này?
+Dialogue: 0,0:09:56.61,0:10:00.24,italics,FUUTA/ID,0,0,0,,Tự dưng mình thấy tràn đầy động lực ghê!
+Dialogue: 0,0:10:00.51,0:10:02.47,italics,FUUTA/ID,0,0,0,,Được rồi, mình làm được mà!
+Dialogue: 0,0:10:02.47,0:10:04.98,italics,FUUTA/ID,0,0,0,,Kệ xác gã linh hồn\Ncao ráo đẹp trai nào đó đi!
+Dialogue: 0,0:10:04.98,0:10:06.58,italics,FUUTA/ID,0,0,0,,Học sinh cấp hai đúng là vô đối!
+Dialogue: 0,0:10:12.00,0:10:13.20,main,KOUKO,0,0,0,,Gớm quá.
+Dialogue: 0,0:10:14.46,0:10:16.54,italics,FUUTA/ID,0,0,0,,Đừng bỏ cuộc, bản thân ơi!
+Dialogue: 0,0:10:18.11,0:10:19.01,main,STUDENTS,0,0,0,,Tạm biệt nhé.
+Dialogue: 0,0:10:19.01,0:10:20.06,main,STUDENTS,0,0,0,,Hẹn gặp lại.
+Dialogue: 0,0:10:22.75,0:10:26.68,main,FUUTA,0,0,0,,Bắt chuyện đi, bắt chuyện đi, bắt chuyện đi.
+Dialogue: 0,0:10:28.71,0:10:29.56,main,FUUTA,0,0,0,,Được rồi.
+Dialogue: 0,0:10:30.06,0:10:31.44,main,FUUTA,0,0,0,,Ishigami!
+Dialogue: 0,0:10:31.44,0:10:32.23,main,FUUTA,0,0,0,,Cậu có—
+Dialogue: 0,0:10:32.23,0:10:33.48,main,UMI,0,0,0,,Cậu có muốn vào đội Judo không?
+Dialogue: 0,0:10:33.48,0:10:35.57,main,TETSU,0,0,0,,Này, vào câu lạc bộ điền kinh đi!
+Dialogue: 0,0:10:35.57,0:10:36.45,main,STUDENTS,0,0,0,,Hay đội quần vợt?
+Dialogue: 0,0:10:36.45,0:10:37.50,main,STUDENTS,0,0,0,,Đến chơi bóng rổ đi!
+Dialogue: 0,0:10:37.50,0:10:38.59,main,STUDENTS,0,0,0,,Cầu lông nữa!
+Dialogue: 0,0:10:35.87,0:10:38.59,top,STUDENTS,0,0,0,,Rakugo! Rakugo! Rakugo!
+Dialogue: 0,0:10:39.35,0:10:44.06,top,STUDENTS,0,0,0,,Rakugo! Rakugo! Rakugo!
+Dialogue: 0,0:10:44.06,0:10:48.16,top,STUDENTS,0,0,0,,Rakugo! Rakugo! Rakugo!
+Dialogue: 0,0:10:38.59,0:10:40.83,main,NONO,0,0,0,,Câu lạc bộ mỹ thuật thì sao?
+Dialogue: 0,0:10:40.83,0:10:43.14,main,DAIKI,0,0,0,,Cậu có hứng thú với câu lạc bộ lịch sử không?
+Dialogue: 0,0:10:44.84,0:10:46.59,main,NONO,0,0,0,,Nào, nói đi chứ Fuuta.
+Dialogue: 0,0:10:46.59,0:10:48.16,main,FUUTA,0,0,0,,Ờ-Ừ.
+Dialogue: 0,0:10:48.16,0:10:52.08,main,FUUTA,0,0,0,,Ishigami, cậu có sẵn lòng\Ngia nhập câu lạc bộ mỹ thuật không?!
+Dialogue: 0,0:10:52.08,0:10:53.55,main,KOUKO,0,0,0,,Câu lạc bộ lịch sử làm những gì thế?
+Dialogue: 0,0:10:56.13,0:11:00.48,main,DAIKI,0,0,0,,Đúng như tên gọi thôi,\Nbọn tớ nghiên cứu lịch sử các thứ.
+Dialogue: 0,0:11:00.48,0:11:03.39,main,KOUKO,0,0,0,,Ồ. Tớ ghé xem thử được không?
+Dialogue: 0,0:11:03.39,0:11:05.47,main,ALL,0,0,0,,Hả?!
+Dialogue: 0,0:11:03.39,0:11:05.47,top,STUDENTS,0,0,0,,Rakugo á?!
+Dialogue: 0,0:11:05.60,0:11:07.43,main,DAIKI,0,0,0,,Cậu thích lịch sử sao?
+Dialogue: 0,0:11:07.43,0:11:09.14,main,FUUTA,0,0,0,,Gì cơ?
+Dialogue: 0,0:11:09.62,0:11:12.93,main,TETSU,0,0,0,,Tớ cứ chắc mẩm cậu ấy là dân thể thao chứ.
+Dialogue: 0,0:11:12.93,0:11:14.00,main,UMI,0,0,0,,Tớ cũng nghĩ thế.
+Dialogue: 0,0:11:14.00,0:11:19.53,main,NONO,0,0,0,,Fuuta ơi, câu lạc bộ mỹ thuật\Nđang thiếu thành viên lắm rồi.
+Dialogue: 0,0:11:20.30,0:11:22.56,main,NONO,0,0,0,,Sang năm chúng ta biết làm sao đây?
+Dialogue: 0,0:11:23.55,0:11:27.05,italics,FUUTA/ID,0,0,0,,Học sinh cấp hai không vô đối sao?
+Dialogue: 0,0:11:34.66,0:11:36.27,main,STUDENTS,0,0,0,,Cố lên nào!
+Dialogue: 0,0:11:36.27,0:11:38.00,main,TETSU,0,0,0,,Ừ!
+Dialogue: 0,0:11:43.02,0:11:44.89,main,UMI,0,0,0,,Rồi, được nửa đường rồi đấy.
+Dialogue: 0,0:11:44.89,0:11:45.89,top,SIGN,0,0,0,,PHÒNG MỸ THUẬT
+Dialogue: 0,0:12:35.35,0:12:36.77,main,STUDENTS,0,0,0,,Cảm ơn nhé!
+Dialogue: 0,0:12:36.77,0:12:38.90,main,NONO,0,0,0,,Hẹn gặp lại ngày mai!
+Dialogue: 0,0:12:49.79,0:12:51.09,main,STUDENTS,0,0,0,,Hôm nay vất vả rồi!
+Dialogue: 0,0:12:51.09,0:12:52.95,main,STUDENTS,0,0,0,,Hôm nay vất vả rồi!
+Dialogue: 0,0:12:56.25,0:12:58.21,top,SIGN,0,0,0,,ISHIGAMI KOUKO
+Dialogue: 0,0:13:39.06,0:13:42.19,main,FUUTA,0,0,0,,Một buổi chiều cô đơn nữa à?
+Dialogue: 0,0:13:53.47,0:13:55.99,main,FUUTA,0,0,0,,Chẳng lẽ là yêu rồi sao?
+Dialogue: 0,0:14:02.96,0:14:05.53,main,FUUTA,0,0,0,,Mình đang nói cái quái gì thế này?!
+Dialogue: 0,0:14:08.17,0:14:12.83,italics,FUUTA/ID,0,0,0,,Nhưng cứ nghĩ đến cậu ấy\Nlà mình lại thấy tràn đầy sức mạnh.
+Dialogue: 0,0:14:12.83,0:14:14.47,italics,FUUTA/ID,0,0,0,,Sao lại thế nhỉ?
+Dialogue: 0,0:14:17.28,0:14:19.06,italics,FUUTA/ID,0,0,0,,Con ma đứng sau cậu ấy...
+Dialogue: 0,0:14:21.51,0:14:24.46,italics,FUUTA/ID,0,0,0,,Nghĩ lại thì,\Nanh ta cũng xuất hiện trong giấc mơ của mình.
+Dialogue: 0,0:14:25.28,0:14:26.92,italics,FUUTA/ID,0,0,0,,Đừng có vẫy tay với tôi, đồ hồn ma.
+Dialogue: 0,0:14:43.41,0:14:46.57,main,FUUTA,0,0,0,,N-Này. Nhà cậu đi hướng này à?
+Dialogue: 0,0:14:50.03,0:14:51.03,main,KOUKO,0,0,0,,Không.
+Dialogue: 0,0:14:52.81,0:14:54.57,main,KOUKO,0,0,0,,Tôi ghé xem câu lạc bộ lịch sử,
+Dialogue: 0,0:14:54.57,0:14:58.25,main,KOUKO,0,0,0,,nhưng buổi họp kết thúc sớm hơn dự kiến,\Nnên tôi đi dạo một chút.
+Dialogue: 0,0:14:58.68,0:14:59.89,main,FUUTA,0,0,0,,Đi dạo á?
+Dialogue: 0,0:15:01.07,0:15:03.09,main,KOUKO,0,0,0,,Đúng hơn là đi thám hiểm.
+Dialogue: 0,0:15:03.09,0:15:04.34,main,FUUTA,0,0,0,,Thám hiểm?
+Dialogue: 0,0:15:04.34,0:15:10.14,main,KOUKO,0,0,0,,Tôi chưa quen khu vực này,\Nnên đi khám phá xung quanh thôi.
+Dialogue: 0,0:15:14.21,0:15:16.02,main,FUUTA,0,0,0,,T-Tớ dẫn cậu đi xem nhé.
+Dialogue: 0,0:15:16.02,0:15:17.47,main,FUUTA,0,0,0,,Tớ sống ở đây từ nhỏ đến giờ mà.
+Dialogue: 0,0:15:17.86,0:15:20.84,main,KOUKO,0,0,0,,Không cần đâu. Giờ tôi về nhà đây.
+Dialogue: 0,0:15:22.56,0:15:23.98,main,FUUTA,0,0,0,,Vậy để ngày mai nhé?
+Dialogue: 0,0:15:24.87,0:15:26.37,main,KOUKO,0,0,0,,Tôi thích ở một mình.
+Dialogue: 0,0:15:32.82,0:15:35.51,italics,FUUTA/ID,0,0,0,,Nghĩ đi! Phải nói gì bây giờ?
+Dialogue: 0,0:15:40.52,0:15:42.54,italics,FUUTA/ID,0,0,0,,Đừng nhắc đến anh ta.
+Dialogue: 0,0:15:42.54,0:15:46.80,italics,FUUTA/ID,0,0,0,,Nếu cậu ấy không thấy được,\Ncậu ấy sẽ nghĩ mình là đồ lập dị mất.
+Dialogue: 0,0:15:47.55,0:15:51.62,main,FUUTA,0,0,0,,Ờ, c-cậu định vào câu lạc bộ lịch sử à?
+Dialogue: 0,0:15:51.62,0:15:53.00,main,KOUKO,0,0,0,,Không biết nữa.
+Dialogue: 0,0:15:53.00,0:15:56.02,main,FUUTA,0,0,0,,C-Còn câu lạc bộ mỹ thuật thì sao?
+Dialogue: 0,0:15:56.02,0:15:57.08,main,KOUKO,0,0,0,,Không hứng thú.
+Dialogue: 0,0:15:58.49,0:16:01.60,main,FUUTA,0,0,0,,Ờ, ờm...
+Dialogue: 0,0:16:05.05,0:16:10.07,main,KOUKO,0,0,0,,Họ cũng mời tôi rồi, nhưng tôi sẽ không vào\Nđội judo hay điền kinh đâu.
+Dialogue: 0,0:16:10.07,0:16:12.26,main,FUUTA,0,0,0,,À, ừ.
+Dialogue: 0,0:16:14.03,0:16:16.00,main,FUUTA,0,0,0,,Nh-Nhưng mà...
+Dialogue: 0,0:16:17.62,0:16:21.96,main,FUUTA,0,0,0,,Nhưng mà, ờm, họ đều là người tốt cả.
+Dialogue: 0,0:16:21.96,0:16:25.75,main,FUUTA,0,0,0,,Dù cậu không vào câu lạc bộ của họ,\Ncậu vẫn nên kết bạn với họ nhé.
+Dialogue: 0,0:16:29.10,0:16:31.67,main,FUUTA,0,0,0,,Ờ, ờm...
+Dialogue: 0,0:16:32.04,0:16:35.86,main,FUUTA,0,0,0,,Người mời cậu vào đội điền kinh là Tetsu.\NMashiro Tetsuma.
+Dialogue: 0,0:16:35.86,0:16:40.34,main,FUUTA,0,0,0,,Mặt cậu ấy trông hơi bặm trợn thế thôi,\Nchứ tốt bụng và yêu động vật lắm.
+Dialogue: 0,0:16:40.87,0:16:44.82,main,FUUTA,0,0,0,,Cuối tuần cậu ấy còn tập Kenpo,\Nvà đánh cực kỳ giỏi đấy.
+Dialogue: 0,0:16:45.27,0:16:48.14,main,FUUTA,0,0,0,,Umi ở trong đội judo. Umishima Mizuno.
+Dialogue: 0,0:16:48.14,0:16:53.97,main,FUUTA,0,0,0,,Cậu ấy đeo kính và nhỏ con cỡ tớ,\Nnhưng thực ra rất giỏi thể thao.
+Dialogue: 0,0:16:53.97,0:16:56.54,main,FUUTA,0,0,0,,Cậu ấy là đội phó đội judo đấy.
+Dialogue: 0,0:16:59.75,0:17:04.41,main,FUUTA,0,0,0,,Nono cao ráo và chung câu lạc bộ mỹ thuật\Nvới tớ. Nonomura Miyabi.
+Dialogue: 0,0:17:04.41,0:17:08.45,main,FUUTA,0,0,0,,Cậu ấy với Umi là bạn thân,\Nnhưng tính cách thì trái ngược hoàn toàn.
+Dialogue: 0,0:17:08.45,0:17:10.82,main,FUUTA,0,0,0,,Nono chơi thể thao dở tệ.
+Dialogue: 0,0:17:10.82,0:17:14.21,main,FUUTA,0,0,0,,Cậu ấy vẽ đẹp lắm, nhưng cũng\Nchỉ nhỉnh hơn tớ một chút thôi.
+Dialogue: 0,0:17:14.61,0:17:17.98,main,FUUTA,0,0,0,,Daiki ở câu lạc bộ lịch sử.\NTakayama Daiki.
+Dialogue: 0,0:17:17.98,0:17:20.94,main,FUUTA,0,0,0,,Chỉ cần nói chuyện vài câu là cậu cũng\Nbiết cậu ấy rất tử tế rồi, đúng không?
+Dialogue: 0,0:17:20.94,0:17:24.73,main,FUUTA,0,0,0,,Cậu ấy rất chăm học và lúc nào cũng\Nđứng trong top 3 của lớp.
+Dialogue: 0,0:17:24.73,0:17:27.19,main,FUUTA,0,0,0,,Cậu ấy còn rất thân với thầy Azuma nữa.
+Dialogue: 0,0:17:27.58,0:17:30.91,main,FUUTA,0,0,0,,Tính cả tớ nữa thì bọn tớ học\Nchung lớp từ hồi tiểu học,
+Dialogue: 0,0:17:30.91,0:17:32.77,main,FUUTA,0,0,0,,và chơi thân với nhau lắm!
+Dialogue: 0,0:17:32.77,0:17:35.85,main,FUUTA,0,0,0,,À, khoan, tớ đang nói tới đâu rồi nhỉ?
+Dialogue: 0,0:17:35.85,0:17:40.74,main,FUUTA,0,0,0,,Họ đều là người tốt cả, nên là...
+Dialogue: 0,0:17:40.87,0:17:42.33,top,SIGN,0,0,0,,PHỤT
+Dialogue: 0,0:17:42.77,0:17:43.78,main,FUUTA,0,0,0,,Hả?
+Dialogue: 0,0:17:44.81,0:17:46.12,italics,FUUTA/ID,0,0,0,,Cậu ấy cười à?
+Dialogue: 0,0:17:46.50,0:17:48.21,italics,FUUTA/ID,0,0,0,,Cậu ấy cười rồi.
+Dialogue: 0,0:17:49.51,0:17:54.73,main,KOUKO,0,0,0,,Cậu không cần phải ra sức\Nquảng cáo cho bạn bè mình thế đâu.
+Dialogue: 0,0:17:56.84,0:17:59.97,main,KOUKO,0,0,0,,Trông cậu cũng có vẻ là người tốt đấy.
+Dialogue: 0,0:18:01.45,0:18:06.11,main,KOUKO,0,0,0,,Cậu có nhiều điều tốt đẹp\Nđể kể về bạn bè mình thật.
+Dialogue: 0,0:18:14.64,0:18:16.64,main,FUUTA,0,0,0,,À, ờm...
+Dialogue: 0,0:18:17.90,0:18:22.92,italics,FUUTA/ID,0,0,0,,Ch-Chà, cậu ấy vừa xinh vừa dễ thương nữa.
+Dialogue: 0,0:18:26.28,0:18:27.65,main,KOUKO,0,0,0,,May quá.
+Dialogue: 0,0:18:30.17,0:18:31.54,main,KOUKO,0,0,0,,Xin lỗi cậu nhé.
+Dialogue: 0,0:18:33.87,0:18:37.80,main,KOUKO,0,0,0,,Cậu trông giống một kẻ tôi rất ghét,\Nnhưng có vẻ không phải cậu ta rồi.
+Dialogue: 0,0:18:37.80,0:18:38.84,main,FUUTA,0,0,0,,Hả?
+Dialogue: 0,0:18:39.76,0:18:44.61,main,KOUKO,0,0,0,,Hôm nay tôi về đây.\NHẹn gặp lại ngày mai.
+Dialogue: 0,0:18:45.79,0:18:49.02,main,FUUTA,0,0,0,,Ừ-Ừ, được rồi. Gặp lại sau nhé.
+Dialogue: 0,0:18:50.96,0:18:52.23,main,EAST,0,0,0,,Gặp lại sau nhé.
+Dialogue: 0,0:18:52.23,0:18:54.36,main,FUUTA,0,0,0,,Ừ, gặp lại sau.
+Dialogue: 0,0:19:01.53,0:19:02.53,main,KOUKO,0,0,0,,Gì cơ?
+Dialogue: 0,0:19:03.96,0:19:04.96,main,FUUTA,0,0,0,,Hả?
+Dialogue: 0,0:19:07.91,0:19:10.94,main,KOUKO,0,0,0,,Cậu vừa trả lời East sao?
+Dialogue: 0,0:19:12.72,0:19:14.12,main,FUUTA,0,0,0,,À, không có.
+Dialogue: 0,0:19:14.12,0:19:15.24,main,KOUKO,0,0,0,,Cậu nhìn thấy anh ấy à?
+Dialogue: 0,0:19:17.21,0:19:19.67,main,FUUTA,0,0,0,,À, ờm...
+Dialogue: 0,0:19:19.95,0:19:23.01,main,FUUTA,0,0,0,,Hả? Cái gì thế?
+Dialogue: 0,0:19:37.65,0:19:39.81,main,KOUKO,0,0,0,,Cậu bị vết sẹo đó từ bao giờ?
+Dialogue: 0,0:19:39.81,0:19:41.99,main,FUUTA,0,0,0,,Đây là vết bớt bẩm sinh.
+Dialogue: 0,0:19:42.44,0:19:45.16,main,FUUTA,0,0,0,,Tớ che lại vì nó nổi bật quá.
+Dialogue: 0,0:19:45.64,0:19:53.21,main,FUUTA,0,0,0,,Nhưng tớ thấy việc cậu không che\Nvết sẹo trên trán rất ngầu đấy.
+Dialogue: 0,0:19:54.08,0:19:55.04,main,FUUTA,0,0,0,,Cái gì?!
+Dialogue: 0,0:19:55.33,0:19:57.56,main,KOUKO,0,0,0,,Tôi không hề nhìn nhầm.
+Dialogue: 0,0:19:58.37,0:20:00.67,main,KOUKO,0,0,0,,Cậu chính là kẻ tôi căm hận.
+Dialogue: 0,0:20:15.82,0:20:18.12,main,FUUTA,0,0,0,,Này, cái gì thế kia?
+Dialogue: 0,0:20:18.69,0:20:21.80,main,FUUTA,0,0,0,,Cậu giấu thứ đó ở đâu vậy?
+Dialogue: 0,0:20:24.56,0:20:27.80,main,KOUKO,0,0,0,,Vết sẹo này là dấu ấn con người tôi.\NLà niềm tự hào của tôi.
+Dialogue: 0,0:20:27.80,0:20:29.16,main,KOUKO,0,0,0,,Nên tôi không che giấu nó.
+Dialogue: 0,0:20:29.86,0:20:31.98,main,KOUKO,0,0,0,,Còn của cậu là dấu ấn bị nguyền rủa.
+Dialogue: 0,0:20:33.06,0:20:35.39,main,KOUKO,0,0,0,,Cậu {\i1}nên{\i0} thấy xấu hổ mà giấu nó đi thì hơn.
+Dialogue: 0,0:20:36.17,0:20:38.60,main,FUUTA,0,0,0,,C-Cậu đang nói gì thế?
+Dialogue: 0,0:20:39.04,0:20:40.39,main,FUUTA,0,0,0,,Chúng ta mới gặp nhau hôm nay mà.
+Dialogue: 0,0:20:40.39,0:20:42.63,main,KOUKO,0,0,0,,Không, chúng ta đã quen biết nhau từ rất lâu rồi.
+Dialogue: 0,0:20:43.00,0:20:45.59,main,FUUTA,0,0,0,,T-Tôi không hiểu cậu đang nói cái gì cả.
+Dialogue: 0,0:20:46.50,0:20:48.57,main,KOUKO,0,0,0,,Cậu có tin vào luân hồi không?
+Dialogue: 0,0:20:49.18,0:20:50.53,main,FUUTA,0,0,0,,Cái gì?
+Dialogue: 0,0:20:52.65,0:20:54.02,main,FUUTA,0,0,0,,C-Cậu bị điên à?!
+Dialogue: 0,0:20:57.77,0:20:59.90,main,KOUKO,0,0,0,,Cậu cũng vậy thôi!
+Dialogue: 0,0:21:34.57,0:21:36.25,main,FONE,0,0,0,,Ái da...
+Dialogue: 0,0:21:51.62,0:21:54.12,main,SPIRITS,0,0,0,,Fone. Fone.
+Dialogue: 0,0:21:54.74,0:21:56.03,main,FONE,0,0,0,,Hả?
+Dialogue: 0,0:22:08.30,0:22:11.01,top,SIGN,0,0,0,,CHƯƠNG HAI
+Dialogue: 0,0:22:08.80,0:22:11.01,top,SIGN,0,0,0,,FONE
+Dialogue: 0,0:23:46.02,0:23:48.78,italics,FUUTA/NA,0,0,0,,Tôi đang ở trong rừng. Có một cô gái ở đó.
+Dialogue: 0,0:23:48.78,0:23:50.66,italics,FUUTA/NA,0,0,0,,Những tinh linh khẽ thì thầm.
+Dialogue: 0,0:23:50.66,0:23:52.23,italics,FUUTA/NA,0,0,0,,Đó từng là một cuộc sống yên bình.
+Dialogue: 0,0:23:52.75,0:23:55.92,italics,FUUTA/NA,0,0,0,,Thế nhưng tất cả bỗng chốc bị xé nát.
+Dialogue: 0,0:23:56.33,0:24:00.04,italics,FUUTA/NA,0,0,0,,Tập sau của {\i0}Spirit Circle{\i1}: "Vòng Luân Hồi Thứ Hai."
+Dialogue: 0,0:23:58.88,0:24:00.04,top,SIGN,0,0,0,,TẬP SAU\NVÒNG LUÂN HỒI THỨ HAI
+Dialogue: 0,0:22:15.44,0:22:20.74,top,SIGN,0,0,0,,PHỤ ĐỀ VIỆT NGỮ: Amtia(NOFACE)\NTIMING & KỸ THUẬT: Amtia(NOFACE)
+Dialogue: 0,0:22:20.99,0:22:25.62,top,SIGN,0,0,0,,DỊCH THUẬT & BIÊN TẬP: Amtia(NOFACE)\NKIỂM ĐỊNH CHẤT LƯỢNG (QC): Amtia(NOFACE)
+Dialogue: 0,0:22:25.82,0:22:30.37,top,SIGN,0,0,0,,PHÁT HÀNH BỞI: Amtia(NOFACE)
+

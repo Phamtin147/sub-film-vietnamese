@@ -1,0 +1,303 @@
+﻿[Script Info]
+Title: Vietnamese Fansub (VietSub by Amtia(NOFACE))
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 640
+PlayResY: 360
+
+[Aegisub Project Garbage]
+Last Style Storage: Default
+Audio File: CR_SpiritCircle_S1E4_SCCSIM0004_393542_video_ja-jp_J13083255.mp4
+Video File: CR_SpiritCircle_S1E4_SCCSIM0004_393542_video_ja-jp_J13083255.mp4
+Video AR Mode: 4
+Video AR Value: 1.777778
+Scroll Position: 240
+Active Line: 263
+Video Position: 32053
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: main,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: top,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: italics,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: italicstop,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: flashback,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashback italics,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashbacktop,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: flashbackitalicstop,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: overlap,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: overlaptop,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: overlap italics,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:28.59,0:00:30.93,main,FONE,0,0,0,,Giết ả đi! Giết ả đi!
+Dialogue: 0,0:00:30.93,0:00:34.51,main,FONE,0,0,0,,Ả là kẻ thù của ngươi!\NẢ sẽ giết những người thân yêu của ngươi!
+Dialogue: 0,0:00:34.51,0:00:37.27,main,FONE,0,0,0,,Giết ả đi! Giết ả đi!
+Dialogue: 0,0:00:39.80,0:00:41.85,main,VANN,0,0,0,,Ta là Vann Flantyr.
+Dialogue: 0,0:00:42.24,0:00:46.34,main,VANN,0,0,0,,Ta là hiệp sĩ đến đây để trừng trị\Nả phù thủy tóc đen!
+Dialogue: 0,0:00:46.34,0:00:47.43,main,VANN,0,0,0,,Hãy chuẩn bị tinh thần đi!
+Dialogue: 0,0:00:47.87,0:00:49.86,main,WITCH,0,0,0,,Giết ta ư? Tại sao?
+Dialogue: 0,0:00:50.15,0:00:50.87,main,WITCH,0,0,0,,Ta—
+Dialogue: 0,0:00:50.87,0:00:53.87,main,VANN,0,0,0,,Im mồm! Ta không nghe lời dối trá của ngươi!
+Dialogue: 0,0:00:59.04,0:01:05.25,top,SIGN,0,0,0,,VÒNG TRÒN LINH HỒN
+Dialogue: 0,0:02:26.00,0:02:29.25,top,EPTITLE,0,0,0,,VÒNG LUÂN HỒI THỨ TƯ
+Dialogue: 0,0:02:33.50,0:02:34.85,main,CAPTAIN,0,0,0,,Bắt đầu rồi.
+Dialogue: 0,0:02:37.39,0:02:38.41,main,OLDER KNIGHT,0,0,0,,Vann...
+Dialogue: 0,0:02:49.32,0:02:52.32,main,VANN,0,0,0,,Chết đi, chết đi, chết đi!
+Dialogue: 0,0:02:52.32,0:02:55.36,main,VANN,0,0,0,,Chết đi, ả phù thủy! Đồ ác quỷ!
+Dialogue: 0,0:02:57.62,0:02:59.03,main,WITCH,0,0,0,,Ngươi dám...
+Dialogue: 0,0:03:00.10,0:03:01.99,main,WITCH,0,0,0,,Ngôi làng... Thuốc chữa...
+Dialogue: 0,0:03:02.94,0:03:04.46,main,WITCH,0,0,0,,Gần xong rồi...
+Dialogue: 0,0:03:05.28,0:03:07.22,main,WITCH,0,0,0,,Ta đã gần hoàn thành rồi...
+Dialogue: 0,0:03:08.44,0:03:09.88,main,WITCH,0,0,0,,Ngươi sẽ phải trả giá.
+Dialogue: 0,0:03:12.34,0:03:17.09,main,WITCH,0,0,0,,Ta khắc dấu lên linh hồn ngươi! Cuộc đời ngươi đã bị vấy bẩn!
+Dialogue: 0,0:03:17.50,0:03:22.01,main,WITCH,0,0,0,,Dù có đầu thai bao nhiêu kiếp đi nữa,\Nngươi vẫn sẽ bị nguyền rủa!
+Dialogue: 0,0:03:26.94,0:03:35.94,main,VANN,0,0,0,,Cẩn thận mấy gã tìm mạch nước\Nbên vệ đường đấy nhé.
+Dialogue: 0,0:03:37.27,0:03:46.88,main,VANN,0,0,0,,Lỡ chạm ánh mắt họ,\Nlà bị bắt đào giếng ngay.
+Dialogue: 0,0:03:38.51,0:03:39.41,top,OLDER KNIGHT,0,0,0,,Vann!
+Dialogue: 0,0:03:45.53,0:03:46.88,top,CAPTAIN,0,0,0,,Đ-Đó là đầu của ả sao?!
+Dialogue: 0,0:03:46.88,0:03:47.83,main,OLDER KNIGHT,0,0,0,,Cậu có sao không?
+Dialogue: 0,0:03:48.21,0:03:50.95,main,OLDER KNIGHT,0,0,0,,Vết thương trên mặt cậu là gì thế? Bị bỏng à?
+Dialogue: 0,0:03:48.21,0:03:59.40,top,VANN,0,0,0,,Cẩn thận cối xay của nhà máy nước nhé.
+Dialogue: 0,0:04:00.28,0:04:02.76,main,VANN,0,0,0,,Hắt xì...
+Dialogue: 0,0:04:06.65,0:04:11.56,main,VANN DAD,0,0,0,,Vann, con trai, cha từ mặt con.
+Dialogue: 0,0:04:12.29,0:04:17.61,main,VANN DAD,0,0,0,,Kẻ bị phù thủy vấy bẩn\Nkhông thể ở lại nhà Flantyr.
+Dialogue: 0,0:04:19.09,0:04:23.12,main,VANN DAD,0,0,0,,Em trai con sẽ là người thừa kế.
+Dialogue: 0,0:04:39.68,0:04:42.01,main,OLDER KNIGHT,0,0,0,,Cha cậu nhờ tôi đưa thứ này cho cậu.
+Dialogue: 0,0:04:42.35,0:04:45.51,main,OLDER KNIGHT,0,0,0,,Sống tằn tiện một chút\Nthì cũng đủ dùng hai mươi năm.
+Dialogue: 0,0:04:46.00,0:04:47.85,main,VANN,0,0,0,,Cảm ơn ông.
+Dialogue: 0,0:04:48.90,0:04:51.96,main,OLDER KNIGHT,0,0,0,,Vậy giờ cậu định đi đâu?
+Dialogue: 0,0:04:52.60,0:04:55.48,main,VANN,0,0,0,,Tạm thời, tôi sẽ ra biển.
+Dialogue: 0,0:06:05.88,0:06:06.90,main,SHOPKEEPER,0,0,0,,Cảm ơn quý khách đã ghé mua.
+Dialogue: 0,0:06:17.11,0:06:19.10,flashback italics,WITCH,0,0,0,,Cuộc đời ngươi đã bị vấy bẩn!
+Dialogue: 0,0:06:19.10,0:06:21.82,flashback italics,WITCH,0,0,0,,Dù có đầu thai bao nhiêu kiếp đi nữa,\Nngươi vẫn sẽ bị nguyền rủa!
+Dialogue: 0,0:06:27.20,0:06:28.83,main,VANN,0,0,0,,Là tại ả!
+Dialogue: 0,0:06:29.15,0:06:30.91,main,VANN,0,0,0,,Là tại ả!
+Dialogue: 0,0:06:30.91,0:06:33.25,main,VANN,0,0,0,,Tất cả là tại con phù thủy chết tiệt đó!
+Dialogue: 0,0:06:34.18,0:06:38.05,main,VANN,0,0,0,,Vì ả... Chính vì ả...
+Dialogue: 0,0:06:38.05,0:06:40.67,main,VANN,0,0,0,,Khốn kiếp! Khốn kiếp!
+Dialogue: 0,0:06:40.67,0:06:44.59,italics,VANN/ID,0,0,0,,Vài năm sau, tôi nghe đồn\Nrằng cha mình đã qua đời.
+Dialogue: 0,0:06:50.51,0:06:52.97,main,STIHL,0,0,0,,Này, gã quấn băng kia.
+Dialogue: 0,0:06:56.64,0:06:58.76,main,STIHL,0,0,0,,Anh là Vann Flantyr, đúng không?
+Dialogue: 0,0:06:58.76,0:07:00.69,main,STIHL,0,0,0,,Xin lỗi nhé, nhưng tới lúc anh phải chết rồi.
+Dialogue: 0,0:07:01.43,0:07:02.65,main,VANN,0,0,0,,Cái gì?
+Dialogue: 0,0:07:27.09,0:07:33.60,main,STIHL,0,0,0,,Khá đấy. Tôi cứ tưởng anh\Nkhông còn là hiệp sĩ nữa rồi chứ.
+Dialogue: 0,0:07:33.95,0:07:40.23,main,VANN,0,0,0,,Còn anh múa kiếm cũng khá lắm,\Nđối với một kẻ sát thủ.
+Dialogue: 0,0:07:41.51,0:07:44.67,main,VANN,0,0,0,,Là em trai tôi,\Ngia chủ nhà Flantyr,
+Dialogue: 0,0:07:45.10,0:07:47.84,main,VANN,0,0,0,,đã thuê anh tới giết tôi, phải không?
+Dialogue: 0,0:07:47.84,0:07:49.20,main,VANN,0,0,0,,Hắn trả bao nhiêu?
+Dialogue: 0,0:07:49.20,0:07:53.20,main,STIHL,0,0,0,,Hả? Tôi không thể nói chuyện đó được.
+Dialogue: 0,0:07:53.20,0:07:55.38,main,VANN,0,0,0,,Tôi trả cao hơn một chút.
+Dialogue: 0,0:07:55.38,0:07:59.14,main,VANN,0,0,0,,Làm vệ sĩ cho tôi nhé?\NTôi có dư tiền đấy.
+Dialogue: 0,0:07:59.14,0:08:00.07,main,STIHL,0,0,0,,Hả?
+Dialogue: 0,0:08:00.07,0:08:04.17,main,VANN,0,0,0,,Hay là chúng ta cứ đánh tiếp\Ncho tới khi một trong hai đứa bỏ mạng?
+Dialogue: 0,0:08:05.60,0:08:07.30,main,STIHL,0,0,0,,Anh đúng là kẻ kỳ quặc.
+Dialogue: 0,0:08:07.30,0:08:08.30,main,STIHL,0,0,0,,Được thôi.
+Dialogue: 0,0:08:08.85,0:08:10.55,main,STIHL,0,0,0,,Tôi tên là Stihl.
+Dialogue: 0,0:08:10.55,0:08:12.84,main,STIHL,0,0,0,,Từ hôm nay, tôi là hiệp sĩ của anh.
+Dialogue: 0,0:08:16.37,0:08:26.49,main,VANN,0,0,0,,Cẩn thận mấy người bán hoa\Nở góc phố đấy nhé.
+Dialogue: 0,0:08:26.49,0:08:30.38,main,VANN,0,0,0,,Có kẻ giấu cả củ hoa\Ngiữa hai chân đấy.
+Dialogue: 0,0:08:30.38,0:08:32.07,main,STIHL,0,0,0,,Bài hát kiểu gì thế?
+Dialogue: 0,0:08:32.07,0:08:34.79,main,VANN,0,0,0,,Người làm vườn nhà tôi\Nhồi xưa hay hát suốt.
+Dialogue: 0,0:08:36.52,0:08:39.79,italics,VANN/ID,0,0,0,,Sau đó, tôi còn bị tập kích thêm vài lần nữa.
+Dialogue: 0,0:08:47.33,0:08:51.80,italics,VANN/ID,0,0,0,,Stihl và đám sát thủ\Nđã mang lại mục đích sống cho tôi.
+Dialogue: 0,0:08:54.37,0:08:58.51,main,GLASS,0,0,0,,Chúa không phán xét, chính con người mới phán xét!
+Dialogue: 0,0:08:59.35,0:09:02.54,main,GLASS,0,0,0,,Con người không thể phán xét tội lỗi vô hình!
+Dialogue: 0,0:09:02.54,0:09:05.32,main,GLASS,0,0,0,,Thay vào đó, con người lại đi phán xét lẫn nhau!
+Dialogue: 0,0:09:05.32,0:09:12.03,main,GLASS,0,0,0,,Chính sự ngạo mạn ấy mới là tội lỗi,\Nvà nhà thờ chính là ổ tội lỗi!
+Dialogue: 0,0:09:12.03,0:09:15.22,main,MAN 1,0,0,0,,Nghe cứ như ông cũng đang phán xét bọn tôi vậy!
+Dialogue: 0,0:09:15.22,0:09:17.16,main,MON 2,0,0,0,,Ông có nên ăn nói kiểu đó không hả?
+Dialogue: 0,0:09:17.16,0:09:21.62,main,GLASS,0,0,0,,Câm miệng! Cứ im mà nghe đi, lũ ngu xuẩn!
+Dialogue: 0,0:09:21.62,0:09:23.41,main,MAN 1,0,0,0,,Mày gọi ai là ngu xuẩn hả?
+Dialogue: 0,0:09:23.41,0:09:24.99,main,MAN 2,0,0,0,,Lôi hắn xuống!
+Dialogue: 0,0:09:25.94,0:09:29.46,main,STIHL,0,0,0,,Gã tu sĩ kia đang chỉ trích nhà thờ đấy.
+Dialogue: 0,0:09:29.46,0:09:32.32,main,VANN,0,0,0,,Đúng là mấy gã tu hành chẳng ra thể thống gì.
+Dialogue: 0,0:09:37.28,0:09:38.97,main,GLASS,0,0,0,,Tránh đường ra!
+Dialogue: 0,0:09:47.04,0:09:48.56,main,VANN,0,0,0,,Chuyện gì thế?
+Dialogue: 0,0:09:48.98,0:09:52.03,main,MAN 1,0,0,0,,Thằng cha truyền giáo khốn kiếp đó chạy đâu rồi?
+Dialogue: 0,0:09:55.43,0:09:58.96,main,MAN 1,0,0,0,,Này nhóc. Có thấy gã đàn ông kỳ quặc nào chạy qua đây không?
+Dialogue: 0,0:09:59.50,0:10:03.11,main,CIELO,0,0,0,,Chú ấy đẩy cháu rồi chạy đằng kia rồi ạ.
+Dialogue: 0,0:10:03.11,0:10:04.12,main,MAN 2,0,0,0,,Đằng kia à?
+Dialogue: 0,0:10:15.16,0:10:16.70,main,VANN,0,0,0,,Bọn họ cùng một giuộc à?
+Dialogue: 0,0:10:16.70,0:10:20.11,main,STIHL,0,0,0,,Lợi dụng cả trẻ con sao? Ghê thật.
+Dialogue: 0,0:10:25.86,0:10:30.96,main,GLASS,0,0,0,,Tôi là Glass, nhà truyền giáo\Nlang thang (không chính thức).
+Dialogue: 0,0:10:30.96,0:10:32.11,main,GLASS,0,0,0,,Rất vui được gặp hai anh.
+Dialogue: 0,0:10:33.41,0:10:35.07,main,CIELO,0,0,0,,Cháu là Cielo, đồ đệ của chú ấy.
+Dialogue: 0,0:10:35.07,0:10:39.31,main,VANN,0,0,0,,Ý anh "không chính thức" là sao?
+Dialogue: 0,0:10:39.31,0:10:41.60,main,VANN,0,0,0,,Anh có cả Kinh Thánh cơ mà.
+Dialogue: 0,0:10:41.60,0:10:43.83,main,GLASS,0,0,0,,Tôi chôm cuốn này ở nhà thờ đấy.
+Dialogue: 0,0:10:44.90,0:10:46.26,main,STIHL,0,0,0,,Thật luôn hả?
+Dialogue: 0,0:10:46.26,0:10:51.04,main,GLASS,0,0,0,,Thật ra không phải dân thị trấn truy đuổi tôi,\Nmà là người của nhà thờ cơ.
+Dialogue: 0,0:10:51.04,0:10:53.80,main,GLASS,0,0,0,,Dù sao thì, làm ơn cho tôi tá túc với. Tôi sẽ trả tiền.
+Dialogue: 0,0:10:53.80,0:10:55.47,main,VANN,0,0,0,,Phiền phức quá đi mất! Biến đi!
+Dialogue: 0,0:10:55.47,0:10:58.55,main,GLASS,0,0,0,,Đừng phũ thế chứ. Tôi không ở lâu đâu.
+Dialogue: 0,0:11:00.16,0:11:02.93,main,STIHL,0,0,0,,Gã này hài hước thật đấy!
+Dialogue: 0,0:11:05.52,0:11:11.23,italics,VANN/ID,0,0,0,,Thế nhưng hôm sau, rồi cả tháng sau nữa,\Nhọ vẫn chẳng chịu rời đi.
+Dialogue: 0,0:11:12.58,0:11:16.03,main,GLASS,0,0,0,,Lời nguyền của phù thủy á?\NMê tín vớ vẩn thôi.
+Dialogue: 0,0:11:16.48,0:11:18.91,main,GLASS,0,0,0,,Thấy chưa? Giờ anh có bị làm sao đâu.
+Dialogue: 0,0:11:19.35,0:11:22.58,main,VANN,0,0,0,,Tôi bị gia đình từ mặt,\Nbị trục xuất khỏi đoàn hiệp sĩ.
+Dialogue: 0,0:11:22.58,0:11:25.08,main,VANN,0,0,0,,Còn bị cả sát thủ truy sát nữa.
+Dialogue: 0,0:11:25.08,0:11:27.54,main,VANN,0,0,0,,Rõ ràng là bị nguyền nặng luôn rồi.
+Dialogue: 0,0:11:27.94,0:11:31.41,italics,VANN/ID,0,0,0,,May mắn là không có kẻ truy đuổi nào\Ntừ nhà thờ tìm tới,
+Dialogue: 0,0:11:31.41,0:11:33.82,italics,VANN/ID,0,0,0,,và cũng đã lâu rồi\Nkhông thấy bóng dáng sát thủ nào nữa.
+Dialogue: 0,0:11:31.41,0:11:33.82,top,GLASS,0,0,0,,Anh chắc đó là tại lời nguyền chứ?
+Dialogue: 0,0:11:34.38,0:11:38.26,main,STIHL,0,0,0,,Toàn là chuyện do con người gây ra cho anh cả mà.
+Dialogue: 0,0:11:38.26,0:11:43.68,main,GLASS,0,0,0,,Đúng không? Con người vốn tự mình\Ngây ra điều ác.
+Dialogue: 0,0:11:43.68,0:11:45.89,main,GLASS,0,0,0,,Làm gì có phép màu hay ma thuật nào.
+Dialogue: 0,0:11:45.89,0:11:48.81,main,VANN,0,0,0,,Anh chẳng tin vào Chúa chút nào nhỉ?
+Dialogue: 0,0:11:51.52,0:11:54.34,main,CIELO,0,0,0,,Canh cá xong rồi ạ.
+Dialogue: 0,0:11:54.34,0:11:57.28,main,CIELO,0,0,0,,Mọi người đừng uống nhiều quá nhé.
+Dialogue: 0,0:11:57.28,0:11:58.78,main,ALL,0,0,0,,Biết rồi.
+Dialogue: 0,0:12:01.93,0:12:04.47,italics,VANN/ID,0,0,0,,Bốn người chúng tôi đã sống\Ncùng nhau suốt một thời gian dài.
+Dialogue: 0,0:12:05.92,0:12:10.58,italics,VANN/ID,0,0,0,,Những ngày tháng ồn ào và ngập tràn men rượu.
+Dialogue: 0,0:12:03.04,0:12:05.16,top,GLASS,0,0,0,,Ồ, tôi có nghe tiếng gã đó.
+Dialogue: 0,0:12:05.54,0:12:08.05,top,GLASS,0,0,0,,Một tên keo kiệt bủn xỉn.
+Dialogue: 0,0:12:08.05,0:12:09.12,top,STIHL,0,0,0,,Thật không đấy?
+Dialogue: 0,0:12:11.41,0:12:13.83,italics,VANN/ID,0,0,0,,Một ngày nọ, Stihl qua đời.
+Dialogue: 0,0:12:14.41,0:12:17.55,italics,VANN/ID,0,0,0,,Anh ta say rượu trong thị trấn rồi gây gổ đánh nhau.
+Dialogue: 0,0:12:19.51,0:12:21.47,italics,VANN/ID,0,0,0,,Glass cũng chết theo.
+Dialogue: 0,0:12:21.97,0:12:24.49,italics,VANN/ID,0,0,0,,Một hôm nọ, anh ta uống say\Nrồi ngã xuống giếng.
+Dialogue: 0,0:12:21.47,0:12:24.49,top,GLASS,0,0,0,,Cielo, nhóc đâu rồi?
+Dialogue: 0,0:12:24.49,0:12:25.75,main,GLASS,0,0,0,,Ở trong này à?
+Dialogue: 0,0:12:32.16,0:12:35.05,italics,VANN/ID,0,0,0,,Cielo cảm ơn tôi vì đã cưu mang,
+Dialogue: 0,0:12:35.05,0:12:38.63,italics,VANN/ID,0,0,0,,rồi ôm hũ tro cốt của Glass\Ntrở về quê nhà.
+Dialogue: 0,0:12:40.80,0:12:44.00,italics,VANN/ID,0,0,0,,Đồ ngốc đó.\NChính thằng bé mới là người chăm sóc tôi.
+Dialogue: 0,0:12:45.98,0:12:54.86,main,VANN,0,0,0,,Cẩn thận gã thợ săn trong rừng sâu đấy nhé.
+Dialogue: 0,0:12:54.86,0:12:57.38,main,VANN,0,0,0,,Hắn sẽ săn lấy sự trinh trắng của...
+Dialogue: 0,0:13:00.59,0:13:02.37,italics,VANN/ID,0,0,0,,Đỡ phiền.
+Dialogue: 0,0:13:06.89,0:13:08.63,main,VANN,0,0,0,,Chà, lạnh cóng cả người.
+Dialogue: 0,0:13:20.49,0:13:21.95,main,VANN,0,0,0,,Con bị bỏ rơi sao?
+Dialogue: 0,0:13:36.12,0:13:37.13,main,VANN,0,0,0,,Rei.
+Dialogue: 0,0:13:39.97,0:13:42.41,main,VANN,0,0,0,,Khoan đã. Rei là ai cơ chứ?
+Dialogue: 0,0:13:43.04,0:13:45.39,main,VANN,0,0,0,,Mà con đang cười cái gì thế?
+Dialogue: 0,0:13:45.39,0:13:47.45,main,VANN,0,0,0,,Vừa nãy còn khóc òa lên cơ mà.
+Dialogue: 0,0:13:49.88,0:13:52.48,main,VANN,0,0,0,,Hả? Sao thế này?
+Dialogue: 0,0:13:53.21,0:13:57.01,main,VANN,0,0,0,,Sao mình lại khóc chứ?
+Dialogue: 0,0:14:03.19,0:14:04.24,main,VANN,0,0,0,,Làm ơn.
+Dialogue: 0,0:14:05.20,0:14:09.70,main,VANN,0,0,0,,Ông có thể cho tôi xin ít sữa dê\Ncho con bé được không?
+Dialogue: 0,0:14:15.17,0:14:17.71,main,VANN,0,0,0,,Nào. Đi thôi, Rei.
+Dialogue: 0,0:14:18.09,0:14:19.67,main,REI,0,0,0,,Vâng ạ.
+Dialogue: 0,0:14:20.14,0:14:28.70,main,VANN,0,0,0,,Cẩn thận mấy gã tìm mạch nước\Nbên vệ đường đấy nhé.
+Dialogue: 0,0:14:28.70,0:14:31.10,main,VANN,0,0,0,,Lỡ chạm ánh mắt họ...
+Dialogue: 0,0:14:29.21,0:14:31.10,overlap,REI,0,0,0,,Cẩn thận nhé.
+Dialogue: 0,0:14:34.54,0:14:36.23,main,REI,0,0,0,,Cha ơi.
+Dialogue: 0,0:14:37.41,0:14:39.68,main,REI,0,0,0,,Mẹ con đâu rồi ạ?
+Dialogue: 0,0:14:41.65,0:14:43.09,main,VANN,0,0,0,,Mẹ con mất vì bệnh rồi.
+Dialogue: 0,0:14:43.09,0:14:44.38,main,REI,0,0,0,,Mộ của mẹ ở đâu ạ?
+Dialogue: 0,0:14:45.77,0:14:47.07,main,VANN,0,0,0,,Ở một nơi rất xa.
+Dialogue: 0,0:14:48.10,0:14:49.78,main,REI,0,0,0,,Ra vậy ạ.
+Dialogue: 0,0:14:50.37,0:14:54.16,main,VANN,0,0,0,,Mẹ con xinh đẹp lắm,\Nnhưng lại là thường dân.
+Dialogue: 0,0:14:54.83,0:15:00.13,main,VANN,0,0,0,,Mọi người bảo cha là quý tộc nên không xứng đôi,\Nthế là hai đứa dắt nhau bỏ trốn.
+Dialogue: 0,0:15:00.13,0:15:03.33,main,REI,0,0,0,,Bỏ trốn ấy ạ? Lãng mạn quá!
+Dialogue: 0,0:15:04.22,0:15:07.63,main,VANN,0,0,0,,Mẹ con bị lũ người khổng lồ bắt cóc,
+Dialogue: 0,0:15:07.63,0:15:11.75,main,VANN,0,0,0,,nên cha cùng Glass và Stihl đã lần theo chúng\Ntới một tòa cổ thành bí ẩn.
+Dialogue: 0,0:15:11.75,0:15:14.06,main,REI,0,0,0,,Rồi sao nữa? Rồi sao nữa ạ?
+Dialogue: 0,0:15:14.06,0:15:17.83,main,VANN,0,0,0,,Cha đã chém con mãng xà\Nto như ngọn núi đó thành từng mảnh
+Dialogue: 0,0:15:17.83,0:15:20.97,main,VANN,0,0,0,,bằng mười sáu nhát song kiếm.
+Dialogue: 0,0:15:20.97,0:15:23.03,main,REI,0,0,0,,Thế còn những người bị nó nuốt thì sao ạ?
+Dialogue: 0,0:15:23.03,0:15:25.02,main,VANN,0,0,0,,Tất nhiên là bình an vô sự rồi.
+Dialogue: 0,0:15:25.02,0:15:27.04,main,VANN,0,0,0,,Cha rạch bụng con rắn\Nvà cứu hết mọi người ra.
+Dialogue: 0,0:15:27.04,0:15:29.17,main,REI,0,0,0,,Woa!
+Dialogue: 0,0:15:31.69,0:15:35.70,italics,VANN/ID,0,0,0,,Từ lúc nào chẳng hay, nụ cười của Rei\Nđã trở thành niềm vui duy nhất của tôi.
+Dialogue: 0,0:15:37.81,0:15:40.85,italics,VANN/ID,0,0,0,,Ngay cả rượu tôi cũng đã cai tự bao giờ.
+Dialogue: 0,0:15:43.62,0:15:45.59,main,REI,0,0,0,,Con cảm ơn cha.
+Dialogue: 0,0:15:45.96,0:15:47.72,main,REI,0,0,0,,Hiếm khi thấy bộ đồ đẹp thế này lắm.
+Dialogue: 0,0:15:47.72,0:15:50.31,main,VANN,0,0,0,,Cha mua từ một thương nhân đi ngang qua đấy.
+Dialogue: 0,0:15:50.31,0:15:53.33,italics,VANN/ID,0,0,0,,Tôi đã bán thanh kiếm của mình để lấy tiền.
+Dialogue: 0,0:15:54.32,0:15:58.82,main,REI,0,0,0,,Cảm ơn cha cả đôi giày nữa.\NĐi êm chân lắm ạ.
+Dialogue: 0,0:15:58.82,0:16:01.40,main,REI,0,0,0,,Đi đôi này chắc con đi tới đâu cũng được.
+Dialogue: 0,0:16:01.40,0:16:05.11,main,VANN,0,0,0,,Từ trước tới giờ con vẫn thích đi bộ thế sao?
+Dialogue: 0,0:16:05.11,0:16:09.91,main,REI,0,0,0,,Con thích lắm. Một ngày nào đó\Ncon muốn đi du hành tới nơi thật xa.
+Dialogue: 0,0:16:09.91,0:16:11.47,main,VANN,0,0,0,,Du hành sao?
+Dialogue: 0,0:16:24.58,0:16:28.27,main,REI,0,0,0,,Con đường này dài thật đấy.\NCon có thể đi bao nhiêu tùy thích.
+Dialogue: 0,0:16:28.27,0:16:30.72,main,VANN,0,0,0,,Cứ đi thỏa thích đi con.
+Dialogue: 0,0:16:39.16,0:16:42.69,main,REI,0,0,0,,Cha ơi, về giấc mơ\Nhôm trước con mơ thấy ấy...
+Dialogue: 0,0:16:42.69,0:16:43.86,main,VAN,0,0,0,,Giấc mơ à?
+Dialogue: 0,0:16:44.45,0:16:47.82,main,REI,0,0,0,,Trong mơ, có một cậu bé tặng con một đôi giày.
+Dialogue: 0,0:16:48.71,0:16:51.32,main,REI,0,0,0,,Khi con xỏ vào,\Ncon có thể bước đi trên bầu trời.
+Dialogue: 0,0:16:51.66,0:16:55.29,main,REI,0,0,0,,Vui lắm, con cứ thế đi mãi\Nlên tận trên những đám mây.
+Dialogue: 0,0:16:56.24,0:16:58.86,main,REI,0,0,0,,Thượng Đế ở ngay trên những đám mây đó.
+Dialogue: 0,0:16:59.30,0:17:01.90,main,REI,0,0,0,,Ngài chỉ về phía một cậu bé rồi bảo,
+Dialogue: 0,0:17:02.36,0:17:06.25,main,REI,0,0,0,,"Cậu bé kia đang cô đơn lắm. Hãy đến bên cậu ấy đi."
+Dialogue: 0,0:17:09.42,0:17:13.42,main,REI,0,0,0,,Nhưng khi con bước tới gần cậu ấy, thì con lại tỉnh giấc.
+Dialogue: 0,0:17:14.77,0:17:18.06,main,REI,0,0,0,,Thế nên con muốn đi bộ thật nhiều.
+Dialogue: 0,0:17:18.06,0:17:22.27,main,REI,0,0,0,,Con có cảm giác cứ bước đi sẽ đưa con\Ntới bên cậu bé đó và tìm thấy hạnh phúc.
+Dialogue: 0,0:17:23.61,0:17:24.86,main,REI,0,0,0,,Cha sao thế ạ?
+Dialogue: 0,0:17:26.76,0:17:28.88,main,VANN,0,0,0,,Không có gì đâu.
+Dialogue: 0,0:17:41.79,0:17:43.85,main,REI,0,0,0,,Có chuyện gì thế cha?
+Dialogue: 0,0:17:45.97,0:17:53.35,main,YOUNG MAN,0,0,0,,Lời thầy tu với đức vua nói,\Ncứ nghe cho vui tai thôi nhé.
+Dialogue: 0,0:17:53.35,0:17:55.39,main,VANN,0,0,0,,Này cậu thanh niên.
+Dialogue: 0,0:17:56.25,0:17:58.47,main,VANN,0,0,0,,Chuyện gì đã xảy ra với ngôi nhà này vậy?
+Dialogue: 0,0:17:58.47,0:17:59.47,main,YOUNG MAN,0,0,0,,Hả?
+Dialogue: 0,0:18:00.68,0:18:03.11,main,YOUNG MAN,0,0,0,,À, nhà Flantyr ấy ạ?
+Dialogue: 0,0:18:03.11,0:18:06.34,main,YOUNG MAN,0,0,0,,Gia chủ bị ngã ngựa\Nđập đầu xuống đất.
+Dialogue: 0,0:18:06.34,0:18:08.99,main,YOUNG MAN,0,0,0,,Người ta đồn ông ấy hóa điên rồi tự tay phóng hỏa.
+Dialogue: 0,0:18:11.75,0:18:23.04,main,YOUNG MAN,0,0,0,,Lời thầy tu với đức vua nói,\Ncứ nghe cho vui tai thôi nhé.
+Dialogue: 0,0:18:15.88,0:18:19.08,top,REI,0,0,0,,Cùng bài hát cha hay hát kìa.
+Dialogue: 0,0:18:19.47,0:18:23.04,top,REI,0,0,0,,Ồ. Hóa ra cha không nói dối\Nchuyện từng là quý tộc thật.
+Dialogue: 0,0:18:23.64,0:18:24.89,main,VANN,0,0,0,,Đi thôi con.
+Dialogue: 0,0:18:28.68,0:18:29.98,italics,VANN/ID,0,0,0,,Thú thật thì...
+Dialogue: 0,0:18:32.37,0:18:35.93,italics,VANN/ID,0,0,0,,Thú thật là đêm hôm đó,\Ntôi đã không sao nhịn được cười.
+Dialogue: 0,0:18:36.50,0:18:41.30,italics,VANN/ID,0,0,0,,Thằng em ngu ngốc. Tự chuốc lấy diệt vong\Nchỉ vì ngã ngựa đập đầu.
+Dialogue: 0,0:18:41.30,0:18:44.24,italics,VANN/ID,0,0,0,,Đáng đời cái tội\Ndám mưu sát chính anh trai mình.
+Dialogue: 0,0:18:44.24,0:18:45.55,main,VANN,0,0,0,,Đáng đời hắn.
+Dialogue: 0,0:18:45.55,0:18:48.02,main,REI,0,0,0,,Cha đang cười chuyện gì thế ạ?
+Dialogue: 0,0:18:49.17,0:18:50.68,main,VANN,0,0,0,,Không có gì đâu.
+Dialogue: 0,0:18:50.68,0:18:53.99,main,REI,0,0,0,,Vậy ạ. Thế giờ cha con mình đi đâu tiếp?
+Dialogue: 0,0:18:54.68,0:18:57.49,main,VANN,0,0,0,,Đến quê nhà của một người bạn cũ.
+Dialogue: 0,0:18:57.49,0:18:59.73,main,REI,0,0,0,,Bạn của cha ạ?
+Dialogue: 0,0:18:59.73,0:19:02.20,main,VANN,0,0,0,,Ừ, tên cậu ấy là Cielo.
+Dialogue: 0,0:19:02.20,0:19:04.45,main,VANN,0,0,0,,Cậu ấy là người rất đáng tin cậy.
+Dialogue: 0,0:19:04.78,0:19:08.84,main,VANN,0,0,0,,Cậu ấy lớn hơn con một chút,\Nnhưng có lẽ sẽ là một người chồng tốt cho con.
+Dialogue: 0,0:19:08.84,0:19:09.84,main,REI,0,0,0,,Anh ấy có đẹp trai không ạ?
+Dialogue: 0,0:19:18.00,0:19:19.70,main,VANN,0,0,0,,Cậu ấy là người tốt.
+Dialogue: 0,0:19:20.02,0:19:21.81,main,REI,0,0,0,,Sao cha lại khựng lại thế?
+Dialogue: 0,0:19:25.48,0:19:28.19,main,VANN,0,0,0,,Cha nghe nói cậu ấy sống gần dãy núi kia.
+Dialogue: 0,0:19:28.86,0:19:30.76,italics,VANN/ID,0,0,0,,Tôi già rồi.
+Dialogue: 0,0:19:31.34,0:19:36.02,italics,VANN/ID,0,0,0,,Tôi chẳng biết mình còn có thể\Nbảo vệ Rei được bao lâu nữa, nên...
+Dialogue: 0,0:19:50.89,0:19:54.83,main,REI,0,0,0,,Cha ơi! Cha có sao không, cha ơi?
+Dialogue: 0,0:19:56.31,0:20:00.73,overlap,REI,0,0,0,,Cha ơi! Cha!
+Dialogue: 0,0:20:01.89,0:20:06.09,top,REI,0,0,0,,Cha ơi!
+Dialogue: 0,0:20:07.02,0:20:08.32,main,REI,0,0,0,,Cha ơi!
+Dialogue: 0,0:20:10.09,0:20:12.48,overlap,REI,0,0,0,,Cha ơi, cha có sao không?
+Dialogue: 0,0:19:55.56,0:20:00.15,italics,VANN/ID,0,0,0,,Gieo nhân nào, gặt quả nấy.
+Dialogue: 0,0:20:01.89,0:20:06.09,italics,VANN/ID,0,0,0,,Hôm nọ vừa cười nhạo thằng em xong,\Ngiờ chính mình lại chịu chung số phận.
+Dialogue: 0,0:20:08.73,0:20:11.72,italics,VANN/ID,0,0,0,,Hóa ra Chúa thực sự tồn tại.
+Dialogue: 0,0:20:12.87,0:20:15.70,main,REI,0,0,0,,Cố lên cha ơi!
+Dialogue: 0,0:20:16.69,0:20:22.03,main,REI,0,0,0,,Này mấy đứa nhỏ! Gọi người lớn đi!\NCó người bị thương!
+Dialogue: 0,0:20:24.87,0:20:35.62,main,VANN,0,0,0,,Cẩn thận gã thợ săn trong rừng sâu đấy nhé.
+Dialogue: 0,0:20:35.62,0:20:49.87,main,VANN,0,0,0,,Hắn sẽ săn lấy sự trinh trắng\Ncủa những cô gái lạc đường.
+Dialogue: 0,0:20:37.92,0:20:42.27,top,REI,0,0,0,,Cha ơi! Cha ơi, tỉnh lại đi cha!
+Dialogue: 0,0:20:42.27,0:20:45.81,top,REI,0,0,0,,Đừng hát cái bài kỳ quặc đó nữa!
+Dialogue: 0,0:20:51.60,0:20:55.47,main,VANN,0,0,0,,Rei, cha yêu con.
+Dialogue: 0,0:20:59.03,0:21:03.05,main,REI,0,0,0,,Cha ơi!
+Dialogue: 0,0:21:03.05,0:21:05.09,main,GIRL (UMI),0,0,0,,Cha Cielo ơi!
+Dialogue: 0,0:21:05.09,0:21:06.95,main,GIRL (NONO),0,0,0,,Đằng này ạ!
+Dialogue: 0,0:21:11.37,0:21:14.56,main,RUNE,0,0,0,,Chào buổi sáng, Chủ nhân!
+Dialogue: 0,0:21:14.56,0:21:16.25,main,RUNE,0,0,0,,Cậu có mơ thấy giấc mơ đẹp không?
+Dialogue: 0,0:21:18.70,0:21:19.86,main,FUUTA,0,0,0,,Tôi không chắc nữa.
+Dialogue: 0,0:21:20.76,0:21:23.96,main,FUUTA,0,0,0,,Chỉ biết đó quả là một giấc mơ dài.
+Dialogue: 0,0:21:35.15,0:21:36.64,main,DAIKI,0,0,0,,Chào buổi sáng, Fuuta.
+Dialogue: 0,0:21:36.64,0:21:37.86,main,TETSU,0,0,0,,Ê.
+Dialogue: 0,0:21:46.11,0:21:49.17,main,FUUTA,0,0,0,,Ừ, chào Daiki, chào Tetsu.
+Dialogue: 0,0:21:49.17,0:21:51.37,main,DAIKI,0,0,0,,Sao tự nhiên khựng lại thế?
+Dialogue: 0,0:21:51.37,0:21:53.94,main,TETSU,0,0,0,,Mắt cậu đỏ ngầu kìa. Thức trắng đêm à?
+Dialogue: 0,0:21:53.94,0:21:56.98,main,FUUTA,0,0,0,,Không có gì. Mới ngủ dậy\Nnên hơi ngơ ngẩn chút thôi.
+Dialogue: 0,0:21:59.19,0:22:03.26,main,KOUKO,0,0,0,,Vậy, hắn chết như thế nào?
+Dialogue: 0,0:22:04.03,0:22:08.10,main,KOUKO,0,0,0,,Gã hiệp sĩ đã giết vị dược sư\Nđang điều chế thuốc chữa
+Dialogue: 0,0:22:08.42,0:22:11.25,main,KOUKO,0,0,0,,cho căn bệnh tàn phá ngôi làng ấy.
+Dialogue: 0,0:22:12.06,0:22:13.27,main,FUUTA,0,0,0,,Hả?
+Dialogue: 0,0:23:45.72,0:23:50.24,italics,RUNE,0,0,0,,Xin chào! Tôi là cảnh sát kung fu đây!\NTôi sẽ tung liên hoàn tam cước hạ gục mọi kẻ xấu!
+Dialogue: 0,0:23:51.51,0:23:53.24,italics,FUUTA,0,0,0,,Khoan đã, sao tôi lại là kẻ xấu?
+Dialogue: 0,0:23:53.24,0:23:54.58,italics,RUNE,0,0,0,,Có người đang kêu cứu! Tạm biệt nhé!
+Dialogue: 0,0:23:54.58,0:23:55.54,italics,FUUTA,0,0,0,,Cái gì cơ?!
+Dialogue: 0,0:23:56.04,0:23:58.54,main,FUUTA,0,0,0,,Tập tiếp theo của {\i1}Vòng Tròn Linh Hồn{\i0}, "Vòng Luân Hồi Thứ Năm."
+Dialogue: 0,0:23:57.79,0:24:00.04,top,SIGN,0,0,0,,TẬP TIẾP THEO: VÒNG LUÂN HỒI THỨ NĂM
+Dialogue: 0,0:22:15.44,0:22:20.74,top,SIGN,0,0,0,,{\an7}PHỤ ĐỀ VIỆT NGỮ: Amtia(NOFACE)\NTIMING & KỸ THUẬT: Amtia(NOFACE)
+Dialogue: 0,0:22:20.99,0:22:25.62,top,SIGN,0,0,0,,{\an7}DỊCH THUẬT & BIÊN TẬP: Amtia(NOFACE)\NKIỂM ĐỊNH CHẤT LƯỢNG (QC): Amtia(NOFACE)
+Dialogue: 0,0:22:25.82,0:22:30.37,top,SIGN,0,0,0,,{\an7}PHÁT HÀNH BỞI: Amtia(NOFACE)
+

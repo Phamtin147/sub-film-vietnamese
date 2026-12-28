@@ -107,6 +107,7 @@
 - **Power Armor / Beam Weapons / ECM / Torpedoes**: Giáp Chiến Đấu / Vũ Khí Chùm Tia / Gây Nhiễu Điện Tử (ECM) / Ngư Lôi
 - **Gateway / Cormat Star System / Suppression Ship / Portable Shield (Tập 12)**: Cổng Dịch Chuyển / Hệ Sao Cormat (lãnh địa nhà Dalenwald) / Tàu Khống Chế (tàu húc xuyên giáp đổ bộ) / Khiên Năng Lượng Cầm Tay
 - **The Unfettered Emperor / Bio-tofu (Tập 12)**: Loạt phim *Hoàng Đế Tự Tại* (đến mùa thứ 2.406) / Đậu phụ sinh học
+- **Vlad Star System / Nighthawk / Skithblathnir / Dr. Peppy (Tập 13)**: Hệ Sao Vlad (thuộc lãnh địa nhà Dalenwald) / Tàu mẹ *Nighthawk* (thiên về tốc độ) / Tàu mẹ *Skithblathnir* (thiên về phòng thủ & sức chứa) / Nước ngọt *Dr. Peppy*
 
 ---
 

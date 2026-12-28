@@ -1,0 +1,330 @@
+﻿[Script Info]
+Title: Vietnamese Fansub (VietSub by Amtia(NOFACE))
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 640
+PlayResY: 360
+
+[Aegisub Project Garbage]
+Last Style Storage: Default
+Audio File: CR_SpiritCircle_S1E7_SCCSIM0007_393545_video_ja-jp_J13083253.mp4
+Video File: CR_SpiritCircle_S1E7_SCCSIM0007_393545_video_ja-jp_J13083253.mp4
+Video AR Mode: 4
+Video AR Value: 1.777778
+Video Zoom Percent: 1.125000
+Video Position: 263
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: main,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: top,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: italics,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: italicstop,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: flashback,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashback italics,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashbacktop,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: flashbackitalicstop,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: overlap,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: overlaptop,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: overlap italics,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:10.96,0:00:15.35,flashback,OLD FLORS,0,0,0,,Ta không hài lòng lắm\Nvới thành quả của bức tượng đó.
+Dialogue: 0,0:00:15.35,0:00:21.62,flashback,OLD FLORS,0,0,0,,Con mèo ta từng thấy ngoài sa mạc\Nthanh thoát và đẹp đẽ hơn nhiều.
+Dialogue: 0,0:00:22.46,0:00:24.59,flashback,OLD FLORS,0,0,0,,Khi ta trở về nhà,
+Dialogue: 0,0:00:24.59,0:00:29.11,flashback,OLD FLORS,0,0,0,,người ta bảo ông lão nhà ta đã qua đời\Nvì bạo bệnh từ sáu tháng trước.
+Dialogue: 0,0:00:29.85,0:00:31.57,flashback,FLORS,0,0,0,,Không thể nào.
+Dialogue: 0,0:00:35.99,0:00:39.02,flashback,OLD MAN,0,0,0,,Này. Lại quay về rồi à, Flors?
+Dialogue: 0,0:00:41.50,0:00:46.21,flashback,OLD MAN,0,0,0,,Vết này ngầu ra phết đấy,\Nnhư dấu ấn của người hùng vậy.
+Dialogue: 0,0:00:48.15,0:00:51.58,flashback,OLD MAN,0,0,0,,Con có muốn làm con trai ta không, Flors?
+Dialogue: 0,0:00:51.58,0:00:54.12,flashback,OLD MAN,0,0,0,,Xưởng của ta cần người nối nghiệp.
+Dialogue: 0,0:00:54.12,0:00:57.38,flashback,OLD MAN,0,0,0,,Sau này con sẽ trở thành thợ thủ công\Ntại xưởng của ta.
+Dialogue: 0,0:01:01.79,0:01:07.21,flashback,OLD FLORS,0,0,0,,Sau đó, ta tiếp quản xưởng đá của người\Nmà ta kính yêu như cha ruột
+Dialogue: 0,0:01:07.21,0:01:08.76,flashback,OLD FLORS,0,0,0,,và trở thành ông chủ mới.
+Dialogue: 0,0:01:09.50,0:01:12.22,flashback,OLD FLORS,0,0,0,,Và rồi, ngày càng nhiều người...
+Dialogue: 0,0:01:13.06,0:01:14.35,flashback,TOWNSFOLK 1,0,0,0,,Này, anh Nhân Sư!
+Dialogue: 0,0:01:14.83,0:01:16.81,flashback,TOWNSFOLK 2,0,0,0,,Dạo này khỏe chứ, anh Nhân Sư?
+Dialogue: 0,0:01:17.38,0:01:19.27,flashback,TOWNSFOLK 3,0,0,0,,Chào anh Nhân Sư nhé!
+Dialogue: 0,0:01:19.27,0:01:22.16,flashback,OLD FLORS,0,0,0,,Mọi người bắt đầu gọi ta như thế.
+Dialogue: 0,0:01:22.16,0:01:26.75,flashback,OLD FLORS,0,0,0,,Với ta, nghe cứ như\Nhọ đang chế giễu mình vậy.
+Dialogue: 0,0:01:29.05,0:01:30.24,flashback,LIHANERRA,0,0,0,,Anh Flors.
+Dialogue: 0,0:01:32.81,0:01:35.87,flashback,FLORS,0,0,0,,Lihanerra, Kertenos.
+Dialogue: 0,0:01:36.25,0:01:37.95,flashback,LIHANERRA,0,0,0,,Rất vui được gặp lại anh.
+Dialogue: 0,0:01:37.95,0:01:40.85,flashback,LIHANERRA,0,0,0,,Cha tôi bảo muốn gặp anh một chuyến.
+Dialogue: 0,0:01:41.31,0:01:44.81,flashback,OLD FLORS,0,0,0,,Ta và Lihanerra tình cờ gặp lại nhau trong thành.
+Dialogue: 0,0:01:44.81,0:01:49.28,flashback,OLD FLORS,0,0,0,,Rồi chúng ta nên duyên vợ chồng.
+Dialogue: 0,0:01:49.28,0:01:52.43,flashback,BOY,0,0,0,,Ông định lướt qua đoạn đó luôn à?\NChuyện gì đã xảy ra thế?
+Dialogue: 0,0:01:52.43,0:01:59.43,flashback,OLD FLORS,0,0,0,,Cha mẹ Lihanerra đơn giản là rất ưng ý\Nvì ta nổi danh với biệt hiệu "anh Nhân Sư".
+Dialogue: 0,0:01:59.43,0:02:05.25,flashback,OLD FLORS,0,0,0,,Họ là người có danh vọng,\Nnên tự quyết định hôn sự cho con gái.
+Dialogue: 0,0:02:05.25,0:02:06.65,flashback,BOY,0,0,0,,Ồ.
+Dialogue: 0,0:02:07.51,0:02:09.61,flashback,BOY,0,0,0,,Thế có chuyện gì rắc rối xảy ra không ông?
+Dialogue: 0,0:02:10.58,0:02:15.59,flashback,OLD FLORS,0,0,0,,Ồ, có chứ, ngay sau khi chúng ta kết hôn.
+Dialogue: 0,0:02:16.24,0:02:23.35,flashback,OLD FLORS,0,0,0,,Kertenos, nô lệ nhà cô ấy,\Nđã chuộc lại tự do cho mình.
+Dialogue: 0,0:02:23.74,0:02:29.81,flashback,OLD FLORS,0,0,0,,Cậu ta trả tiền chuộc bằng trang sức của Arbor.
+Dialogue: 0,0:02:29.81,0:02:36.86,flashback,BOY,0,0,0,,Hả? Nhưng cháu tưởng Kertenos\Nvề trước ông lâu lắm rồi mà.
+Dialogue: 0,0:02:37.34,0:02:40.31,flashback,BOY,0,0,0,,Sao cậu ấy không chuộc tự do ngay lúc đó?
+Dialogue: 0,0:02:41.40,0:02:45.79,flashback,OLD FLORS,0,0,0,,Chắc hẳn cậu ta đã chờ\Ncho đến khi Lihanerra yên bề gia thất.
+Dialogue: 0,0:02:46.56,0:02:47.73,flashback,FLORS,0,0,0,,Kertenos.
+Dialogue: 0,0:02:50.75,0:02:53.99,flashback,KERTENOS,0,0,0,,Chào anh Flors.\NAnh ra tiễn tôi đấy à?
+Dialogue: 0,0:02:53.99,0:02:56.07,flashback,FLORS,0,0,0,,Cậu đã có nơi nào để đi chưa?
+Dialogue: 0,0:02:56.07,0:02:58.62,flashback,FLORS,0,0,0,,Cậu có muốn sang làm ở xưởng của tôi không?
+Dialogue: 0,0:03:00.25,0:03:04.71,flashback,KERTENOS,0,0,0,,Thôi, cảm ơn anh.\NNhờ anh chăm sóc tiểu thư giúp tôi.
+Dialogue: 0,0:03:04.71,0:03:07.85,flashback,KERTENOS,0,0,0,,Số tiền còn dư từ đống châu báu\Nlà quà mừng cưới tôi tặng hai người.
+Dialogue: 0,0:03:08.48,0:03:09.90,flashback,LIHANERRA,0,0,0,,Kertenos!
+Dialogue: 0,0:03:12.39,0:03:14.30,flashback,KERTENOS,0,0,0,,Bảo trọng nhé.
+Dialogue: 0,0:03:17.15,0:03:19.53,flashback,LIHANERRA,0,0,0,,Không! Đừng đi!
+Dialogue: 0,0:03:20.07,0:03:23.41,flashback,LIHANERRA,0,0,0,,Ở bên em mãi mãi đi, Kertenos!
+Dialogue: 0,0:03:24.98,0:03:31.96,flashback,OLD FLORS,0,0,0,,Kể từ đó, Lihanerra không bao giờ\Nnhắc đến Kertenos thêm một lần nào nữa,
+Dialogue: 0,0:03:32.57,0:03:35.92,flashback,OLD FLORS,0,0,0,,và ta cũng vậy.
+Dialogue: 0,0:03:36.79,0:03:38.92,flashback,TOWNSFOLK 1,0,0,0,,Này, anh Nhân Sư kìa.
+Dialogue: 0,0:03:40.06,0:03:42.87,flashback,TOWNSFOLK 1,0,0,0,,Anh cau mày như thế trông đúng chất\Nmột nghệ nhân thực thụ đấy.
+Dialogue: 0,0:03:42.87,0:03:45.10,flashback,TOWNSFOLK 2,0,0,0,,Anh ngầu thật đấy, anh Nhân Sư.
+Dialogue: 0,0:03:45.10,0:03:47.60,flashback,TOWNSFOLK 3,0,0,0,,Ước gì tôi cũng trở thành thợ đá như anh.
+Dialogue: 0,0:03:48.44,0:03:50.06,flashback italics,FLORS/ID,0,0,0,,Thật thảm hại.
+Dialogue: 0,0:03:50.06,0:03:54.02,flashback italics,FLORS/ID,0,0,0,,Cứ nhắm mắt lại là\Nmình lại thấy cái bản mặt ngu ngốc đó.
+Dialogue: 0,0:03:54.66,0:03:56.04,flashback,SPHINX,0,0,0,,Tạc tệ quá đấy.
+Dialogue: 0,0:04:01.05,0:04:07.23,top,SIGN,0,0,0,,VÒNG TRÒN LINH HỒN
+Dialogue: 0,0:05:28.03,0:05:31.12,top,EPTITLE,0,0,0,,VÒNG LUÂN HỒI THỨ BẢY
+Dialogue: 0,0:05:28.22,0:05:33.27,flashback,STONE CRAFTSMAN A,0,0,0,,Ô-Ông chủ! Phu nhân sắp sinh rồi!
+Dialogue: 0,0:05:35.07,0:05:37.07,flashback,TOWNSFOLK 4,0,0,0,,Chào anh Nhân Sư.
+Dialogue: 0,0:05:37.07,0:05:40.17,flashback,TOWNSFOLK 5,0,0,0,,Lại đi dạo ra biển nữa à,\Nanh Nhân Sư?
+Dialogue: 0,0:05:44.66,0:05:48.05,flashback,LIHANERRA,0,0,0,,Anh không thể tỏ ra thân thiện hơn một chút sao?
+Dialogue: 0,0:05:48.50,0:05:53.89,flashback,LIHANERRA,0,0,0,,Anh vốn đã ít biểu cảm rồi,\Nnhưng hồi mới gặp anh vẫn khá hơn thế này.
+Dialogue: 0,0:05:57.14,0:05:58.50,flashback,LIHANERRA,0,0,0,,Thế này là sao đây?
+Dialogue: 0,0:06:03.23,0:06:06.07,flashback,DOCTOR,0,0,0,,Lại ra đây nữa à, ông Nhân Sư?
+Dialogue: 0,0:06:07.65,0:06:11.38,flashback,FLORS,0,0,0,,Bác sĩ, ông có chữa khỏi bệnh cho vợ tôi được không?
+Dialogue: 0,0:06:11.95,0:06:13.02,flashback,DOCTOR,0,0,0,,Không.
+Dialogue: 0,0:06:14.29,0:06:17.66,flashback,DOCTOR,0,0,0,,Ông nên nhìn vợ mình thì hơn,\Nđừng nhìn ra biển nữa.
+Dialogue: 0,0:06:23.74,0:06:27.31,flashback,SON,0,0,0,,Mẹ cố lên nhé.
+Dialogue: 0,0:06:27.87,0:06:30.68,flashback,LIHANERRA,0,0,0,,Con mới là người phải mạnh mẽ lên đấy.
+Dialogue: 0,0:06:30.68,0:06:34.01,flashback,LIHANERRA,0,0,0,,Con còn phải kế thừa\Nxưởng đá của cha nữa mà.
+Dialogue: 0,0:06:35.29,0:06:36.55,flashback,SON,0,0,0,,Cha.
+Dialogue: 0,0:06:37.12,0:06:38.31,flashback,LIHANERRA,0,0,0,,Flors.
+Dialogue: 0,0:06:38.71,0:06:39.96,flashback,FLORS,0,0,0,,Lihanerra.
+Dialogue: 0,0:06:41.05,0:06:46.15,flashback,LIHANERRA,0,0,0,,Anh nên nhận lời\Nxây dựng thư viện đó đi.
+Dialogue: 0,0:06:46.15,0:06:47.57,flashback,FLORS,0,0,0,,Lúc này anh không có thời gian cho việc đó đâu.
+Dialogue: 0,0:06:48.10,0:06:54.03,flashback,LIHANERRA,0,0,0,,Thay vì làm ông Nhân Sư,\Nlần tới anh có thể làm ông Thư Viện đấy.
+Dialogue: 0,0:06:57.50,0:07:00.66,flashback,LIHANERRA,0,0,0,,Em xin lỗi vì người đó lại là em.
+Dialogue: 0,0:07:01.21,0:07:05.63,flashback,LIHANERRA,0,0,0,,Anh đã để lại người phụ nữ mình yêu\Nở phía bên kia đại dương, đúng không?
+Dialogue: 0,0:07:05.63,0:07:07.71,flashback,LIHANERRA,0,0,0,,Ngày nào anh cũng ra đó ngắm nhìn cô ấy.
+Dialogue: 0,0:07:07.71,0:07:11.34,flashback,FLORS,0,0,0,,Gì cơ? Không, anh...
+Dialogue: 0,0:07:11.73,0:07:15.68,flashback,LIHANERRA,0,0,0,,Là cô ấy sao? Tên là Halara nhỉ?
+Dialogue: 0,0:07:15.68,0:07:17.51,flashback,FLORS,0,0,0,,Lihanerra, anh không...
+Dialogue: 0,0:07:17.51,0:07:21.10,flashback,LIHANERRA,0,0,0,,Em biết mà, bởi vì chính em cũng...
+Dialogue: 0,0:07:21.10,0:07:24.06,flashback,LIHANERRA,0,0,0,,Ồ, anh đến rồi à,
+Dialogue: 0,0:07:25.34,0:07:26.34,flashback,LIHANERRA,0,0,0,,Ker...
+Dialogue: 0,0:07:32.45,0:07:36.77,flashback,SON,0,0,0,,Mẹ ơi! Mẹ ơi! Mẹ!
+Dialogue: 0,0:07:37.58,0:07:38.73,flashback,SON,0,0,0,,Mẹ ơi!
+Dialogue: 0,0:07:45.05,0:07:49.63,flashback,SON,0,0,0,,Từ lúc mẹ mất đến giờ,\Ncha chưa từng rơi lấy một giọt nước mắt,
+Dialogue: 0,0:07:49.63,0:07:53.01,flashback,SON,0,0,0,,lại còn nổi cáu mỗi khi\Ndân trong thành khen ngợi tác phẩm của cha.
+Dialogue: 0,0:07:55.71,0:07:57.87,flashback,SON,0,0,0,,Cha không nói gì sao?
+Dialogue: 0,0:07:58.94,0:08:01.89,flashback,SON,0,0,0,,Cha đúng là kẻ vô tình.
+Dialogue: 0,0:08:04.10,0:08:06.80,flashback,SON,0,0,0,,Con đi đây.
+Dialogue: 0,0:08:08.45,0:08:11.07,flashback,SON,0,0,0,,Con sẽ sang làm việc\Ntại một xưởng đá ở thành phố khác.
+Dialogue: 0,0:08:35.54,0:08:38.17,flashback,LIBRARY CLIENT,0,0,0,,Quả là một thư viện tráng lệ.
+Dialogue: 0,0:08:38.17,0:08:39.85,flashback,TOWNSFOLK 6,0,0,0,,Cứ như một ngôi đền vậy.
+Dialogue: 0,0:08:40.32,0:08:42.31,flashback,LIBRARY CLIENT,0,0,0,,Kỳ công thật đấy, ông Nhân Sư.
+Dialogue: 0,0:08:42.81,0:08:44.23,flashback,TOWNSFOLK 6,0,0,0,,Đúng là tuyệt tác.
+Dialogue: 0,0:08:44.90,0:08:48.50,flashback,ARBOR,0,0,0,,Ta muốn biến nơi này thành thành phố của tri thức.
+Dialogue: 0,0:08:49.02,0:08:51.53,flashback,ARBOR,0,0,0,,Tượng Nhân Sư chính là biểu tượng cho điều đó.
+Dialogue: 0,0:08:56.07,0:08:58.80,flashback,FLORS,0,0,0,,Tôi giải nghệ đây.
+Dialogue: 0,0:09:00.56,0:09:02.10,flashback,FLORS,0,0,0,,Đã đến lúc rồi.
+Dialogue: 0,0:09:07.70,0:09:09.96,flashback,OLD KERTENOS,0,0,0,,Ông là Flors phải không?
+Dialogue: 0,0:09:13.73,0:09:15.38,flashback,OLD KERTENOS,0,0,0,,Tôi biết ngay mà.
+Dialogue: 0,0:09:15.82,0:09:18.22,flashback,OLD KERTENOS,0,0,0,,Lâu rồi không gặp. Ông già đi nhiều quá đấy.
+Dialogue: 0,0:09:18.22,0:09:22.60,flashback,OLD FLORS,0,0,0,,Kertenos? Ông vẫn còn sống sao?
+Dialogue: 0,0:09:23.14,0:09:25.40,flashback,OLD KERTENOS,0,0,0,,Tiểu thư Lihanerra dạo này thế nào?
+Dialogue: 0,0:09:28.43,0:09:30.48,flashback,OLD KERTENOS,0,0,0,,Ngôi mộ khang trang quá.
+Dialogue: 0,0:09:31.59,0:09:32.94,flashback,OLD KERTENOS,0,0,0,,Cảm ơn ông.
+Dialogue: 0,0:09:32.94,0:09:35.06,flashback,OLD FLORS,0,0,0,,Bà ấy là vợ tôi.
+Dialogue: 0,0:09:35.06,0:09:38.07,flashback,OLD FLORS,0,0,0,,Ông không cần cảm ơn tôi đâu.
+Dialogue: 0,0:09:38.07,0:09:42.02,flashback,OLD KERTENOS,0,0,0,,Ông nói phải. Thứ lỗi cho tôi.
+Dialogue: 0,0:09:42.02,0:09:45.62,flashback,OLD FLORS,0,0,0,,Sau khi rời thành, ông đã làm gì?
+Dialogue: 0,0:09:45.62,0:09:48.55,flashback,OLD KERTENOS,0,0,0,,Tôi đi đánh võ sĩ giác đấu ở Đấu trường.
+Dialogue: 0,0:09:48.55,0:09:51.45,flashback,OLD KERTENOS,0,0,0,,Vài năm sau, tôi mất một cánh tay
+Dialogue: 0,0:09:51.45,0:09:54.24,flashback,OLD KERTENOS,0,0,0,,vì say xỉn mà vẫn lên sàn đấu,\Nthế là giải nghệ luôn.
+Dialogue: 0,0:09:55.72,0:09:59.89,flashback,OLD KERTENOS,0,0,0,,Tôi phải đi rồi. Chỉ tạt qua thăm chút thôi.
+Dialogue: 0,0:09:59.89,0:10:02.43,flashback,OLD FLORS,0,0,0,,Ra vậy. Bảo trọng nhé.
+Dialogue: 0,0:10:03.04,0:10:06.09,flashback,OLD KERTENOS,0,0,0,,Hẹn gặp lại ở kiếp sau.
+Dialogue: 0,0:10:06.09,0:10:08.73,flashback,OLD KERTENOS,0,0,0,,Cả ông, tôi và ngài Arbor nữa.
+Dialogue: 0,0:10:16.47,0:10:17.81,flashback,OLD FLORS,0,0,0,,Đau bụng quá.
+Dialogue: 0,0:10:17.81,0:10:19.28,flashback,OLD KERTENOS,0,0,0,,B-Buồn cười đến thế cơ à?
+Dialogue: 0,0:10:19.28,0:10:23.74,flashback,OLD FLORS,0,0,0,,Ừ-Ừ, hẹn gặp lại ở kiếp sau.
+Dialogue: 0,0:10:29.98,0:10:34.41,flashback,OLD FLORS,0,0,0,,Đã mấy chục năm rồi\Nta mới cười sảng khoái đến thế.
+Dialogue: 0,0:10:34.41,0:10:37.63,flashback,OLD FLORS,0,0,0,,Hẹn gặp lại em ở kiếp sau nhé,\NLihanerra.
+Dialogue: 0,0:10:49.70,0:10:53.32,flashback,OLD FLORS,0,0,0,,Anh xin lỗi. Anh xin lỗi, Lihanerra.
+Dialogue: 0,0:10:55.44,0:11:01.07,flashback,OLD FLORS,0,0,0,,Em... Em là người duy nhất\Ngọi đúng tên của anh.
+Dialogue: 0,0:11:02.47,0:11:07.21,flashback,OLD FLORS,0,0,0,,Nếu thực sự có kiếp sau,
+Dialogue: 0,0:11:07.21,0:11:11.11,flashback,OLD FLORS,0,0,0,,lần tới anh sẽ làm em hạnh phúc.
+Dialogue: 0,0:11:12.98,0:11:21.00,flashback italics,OLD FLORS/ID,0,0,0,,Sao thế này? Sao giờ ta lại vừa cười vừa khóc chứ?
+Dialogue: 0,0:11:22.43,0:11:26.43,flashback,OLD FLORS,0,0,0,,Hả? Ồ, ờ... ta kể đến đâu rồi nhỉ?
+Dialogue: 0,0:11:28.08,0:11:31.73,flashback,BOY,0,0,0,,Không sao đâu. Cháu phải về rồi.
+Dialogue: 0,0:11:32.14,0:11:33.40,flashback,BOY,0,0,0,,Hẹn gặp lại nhé, ông lão.
+Dialogue: 0,0:11:40.52,0:11:42.90,flashback,TOWNSFOLK 7,0,0,0,,Chào ông lão Nhân Sư nhé.
+Dialogue: 0,0:11:43.25,0:11:45.45,flashback,TOWNSFOLK 8,0,0,0,,Chào ông Nhân Sư.
+Dialogue: 0,0:11:47.91,0:11:50.25,flashback,CITY GIRL 1,0,0,0,,Cháu chào ông Thư Viện ạ.
+Dialogue: 0,0:12:00.99,0:12:03.72,flashback italics,OLD FLORS/ID,0,0,0,,Ồ, mình sắp chết rồi.
+Dialogue: 0,0:12:03.72,0:12:05.74,flashback italics,OLD FLORS/ID,0,0,0,,Dạo gần đây trời nóng quá.
+Dialogue: 0,0:12:05.74,0:12:12.02,flashback italics,OLD FLORS/ID,0,0,0,,Mong là có ai đó sớm phát hiện ra,\Nkẻo lại làm phiền hàng xóm.
+Dialogue: 0,0:12:12.85,0:12:17.78,flashback italics,OLD FLORS/ID,0,0,0,,Roca à, rốt cuộc hai ta\Ncũng chẳng chém giết nhau.
+Dialogue: 0,0:12:17.78,0:12:20.32,flashback italics,OLD FLORS/ID,0,0,0,,Đây là điều cô muốn sao?
+Dialogue: 0,0:12:22.00,0:12:25.78,flashback,OLD FLORS,0,0,0,,K-Không. Ta không muốn chết thế này.
+Dialogue: 0,0:12:25.78,0:12:29.79,flashback,OLD FLORS,0,0,0,,Ai đó gọi tên ta đi.
+Dialogue: 0,0:12:29.79,0:12:31.75,main,FUUTA,0,0,0,,Gọi tên ta đi.
+Dialogue: 0,0:12:31.75,0:12:35.41,main,RUNE,0,0,0,,Được thôi. Chào buổi sáng, cậu Fuuta.
+Dialogue: 0,0:12:35.41,0:12:36.63,main,RUNE,0,0,0,,Mừng cậu trở về.
+Dialogue: 0,0:12:41.25,0:12:45.12,flashback,TOWNSFOLK 8,0,0,0,,Ông có trong đó không, ông lão Nhân Sư?
+Dialogue: 0,0:12:46.68,0:12:51.76,flashback,TOWNSFOLK 8,0,0,0,,Con trai ông về rồi kìa. Cậu ấy trưởng thành rồi,\Ncòn dẫn cả cháu nội về nữa đấy.
+Dialogue: 0,0:12:52.27,0:12:54.88,flashback,SON,0,0,0,,Cha ơi, lâu rồi không gặp.
+Dialogue: 0,0:12:55.28,0:12:57.80,flashback,TOWNSFOLK 8,0,0,0,,Ồ, ông ấy đang ngủ rồi.
+Dialogue: 0,0:12:57.80,0:12:58.86,flashback,SON,0,0,0,,Cha ơi?
+Dialogue: 0,0:12:58.86,0:13:02.32,flashback,TOWNSFOLK 8,0,0,0,,Dậy đi nào, ông lão Nhân Sư.
+Dialogue: 0,0:13:02.32,0:13:05.78,main,FUUTA,0,0,0,,Các người gọi ai là Nhân Sư chứ?\NTên ta là Flors.
+Dialogue: 0,0:13:05.78,0:13:06.53,main,RUNE,0,0,0,,Hả?
+Dialogue: 0,0:13:06.53,0:13:11.69,main,FUUTA,0,0,0,,Khoan, không phải. Mình là, ờ... gì nhỉ?
+Dialogue: 0,0:13:13.11,0:13:16.00,main,FUUTA,0,0,0,,À, đúng rồi. Tên mình là Fuuta.
+Dialogue: 0,0:13:21.54,0:13:22.75,main,TETSU,0,0,0,,Này.
+Dialogue: 0,0:13:22.75,0:13:24.30,main,DAIKI,0,0,0,,Chào buổi sáng, Fuuta.
+Dialogue: 0,0:13:25.73,0:13:27.76,main,FUUTA,0,0,0,,Chào buổi sáng.
+Dialogue: 0,0:13:28.77,0:13:30.35,main,DAIKI,0,0,0,,Fuuta?
+Dialogue: 0,0:13:30.35,0:13:32.10,main,TATSU,0,0,0,,Cậu là ai thế?
+Dialogue: 0,0:13:32.48,0:13:35.98,main,FUUTA,0,0,0,,Tớ đây mà, Flo... Fuuta.
+Dialogue: 0,0:13:36.39,0:13:38.10,main,UMI,0,0,0,,Cậu bị sao thế, Fuuta?
+Dialogue: 0,0:13:38.64,0:13:40.93,main,UMI,0,0,0,,Sốt cao quá nên úng não rồi à?
+Dialogue: 0,0:13:40.93,0:13:43.82,main,NONO,0,0,0,,Fuuta? Cậu hành xử lạ lắm đấy.
+Dialogue: 0,0:13:44.80,0:13:46.44,main,FUUTA,0,0,0,,Thế à?
+Dialogue: 0,0:13:46.44,0:13:47.45,main,UMI & NONO,0,0,0,,Ừ.
+Dialogue: 0,0:13:56.69,0:13:57.92,main,UMI,0,0,0,,Gì thế?
+Dialogue: 0,0:13:59.46,0:14:04.17,main,FUUTA,0,0,0,,Không có gì. Đừng để ý.
+Dialogue: 0,0:14:05.34,0:14:06.74,main,UMI,0,0,0,,Kỳ cục thật đấy.
+Dialogue: 0,0:14:08.26,0:14:09.60,main,KOUKO,0,0,0,,Đồ ngốc.
+Dialogue: 0,0:14:11.01,0:14:16.38,main,RUNE,0,0,0,,Koko ơi, chủ nhân biến thành ông già rồi kìa.
+Dialogue: 0,0:14:16.38,0:14:17.73,main,KOUKO,0,0,0,,Kệ cậu ta đi. Rồi sẽ khỏi thôi.
+Dialogue: 0,0:14:18.52,0:14:23.18,main,KOUKO,0,0,0,,Cậu chẳng chờ được bao lâu đã vội\Nxem kiếp trước tiếp theo rồi nhỉ?
+Dialogue: 0,0:14:25.89,0:14:28.36,main,KOUKO,0,0,0,,Bản thân cậu ở quá khứ và hiện tại\Nđã bị trộn lẫn vào nhau rồi đấy.
+Dialogue: 0,0:14:29.65,0:14:35.70,main,FUUTA,0,0,0,,Giá mà cậu cảnh báo tôi trước\Nvề chuyện quan trọng như thế.
+Dialogue: 0,0:14:36.02,0:14:37.86,main,KOUKO,0,0,0,,Việc gì tôi phải nói?
+Dialogue: 0,0:14:37.86,0:14:40.33,main,KOUKO,0,0,0,,Tôi chẳng quan tâm bản ngã của cậu\Nsẽ ra sao đâu.
+Dialogue: 0,0:14:44.59,0:14:49.64,main,KOUKO,0,0,0,,Ra là sau khi về nhà,\Ncuộc đời của Flors cũng không đến nỗi thê thảm.
+Dialogue: 0,0:14:50.12,0:14:51.38,main,KOUKO,0,0,0,,Thế thì tốt.
+Dialogue: 0,0:14:52.28,0:14:55.18,main,FUUTA,0,0,0,,Tôi cũng chẳng hạnh phúc gì cho cam,
+Dialogue: 0,0:14:55.18,0:14:59.94,main,FUUTA,0,0,0,,lại còn lỡ mất giây phút cuối đời của ông chủ\Nvì Roca nữa.
+Dialogue: 0,0:14:59.94,0:15:02.65,main,FUUTA,0,0,0,,Chuyện đó tôi có hơi oán cậu đấy.
+Dialogue: 0,0:15:02.65,0:15:04.56,main,KOUKO,0,0,0,,Ồ, thế cơ à?
+Dialogue: 0,0:15:05.00,0:15:06.27,main,FUUTA,0,0,0,,Còn Roca thì sao?
+Dialogue: 0,0:15:09.95,0:15:13.36,main,KOUKO,0,0,0,,Yên tâm đi.\NCô ta đã có một kết cục thê thảm trọn vẹn.
+Dialogue: 0,0:15:15.88,0:15:18.15,main,KOUKO,0,0,0,,Một thời gian sau khi Flors rời đi,
+Dialogue: 0,0:15:18.15,0:15:22.43,main,KOUKO,0,0,0,,Arbor đã khoe khoang về tượng Nhân Sư\Nkhi uống rượu cùng đám quý tộc khác.
+Dialogue: 0,0:15:22.43,0:15:26.44,main,KOUKO,0,0,0,,Nhà vua nghe được chuyện đó\Nvà khép ông ta vào tội phản quốc.
+Dialogue: 0,0:15:26.44,0:15:28.42,main,KOUKO,0,0,0,,Cả gia tộc ông ta đều bị tru di.
+Dialogue: 0,0:15:28.77,0:15:31.42,main,FUUTA,0,0,0,,C-Cái gì cơ?
+Dialogue: 0,0:15:31.42,0:15:35.40,main,KOUKO,0,0,0,,Arbor còn định dạy học\Ncho cả đám phu dịch của mình nữa.
+Dialogue: 0,0:15:35.92,0:15:38.26,main,KOUKO,0,0,0,,Nhà vua không ưa chuyện đó.
+Dialogue: 0,0:15:38.72,0:15:41.81,main,KOUKO,0,0,0,,Hắn bảo dân đen mà có học thức\Nthì chỉ tổ gây phiền phức.
+Dialogue: 0,0:15:42.15,0:15:45.80,main,KOUKO,0,0,0,,Tượng Nhân Sư chỉ là cái cớ hắn đang cần.
+Dialogue: 0,0:15:45.80,0:15:51.55,main,KOUKO,0,0,0,,Mọi gia đình dưới trướng Arbor và\Ntất cả mọi người trong trại lao dịch đều bị chém đầu.
+Dialogue: 0,0:15:53.38,0:15:55.44,main,KOUKO,0,0,0,,Chỉ bằng một nhát rìu duy nhất.
+Dialogue: 0,0:15:55.86,0:15:58.74,main,KOUKO,0,0,0,,Tôi đã nhẹ nhõm vì được trải qua\Ncái chết êm ái nhất từ trước đến nay.
+Dialogue: 0,0:16:00.16,0:16:02.67,main,KOUKO,0,0,0,,Ông lão Nhân Sư vô tư lự thật đấy.
+Dialogue: 0,0:16:03.07,0:16:06.79,main,KOUKO,0,0,0,,Tôi có nhiều chuyện phải lo hơn là\Nbức tượng đó trông ra làm sao.
+Dialogue: 0,0:16:07.50,0:16:09.74,main,FUUTA,0,0,0,,Cậu chết chỉ vì cái thứ vớ vẩn đó sao?
+Dialogue: 0,0:16:09.74,0:16:15.50,main,WITCH,0,0,0,,Giá mà ngươi cũng nghĩ được như thế\Ncho những dân làng ta đã cố cứu.
+Dialogue: 0,0:16:20.89,0:16:22.64,main,KOUKO,0,0,0,,Hôm nay đến đây thôi.
+Dialogue: 0,0:16:24.33,0:16:25.35,main,KOUKO,0,0,0,,Hẹn gặp lại.
+Dialogue: 0,0:16:27.46,0:16:30.06,main,KOUKO,0,0,0,,Đừng mất quá nhiều thời gian\Nđể rũ bỏ kiếp trước đấy.
+Dialogue: 0,0:16:30.49,0:16:32.19,main,KOUKO,0,0,0,,Chúng ta đi thôi, East.
+Dialogue: 0,0:16:32.19,0:16:33.33,main,EAST,0,0,0,,Được.
+Dialogue: 0,0:16:33.33,0:16:35.29,main,KOUKO,0,0,0,,Ngày mai cậu nhớ đi học đấy.
+Dialogue: 0,0:16:35.70,0:16:39.08,main,KOUKO,0,0,0,,Tôi ngủ không yên giấc nếu mỗi lần nói chuyện\Ncậu lại lăn ra ốm liệt giường đâu.
+Dialogue: 0,0:16:39.41,0:16:40.59,main,EAST,0,0,0,,Tạm biệt.
+Dialogue: 0,0:16:41.90,0:16:44.91,main,RUNE,0,0,0,,Hẹn gặp lại nhé, Koko và ngài East.
+Dialogue: 0,0:16:45.95,0:16:47.10,main,EAST,0,0,0,,Fuuta này,
+Dialogue: 0,0:16:48.52,0:16:51.55,main,EAST,0,0,0,,tại sao cậu lại chọn xem kiếp trước của mình?
+Dialogue: 0,0:16:52.98,0:16:56.18,main,FUUTA,0,0,0,,Tôi định xem kiếp của Fortuna.
+Dialogue: 0,0:16:56.83,0:17:01.26,main,FUUTA,0,0,0,,Nhưng cuối cùng lại xem trúng kiếp của người khác.
+Dialogue: 0,0:17:01.26,0:17:02.92,main,EAST,0,0,0,,Ra vậy.
+Dialogue: 0,0:17:03.22,0:17:05.04,main,EAST,0,0,0,,Đừng làm thế nữa.
+Dialogue: 0,0:17:05.57,0:17:08.32,main,EAST,0,0,0,,Chẳng có gì đáng để biết đâu.
+Dialogue: 0,0:17:08.32,0:17:10.19,main,EAST,0,0,0,,Dù sao thì cậu vẫn là chính cậu mà.
+Dialogue: 0,0:17:10.62,0:17:14.65,main,FUUTA,0,0,0,,Ông có biết ai tên là Spacifica không?
+Dialogue: 0,0:17:14.65,0:17:17.56,main,EAST,0,0,0,,Không, đó là ai thế?
+Dialogue: 0,0:17:17.56,0:17:20.20,main,FUUTA,0,0,0,,Thôi, không có gì đâu.
+Dialogue: 0,0:17:20.20,0:17:21.62,main,KOUKO,0,0,0,,Có chuyện gì thế?
+Dialogue: 0,0:17:21.62,0:17:23.19,main,EAST,0,0,0,,Tôi tới ngay đây.
+Dialogue: 0,0:17:27.54,0:17:31.50,main,RUNE,0,0,0,,Hả? Chủ nhân, đường về nhà ở hướng ngược lại mà.
+Dialogue: 0,0:17:31.89,0:17:34.96,main,RUNE,0,0,0,,Làm tôi hết cả hồn.
+Dialogue: 0,0:17:34.96,0:17:37.47,top,SIGN,0,0,0,,ĐẤT SÉT GIẤY DỄ NẶN
+Dialogue: 0,0:17:35.37,0:17:37.47,main,RUNE,0,0,0,,Chủ nhân muốn mua cái đó à?
+Dialogue: 0,0:17:37.47,0:17:42.68,main,RUNE,0,0,0,,Tôi cứ tưởng chủ nhân bị lẩm cẩm\Nnên mới đi ngược đường chứ.
+Dialogue: 0,0:17:43.13,0:17:45.24,main,RUNE,0,0,0,,Thế đó là cái gì vậy?
+Dialogue: 0,0:17:45.24,0:17:49.52,main,FUUTA,0,0,0,,Rune, tối nay cậu giữ im lặng chút được không?
+Dialogue: 0,0:17:49.52,0:17:52.58,main,RUNE,0,0,0,,Đã rõ, thưa chủ nhân.
+Dialogue: 0,0:17:52.58,0:17:54.86,main,RUNE,0,0,0,,Nhưng tôi đứng xem được chứ?
+Dialogue: 0,0:17:54.86,0:17:56.24,main,FUUTA,0,0,0,,Được thôi.
+Dialogue: 0,0:18:27.61,0:18:31.85,main,FUUTA,0,0,0,,Tại sao? Tại sao mình lại khóc?
+Dialogue: 0,0:18:32.77,0:18:37.33,main,FUUTA,0,0,0,,Roca. Arbor. Halara.
+Dialogue: 0,0:18:37.33,0:18:40.32,main,FUUTA,0,0,0,,Lihanerra. Kertenos.
+Dialogue: 0,0:18:42.75,0:18:49.66,main,FUUTA,0,0,0,,Này, Rune. Chúng ta sống vì điều gì vậy?
+Dialogue: 0,0:19:05.57,0:19:06.93,main,FUUTA,0,0,0,,Bố à?
+Dialogue: 0,0:19:06.93,0:19:10.37,main,TOUKICHI,0,0,0,,Đêm qua con thức khuya làm gì thế?
+Dialogue: 0,0:19:11.26,0:19:14.56,main,TOUKICHI,0,0,0,,Con mèo à? Con Nhân Sư này trông ngộ ghê.
+Dialogue: 0,0:19:14.56,0:19:16.52,main,TOUKICHI,0,0,0,,Con tự nặn đấy à?
+Dialogue: 0,0:19:17.65,0:19:19.99,main,FUUTA,0,0,0,,Vâng, chắc thế ạ.
+Dialogue: 0,0:19:21.02,0:19:23.63,main,TOUKICHI,0,0,0,,Con hết giả làm ông già rồi à?
+Dialogue: 0,0:19:23.63,0:19:25.88,main,FUUTA,0,0,0,,Con đâu có giả vờ đâu.
+Dialogue: 0,0:19:25.88,0:19:27.64,main,FUUTA,0,0,0,,À, chắc là hết rồi ạ.
+Dialogue: 0,0:19:27.64,0:19:31.17,main,RUNE,0,0,0,,Mừng quá, chủ nhân trở lại bình thường rồi.
+Dialogue: 0,0:19:31.17,0:19:34.96,main,TOUKICHI,0,0,0,,Cơ mà con nặn chi tiết phết đấy.
+Dialogue: 0,0:19:36.70,0:19:38.80,main,TOUKICHI,0,0,0,,Sau này con sẽ thành nghệ nhân nặn mô hình mất thôi.
+Dialogue: 0,0:19:40.01,0:19:43.03,main,OLD MAN,0,0,0,,Sau này con sẽ trở thành thợ thủ công\Ntại xưởng của ta.
+Dialogue: 0,0:19:48.14,0:19:50.57,main,RUNE,0,0,0,,Chúng ta sống vì điều gì ư?
+Dialogue: 0,0:19:51.51,0:19:54.77,main,RUNE,0,0,0,,Tôi tin chắc rằng có điều gì đó\Ntốt đẹp đang chờ đợi chúng ta.
+Dialogue: 0,0:19:55.66,0:19:58.23,main,KOUKO,0,0,0,,Xem ra cậu đã rũ bỏ được kiếp trước rồi nhỉ.
+Dialogue: 0,0:19:58.23,0:19:59.27,main,KOUKO,0,0,0,,Thấy trong người thế nào?
+Dialogue: 0,0:19:59.27,0:20:00.86,main,FUUTA,0,0,0,,Chắc là ổn rồi.
+Dialogue: 0,0:20:01.24,0:20:03.88,main,FUUTA,0,0,0,,Xem lại kiếp trước quả thực rất nặng nề.
+Dialogue: 0,0:20:03.88,0:20:08.08,main,FUUTA,0,0,0,,Sau đó phải kể lại chuyện ấy\Ncũng mệt mỏi và khó khăn nữa.
+Dialogue: 0,0:20:08.50,0:20:13.77,main,FUUTA,0,0,0,,Nhưng dù chỉ một chút xíu thôi,\Ntôi bắt đầu thấy chuyện đó không tệ đến thế.
+Dialogue: 0,0:20:14.96,0:20:18.50,main,FUUTA,0,0,0,,Mọi thứ đều có sự kết nối với nhau.
+Dialogue: 0,0:20:18.85,0:20:21.88,main,FUUTA,0,0,0,,Hơi phức tạp một chút,\Nvà tôi cũng chưa hiểu hết được,
+Dialogue: 0,0:20:21.88,0:20:27.97,main,FUUTA,0,0,0,,nhưng khi nhìn lại tất cả từ quá khứ đến hiện tại,\Nkhông phải chuyện gì cũng tồi tệ cả.
+Dialogue: 0,0:20:27.97,0:20:31.70,main,AZUMA,0,0,0,,Em đây rồi. Em có rảnh một lát không?
+Dialogue: 0,0:20:31.70,0:20:32.93,main,FUUTA,0,0,0,,Thầy Azuma ạ?
+Dialogue: 0,0:20:33.24,0:20:37.56,main,AZUMA,0,0,0,,Đây là tờ phiếu của em đúng không?\NEm viết sai tên rồi này.
+Dialogue: 0,0:20:37.90,0:20:40.02,main,AZUMA,0,0,0,,Chữ này viết cái gì thế?
+Dialogue: 0,0:20:37.56,0:20:40.02,top,SIGN,0,0,0,,PHIẾU ĐỊNH HƯỚNG HỌC TẬP & NGHỀ NGHIỆP
+Dialogue: 0,0:20:41.01,0:20:44.27,main,FUUTA,0,0,0,,Ôi, em viết nhầm rồi. Em là Va...
+Dialogue: 0,0:20:44.27,0:20:46.03,main,FUUTA,0,0,0,,Không, không phải Vann.
+Dialogue: 0,0:20:46.38,0:20:49.60,main,FUUTA,0,0,0,,Em là Flo... Không, không phải Flors.
+Dialogue: 0,0:20:52.46,0:20:54.92,main,AZUMA,0,0,0,,Em bị sao thế, Okeya?
+Dialogue: 0,0:20:55.23,0:20:57.60,main,FUUTA,0,0,0,,Đúng rồi, chính nó! Em là Okeya Fuuta!
+Dialogue: 0,0:20:57.60,0:20:59.17,main,FUUTA,0,0,0,,Em quên béng mất!
+Dialogue: 0,0:21:04.86,0:21:10.88,italics,FUUTA/ID,0,0,0,,Mình vừa quên mất mình là ai sao?
+Dialogue: 0,0:21:22.23,0:21:23.40,flashback,KOKO,0,0,0,,Không...
+Dialogue: 0,0:21:24.43,0:21:26.14,flashback,KOKO,0,0,0,,Mình đến muộn rồi.
+Dialogue: 0,0:21:27.22,0:21:28.11,flashback,FORTUNA,0,0,0,,Koko.
+Dialogue: 0,0:21:28.49,0:21:31.86,flashback,KOKO,0,0,0,,Fortuna, tại sao?
+Dialogue: 0,0:21:32.45,0:21:34.83,flashback,KOKO,0,0,0,,Tại sao cậu lại làm chuyện này chứ?!
+Dialogue: 0,0:21:35.07,0:21:38.83,flashback,FORTUNA,0,0,0,,Tại sao ư? Bởi vì...
+Dialogue: 0,0:21:39.42,0:21:40.54,main,FUUTA,0,0,0,,Tại sao mình lại làm thế?
+Dialogue: 0,0:21:40.99,0:21:42.25,flashback,KOKO,0,0,0,,For...
+Dialogue: 0,0:21:42.25,0:21:43.66,main,KOUKO,0,0,0,,...tuna!
+Dialogue: 0,0:21:45.47,0:21:49.47,main,KOUKO,0,0,0,,Tại ngươi mà East... cha tôi...
+Dialogue: 0,0:21:49.59,0:21:51.71,flashback,STONA,0,0,0,,Dù có mất một nghìn năm...
+Dialogue: 0,0:21:51.83,0:21:53.71,flashback,WITCH,0,0,0,,Hay một vạn năm đi nữa...
+Dialogue: 0,0:21:54.23,0:21:57.06,flashback,IWANA,0,0,0,,Ta cũng sẽ phá tan lời nguyền của ngươi!
+Dialogue: 0,0:22:07.01,0:22:08.27,italics,FUUTA/ID,0,0,0,,Chỉ là mơ thôi...
+Dialogue: 0,0:22:09.20,0:22:13.21,italics,FUUTA/ID,0,0,0,,Chuyện gì đã xảy ra với East vì mình chứ?
+Dialogue: 0,0:23:45.52,0:23:46.90,main,DAIKI,0,0,0,,Tớ là Daiki đây.
+Dialogue: 0,0:23:46.90,0:23:50.62,main,DAIKI,0,0,0,,Không hiểu sao dạo gần đây cậu bạn Fuuta\Ncủa tớ cứ hành xử kỳ lạ thế nào ấy.
+Dialogue: 0,0:23:51.08,0:23:55.66,main,DAIKI,0,0,0,,Lúc nhìn bọn tớ, cứ như thể\Ncậu ấy đang dõi theo nơi nào xa xăm lắm.
+Dialogue: 0,0:23:56.43,0:23:59.56,main,DAIKI,0,0,0,,Tập sau của {\i1}Vòng Tròn Linh Hồn{\i0}: "Vòng Luân Hồi Thứ Tám".
+Dialogue: 0,0:23:58.51,0:23:59.96,top,SIGN,0,0,0,,TẬP SAU\NVÒNG LUÂN HỒI THỨ TÁM
+Dialogue: 0,0:22:15.44,0:22:20.74,top,SIGN,0,0,0,,{\an7}PHỤ ĐỀ VIỆT NGỮ (VIETSUB): Amtia(NOFACE)\NTIMING & KỸ THUẬT: Amtia(NOFACE)
+Dialogue: 0,0:22:20.99,0:22:25.62,top,SIGN,0,0,0,,{\an7}BIÊN TẬP: Amtia(NOFACE)\NKIỂM ĐỊNH CHẤT LƯỢNG (QC): Amtia(NOFACE)
+Dialogue: 0,0:22:25.82,0:22:30.37,top,SIGN,0,0,0,,{\an7}PHÁT HÀNH BỞI: Amtia(NOFACE)
+

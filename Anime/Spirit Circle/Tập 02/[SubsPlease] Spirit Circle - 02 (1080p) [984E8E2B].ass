@@ -1,0 +1,348 @@
+﻿[Script Info]
+Title: Vietnamese Fansub (VietSub by Amtia(NOFACE))
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 640
+PlayResY: 360
+
+[Aegisub Project Garbage]
+Last Style Storage: Default
+Audio File: CR_SpiritCircle_S1E2_SCCSIM0002_393540_video_ja-jp_J13083257.mp4
+Video File: CR_SpiritCircle_S1E2_SCCSIM0002_393540_video_ja-jp_J13083257.mp4
+Video AR Mode: 4
+Video AR Value: 1.777778
+Scroll Position: 282
+Active Line: 298
+Video Position: 31679
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: main,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: top,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: italics,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: italicstop,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: flashback,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashback italics,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashbacktop,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: flashbackitalicstop,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: overlap,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: overlaptop,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: overlap italics,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.71,0:00:07.02,flashback,FONE,0,0,0,,Hả?
+Dialogue: 0,0:00:12.77,0:00:13.74,flashback,FONE,0,0,0,,Rei.
+Dialogue: 0,0:00:14.22,0:00:17.18,flashback,REI,0,0,0,,Fone, cậu lại ngủ trên cây nữa à?
+Dialogue: 0,0:00:17.18,0:00:20.60,flashback,FONE,0,0,0,,Ừ, hình như tớ vừa mơ thì phải.
+Dialogue: 0,0:00:21.71,0:00:24.11,flashback,REI,0,0,0,,Cậu ngã xuống vì đang \Nmơ màng ngái ngủ đúng không?
+Dialogue: 0,0:00:24.11,0:00:25.17,flashback,REI,0,0,0,,Cẩn thận chút đi.
+Dialogue: 0,0:00:41.82,0:00:42.91,flashback,SPIRITS,0,0,0,,Fone.
+Dialogue: 0,0:00:42.91,0:00:44.12,flashback,SPIRITS,0,0,0,,Cậu đi rồi à?
+Dialogue: 0,0:00:44.12,0:00:45.07,flashback,SPIRITS,0,0,0,,Cậu có quay lại không?
+Dialogue: 0,0:00:45.07,0:00:48.72,flashback,SPIRITS,0,0,0,,Fone. Fone.
+Dialogue: 0,0:00:48.72,0:00:50.11,flashback,SPIRITS,0,0,0,,Cậu bị ngã à?
+Dialogue: 0,0:00:50.11,0:00:51.15,flashback,SPIRITS,0,0,0,,Có đau không?
+Dialogue: 0,0:00:51.15,0:00:53.53,flashback,FONE,0,0,0,,Tớ không sao. Tớ sẽ quay lại mà.
+Dialogue: 0,0:00:54.54,0:00:55.82,flashback,SPIRITS,0,0,0,,Một cô gái.
+Dialogue: 0,0:00:55.82,0:00:57.50,flashback,SPIRITS,0,0,0,,Đôi giày của cô ấy đẹp quá.
+Dialogue: 0,0:00:57.88,0:00:59.33,flashback,REI,0,0,0,,Là các linh hồn rừng à?
+Dialogue: 0,0:00:59.33,0:01:02.92,flashback,FONE,0,0,0,,Ừ. Họ khen đôi giày của cậu đẹp đấy.
+Dialogue: 0,0:01:05.01,0:01:07.71,flashback,REI DAD,0,0,0,,Này, Rei!
+Dialogue: 0,0:01:08.70,0:01:10.30,flashback,REI,0,0,0,,Cha ơi!
+Dialogue: 0,0:01:10.30,0:01:12.72,flashback,REI DAD,0,0,0,,Tin mừng đây, Rei! Thật là vinh dự lớn lao!
+Dialogue: 0,0:01:12.72,0:01:14.97,flashback,REI DAD,0,0,0,,Con đã được chọn làm \Nvật hiến tế của năm nay rồi!
+Dialogue: 0,0:01:15.74,0:01:17.06,flashback,REI,0,0,0,,Gì cơ ạ?
+Dialogue: 0,0:01:34.16,0:01:40.20,top,SIGN,0,0,0,,VÒNG TRÒN LINH HỒN
+Dialogue: 0,0:03:01.12,0:03:04.04,top,EPTITLE,0,0,0,,VÒNG LUÂN HỒI THỨ HAI
+Dialogue: 0,0:03:04.50,0:03:07.75,flashback,STONA,0,0,0,,Nghi lễ hiến tế chính thức bắt đầu!
+Dialogue: 0,0:03:09.64,0:03:12.88,flashback,STONA,0,0,0,,Ta, Stona, con của Tư tế Salve, \Nsẽ là người chủ trì nghi lễ!
+Dialogue: 0,0:03:13.50,0:03:19.51,flashback,STONA,0,0,0,,Hãy ngồi yên lặng dõi theo \Nthánh nữ bước lên hành trình của mình!
+Dialogue: 0,0:03:42.45,0:03:44.46,flashback,SPIRITS,0,0,0,,Fone. Fone.
+Dialogue: 0,0:03:44.46,0:03:45.58,flashback,SPIRITS,0,0,0,,Hôm nay cậu thế nào?
+Dialogue: 0,0:03:46.49,0:03:47.42,flashback,FONE,0,0,0,,Tớ ổn.
+Dialogue: 0,0:03:47.42,0:03:48.25,flashback,SPIRITS,0,0,0,,Chơi cùng đi.
+Dialogue: 0,0:03:48.25,0:03:49.85,flashback,SPIRITS,0,0,0,,Trò chuyện đi.
+Dialogue: 0,0:03:49.85,0:03:51.54,flashback,SPIRITS,0,0,0,,Fone. Fone.
+Dialogue: 0,0:03:53.83,0:03:57.34,flashback,REI,0,0,0,,Cậu vừa nói chuyện với linh hồn à? \NCậu nhìn thấy họ sao?
+Dialogue: 0,0:03:57.34,0:04:01.05,flashback,FONE,0,0,0,,Ừ, đại loại thế. Nhưng tớ chẳng phải \Ntư tế hay ác quỷ gì đâu nhé.
+Dialogue: 0,0:04:01.41,0:04:03.25,flashback,FONE,0,0,0,,Đừng nói với ai đấy, nhé?
+Dialogue: 0,0:04:14.48,0:04:15.86,flashback,SPIRITS,0,0,0,,Không cần nghi lễ đâu.
+Dialogue: 0,0:04:15.86,0:04:17.44,flashback,SPIRITS,0,0,0,,Chẳng có phép màu nào xảy ra đâu.
+Dialogue: 0,0:04:22.80,0:04:25.40,flashback,SPIRITS,0,0,0,,Fone! Fone!
+Dialogue: 0,0:04:35.17,0:04:36.71,flashback,SPIRITS,0,0,0,,Sự sống vốn tự luân chuyển.
+Dialogue: 0,0:04:36.71,0:04:38.92,flashback,SPIRITS,0,0,0,,Mảnh đất này không khát sinh mạng.
+Dialogue: 0,0:04:38.92,0:04:40.13,flashback,SPIRITS,0,0,0,,Không cần đâu.
+Dialogue: 0,0:04:49.68,0:04:51.56,flashback,SPIRITS,0,0,0,,Nó không cần máu người đâu.
+Dialogue: 0,0:04:51.89,0:04:53.52,flashback,SPIRITS,0,0,0,,Không cần đâu.
+Dialogue: 0,0:04:53.52,0:04:56.25,flashback,SPIRITS,0,0,0,,Mảnh đất này không khát sinh mạng.
+Dialogue: 0,0:04:56.74,0:04:59.38,flashback,SPIRITS,0,0,0,,Không cần đâu. Không cần đâu.
+Dialogue: 0,0:04:59.38,0:05:00.79,flashback,SPIRITS,0,0,0,,Không cần đâu.
+Dialogue: 0,0:05:23.17,0:05:24.37,flashback,REI,0,0,0,,Tớ phải đi rồi.
+Dialogue: 0,0:05:25.83,0:05:26.60,flashback,SPIRITS,0,0,0,,Fone.
+Dialogue: 0,0:05:26.60,0:05:27.88,flashback,SPIRITS,0,0,0,,Fone. Vui lên nào.
+Dialogue: 0,0:05:27.88,0:05:28.50,flashback,SPIRITS,0,0,0,,Fone.
+Dialogue: 0,0:05:28.50,0:05:29.82,flashback,SPIRITS,0,0,0,,Vui lên đi, Fone.
+Dialogue: 0,0:05:29.82,0:05:31.02,flashback,SPIRITS,0,0,0,,Fone. Fone.
+Dialogue: 0,0:05:35.26,0:05:38.82,flashback,REI,0,0,0,,Fone, tớ mong cậu sẽ trở thành \Nmột thợ đóng giày thật giỏi nhé!
+Dialogue: 0,0:05:53.75,0:05:54.87,flashback,SPIRITS,0,0,0,,Fone.
+Dialogue: 0,0:05:54.87,0:05:57.43,flashback,SPIRITS,0,0,0,,Fone. Vui lên nào.
+Dialogue: 0,0:05:58.63,0:06:01.06,flashback,FONE,0,0,0,,Tớ không muốn làm thợ đóng giày.
+Dialogue: 0,0:06:01.06,0:06:02.15,flashback,FONE,0,0,0,,Tớ muốn trở thành...
+Dialogue: 0,0:06:07.23,0:06:08.52,flashback,FONE,0,0,0,,một chiến binh.
+Dialogue: 0,0:06:10.07,0:06:10.74,flashback,VILLAGER A,0,0,0,,Này.
+Dialogue: 0,0:06:10.74,0:06:11.70,flashback,VILLAGER B,0,0,0,,Làm cái gì thế?
+Dialogue: 0,0:06:11.70,0:06:12.49,flashback,VILLAGER C,0,0,0,,Ai kia?
+Dialogue: 0,0:06:12.49,0:06:15.19,flashback,VILLAGER D,0,0,0,,Là Fone đấy. Con trai \Nông thợ đóng giày ấy mà.
+Dialogue: 0,0:06:15.19,0:06:16.68,flashback,VILLAGER E,0,0,0,,Đang giữa nghi lễ mà.
+Dialogue: 0,0:06:14.18,0:06:16.68,flashbacktop,FONE,0,0,0,,Tớ đã muốn trở thành một chiến binh.
+Dialogue: 0,0:06:17.67,0:06:20.01,flashback,FONE,0,0,0,,Một người có thể bảo vệ \Nnhững điều quan trọng với mình.
+Dialogue: 0,0:06:21.52,0:06:22.86,flashback,FONE,0,0,0,,Một chiến binh!
+Dialogue: 0,0:06:24.18,0:06:24.82,flashback,VILLAGERS,0,0,0,,Cái gì?!
+Dialogue: 0,0:06:26.28,0:06:28.45,flashback,GUARD 1,0,0,0,,Dừng lại! Không được phép phá rối!
+Dialogue: 0,0:06:28.45,0:06:29.83,flashback,GUARD 2,0,0,0,,Lùi lại!
+Dialogue: 0,0:06:32.00,0:06:33.56,flashback,FONE,0,0,0,,Tránh ra!
+Dialogue: 0,0:06:38.29,0:06:40.39,flashback italics,FONE/ID,0,0,0,,Mình sẽ cứu Rei! Mình sẽ bảo vệ cậu ấy!
+Dialogue: 0,0:06:40.39,0:06:43.97,flashback italics,FONE/ID,0,0,0,,Rei! Rei! Tớ... Tớ... Tớ sẽ...
+Dialogue: 0,0:06:44.17,0:06:44.97,flashback,FONE,0,0,0,,Rei!
+Dialogue: 0,0:06:56.06,0:07:00.60,flashback,STONA,0,0,0,,Ta, Stona, sẽ trừng phạt \Nkẻ dám phá rối nghi lễ!
+Dialogue: 0,0:07:12.22,0:07:15.10,main,FUUTA,0,0,0,,Mình chết rồi! Mình chết rồi sao?!
+Dialogue: 0,0:07:15.10,0:07:17.90,main,FUUTA,0,0,0,,Đầu mình! Đầu mình! Đầu mình vẫn còn nguyên.
+Dialogue: 0,0:07:17.90,0:07:20.29,main,FUUTA,0,0,0,,Đầu mình... Mình vẫn còn sống à?
+Dialogue: 0,0:07:20.29,0:07:23.67,main,KOUKO,0,0,0,,Còn sống thấy mừng lắm đúng không, \NOkeya Fuuta?
+Dialogue: 0,0:07:25.86,0:07:28.97,main,KOUKO,0,0,0,,Cậu đang ở bệnh viện đấy. \NCó mơ thấy giấc mơ đẹp không?
+Dialogue: 0,0:07:30.37,0:07:34.73,main,FUUTA,0,0,0,,Okeya Fuuta... Là mình sao?
+Dialogue: 0,0:07:35.30,0:07:36.58,main,FUUTA,0,0,0,,Bệnh viện?
+Dialogue: 0,0:07:38.00,0:07:40.55,main,FUUTA,0,0,0,,Bệnh viện?! Là mơ thôi sao?
+Dialogue: 0,0:07:42.48,0:07:43.72,main,FUUTA,0,0,0,,Ishiga...
+Dialogue: 0,0:07:45.20,0:07:48.77,main,FUUTA,0,0,0,,Nữ tư tế Stona?
+Dialogue: 0,0:07:50.32,0:07:52.41,main,KOUKO,0,0,0,,Ra vậy.
+Dialogue: 0,0:07:53.33,0:07:56.82,main,KOUKO,0,0,0,,Vậy đó là kiếp đầu tiên cậu nhớ lại à.
+Dialogue: 0,0:07:56.82,0:07:58.77,main,KOUKO,0,0,0,,Cậu nghĩ mình là nạn nhân sao?
+Dialogue: 0,0:07:59.21,0:08:03.34,main,KOUKO,0,0,0,,Đồ hèn! Tôi nhất định sẽ bắt \Ncậu phải chết thêm bảy lần nữa!
+Dialogue: 0,0:08:03.71,0:08:08.20,main,FUUTA,0,0,0,,Ishigami, c-cậu định làm gì...
+Dialogue: 0,0:08:11.24,0:08:13.93,main,NONO,0,0,0,,Fuuta!
+Dialogue: 0,0:08:16.74,0:08:19.64,main,NONO,0,0,0,,Tớ nghe nói cậu bị ngã cầu thang công viên.
+Dialogue: 0,0:08:21.84,0:08:23.77,main,NONO,0,0,0,,Cậu còn sống không đấy?
+Dialogue: 0,0:08:23.77,0:08:26.61,main,FUUTA,0,0,0,,Tớ còn sống mà, Nono.
+Dialogue: 0,0:08:27.02,0:08:31.91,main,KOUKO,0,0,0,,Cậu làm gì ở đây thế, \Nừm... Nonomura?
+Dialogue: 0,0:08:27.99,0:08:30.49,top,NONO,0,0,0,,Fuuta!
+Dialogue: 0,0:08:32.28,0:08:40.18,main,NONO,0,0,0,,Bố tớ là bệnh viện, còn tớ từ \Nnhà đằng sau chạy qua vì điện thoại.
+Dialogue: 0,0:08:40.18,0:08:42.98,main,FUUTA,0,0,0,,Bố cậu ấy làm ở bệnh viện này.
+Dialogue: 0,0:08:42.98,0:08:46.18,main,FUUTA,0,0,0,,Nhà cậu ấy ở ngay phía sau, \Nvà cậu ấy nhận được điện thoại báo tin.
+Dialogue: 0,0:08:46.18,0:08:47.24,main,KOUKO,0,0,0,,Ra thế.
+Dialogue: 0,0:08:48.79,0:08:54.44,main,NONO,0,0,0,,Ishigami, cảm ơn cậu \Nvì đã gọi xe cấp cứu nhé.
+Dialogue: 0,0:08:55.76,0:08:59.23,main,NONO,0,0,0,,Nếu Fuuta mà chết, tớ...
+Dialogue: 0,0:08:59.87,0:09:02.44,main,NONO,0,0,0,,Nếu cậu ấy mà chết...
+Dialogue: 0,0:09:18.10,0:09:21.09,main,FUUTA,0,0,0,,Chân tớ bị gãy rồi sao?!
+Dialogue: 0,0:09:23.25,0:09:24.24,main,DAIKI,0,0,0,,Gãy chân rồi à?
+Dialogue: 0,0:09:24.24,0:09:25.56,main,TATSU,0,0,0,,Gãy thật rồi hả?
+Dialogue: 0,0:09:25.56,0:09:26.79,main,UMI,0,0,0,,Tiếc ghê.
+Dialogue: 0,0:09:30.47,0:09:33.65,main,FUUTA,0,0,0,,Không có gãy. Chỉ bị bong gân thôi.
+Dialogue: 0,0:09:34.85,0:09:37.31,main,DAIKI,0,0,0,,Để tớ công kênh cậu trên vai nhé?
+Dialogue: 0,0:09:37.31,0:09:38.59,main,FUUTA,0,0,0,,Cao quá đấy.
+Dialogue: 0,0:09:38.59,0:09:40.93,main,NONO,0,0,0,,Hay để tớ bế kiểu công chúa nhé?
+Dialogue: 0,0:09:40.93,0:09:42.08,main,FUUTA,0,0,0,,Khỏi đi.
+Dialogue: 0,0:09:42.08,0:09:43.96,main,TETSU,0,0,0,,Bẻ ngược lại một cái là khỏi ngay—
+Dialogue: 0,0:09:43.96,0:09:44.95,main,FUUTA,0,0,0,,Không đời nào!
+Dialogue: 0,0:09:44.95,0:09:45.94,main,UMI,0,0,0,,Đòn quật vai—
+Dialogue: 0,0:09:45.94,0:09:47.23,main,FUUTA,0,0,0,,Để làm gì cơ chứ?!
+Dialogue: 0,0:09:49.44,0:09:51.00,main,KOUKO,0,0,0,,Cậu có những người bạn tốt thật đấy.
+Dialogue: 0,0:09:53.29,0:09:54.32,main,FUUTA,0,0,0,,Ừ.
+Dialogue: 0,0:09:54.99,0:09:59.95,top,SIGN,0,0,0,,CHẨM THẢO TỬ \NĐIỀU ĐÁNG YÊU (UTSUKUSHIKIMONO) \NUTSUKUSHI
+Dialogue: 0,0:09:54.99,0:09:59.95,main,AZUMA,0,0,0,,Ý nghĩa của từ ngữ sẽ thay đổi \Ntheo dòng chảy của thời gian.
+Dialogue: 0,0:09:59.95,0:10:04.79,main,AZUMA,0,0,0,,Từ "utsukushi" vốn dĩ \Nđược dùng để chỉ
+Dialogue: 0,0:10:04.79,0:10:10.72,main,AZUMA,0,0,0,,tình yêu thương giữa cha mẹ và con cái, \Nhoặc giữa vợ chồng.
+Dialogue: 0,0:10:11.35,0:10:17.14,main,AZUMA,0,0,0,,Đến thời Heian, nó dần mang nghĩa \Ndễ thương, duyên dáng,
+Dialogue: 0,0:10:17.14,0:10:21.85,main,AZUMA,0,0,0,,hoặc niềm yêu mến dành cho những thứ nhỏ bé.
+Dialogue: 0,0:10:15.43,0:10:17.14,top,SIGN,0,0,0,,TAN HỌC GẶP NHAU TRÊN SÂN THƯỢNG
+Dialogue: 0,0:10:32.42,0:10:35.88,italics,FUUTA/ID,0,0,0,,Cậu ấy không định đẩy mình xuống đấy chứ?
+Dialogue: 0,0:10:36.37,0:10:37.59,main,KOUKO,0,0,0,,Ở đây này.
+Dialogue: 0,0:10:39.38,0:10:41.50,main,FUUTA,0,0,0,,C-Cậu làm gì trên đó thế?!
+Dialogue: 0,0:10:41.50,0:10:44.41,main,KOUKO,0,0,0,,Tôi thích những nơi cao.
+Dialogue: 0,0:10:44.41,0:10:46.25,main,FUUTA,0,0,0,,Tôi thấy đồ lót của cậu đấy.
+Dialogue: 0,0:10:46.38,0:10:49.36,main,KOUKO,0,0,0,,Thích thì cứ nhìn. Nhìn là tôi giết.
+Dialogue: 0,0:10:50.30,0:10:52.12,main,KOUKO,0,0,0,,Không nhìn tôi cũng giết.
+Dialogue: 0,0:11:00.45,0:11:02.70,main,FUUTA,0,0,0,,Quần thể dục...
+Dialogue: 0,0:11:04.13,0:11:05.64,main,KOUKO,0,0,0,,Về chuyện hôm qua...
+Dialogue: 0,0:11:07.52,0:11:11.61,main,FUUTA,0,0,0,,G-Giấc mơ mà tôi thấy...
+Dialogue: 0,0:11:12.45,0:11:14.74,flashback,KOUKO,0,0,0,,Cậu có tin vào luân hồi không?
+Dialogue: 0,0:11:15.07,0:11:18.15,flashback,KOUKO,0,0,0,,Vậy đó là kiếp đầu tiên cậu nhớ lại à.
+Dialogue: 0,0:11:21.57,0:11:23.87,main,FUUTA,0,0,0,,Đ-Đó là kiếp trước sao?
+Dialogue: 0,0:11:23.87,0:11:25.19,main,KOUKO,0,0,0,,Đúng.
+Dialogue: 0,0:11:25.94,0:11:29.08,main,FUUTA,0,0,0,,Nghĩa là tôi chính là Fone à?
+Dialogue: 0,0:11:29.54,0:11:33.43,main,KOUKO,0,0,0,,Còn tôi là Nữ tư tế Stona. \NLâu rồi không gặp.
+Dialogue: 0,0:11:38.40,0:11:41.97,main,EAST,0,0,0,,Cậu là Okeya Fuuta, còn Kouko là Kouko.
+Dialogue: 0,0:11:42.33,0:11:43.97,main,KOUKO,0,0,0,,Im đi, East.
+Dialogue: 0,0:11:46.17,0:11:49.18,main,FUUTA,0,0,0,,Chuyện đó xảy ra khi nào và ở đâu vậy?
+Dialogue: 0,0:11:49.18,0:11:50.15,main,KOUKO,0,0,0,,Tôi không biết.
+Dialogue: 0,0:11:50.70,0:11:54.55,main,KOUKO,0,0,0,,Dù sao thì, tôi có lời nhắn \Ncủa Rei gửi cho Fone đây.
+Dialogue: 0,0:11:58.20,0:11:59.80,flashback,REI,0,0,0,,Tớ yêu cậu.
+Dialogue: 0,0:11:59.80,0:12:03.83,flashback,REI,0,0,0,,Tớ sẽ đi đôi giày cậu làm để bước lên thiên đường.
+Dialogue: 0,0:12:07.80,0:12:11.43,main,KOUKO,0,0,0,,Vật hiến tế vốn bắt buộc \Nphải mặc lễ phục quy định,
+Dialogue: 0,0:12:11.80,0:12:15.05,main,KOUKO,0,0,0,,nhưng cô ấy lại nhất quyết \Nmuốn đi đôi giày của mình.
+Dialogue: 0,0:12:15.86,0:12:17.63,main,KOUKO,0,0,0,,Chúng tôi đã cãi nhau một trận khá lớn vì chuyện đó.
+Dialogue: 0,0:12:22.31,0:12:25.60,main,FONE,0,0,0,,Là do tôi đóng đấy.
+Dialogue: 0,0:12:28.37,0:12:29.44,main,STONA,0,0,0,,Ra vậy.
+Dialogue: 0,0:12:35.77,0:12:38.68,main,KOUKO,0,0,0,,Tôi đã giữ đúng lời hứa rồi nhé, Rei.
+Dialogue: 0,0:12:38.68,0:12:40.28,main,KOUKO,0,0,0,,Xin lỗi vì đã để cậu chờ lâu như vậy.
+Dialogue: 0,0:12:40.28,0:12:41.53,main,FUUTA,0,0,0,,Hả?
+Dialogue: 0,0:12:42.09,0:12:44.07,main,KOUKO,0,0,0,,Giờ thì vào việc chính của tôi.
+Dialogue: 0,0:12:45.86,0:12:48.04,main,FUUTA,0,0,0,,Đó là thứ hồi hôm qua.
+Dialogue: 0,0:12:48.52,0:12:50.43,main,KOUKO,0,0,0,,Spirit Circle.
+Dialogue: 0,0:12:56.93,0:13:00.22,main,FUUTA,0,0,0,,Spirit Circle?
+Dialogue: 0,0:13:00.22,0:13:04.93,main,KOUKO,0,0,0,,Cuộc đời của Fone mà cậu thấy \Nchỉ là một trong rất nhiều kiếp trước.
+Dialogue: 0,0:13:05.47,0:13:10.98,main,KOUKO,0,0,0,,Tôi sẽ bắt cậu trải nghiệm thêm ít nhất \Nsáu kiếp nữa từng giao thoa với cuộc đời tôi.
+Dialogue: 0,0:13:11.62,0:13:13.94,main,FUUTA,0,0,0,,Ờ, tại sao?
+Dialogue: 0,0:13:13.94,0:13:15.44,main,KOUKO,0,0,0,,Và sau đó, tôi sẽ giết cậu!
+Dialogue: 0,0:13:15.44,0:13:17.15,main,FUUTA,0,0,0,,Ừ, nhưng tại sao cơ chứ?!
+Dialogue: 0,0:13:17.64,0:13:20.99,main,KOUKO,0,0,0,,Rồi cậu sẽ nhớ ra thôi. \NChúng ta đã quen biết nhau từ rất lâu rồi.
+Dialogue: 0,0:13:22.01,0:13:26.03,main,KOUKO,0,0,0,,Mục đích của tôi là tiêu diệt linh hồn cậu \Nvà chấm dứt vòng luân hồi của cậu.
+Dialogue: 0,0:13:26.91,0:13:29.08,main,KOUKO,0,0,0,,Đây chính là công dụng của món vũ khí này!
+Dialogue: 0,0:13:30.18,0:13:32.58,main,KOUKO,0,0,0,,Cuối cùng thì thời khắc của cậu cũng đã điểm!
+Dialogue: 0,0:13:32.58,0:13:35.17,main,KOUKO,0,0,0,,Đây là lời tuyên chiến!
+Dialogue: 0,0:13:35.86,0:13:38.59,main,KOUKO,0,0,0,,Tôi nhất định sẽ chấm dứt cuộc chiến \Ngiữa hai ta ở kiếp này, bằng mọi giá!
+Dialogue: 0,0:13:38.85,0:13:41.33,main,FUUTA,0,0,0,,T-Tôi chẳng hiểu cậu đang nói gì cả!
+Dialogue: 0,0:13:41.33,0:13:44.97,main,FUUTA,0,0,0,,Tôi không biết chuyện gì đã xảy ra, \Nnhưng đó chẳng phải đều là quá khứ rồi sao?
+Dialogue: 0,0:13:45.66,0:13:49.85,main,FUUTA,0,0,0,,Có lẽ Fone đúng là tôi,
+Dialogue: 0,0:13:49.85,0:13:51.94,main,FUUTA,0,0,0,,nhưng tôi vẫn là tôi!
+Dialogue: 0,0:13:51.94,0:13:54.90,main,FUUTA,0,0,0,,Tôi muốn làm bạn với cậu!
+Dialogue: 0,0:13:56.61,0:13:57.65,main,KOUKO,0,0,0,,Tại sao?
+Dialogue: 0,0:13:57.65,0:14:01.11,main,FUUTA,0,0,0,,Hả? Ờ thì...
+Dialogue: 0,0:14:01.73,0:14:07.17,main,KOUKO,0,0,0,,Cậu nói là chuyện quá khứ, vậy cậu \Nquên hôm qua tôi vừa đẩy cậu ngã rồi à?
+Dialogue: 0,0:14:07.17,0:14:08.82,main,KOUKO,0,0,0,,Tôi còn làm cậu bị thương nữa đấy.
+Dialogue: 0,0:14:11.76,0:14:12.96,main,FUUTA,0,0,0,,Tôi...
+Dialogue: 0,0:14:13.94,0:14:17.87,main,FUUTA,0,0,0,,Tôi không bị thương, cũng chẳng đau chút nào!
+Dialogue: 0,0:14:17.87,0:14:20.17,main,FUUTA,0,0,0,,Với lại, chẳng có ai đẩy tôi hết!
+Dialogue: 0,0:14:33.64,0:14:37.67,main,FUUTA,0,0,0,,Kh-Không đau! Không đau chút nào!
+Dialogue: 0,0:14:38.16,0:14:40.74,main,FUUTA,0,0,0,,Không đau đâu!
+Dialogue: 0,0:14:44.12,0:14:45.70,flashback,TETSU,0,0,0,,Này, bạn học sinh mới.
+Dialogue: 0,0:14:47.13,0:14:50.48,flashback,TETSU,0,0,0,,Tớ nghe nói hôm qua cậu đưa \NFuuta vào bệnh viện.
+Dialogue: 0,0:14:51.14,0:14:52.27,flashback,TETSU,0,0,0,,Cảm ơn nhé.
+Dialogue: 0,0:14:55.16,0:15:00.09,flashback,UMI,0,0,0,,Cảm ơn vì hôm qua đã giúp Fuuta nhé. \NCậu ta lúc nào cũng hậu đậu thế đấy.
+Dialogue: 0,0:15:00.74,0:15:04.72,flashback,DAIKI,0,0,0,,Cảm ơn cậu đã giúp Fuuta. \NCả bọn lo lắm đấy.
+Dialogue: 0,0:15:15.38,0:15:17.82,main,EAST,0,0,0,,Cậu ấy cũng ngầu đấy chứ nhỉ?
+Dialogue: 0,0:15:17.82,0:15:19.08,main,KOUKO,0,0,0,,Cũng tạm.
+Dialogue: 0,0:15:23.46,0:15:26.20,main,FUUTA,0,0,0,,Ch-Chờ đã, Ishigami.
+Dialogue: 0,0:15:28.80,0:15:31.83,main,FUUTA,0,0,0,,Cảm ơn vì đã chuyển lời của Rei cho tôi.
+Dialogue: 0,0:15:36.72,0:15:38.49,main,KOUKO,0,0,0,,Tôi không làm thế vì cậu.
+Dialogue: 0,0:15:47.72,0:15:53.27,main,FONE,0,0,0,,Nhưng ta vẫn chưa tha thứ cho cô ta đâu.
+Dialogue: 0,0:15:55.86,0:15:57.11,main,FUUTA,0,0,0,,Im đi.
+Dialogue: 0,0:15:59.85,0:16:01.50,main,FUUTA,0,0,0,,Cảm ơn mẹ vì bữa ăn ạ.
+Dialogue: 0,0:16:01.50,0:16:02.48,main,SAWA,0,0,0,,Không có gì đâu con.
+Dialogue: 0,0:16:02.48,0:16:03.35,main,FUUTA,0,0,0,,Mẹ này.
+Dialogue: 0,0:16:03.35,0:16:04.24,main,SAWA,0,0,0,,Hửm?
+Dialogue: 0,0:16:04.24,0:16:07.17,main,FUUTA,0,0,0,,Giả sử lúc em bé chào đời nhé.
+Dialogue: 0,0:16:07.17,0:16:08.28,main,SAWA,0,0,0,,Ừ.
+Dialogue: 0,0:16:10.33,0:16:14.81,main,FUUTA,0,0,0,,Nhỡ em ấy nói mình là \Nkiếp sau của ai đó thì sao?
+Dialogue: 0,0:16:15.70,0:16:19.19,main,SAWA,0,0,0,,Con nói chuyện buồn cười thật đấy. \NGiống hệt bố con luôn.
+Dialogue: 0,0:16:19.78,0:16:24.63,main,SAWA,0,0,0,,Ừm, nếu là kiếp sau của bà \Nthì tốt biết mấy nhỉ.
+Dialogue: 0,0:16:26.70,0:16:28.15,main,FUUTA,0,0,0,,Mẹ thấy thế cũng được sao?
+Dialogue: 0,0:16:28.15,0:16:30.26,main,SAWA,0,0,0,,Mẹ rất mong được gặp bé đấy.
+Dialogue: 0,0:16:33.83,0:16:35.68,italics,FUUTA/ID,0,0,0,,Luân hồi sao...
+Dialogue: 0,0:16:36.06,0:16:40.67,flashback,KOUKO,0,0,0,,Cuộc đời của Fone mà cậu thấy \Nchỉ là một trong rất nhiều kiếp trước.
+Dialogue: 0,0:16:41.39,0:16:47.08,flashback italics,KOUKO,0,0,0,,Tôi sẽ bắt cậu trải nghiệm thêm ít nhất \Nsáu kiếp nữa từng giao thoa với cuộc đời tôi.
+Dialogue: 0,0:16:47.08,0:16:50.34,italics,FUUTA/ID,0,0,0,,Con người có thể đầu thai nhiều lần đến thế sao?
+Dialogue: 0,0:16:50.94,0:16:55.37,italics,FUUTA/ID,0,0,0,,Nghĩ lại thì, \NEast đâu có xuất hiện trong kiếp của Fone.
+Dialogue: 0,0:16:57.15,0:16:59.44,italics,FUUTA/ID,0,0,0,,Khung cảnh mình thấy trong giấc mơ đó...
+Dialogue: 0,0:16:59.84,0:17:01.01,italics,FUUTA/ID,0,0,0,,East.
+Dialogue: 0,0:17:01.48,0:17:02.89,italics,FUUTA/ID,0,0,0,,Ishigami.
+Dialogue: 0,0:17:04.10,0:17:05.16,italics,FUUTA/ID,0,0,0,,Là mình?
+Dialogue: 0,0:17:06.23,0:17:08.55,italics,FUUTA/ID,0,0,0,,Người cuối cùng là ai?
+Dialogue: 0,0:17:10.81,0:17:12.14,italics,FUUTA/ID,0,0,0,,Hình như đó là...
+Dialogue: 0,0:17:13.54,0:17:14.57,main,FUUTA,0,0,0,,Rune.
+Dialogue: 0,0:17:18.42,0:17:21.02,main,RUNE,0,0,0,,Xin chào!
+Dialogue: 0,0:17:21.13,0:17:23.98,main,RUNE,0,0,0,,Rune đây!
+Dialogue: 0,0:17:24.64,0:17:25.94,main,RUNE,0,0,0,,Chủ nhân!
+Dialogue: 0,0:17:27.11,0:17:30.00,main,RUNE,0,0,0,,Tôi đã đáp lại lời triệu hồi rồi! \NLà Rune của chủ nhân đây!
+Dialogue: 0,0:17:30.00,0:17:32.78,main,RUNE,0,0,0,,Tôi nhớ chủ nhân lắm!
+Dialogue: 0,0:17:32.78,0:17:35.80,main,RUNE,0,0,0,,Đây là thứ chủ nhân đã \Ndặn tôi giữ giùm nè!
+Dialogue: 0,0:17:37.95,0:17:39.78,main,RUNE,0,0,0,,Mau khen tôi đi!
+Dialogue: 0,0:17:42.09,0:17:43.34,main,FUUTA,0,0,0,,Cái gì đây?
+Dialogue: 0,0:17:50.03,0:17:51.94,main,FUUTA,0,0,0,,Spirit Circle sao?!
+Dialogue: 0,0:17:55.56,0:17:58.26,main,FUUTA,0,0,0,,Ờm, thế...
+Dialogue: 0,0:17:58.26,0:18:00.02,main,FUUTA,0,0,0,,cậu là ai vậy?
+Dialogue: 0,0:18:00.02,0:18:02.35,main,RUNE,0,0,0,,Cái gì?!
+Dialogue: 0,0:18:02.64,0:18:10.46,main,RUNE,0,0,0,,Chủ nhân bảo tôi chờ đến khi được gọi, \Nnên tôi đã chờ suốt bấy lâu nay đấy.
+Dialogue: 0,0:18:10.46,0:18:15.12,main,RUNE,0,0,0,,Đùa nhau đấy à.
+Dialogue: 0,0:18:15.59,0:18:19.28,main,FUUTA,0,0,0,,Tôi gọi cậu sao? Khoan, tôi là chủ nhân của cậu à?
+Dialogue: 0,0:18:20.72,0:18:22.37,main,FUUTA,0,0,0,,À, khoan đã. Rune là...
+Dialogue: 0,0:18:22.37,0:18:26.33,main,RUNE,0,0,0,,Đúng rồi. Tôi là Rune, chủ nhân ạ.
+Dialogue: 0,0:18:33.17,0:18:34.34,main,TOUKICHI,0,0,0,,Fuuta.
+Dialogue: 0,0:18:34.34,0:18:37.55,main,TOUKICHI,0,0,0,,Bố gắp được thú bông ở tiệm game này. \NCon có lấy không?
+Dialogue: 0,0:18:37.68,0:18:39.99,main,RUNE,0,0,0,,Rất vui được gặp! Tôi là Rune!
+Dialogue: 0,0:18:39.99,0:18:42.02,main,RUNE,0,0,0,,Ông là ai thế?
+Dialogue: 0,0:18:42.39,0:18:44.28,main,FUUTA,0,0,0,,Kh-Không ạ.
+Dialogue: 0,0:18:45.43,0:18:49.11,main,TOUKICHI,0,0,0,,Không à? Ra thế. Thôi được.
+Dialogue: 0,0:18:51.88,0:18:56.50,main,RUNE,0,0,0,,À phải rồi. Ông ấy đâu có nhìn thấy mình.
+Dialogue: 0,0:18:57.81,0:18:58.91,main,TOUKICHI,0,0,0,,Fuuta.
+Dialogue: 0,0:19:02.82,0:19:04.54,main,FUUTA,0,0,0,,Ch-Chuyện gì ạ?
+Dialogue: 0,0:19:06.91,0:19:10.16,main,TOUKICHI,0,0,0,,Có ai đang ở đây à?
+Dialogue: 0,0:19:10.67,0:19:13.34,main,FUUTA,0,0,0,,Không có ai hết! Bố đi ra đi!
+Dialogue: 0,0:19:13.34,0:19:16.80,main,FUUTA,0,0,0,,Với lại vào phòng phải gõ cửa chứ! \NTôn trọng quyền riêng tư của con đi!
+Dialogue: 0,0:19:10.67,0:19:12.66,top,RUNE,0,0,0,,Hả? Ông ấy thấy tôi à?
+Dialogue: 0,0:19:12.66,0:19:16.46,top,RUNE,0,0,0,,Xin chào! Xin chào!
+Dialogue: 0,0:19:16.80,0:19:19.11,main,TOUKICHI,0,0,0,,Ồ, bố tưởng con dẫn theo \Nvõ sĩ mặc giáp
+Dialogue: 0,0:19:19.11,0:19:21.20,main,TOUKICHI,0,0,0,,mà cả khu chung cư đang đồn ầm lên chứ.
+Dialogue: 0,0:19:21.20,0:19:26.94,main,TOUKICHI,0,0,0,,Nếu con nhìn thấy anh ta bằng \NMa Nhãn thì nhớ báo bố nhé.
+Dialogue: 0,0:19:23.33,0:19:25.96,top,FUUTA,0,0,0,,Đừng có đặt tên kỳ cục cho năng lực của con!
+Dialogue: 0,0:19:27.70,0:19:32.19,main,TOUKICHI,0,0,0,,Em à, con trai mình lớn đến mức \Nbiết đòi tôn trọng quyền riêng tư rồi đấy.
+Dialogue: 0,0:19:32.19,0:19:36.54,main,SAWA,0,0,0,,Thằng bé lớn thật rồi. Mình ăn mừng nhé?
+Dialogue: 0,0:19:37.02,0:19:40.21,main,RUNE,0,0,0,,Hả? Hóa ra ông ấy đúng là không thấy tôi thật.
+Dialogue: 0,0:19:42.21,0:19:43.85,main,RUNE,0,0,0,,Nào, chủ nhân.
+Dialogue: 0,0:19:43.85,0:19:45.37,main,FUUTA,0,0,0,,G-Gì thế?
+Dialogue: 0,0:19:46.93,0:19:52.34,main,RUNE,0,0,0,,Chuyện gì đang xảy ra thế? Bây giờ là lúc nào và ở đâu vậy?
+Dialogue: 0,0:19:53.10,0:19:56.30,main,FUUTA,0,0,0,,Ờm, chủ nhân của cậu...
+Dialogue: 0,0:19:57.41,0:19:59.84,main,FUUTA,0,0,0,,À phải rồi. Người đó. Anh ta là ai vậy?
+Dialogue: 0,0:20:00.20,0:20:02.72,main,RUNE,0,0,0,,Là ngài chứ ai. Ngài là chủ nhân Fortuna.
+Dialogue: 0,0:20:02.72,0:20:05.85,main,RUNE,0,0,0,,Sao ông ấy lại gọi ngài là Fuuta?
+Dialogue: 0,0:20:08.21,0:20:10.47,main,FUUTA,0,0,0,,Hiện tại, tôi là Okeya Fuuta.
+Dialogue: 0,0:20:10.47,0:20:14.33,main,FUUTA,0,0,0,,Fortuna có lẽ là \Nmột trong những kiếp trước của tôi.
+Dialogue: 0,0:20:14.33,0:20:18.00,main,FUUTA,0,0,0,,Xin lỗi nhé, nhưng ngoài cái tên ra \Nthì tôi chẳng nhớ gì cả.
+Dialogue: 0,0:20:18.00,0:20:20.57,main,FUUTA,0,0,0,,Chính tôi mới là người muốn \Nbiết chuyện gì đang xảy ra đây.
+Dialogue: 0,0:20:20.57,0:20:23.54,main,RUNE,0,0,0,,Cái gì?!
+Dialogue: 0,0:20:23.54,0:20:28.58,main,FUUTA,0,0,0,,Với lại, cái thứ này là gì thế? \NSao Fortuna lại đưa nó cho cậu?
+Dialogue: 0,0:20:28.58,0:20:32.58,main,RUNE,0,0,0,,Tôi không biết. Tôi chỉ biết \Nlà chính chủ nhân đã tạo ra nó.
+Dialogue: 0,0:20:32.58,0:20:34.00,main,FUUTA,0,0,0,,Tôi tạo ra nó sao?
+Dialogue: 0,0:20:35.11,0:20:39.97,italics,FUUTA/ID,0,0,0,,Ký hiệu cứ thay đổi liên tục. \NTất cả đều là số hai sao?
+Dialogue: 0,0:20:43.91,0:20:46.49,main,FUUTA,0,0,0,,Này, tôi có thể gọi ra rồi thu lại tùy ý luôn.
+Dialogue: 0,0:20:46.49,0:20:48.94,main,FUUTA,0,0,0,,Thứ này cứ như một hồn ma vậy.
+Dialogue: 0,0:20:50.07,0:20:54.49,italics,FUUTA/ID,0,0,0,,Mà số đốm sáng cũng \Nkhác với của Ishigami.
+Dialogue: 0,0:20:54.49,0:20:56.19,italics,FUUTA/ID,0,0,0,,Không biết điều đó có nghĩa là gì nhỉ.
+Dialogue: 0,0:20:56.19,0:20:59.87,main,RUNE,0,0,0,,Thế, ừm, giờ tôi nên làm gì đây?
+Dialogue: 0,0:20:59.87,0:21:03.37,main,FUUTA,0,0,0,,À phải rồi. Cậu đi về đi.
+Dialogue: 0,0:21:03.80,0:21:07.43,main,FUUTA,0,0,0,,Xin lỗi vì đã triệu hồi cậu \Nmà chẳng có việc gì nhé.
+Dialogue: 0,0:21:07.43,0:21:09.08,main,RUNE,0,0,0,,Khoan đã, xin chủ nhân đấy.
+Dialogue: 0,0:21:09.08,0:21:11.71,main,RUNE,0,0,0,,Đừng có chỉ nói xin lỗi rồi thôi chứ.
+Dialogue: 0,0:21:11.71,0:21:15.76,main,RUNE,0,0,0,,Ngoài bên cạnh chủ nhân ra, tôi chẳng còn nơi nào để về cả.
+Dialogue: 0,0:21:15.76,0:21:19.26,main,RUNE,0,0,0,,Xin hãy cho tôi ở bên cạnh chủ nhân lần nữa đi.
+Dialogue: 0,0:21:19.26,0:21:23.51,main,FUUTA,0,0,0,,Ờ, được thôi. Đồng ý.
+Dialogue: 0,0:21:23.51,0:21:27.36,main,RUNE,0,0,0,,Cảm ơn chủ nhân!
+Dialogue: 0,0:21:27.36,0:21:30.29,italics,FUUTA/ID,0,0,0,,Giờ đến lượt mình cũng có ma đi theo rồi.
+Dialogue: 0,0:21:30.85,0:21:34.20,italics,FUUTA/ID,0,0,0,,Tệ hơn nữa là, \Nmình chẳng biết nên nhìn đi đâu luôn.
+Dialogue: 0,0:21:35.90,0:21:39.11,main,RUNE,0,0,0,,Chủ nhân, chủ nhân! Nơi này là đâu thế?
+Dialogue: 0,0:21:39.11,0:21:41.40,main,RUNE,0,0,0,,Có nhiều trẻ con \Nmặc đồ giống hệt nhau quá!
+Dialogue: 0,0:21:41.40,0:21:44.06,main,FUUTA,0,0,0,,Là trường học đấy. Im lặng đi.
+Dialogue: 0,0:21:45.06,0:21:46.38,main,RUNE,0,0,0,,Trường học à?
+Dialogue: 0,0:21:46.38,0:21:49.65,main,RUNE,0,0,0,,Cũng thích phết nhỉ, dù tôi chẳng hiểu gì mấy.
+Dialogue: 0,0:21:49.65,0:21:51.08,main,FUUTA,0,0,0,,Cậu đúng là con ma lạc quan thật đấy.
+Dialogue: 0,0:21:51.43,0:21:52.54,main,RUNE,0,0,0,,Hửm?
+Dialogue: 0,0:21:56.24,0:21:58.00,main,RUNE,0,0,0,,Anh East!
+Dialogue: 0,0:21:58.00,0:22:01.26,main,EAST,0,0,0,,Chào Rune. Rất vui được gặp lại cậu.
+Dialogue: 0,0:22:01.26,0:22:03.95,main,RUNE,0,0,0,,Vậy cậu là Koko sao?
+Dialogue: 0,0:22:05.03,0:22:08.41,main,RUNE,0,0,0,,Biết ngay mà. Lâu lắm rồi không gặp.
+Dialogue: 0,0:22:13.34,0:22:14.38,main,KOUKO,0,0,0,,Rune.
+Dialogue: 0,0:23:46.13,0:23:47.99,italics,RUNE/NA,0,0,0,,Xin chào! Là Rune đây!
+Dialogue: 0,0:23:47.99,0:23:50.25,italics,RUNE/NA,0,0,0,,Tôi xuất hiện ngay khi được gọi \Nvà còn đòi được khen nữa,
+Dialogue: 0,0:23:50.25,0:23:52.16,italics,RUNE/NA,0,0,0,,vậy mà chủ nhân lại giả vờ không quen tôi.
+Dialogue: 0,0:23:52.16,0:23:56.18,italics,RUNE/NA,0,0,0,,Nhưng có cả Koko lẫn anh East ở đây, \Nnên thế giới này chắc cũng không tệ đâu.
+Dialogue: 0,0:23:56.18,0:23:58.37,italics,RUNE/NA,0,0,0,,Tập sau của {\i0}Spirit Circle{\i1}: "Vòng Luân Hồi Thứ Ba."
+Dialogue: 0,0:23:58.37,0:23:59.70,italics,RUNE/NA,0,0,0,,Đừng bỏ lỡ nhé!
+Dialogue: 0,0:23:57.54,0:24:00.04,top,SIGN,0,0,0,,TẬP SAU\NVÒNG LUÂN HỒI THỨ BA
+Dialogue: 0,0:22:15.44,0:22:20.74,top,SIGN,0,0,0,,{\an7}PHỤ ĐỀ VIỆT NGỮ: Amtia(NOFACE)\NTIMING & KỸ THUẬT: Amtia(NOFACE)
+Dialogue: 0,0:22:20.99,0:22:25.62,top,SIGN,0,0,0,,{\an7}DỊCH THUẬT & BIÊN TẬP: Amtia(NOFACE)\NKIỂM ĐỊNH CHẤT LƯỢNG (QC): Amtia(NOFACE)
+Dialogue: 0,0:22:25.82,0:22:30.37,top,SIGN,0,0,0,,{\an7}PHÁT HÀNH BỞI: Amtia(NOFACE)
+

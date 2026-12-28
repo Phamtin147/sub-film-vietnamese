@@ -1,0 +1,1405 @@
+﻿1
+00:00:07,450 --> 00:00:09,670
+<font face="Segoe UI" size="26">Ch-Chào buổi sáng, Ishigami.</font>
+
+2
+00:00:09,670 --> 00:00:11,630
+<font face="Segoe UI" size="26">Cậu đã xem được kiếp trước nào chưa?</font>
+
+3
+00:00:12,220 --> 00:00:14,440
+<font face="Segoe UI" size="26">Rồi, về một kỵ sĩ.</font>
+
+4
+00:00:15,180 --> 00:00:16,080
+<font face="Segoe UI" size="26">Kỵ sĩ sao?</font>
+
+5
+00:00:16,080 --> 00:00:19,220
+<font face="Segoe UI" size="26">Thế, hắn chết như thế nào?</font>
+
+6
+00:00:19,220 --> 00:00:22,250
+<font face="Segoe UI" size="26">Tên kỵ sĩ đã sát hại
+nữ dược sư đang bào chế thuốc chữa</font>
+
+7
+00:00:22,250 --> 00:00:24,510
+<font face="Segoe UI" size="26">cho căn bệnh hoành hành khắp ngôi làng ấy.</font>
+
+8
+00:00:24,510 --> 00:00:26,760
+<font face="Segoe UI" size="26"><i>Gì cơ? Dược sư sao?</i></font>
+
+9
+00:00:26,760 --> 00:00:28,970
+<font face="Segoe UI" size="26"><i>Căn bệnh gì? Thuốc gì chứ?</i></font>
+
+10
+00:00:29,460 --> 00:00:32,460
+<font face="Segoe UI" size="26"><i>Khoan đã, mụ phù thủy đó đang bào chế thuốc ư?</i></font>
+
+11
+00:00:32,460 --> 00:00:36,450
+<font face="Segoe UI" size="26"><i>Nhưng giáo hội nói ả dùng
+sức mạnh quỷ dữ để mê hoặc dân làng mà.</i></font>
+
+12
+00:00:36,560 --> 00:00:37,960
+<font face="Segoe UI" size="26">Đừng có ngớ ngẩn.</font>
+
+13
+00:00:39,380 --> 00:00:43,680
+<font face="Segoe UI" size="26">Con mụ phù thủy chết tiệt đó
+đã bôi nhọ danh dự của một kỵ sĩ.</font>
+
+14
+00:00:43,680 --> 00:00:45,810
+<font face="Segoe UI" size="26">Ta sẽ không bao giờ quên mối hận với ả.</font>
+
+15
+00:00:46,170 --> 00:00:47,810
+<font face="Segoe UI" size="26"><i>Im đi, Vann.</i></font>
+
+16
+00:00:48,970 --> 00:00:51,760
+<font face="Segoe UI" size="26">Cậu đã gọi tôi là phù thủy đấy.</font>
+
+17
+00:00:51,760 --> 00:00:57,270
+<font face="Segoe UI" size="26">Giáo hội đã nhờ nhà vua
+tiêu diệt phù thủy, nên là...</font>
+
+18
+00:00:57,960 --> 00:01:02,160
+<font face="Segoe UI" size="26">Giáo hội ư?
+Giáo hội vốn chẳng ưa gì tôi</font>
+
+19
+00:01:02,780 --> 00:01:08,180
+<font face="Segoe UI" size="26">vì dân làng quanh vùng tìm đến
+dược sư thay vì cầu nguyện Chúa.</font>
+
+20
+00:01:09,430 --> 00:01:12,410
+<font face="Segoe UI" size="26">Chủ nhân, sắc mặt ngài tái nhợt quá.</font>
+
+21
+00:01:12,410 --> 00:01:15,610
+<font face="Segoe UI" size="26">{\an8}Chào buổi sáng các em.</font>
+
+22
+00:01:14,580 --> 00:01:15,610
+<font face="Segoe UI" size="26"><i>Cielo sao?</i></font>
+
+23
+00:01:15,610 --> 00:01:17,310
+<font face="Segoe UI" size="26">{\an8}Chào buổi sáng thầy ạ.</font>
+
+24
+00:01:18,860 --> 00:01:22,580
+<font face="Segoe UI" size="26"><i>Thầy giáo cũng quen biết chúng ta từ rất lâu rồi.</i></font>
+
+25
+00:01:22,580 --> 00:01:25,120
+<font face="Segoe UI" size="26"><i>Thảo nào thầy ấy và Daiki lại hợp nhau đến thế.</i></font>
+
+26
+00:01:26,290 --> 00:01:27,290
+<font face="Segoe UI" size="26">Sau giờ học...</font>
+
+27
+00:01:29,090 --> 00:01:33,970
+<font face="Segoe UI" size="26">hãy kể cho tôi nghe chuyện gì đã xảy ra
+với ngôi làng tôi từng cố cứu.</font>
+
+28
+00:01:39,140 --> 00:01:45,230
+<font face="Segoe UI" size="26">{\an8}VÒNG TRÒN LINH HỒN</font>
+
+29
+00:03:06,030 --> 00:03:09,240
+<font face="Segoe UI" size="26">{\an8}CHU KỲ THỨ NĂM</font>
+
+30
+00:03:13,030 --> 00:03:14,860
+<font face="Segoe UI" size="26">Đi họp câu lạc bộ thôi, Fuuta.</font>
+
+31
+00:03:14,860 --> 00:03:17,570
+<font face="Segoe UI" size="26">À, xin lỗi nhé. Hôm nay tớ không đi được.</font>
+
+32
+00:03:17,570 --> 00:03:18,970
+<font face="Segoe UI" size="26">Ơ, sao thế?</font>
+
+33
+00:03:21,170 --> 00:03:24,300
+<font face="Segoe UI" size="26">Ishigami này, hôm nay cậu có
+đến câu lạc bộ Lịch sử không?</font>
+
+34
+00:03:24,300 --> 00:03:27,350
+<font face="Segoe UI" size="26">Xin lỗi, hôm nay tôi không đi.</font>
+
+35
+00:03:37,540 --> 00:03:39,440
+<font face="Segoe UI" size="26">Có chuyện gì đó rồi.</font>
+
+36
+00:03:39,440 --> 00:03:42,210
+<font face="Segoe UI" size="26">Chắc chắn có chuyện gì đó rồi.</font>
+
+37
+00:03:42,210 --> 00:03:42,990
+<font face="Segoe UI" size="26">Hả?</font>
+
+38
+00:03:43,960 --> 00:03:46,250
+<font face="Segoe UI" size="26">Cái gì cơ?!</font>
+
+39
+00:03:50,210 --> 00:03:54,570
+<font face="Segoe UI" size="26">Ngài East, ngài có hiểu các chương trình đố vui không?</font>
+
+40
+00:03:54,570 --> 00:03:56,190
+<font face="Segoe UI" size="26">Tôi bắt đầu hiểu rồi.</font>
+
+41
+00:03:56,190 --> 00:03:59,800
+<font face="Segoe UI" size="26">Tôi thậm chí còn chẳng hiểu câu hỏi nữa.</font>
+
+42
+00:03:59,800 --> 00:04:04,180
+<font face="Segoe UI" size="26">À đúng rồi. Phim truyền hình là cách hay
+để tìm hiểu phong tục ở nơi này đấy.</font>
+
+43
+00:04:04,180 --> 00:04:07,060
+<font face="Segoe UI" size="26">Thật sao?</font>
+
+44
+00:04:07,060 --> 00:04:10,160
+<font face="Segoe UI" size="26">À phải rồi. Ngài gợi ý tôi nên
+xem bộ phim nào đây?</font>
+
+45
+00:04:10,160 --> 00:04:14,940
+<font face="Segoe UI" size="26">Chà, có lẽ cậu sẽ thích phim cảnh sát đấy.</font>
+
+46
+00:04:14,940 --> 00:04:18,960
+<font face="Segoe UI" size="26">C-Cảnh sát ư? Đó là tên một người sao?</font>
+
+47
+00:04:18,960 --> 00:04:21,980
+<font face="Segoe UI" size="26">Không, đó là một nghề nghiệp.</font>
+
+48
+00:04:21,980 --> 00:04:23,670
+<font face="Segoe UI" size="26">Ra là vậy.</font>
+
+49
+00:04:23,670 --> 00:04:26,160
+<font face="Segoe UI" size="26">Phim cổ trang cũng thú vị lắm.</font>
+
+50
+00:04:26,160 --> 00:04:27,650
+<font face="Segoe UI" size="26">Phim cổ trang sao?</font>
+
+51
+00:04:27,650 --> 00:04:29,950
+<font face="Segoe UI" size="26">Nhưng có lẽ hơi khó
+đối với cậu đấy.</font>
+
+52
+00:04:29,950 --> 00:04:31,510
+<font face="Segoe UI" size="26">Ra là vậy.</font>
+
+53
+00:04:31,510 --> 00:04:34,070
+<font face="Segoe UI" size="26">Cứ bắt đầu bằng việc xem bất cứ thứ gì
+khiến cậu thấy hứng thú đi.</font>
+
+54
+00:04:34,070 --> 00:04:36,510
+<font face="Segoe UI" size="26">Ngài East biết nhiều thật đấy.</font>
+
+55
+00:04:36,510 --> 00:04:37,970
+<font face="Segoe UI" size="26">{\an8}Không có gì to tát đâu.</font>
+
+56
+00:04:36,510 --> 00:04:39,130
+<font face="Segoe UI" size="26">Vậy, chuyện gì đã xảy ra với ngôi làng?</font>
+
+57
+00:04:40,580 --> 00:04:41,680
+<font face="Segoe UI" size="26">Tôi không biết.</font>
+
+58
+00:04:43,180 --> 00:04:46,210
+<font face="Segoe UI" size="26">Vann chẳng hề được báo tin gì cả.</font>
+
+59
+00:04:47,150 --> 00:04:52,060
+<font face="Segoe UI" size="26">Anh ta bị trục xuất vì mang lời nguyền
+ngay sau khi giết mụ phù thủy.</font>
+
+60
+00:04:52,820 --> 00:04:57,610
+<font face="Segoe UI" size="26">Sau một thời gian lang thang, anh ta
+sống chìm trong men rượu ở một vùng hẻo lánh.</font>
+
+61
+00:04:58,060 --> 00:04:59,350
+<font face="Segoe UI" size="26">Tốt lắm.</font>
+
+62
+00:05:01,230 --> 00:05:02,710
+<font face="Segoe UI" size="26">Thế là quá hoàn hảo.</font>
+
+63
+00:05:06,580 --> 00:05:11,400
+<font face="Segoe UI" size="26">Linh hồn của Fortuna đáng phải chịu như vậy.
+Thật đáng bị hủy diệt.</font>
+
+64
+00:05:12,540 --> 00:05:14,630
+<font face="Segoe UI" size="26">Rồi sao nữa?</font>
+
+65
+00:05:15,420 --> 00:05:20,810
+<font face="Segoe UI" size="26">Hắn đã sống nốt quãng đời khốn khổ
+ra sao trước khi chết một cách thảm hại?</font>
+
+66
+00:05:28,340 --> 00:05:30,480
+<font face="Segoe UI" size="26">Anh ta đã kết bạn.</font>
+
+67
+00:05:30,480 --> 00:05:31,940
+<font face="Segoe UI" size="26">Cạn ly nào!</font>
+
+68
+00:05:38,530 --> 00:05:40,450
+<font face="Segoe UI" size="26">{\an8}Chẳng gì tuyệt bằng làm một ly sau giờ làm.</font>
+
+69
+00:05:39,050 --> 00:05:41,430
+<font face="Segoe UI" size="26">Tôi đã thấy kiếp trước của Daiki và Tetsu.</font>
+
+70
+00:05:40,450 --> 00:05:41,870
+<font face="Segoe UI" size="26">Phần nội dung điều tra bí mật là...</font>
+
+71
+00:05:41,870 --> 00:05:44,540
+<font face="Segoe UI" size="26">Ồ, thầy Azuma kìa.</font>
+
+72
+00:05:44,540 --> 00:05:46,330
+<font face="Segoe UI" size="26">Cả thầy Azuma cũng ở đó nữa.</font>
+
+73
+00:05:47,140 --> 00:05:47,580
+<font face="Segoe UI" size="26">Xin chào.</font>
+
+74
+00:05:49,540 --> 00:05:54,420
+<font face="Segoe UI" size="26">Anh ta vẫn là một gã bợm nhậu hay cằn nhằn,
+nhưng anh ta đã sống rất vui vẻ.</font>
+
+75
+00:05:55,730 --> 00:05:59,860
+<font face="Segoe UI" size="26">Nhưng chính rượu chè đã
+cướp đi mạng sống của Glass và Stihl.</font>
+
+76
+00:06:01,360 --> 00:06:04,170
+<font face="Segoe UI" size="26">Sau đó thầy Azuma cũng rời đi.</font>
+
+77
+00:06:05,720 --> 00:06:07,290
+<font face="Segoe UI" size="26">Anh ta trở nên cô đơn.</font>
+
+78
+00:06:10,520 --> 00:06:14,420
+<font face="Segoe UI" size="26">Nhưng rồi anh ta nhận nuôi một đứa trẻ sơ sinh.</font>
+
+79
+00:06:14,750 --> 00:06:17,400
+<font face="Segoe UI" size="26">Con bé chính là kiếp luân hồi của Rei.</font>
+
+80
+00:06:17,780 --> 00:06:20,440
+<font face="Segoe UI" size="26">Anh ta nuôi nấng con bé nhờ sự giúp đỡ của mọi người.</font>
+
+81
+00:06:21,310 --> 00:06:24,050
+<font face="Segoe UI" size="26">Khi Rei lớn hơn,
+họ đã cùng nhau chu du khắp nơi.</font>
+
+82
+00:06:25,120 --> 00:06:26,280
+<font face="Segoe UI" size="26">Trên đường đi...</font>
+
+83
+00:06:27,970 --> 00:06:32,940
+<font face="Segoe UI" size="26">anh ta bị đập đầu rồi qua đời, nhưng Rei
+đã ở bên cạnh trong giây phút cuối cùng.</font>
+
+84
+00:06:35,150 --> 00:06:39,290
+<font face="Segoe UI" size="26">Xin lỗi vì làm cậu thất vọng,
+nhưng Vann đã rất hạnh phúc.</font>
+
+85
+00:06:43,060 --> 00:06:44,960
+<font face="Segoe UI" size="26">Anh ta chẳng hề khốn khổ chút nào cả.</font>
+
+86
+00:06:48,600 --> 00:06:49,960
+<font face="Segoe UI" size="26">Ái da!</font>
+
+87
+00:06:50,270 --> 00:06:51,980
+<font face="Segoe UI" size="26">Chủ nhân!</font>
+
+88
+00:06:52,740 --> 00:06:55,290
+<font face="Segoe UI" size="26">S-Sao tự dưng cậu lại
+đá vào mặt tôi thế hả?!</font>
+
+89
+00:06:55,290 --> 00:06:59,830
+<font face="Segoe UI" size="26">Koko, Chủ nhân còn nhỏ bé lắm.
+Xin hãy nhẹ tay với ngài ấy một chút.</font>
+
+90
+00:06:59,830 --> 00:07:02,400
+<font face="Segoe UI" size="26">Đừng có gọi tôi là nhỏ bé!</font>
+
+91
+00:07:02,780 --> 00:07:06,130
+<font face="Segoe UI" size="26">Kouko, làm thế hơi quá đáng rồi đấy.</font>
+
+92
+00:07:08,800 --> 00:07:10,330
+<font face="Segoe UI" size="26">Tôi không xin lỗi đâu.</font>
+
+93
+00:07:10,680 --> 00:07:13,620
+<font face="Segoe UI" size="26">Đừng bao giờ quên những gì cậu đã làm.</font>
+
+94
+00:07:14,760 --> 00:07:15,990
+<font face="Segoe UI" size="26">Nhưng tôi đâu phải Vann—</font>
+
+95
+00:07:15,990 --> 00:07:20,010
+<font face="Segoe UI" size="26">Cậu chính là Fone, là Vann, và là Fortuna.</font>
+
+96
+00:07:20,960 --> 00:07:23,050
+<font face="Segoe UI" size="26">Vậy thì cậu, Ishigami...</font>
+
+97
+00:07:24,420 --> 00:07:27,550
+<font face="Segoe UI" size="26">Stona đã giết tôi và Rei đấy.</font>
+
+98
+00:07:30,600 --> 00:07:34,280
+<font face="Segoe UI" size="26">Chính dân làng mới là kẻ
+đòi tiến hành nghi lễ hiến tế.</font>
+
+99
+00:07:34,970 --> 00:07:38,480
+<font face="Segoe UI" size="26">Thiên tai, mất mùa, dịch bệnh.</font>
+
+100
+00:07:40,000 --> 00:07:42,460
+<font face="Segoe UI" size="26">Để xoa dịu nỗi bất an và bất mãn của mình,</font>
+
+101
+00:07:42,460 --> 00:07:46,780
+<font face="Segoe UI" size="26">bọn họ đổ lỗi lên một kẻ bị cả làng
+ghét bỏ rồi đem người đó đi giết.</font>
+
+102
+00:07:46,780 --> 00:07:48,770
+<font face="Segoe UI" size="26">Dần dà chuyện đó trở thành tập tục,</font>
+
+103
+00:07:48,770 --> 00:07:51,830
+<font face="Segoe UI" size="26">và vai trò tư tế ra đời
+để gánh vác công việc nhơ nhuốc ấy.</font>
+
+104
+00:07:52,870 --> 00:07:55,940
+<font face="Segoe UI" size="26">Các tư tế đã làm mọi cách
+để bảo vệ danh dự cho vật tế</font>
+
+105
+00:07:55,940 --> 00:08:00,910
+<font face="Segoe UI" size="26">bằng cách tôn vinh họ như bậc thánh nhân
+và tổ chức nghi lễ thật long trọng.</font>
+
+106
+00:08:01,550 --> 00:08:07,580
+<font face="Segoe UI" size="26">Vật tế được chọn ngẫu nhiên một cách công bằng
+dưới danh nghĩa bói toán</font>
+
+107
+00:08:08,220 --> 00:08:11,000
+<font face="Segoe UI" size="26">để nó không chỉ là một vụ
+hành quyết công khai bi thảm</font>
+
+108
+00:08:11,000 --> 00:08:12,720
+<font face="Segoe UI" size="26">nhằm vào kẻ bị dân làng ghét bỏ.</font>
+
+109
+00:08:13,700 --> 00:08:17,700
+<font face="Segoe UI" size="26">Trong nhà tư tế có ghi chép lại chuyện đó.</font>
+
+110
+00:08:18,120 --> 00:08:22,490
+<font face="Segoe UI" size="26">Ghi chép về sự hèn nhát và xảo quyệt của các ngươi.</font>
+
+111
+00:08:24,340 --> 00:08:25,670
+<font face="Segoe UI" size="26">Vậy thì...</font>
+
+112
+00:08:27,240 --> 00:08:30,610
+<font face="Segoe UI" size="26">Vậy thì ngươi đã có thể ngăn chặn nó rồi!</font>
+
+113
+00:08:30,610 --> 00:08:33,940
+<font face="Segoe UI" size="26">Ngươi đã có thể công khai ghi chép đó
+và cùng chúng ta xem xét lại hủ tục ấy!</font>
+
+114
+00:08:34,680 --> 00:08:39,530
+<font face="Segoe UI" size="26">Một tư tế từng định làm thế đã bị
+buộc tội là bị ác quỷ nhập hồn.</font>
+
+115
+00:08:39,530 --> 00:08:42,750
+<font face="Segoe UI" size="26">Họ bị chính gia đình của vật tế
+thêu sống...</font>
+
+116
+00:08:43,650 --> 00:08:45,350
+<font face="Segoe UI" size="26">ngay trên tế đàn đó.</font>
+
+117
+00:08:47,180 --> 00:08:53,500
+<font face="Segoe UI" size="26">Dân làng không thể nào yên tâm nổi
+nếu thiếu đi những buổi hiến tế nữa.</font>
+
+118
+00:08:54,000 --> 00:08:58,930
+<font face="Segoe UI" size="26">Vậy nên ngươi cứ tiếp tục giết người
+dù biết rõ chuyện đó vô nghĩa sao?</font>
+
+119
+00:08:58,930 --> 00:09:00,790
+<font face="Segoe UI" size="26">Nó không hề vô nghĩa.</font>
+
+120
+00:09:01,250 --> 00:09:04,310
+<font face="Segoe UI" size="26">Nó thỏa mãn cơn khát máu
+của lũ dân làng.</font>
+
+121
+00:09:05,890 --> 00:09:08,750
+<font face="Segoe UI" size="26">Nó thực sự có ý nghĩa đấy.</font>
+
+122
+00:09:10,560 --> 00:09:13,320
+<font face="Segoe UI" size="26">Tại sao ngươi lại cản trở nghi lễ</font>
+
+123
+00:09:13,320 --> 00:09:16,130
+<font face="Segoe UI" size="26">khi ngươi chẳng biết gì về
+lịch sử của nó và—</font>
+
+124
+00:09:16,130 --> 00:09:23,000
+<font face="Segoe UI" size="26">Vì các linh hồn đã bảo với ta rằng
+vùng đất này không hề khát máu!</font>
+
+125
+00:09:24,790 --> 00:09:26,770
+<font face="Segoe UI" size="26">Ngươi nhìn thấy linh hồn sao?</font>
+
+126
+00:09:29,400 --> 00:09:31,250
+<font face="Segoe UI" size="26">Ra là như vậy.</font>
+
+127
+00:09:33,360 --> 00:09:37,320
+<font face="Segoe UI" size="26">Vừa nãy mình là Fone sao?</font>
+
+128
+00:09:45,040 --> 00:09:48,280
+<font face="Segoe UI" size="26">Chủ nhân, xin hãy bình tĩnh lại.</font>
+
+129
+00:09:51,380 --> 00:09:54,750
+<font face="Segoe UI" size="26">Chắc chắn là do ảnh hưởng từ Fortuna.</font>
+
+130
+00:09:55,250 --> 00:09:59,050
+<font face="Segoe UI" size="26">Stona cũng nhìn thấy linh hồn
+nhờ kiếp trước của cô ấy.</font>
+
+131
+00:09:59,050 --> 00:10:02,070
+<font face="Segoe UI" size="26">Đó là lý do cô ấy được phép
+xem những bản ghi chép kia.</font>
+
+132
+00:10:02,810 --> 00:10:04,820
+<font face="Segoe UI" size="26">Stona cũng nhìn thấy linh hồn ư?</font>
+
+133
+00:10:05,760 --> 00:10:10,760
+<font face="Segoe UI" size="26">Ishigami này, cuộc đời của Stona đã ra sao?</font>
+
+134
+00:10:11,780 --> 00:10:17,190
+<font face="Segoe UI" size="26">Sau khi tôi... Sau khi Fone chết,
+chuyện gì đã xảy ra với ngôi làng?</font>
+
+135
+00:10:20,770 --> 00:10:24,290
+<font face="Segoe UI" size="26">Được thôi. Tôi sẽ kể cho cậu nghe.</font>
+
+136
+00:10:51,410 --> 00:10:53,590
+<font face="Segoe UI" size="26">Nghi lễ chưa hoàn thành!</font>
+
+137
+00:10:53,910 --> 00:10:55,460
+<font face="Segoe UI" size="26">Làm lại đi!</font>
+
+138
+00:10:55,460 --> 00:10:58,700
+<font face="Segoe UI" size="26">Dâng vật tế mới cho thần linh đi!</font>
+
+139
+00:11:01,160 --> 00:11:07,230
+<font face="Segoe UI" size="26">Thật không may, Stona à, các trưởng lão
+đang yêu cầu tiến hành lại nghi lễ.</font>
+
+140
+00:11:07,230 --> 00:11:11,600
+<font face="Segoe UI" size="26">Nhưng ông ơi, hiến tế thêm nữa
+cũng chỉ vô ích thôi.</font>
+
+141
+00:11:12,420 --> 00:11:16,040
+<font face="Segoe UI" size="26">Nghi lễ là trò tiêu khiển
+của cả ngôi làng này.</font>
+
+142
+00:11:16,450 --> 00:11:23,820
+<font face="Segoe UI" size="26">Vật tế được tôn vinh,
+còn gia đình họ thì được trọng thưởng.</font>
+
+143
+00:11:23,820 --> 00:11:26,640
+<font face="Segoe UI" size="26">Đó là thứ bọn họ muốn.</font>
+
+144
+00:11:29,040 --> 00:11:30,570
+<font face="Segoe UI" size="26">Thật mục nát.</font>
+
+145
+00:11:33,000 --> 00:11:36,700
+<font face="Segoe UI" size="26">Ngươi đã được ban vinh dự
+chủ trì nghi lễ.</font>
+
+146
+00:11:36,700 --> 00:11:40,080
+<font face="Segoe UI" size="26">Thế mà ngươi lại để vật tế
+đi đôi giày của chính mình.</font>
+
+147
+00:11:40,080 --> 00:11:42,060
+<font face="Segoe UI" size="26">Chính điều đó đã rước họa vào thân.</font>
+
+148
+00:11:42,060 --> 00:11:43,950
+<font face="Segoe UI" size="26">Ngươi đã gọi kẻ xâm nhập kia tới.</font>
+
+149
+00:11:43,950 --> 00:11:45,570
+<font face="Segoe UI" size="26">Ngươi phải chịu trách nhiệm.</font>
+
+150
+00:11:45,570 --> 00:11:49,160
+<font face="Segoe UI" size="26">Sự ngạo mạn của lũ tư tế
+làm suy yếu uy quyền của chúng ta.</font>
+
+151
+00:11:49,160 --> 00:11:51,160
+<font face="Segoe UI" size="26">Làm lại nghi lễ đi.</font>
+
+152
+00:11:54,150 --> 00:11:59,790
+<font face="Segoe UI" size="26">Xin hãy để tôi làm lễ thanh tẩy
+mà không cần vật tế trước đã.</font>
+
+153
+00:12:00,360 --> 00:12:02,910
+<font face="Segoe UI" size="26">Nếu dân làng không chấp nhận điều đó...</font>
+
+154
+00:12:04,610 --> 00:12:08,030
+<font face="Segoe UI" size="26">thì tôi xin tự nguyện làm vật tế.</font>
+
+155
+00:12:09,140 --> 00:12:13,290
+<font face="Segoe UI" size="26">Cuối cùng thì nghi lễ đã không diễn ra.</font>
+
+156
+00:12:13,710 --> 00:12:15,000
+<font face="Segoe UI" size="26">Tại sao không?</font>
+
+157
+00:12:15,320 --> 00:12:17,330
+<font face="Segoe UI" size="26">Chúng tôi đã bị thảm sát.</font>
+
+158
+00:12:17,330 --> 00:12:18,330
+<font face="Segoe UI" size="26">Cái gì?</font>
+
+159
+00:12:20,130 --> 00:12:25,130
+<font face="Segoe UI" size="26">Những kẻ phản đối nghi lễ
+đã tàn sát cả gia tộc tư tế.</font>
+
+160
+00:12:27,930 --> 00:12:30,350
+<font face="Segoe UI" size="26">Chính cậu đã tiếp thêm dũng khí cho bọn họ.</font>
+
+161
+00:12:30,350 --> 00:12:32,490
+<font face="Segoe UI" size="26">Những kẻ phản đối nghi lễ cho rằng</font>
+
+162
+00:12:30,350 --> 00:12:32,020
+<font face="Segoe UI" size="26"><i>{\an8}Không thể để chuyện này xảy ra được!</i></font>
+
+163
+00:12:32,020 --> 00:12:33,470
+<font face="Segoe UI" size="26"><i>{\an8}Tất cả là lỗi của bọn chúng!</i></font>
+
+164
+00:12:32,490 --> 00:12:37,120
+<font face="Segoe UI" size="26">gia tộc tư tế và các trưởng lão
+là cội nguồn của mọi tội ác</font>
+
+165
+00:12:33,470 --> 00:12:35,550
+<font face="Segoe UI" size="26"><i>{\an8}Các ngươi định chịu trách nhiệm thế nào đây?</i></font>
+
+166
+00:12:35,550 --> 00:12:37,120
+<font face="Segoe UI" size="26"><i>{\an8}Tất cả là tại các ngươi!</i></font>
+
+167
+00:12:37,120 --> 00:12:38,450
+<font face="Segoe UI" size="26"><i>{\an8}Giết chúng đi!</i></font>
+
+168
+00:12:38,450 --> 00:12:39,820
+<font face="Segoe UI" size="26">rồi đem tất cả đi hành quyết.</font>
+
+169
+00:12:40,070 --> 00:12:41,630
+<font face="Segoe UI" size="26"><i>Các ngươi không có phần đâu!</i></font>
+
+170
+00:12:41,630 --> 00:12:43,320
+<font face="Segoe UI" size="26">Chúng tôi không được phép
+uống thuốc ngủ</font>
+
+171
+00:12:43,320 --> 00:12:44,780
+<font face="Segoe UI" size="26">vốn dành cho vật tế để tránh đau đớn.</font>
+
+172
+00:12:45,030 --> 00:12:46,500
+<font face="Segoe UI" size="26"><i>{\an8}Đổ máu đi!</i></font>
+
+173
+00:12:45,530 --> 00:12:48,130
+<font face="Segoe UI" size="26">Họ nói chúng tôi đáng phải chết đau đớn</font>
+
+174
+00:12:46,500 --> 00:12:48,130
+<font face="Segoe UI" size="26"><i>{\an8}Hãy nếm trải nỗi đau đi!</i></font>
+
+175
+00:12:48,130 --> 00:12:49,400
+<font face="Segoe UI" size="26"><i>{\an8}Đau đớn mà chết đi!</i></font>
+
+176
+00:12:48,130 --> 00:12:52,470
+<font face="Segoe UI" size="26">vì đã thao túng ngôi làng
+bằng máu của những vật tế.</font>
+
+177
+00:12:49,400 --> 00:12:50,990
+<font face="Segoe UI" size="26"><i>{\an8}Đây là hình phạt cho các ngươi!</i></font>
+
+178
+00:12:53,360 --> 00:12:58,460
+<font face="Segoe UI" size="26">Họ vừa cười vừa phanh thây tôi ra từng mảnh.</font>
+
+179
+00:13:09,370 --> 00:13:10,790
+<font face="Segoe UI" size="26"><i>Đáng đời ả lắm.</i></font>
+
+180
+00:13:13,180 --> 00:13:15,440
+<font face="Segoe UI" size="26">Nhưng đoạn kết còn nực cười hơn nữa.</font>
+
+181
+00:13:15,980 --> 00:13:19,830
+<font face="Segoe UI" size="26">Họ đem máu của các tư tế</font>
+
+182
+00:13:19,830 --> 00:13:23,310
+<font face="Segoe UI" size="26">tế lên mộ của Fone,
+vị anh hùng đã thay đổi ngôi làng</font>
+
+183
+00:13:23,310 --> 00:13:28,010
+<font face="Segoe UI" size="26">rồi ăn mừng dù thực chất
+chẳng có gì thay đổi cả.</font>
+
+184
+00:13:28,480 --> 00:13:29,580
+<font face="Segoe UI" size="26">Gì cơ?</font>
+
+185
+00:13:32,610 --> 00:13:33,930
+<font face="Segoe UI" size="26">Nhưng mà...</font>
+
+186
+00:13:36,630 --> 00:13:38,570
+<font face="Segoe UI" size="26">Trừng phạt lũ gian ác!</font>
+
+187
+00:13:38,570 --> 00:13:39,710
+<font face="Segoe UI" size="26">Máu!</font>
+
+188
+00:13:39,710 --> 00:13:41,000
+<font face="Segoe UI" size="26">Máu!</font>
+
+189
+00:13:41,000 --> 00:13:42,320
+<font face="Segoe UI" size="26">Máu!</font>
+
+190
+00:13:42,800 --> 00:13:44,970
+<font face="Segoe UI" size="26">Không! Dừng lại đi!</font>
+
+191
+00:13:47,410 --> 00:13:48,760
+<font face="Segoe UI" size="26">Chủ nhân?</font>
+
+192
+00:13:49,430 --> 00:13:51,180
+<font face="Segoe UI" size="26">Ngài không sao chứ?</font>
+
+193
+00:13:53,070 --> 00:13:54,080
+<font face="Segoe UI" size="26">Ừ.</font>
+
+194
+00:13:56,330 --> 00:14:03,090
+<font face="Segoe UI" size="26"><i>Đêm sau khi Ishigami
+kể lại những chuyện đã xảy ra</i></font>
+
+195
+00:14:05,000 --> 00:14:08,140
+<font face="Segoe UI" size="26"><i>với ngôi làng của Fone và Stona
+trong kiếp trước của chúng tôi,</i></font>
+
+196
+00:14:08,140 --> 00:14:09,520
+<font face="Segoe UI" size="26"><i>tôi bị lên cơn sốt.</i></font>
+
+197
+00:14:11,510 --> 00:14:14,390
+<font face="Segoe UI" size="26"><i>Tôi đã đi bệnh viện,
+nhưng không rõ nguyên nhân.</i></font>
+
+198
+00:14:14,390 --> 00:14:17,840
+<font face="Segoe UI" size="26"><i>Cơn sốt đã hai ngày rồi vẫn chưa hạ.</i></font>
+
+199
+00:14:18,740 --> 00:14:21,900
+<font face="Segoe UI" size="26"><i>Giải phóng ngôi làng khỏi cái ác!</i></font>
+
+200
+00:14:22,750 --> 00:14:24,010
+<font face="Segoe UI" size="26">Dừng lại...</font>
+
+201
+00:14:24,010 --> 00:14:25,800
+<font face="Segoe UI" size="26"><i>Trừng phạt chúng bằng cái chết!</i></font>
+
+202
+00:14:26,260 --> 00:14:27,950
+<font face="Segoe UI" size="26">Dừng lại đi!</font>
+
+203
+00:14:39,340 --> 00:14:43,160
+<font face="Segoe UI" size="26"><i>Cứ mỗi khi nhắm mắt lại,
+tôi lại gặp ác mộng.</i></font>
+
+204
+00:14:46,120 --> 00:14:47,240
+<font face="Segoe UI" size="26"><i>Fone...</i></font>
+
+205
+00:14:48,050 --> 00:14:53,230
+<font face="Segoe UI" size="26"><i>Mình chưa từng chứng kiến cảnh đó,
+sao mình lại thấy nó rõ mồn một thế này?</i></font>
+
+206
+00:14:55,240 --> 00:14:58,680
+<font face="Segoe UI" size="26"><i>Hãy dâng máu của lũ tư tế
+lên cho anh hùng Fone!</i></font>
+
+207
+00:14:59,450 --> 00:15:02,290
+<font face="Segoe UI" size="26"><i>Dừng lại đi! Hiến tế thế này chẳng có ích gì đâu!</i></font>
+
+208
+00:15:03,530 --> 00:15:04,660
+<font face="Segoe UI" size="26"><i>Máu!</i></font>
+
+209
+00:15:05,050 --> 00:15:06,300
+<font face="Segoe UI" size="26">Dừng lại đi!</font>
+
+210
+00:15:07,050 --> 00:15:08,770
+<font face="Segoe UI" size="26"><i>{\an8}Ta sẽ ngăn chặn ngươi!</i></font>
+
+211
+00:15:07,590 --> 00:15:09,350
+<font face="Segoe UI" size="26">Xin lỗi, tụi tớ làm ồn quá à?</font>
+
+212
+00:15:08,770 --> 00:15:12,310
+<font face="Segoe UI" size="26"><i>{\an8}Ta là Cảnh sát Kung Fu, ta sẽ
+bắt giữ ngươi bằng nắm đấm của mình!</i></font>
+
+213
+00:15:09,350 --> 00:15:11,360
+<font face="Segoe UI" size="26">Chào nhé. Tụi tớ đến thăm cậu đây.</font>
+
+214
+00:15:12,310 --> 00:15:14,060
+<font face="Segoe UI" size="26">Ch-Chào mừng hai cậu.</font>
+
+215
+00:15:12,840 --> 00:15:16,040
+<font face="Segoe UI" size="26"><i>{\an8}Hãy nếm thử cú đá liên hoàn ba đòn của ta!</i></font>
+
+216
+00:15:14,550 --> 00:15:17,020
+<font face="Segoe UI" size="26">Ngày mai cậu đi học nổi không đấy?</font>
+
+217
+00:15:17,640 --> 00:15:20,070
+<font face="Segoe UI" size="26">Umi và Nono lo cho cậu lắm đấy.</font>
+
+218
+00:15:22,000 --> 00:15:23,040
+<font face="Segoe UI" size="26">Tớ không biết nữa.</font>
+
+219
+00:15:23,040 --> 00:15:24,970
+<font face="Segoe UI" size="26">Sao lại không biết chứ?</font>
+
+220
+00:15:24,970 --> 00:15:26,460
+<font face="Segoe UI" size="26">Thật tình.</font>
+
+221
+00:15:30,680 --> 00:15:33,870
+<font face="Segoe UI" size="26"><i>Tôi bắt đầu mơ thấy những giấc mơ khác
+sau khi Daiki và Tetsu đến thăm.</i></font>
+
+222
+00:15:34,370 --> 00:15:36,120
+<font face="Segoe UI" size="26"><i>Tôi thấy trong người khá hơn một chút.</i></font>
+
+223
+00:15:36,120 --> 00:15:39,560
+<font face="Segoe UI" size="26">Này đại ca, hôm nay thấy trong người sao rồi?</font>
+
+224
+00:15:39,560 --> 00:15:42,400
+<font face="Segoe UI" size="26">Tỉnh táo lại đi.
+Uống rượu vào là khỏi ngay ấy mà.</font>
+
+225
+00:15:42,400 --> 00:15:43,990
+<font face="Segoe UI" size="26">Im đi.</font>
+
+226
+00:15:43,990 --> 00:15:48,010
+<font face="Segoe UI" size="26">Đừng bảo bọn này im. Đại ca nghĩ
+ai đã mang mấy nguyên liệu này về hả?</font>
+
+227
+00:15:48,010 --> 00:15:51,250
+<font face="Segoe UI" size="26">Các ngươi ở nhờ không mất tiền.
+Làm thế là đương nhiên rồi.</font>
+
+228
+00:15:51,250 --> 00:15:54,440
+<font face="Segoe UI" size="26">Anh Vann, tôi đang nấu
+món gì đó nóng hổi đây.</font>
+
+229
+00:15:54,760 --> 00:15:56,330
+<font face="Segoe UI" size="26">Tôi cũng muốn ăn.</font>
+
+230
+00:15:56,330 --> 00:15:58,570
+<font face="Segoe UI" size="26">Không phải phần của anh đâu.</font>
+
+231
+00:15:58,570 --> 00:15:59,970
+<font face="Segoe UI" size="26">Fuuta!</font>
+
+232
+00:16:00,310 --> 00:16:02,840
+<font face="Segoe UI" size="26">Mẹ nấu cháo rồi đây, Fuuta!</font>
+
+233
+00:16:04,580 --> 00:16:06,180
+<font face="Segoe UI" size="26">Có chuyện gì sao?</font>
+
+234
+00:16:06,180 --> 00:16:07,320
+<font face="Segoe UI" size="26">Fuuta?</font>
+
+235
+00:16:07,710 --> 00:16:10,350
+<font face="Segoe UI" size="26">Fuuta là ai thế nhỉ?</font>
+
+236
+00:16:14,210 --> 00:16:16,160
+<font face="Segoe UI" size="26">Xin phép ạ.</font>
+
+237
+00:16:18,580 --> 00:16:22,080
+<font face="Segoe UI" size="26">Chủ nhân, tôi muốn xem TV.</font>
+
+238
+00:16:24,210 --> 00:16:26,160
+<font face="Segoe UI" size="26">Cậu hóa trang kiểu gì thế kia?</font>
+
+239
+00:16:26,160 --> 00:16:27,400
+<font face="Segoe UI" size="26">Ồ, bộ này ấy ạ?</font>
+
+240
+00:16:29,560 --> 00:16:33,900
+<font face="Segoe UI" size="26">Ta là Cảnh sát Kung Fu, ta sẽ
+bắt giữ ngươi bằng nắm đấm của mình!</font>
+
+241
+00:16:34,760 --> 00:16:36,680
+<font face="Segoe UI" size="26">À, trong chương trình TV lúc nãy.</font>
+
+242
+00:16:37,160 --> 00:16:38,610
+<font face="Segoe UI" size="26">Đúng rồi đó!</font>
+
+243
+00:16:39,350 --> 00:16:43,310
+<font face="Segoe UI" size="26">Nghĩ lại thì hôm trước cậu cũng
+mặc trang phục của Rei.</font>
+
+244
+00:16:44,160 --> 00:16:47,620
+<font face="Segoe UI" size="26">Cậu biết được bao nhiêu chuyện rồi?</font>
+
+245
+00:16:48,600 --> 00:16:52,630
+<font face="Segoe UI" size="26">Tôi chỉ tình cờ thấy bộ đồ đó
+trong tiềm thức của ngài thôi.</font>
+
+246
+00:16:52,630 --> 00:16:54,690
+<font face="Segoe UI" size="26">Nó có ý nghĩa sâu xa gì sao?</font>
+
+247
+00:16:57,730 --> 00:17:00,330
+<font face="Segoe UI" size="26">Cậu nhìn thấu được bên trong đầu tôi à?</font>
+
+248
+00:17:00,800 --> 00:17:03,740
+<font face="Segoe UI" size="26">Không phải bên trong đầu ngài.</font>
+
+249
+00:17:04,590 --> 00:17:07,090
+<font face="Segoe UI" size="26">Bộ não của ngài là một thiết bị thu nhận
+ý thức của chính ngài.</font>
+
+250
+00:17:07,750 --> 00:17:09,990
+<font face="Segoe UI" size="26">Có thông tin trôi nổi trên mặt nước</font>
+
+251
+00:17:09,990 --> 00:17:13,320
+<font face="Segoe UI" size="26">thuộc không gian chiều kích nơi những
+tảng băng bản ngã của ngài đang trôi,</font>
+
+252
+00:17:15,180 --> 00:17:16,560
+<font face="Segoe UI" size="26">nên tôi đã vớt nó lên thôi.</font>
+
+253
+00:17:18,650 --> 00:17:22,530
+<font face="Segoe UI" size="26">Tôi chẳng hiểu gì về tảng băng bản ngã
+hay không gian chiều kích gì cả!</font>
+
+254
+00:17:22,530 --> 00:17:25,450
+<font face="Segoe UI" size="26">Đừng lo. Van thông tin của ngài
+đã khóa quyền truy cập</font>
+
+255
+00:17:25,450 --> 00:17:28,790
+<font face="Segoe UI" size="26">vào những chuyện ngài không muốn ai biết rồi.</font>
+
+256
+00:17:29,230 --> 00:17:33,210
+<font face="Segoe UI" size="26">Dù sao thì cơn sốt của ngài
+vẫn chưa hạ đâu.</font>
+
+257
+00:17:33,210 --> 00:17:34,660
+<font face="Segoe UI" size="26">À đúng rồi.</font>
+
+258
+00:17:36,350 --> 00:17:37,510
+<font face="Segoe UI" size="26"><i>{\an8}Khốn kiếp!</i></font>
+
+259
+00:17:37,510 --> 00:17:41,880
+<font face="Segoe UI" size="26"><i>{\an8}Và thế là vụ án khép lại.</i></font>
+
+260
+00:17:41,880 --> 00:17:45,310
+<font face="Segoe UI" size="26">Chà, cô ấy lại bắt thêm một tên tội phạm nữa rồi.</font>
+
+261
+00:17:49,670 --> 00:17:52,300
+<font face="Segoe UI" size="26"><i>Lúc thì mình chạm được vào cậu ấy,
+lúc thì lại không.</i></font>
+
+262
+00:17:52,920 --> 00:17:54,390
+<font face="Segoe UI" size="26"><i>Kỳ lạ thật.</i></font>
+
+263
+00:18:00,730 --> 00:18:01,990
+<font face="Segoe UI" size="26">Bố ơi.</font>
+
+264
+00:18:03,430 --> 00:18:04,440
+<font face="Segoe UI" size="26">Rei...</font>
+
+265
+00:18:04,440 --> 00:18:07,420
+<font face="Segoe UI" size="26">Con đã quyết định sẽ sống ở ngôi làng này.</font>
+
+266
+00:18:08,090 --> 00:18:10,390
+<font face="Segoe UI" size="26">Con kết bạn được với mấy đứa nhỏ này rồi.</font>
+
+267
+00:18:10,990 --> 00:18:15,720
+<font face="Segoe UI" size="26">Cha Cielo rất tốt bụng, nhưng
+con không biết liệu mình có cưới cha ấy không.</font>
+
+268
+00:18:17,290 --> 00:18:21,430
+<font face="Segoe UI" size="26">Con sẽ ổn thôi, nên bố đừng lo cho con nhé.</font>
+
+269
+00:18:21,430 --> 00:18:23,000
+<font face="Segoe UI" size="26">Bố yên nghỉ nhé.</font>
+
+270
+00:18:23,000 --> 00:18:25,010
+<font face="Segoe UI" size="26">Tôi vẫn chưa chết đâu!</font>
+
+271
+00:18:25,010 --> 00:18:30,710
+<font face="Segoe UI" size="26">Mà kia chẳng phải là Umi... và... Nono sao?</font>
+
+272
+00:18:30,830 --> 00:18:32,900
+<font face="Segoe UI" size="26">Ái, ái, ái!</font>
+
+273
+00:18:32,900 --> 00:18:34,500
+<font face="Segoe UI" size="26">Xin lỗi, xin lỗi, xin lỗi!</font>
+
+274
+00:18:34,500 --> 00:18:37,050
+<font face="Segoe UI" size="26">Đừng bẻ ngón tay cậu ấy! Cậu ấy cần nó cho câu lạc bộ Mỹ thuật đấy!</font>
+
+275
+00:18:37,380 --> 00:18:39,010
+<font face="Segoe UI" size="26">Thế...</font>
+
+276
+00:18:40,120 --> 00:18:41,970
+<font face="Segoe UI" size="26">giữa cậu và Kouko
+có chuyện gì xảy ra à?</font>
+
+277
+00:18:41,970 --> 00:18:43,160
+<font face="Segoe UI" size="26">Hả?</font>
+
+278
+00:18:43,160 --> 00:18:49,080
+<font face="Segoe UI" size="26">Cậu nghỉ học ngay hôm sau khi
+hai người đi về cùng nhau, nên là...</font>
+
+279
+00:18:50,000 --> 00:18:53,090
+<font face="Segoe UI" size="26">Tụi tớ cứ tưởng cậu sốc vì bị
+Kouko từ chối nên mới phát sốt chứ.</font>
+
+280
+00:18:53,090 --> 00:18:54,070
+<font face="Segoe UI" size="26">Không phải thế đâu!</font>
+
+281
+00:18:54,070 --> 00:18:57,090
+<font face="Segoe UI" size="26">Cơ mà Kouko vẫn khỏe mạnh
+và đi học đều đặn đấy.</font>
+
+282
+00:18:57,610 --> 00:18:59,200
+<font face="Segoe UI" size="26">Ừ, tớ cũng đoán vậy.</font>
+
+283
+00:19:01,080 --> 00:19:05,560
+<font face="Segoe UI" size="26">Thôi, tớ về nhà
+nấu cơm tối cho anh trai đây.</font>
+
+284
+00:19:05,560 --> 00:19:07,460
+<font face="Segoe UI" size="26">Thứ Hai nhớ đi học đấy nhé.</font>
+
+285
+00:19:08,380 --> 00:19:09,460
+<font face="Segoe UI" size="26">Ừ.</font>
+
+286
+00:19:11,080 --> 00:19:13,330
+<font face="Segoe UI" size="26">Cố lên nhé, Nono.</font>
+
+287
+00:19:18,360 --> 00:19:19,880
+<font face="Segoe UI" size="26">Umi?!</font>
+
+288
+00:19:27,240 --> 00:19:32,390
+<font face="Segoe UI" size="26">Ừm, ờ... cậu đã nói chuyện gì
+với Kouko thế?</font>
+
+289
+00:19:32,390 --> 00:19:33,960
+<font face="Segoe UI" size="26">Kh-Không có gì đâu.</font>
+
+290
+00:19:33,960 --> 00:19:35,580
+<font face="Segoe UI" size="26">Chà...</font>
+
+291
+00:19:35,580 --> 00:19:36,620
+<font face="Segoe UI" size="26">Thế à.</font>
+
+292
+00:19:38,150 --> 00:19:40,360
+<font face="Segoe UI" size="26">Thật là ngọt ngào xen lẫn đắng cay.</font>
+
+293
+00:19:41,080 --> 00:19:44,240
+<font face="Segoe UI" size="26">Th-Thôi, tớ cũng về đây.</font>
+
+294
+00:19:44,240 --> 00:19:45,870
+<font face="Segoe UI" size="26">Ừ-Ừm.</font>
+
+295
+00:19:46,510 --> 00:19:49,250
+<font face="Segoe UI" size="26">Tớ cho cậu mượn vở ghi chép
+để xem lại bài nhé.</font>
+
+296
+00:19:49,250 --> 00:19:50,210
+<font face="Segoe UI" size="26">Ừ.</font>
+
+297
+00:19:50,210 --> 00:19:51,360
+<font face="Segoe UI" size="26">Hẹn gặp lại sau nhé.</font>
+
+298
+00:19:51,360 --> 00:19:52,550
+<font face="Segoe UI" size="26">Cảm ơn cậu.</font>
+
+299
+00:19:54,490 --> 00:20:00,190
+<font face="Segoe UI" size="26">Kiểu tóc của cô ấy lúc nào cũng khác nhau,
+nhưng lần nào cũng dễ thương cả.</font>
+
+300
+00:20:04,560 --> 00:20:10,530
+<font face="Segoe UI" size="26">Này, xác suất tình cờ gặp lại
+một người từ kiếp trước là bao nhiêu vậy?</font>
+
+301
+00:20:10,530 --> 00:20:12,350
+<font face="Segoe UI" size="26">Không phải tình cờ đâu.</font>
+
+302
+00:20:12,870 --> 00:20:18,310
+<font face="Segoe UI" size="26">Những người kết nối với ngài ở hiện tại
+cũng kết nối với ngài trong quá khứ và tương lai.</font>
+
+303
+00:20:18,310 --> 00:20:20,860
+<font face="Segoe UI" size="26">Phần lớn thời gian ngài sẽ gặp lại họ ở đâu đó.</font>
+
+304
+00:20:21,200 --> 00:20:23,630
+<font face="Segoe UI" size="26">Mối liên kết giữa con người
+vận hành như thế đấy.</font>
+
+305
+00:20:25,010 --> 00:20:26,080
+<font face="Segoe UI" size="26">Mối liên kết ư...</font>
+
+306
+00:20:31,980 --> 00:20:33,030
+<font face="Segoe UI" size="26"><i>Mối liên kết.</i></font>
+
+307
+00:20:59,560 --> 00:21:00,800
+<font face="Segoe UI" size="26">Hôm nọ tao tìm được thứ này đỉnh lắm.</font>
+
+308
+00:21:00,800 --> 00:21:01,910
+<font face="Segoe UI" size="26">Thật không đấy?</font>
+
+309
+00:21:03,330 --> 00:21:04,440
+<font face="Segoe UI" size="26">Này.</font>
+
+310
+00:21:07,000 --> 00:21:10,510
+<font face="Segoe UI" size="26"><i>Chúng ta kết nối với nhau thành một vòng tròn.</i></font>
+
+311
+00:21:10,510 --> 00:21:13,660
+<font face="Segoe UI" size="26"><i>Gặp gỡ, chia ly,
+rồi lại tương phùng.</i></font>
+
+312
+00:21:15,910 --> 00:21:17,790
+<font face="Segoe UI" size="26">Spirit Circle.</font>
+
+313
+00:21:19,670 --> 00:21:22,340
+<font face="Segoe UI" size="26">Ta là Spacifica.</font>
+
+314
+00:21:22,650 --> 00:21:25,070
+<font face="Segoe UI" size="26">Đưa chiếc nhẫn cho ta.</font>
+
+315
+00:21:25,070 --> 00:21:27,510
+<font face="Segoe UI" size="26">Ngươi vẫn chưa sẵn sàng cho nó đâu.</font>
+
+316
+00:21:29,620 --> 00:21:31,090
+<font face="Segoe UI" size="26"><i>Vừa nãy là gì thế?</i></font>
+
+317
+00:21:35,040 --> 00:21:36,570
+<font face="Segoe UI" size="26">Fortuna.</font>
+
+318
+00:21:55,140 --> 00:21:56,160
+<font face="Segoe UI" size="26">Hả?</font>
+
+319
+00:21:55,140 --> 00:21:56,160
+<font face="Segoe UI" size="26">Thật sao?</font>
+
+320
+00:21:56,480 --> 00:21:59,710
+<font face="Segoe UI" size="26">Ishigami?</font>
+
+321
+00:22:15,440 --> 00:22:20,740
+<font face="Segoe UI" size="26">{\an8}PHỤ ĐỀ VIỆT NGỮ: Amtia(NOFACE)
+TIMING & KỸ THUẬT: Amtia(NOFACE)</font>
+
+322
+00:22:20,990 --> 00:22:25,620
+<font face="Segoe UI" size="26">{\an8}DỊCH THUẬT & BIÊN TẬP: Amtia(NOFACE)
+KIỂM ĐỊNH CHẤT LƯỢNG (QC): Amtia(NOFACE)</font>
+
+323
+00:22:25,820 --> 00:22:30,370
+<font face="Segoe UI" size="26">{\an8}PHÁT HÀNH & QC CUỐI: Amtia(NOFACE)</font>
+
+324
+00:23:46,040 --> 00:23:49,740
+<font face="Segoe UI" size="26"><i>Tôi được giao một công việc lớn
+phải làm ở bên kia đại dương.</i></font>
+
+325
+00:23:50,260 --> 00:23:53,210
+<font face="Segoe UI" size="26"><i>Nhưng một thầy bói bí ẩn
+cứ liên tục cản đường tôi.</i></font>
+
+326
+00:23:53,910 --> 00:23:56,040
+<font face="Segoe UI" size="26"><i>Cô ấy là ai chứ?</i></font>
+
+327
+00:23:56,360 --> 00:23:59,240
+<font face="Segoe UI" size="26"><i>Tập tiếp theo của </i>Spirit Circle<i>, "Chu Kỳ Thứ Sáu".</i></font>
+
+328
+00:23:58,340 --> 00:24:00,000
+<font face="Segoe UI" size="26">{\an8}TẬP TIẾP THEO: CHU KỲ THỨ SÁU</font>
+
