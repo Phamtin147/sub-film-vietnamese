@@ -1,0 +1,301 @@
+﻿[Script Info]
+Title: Vietnamese Fansub (VietSub by Amtia(NOFACE))
+ScriptType: v4.00+
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+PlayResX: 640
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Font1,Segoe UI,24,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0022,1
+Style: Font1_OutlineShadow,Segoe UI,24,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0022,1
+Style: Font2_OutlineShadow,Segoe UI,24,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0022,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:12.01,0:00:17.02,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Tôi đã chuyển sinh thành một Elf,{\i0}\N{\i1}chủng tộc tương truyền có tuổi thọ lên tới 1.000 năm.{\i0}
+Dialogue: 0,0:00:21.02,0:00:23.69,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Tôi cũng không rõ mình đã làm gì để có được cơ duyên này.{\i0}
+Dialogue: 0,0:00:28.82,0:00:34.20,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Nhưng đây là cơ hội mà Thượng Đế ban cho tôi{\i0}\N{\i1}để sống một cuộc đời thật sự trọn vẹn.{\i0}
+Dialogue: 0,0:00:38.46,0:00:43.08,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Khi qua đời ở kiếp trước,{\i0}\N{\i1}tôi chẳng để lại bất cứ thứ gì hay bất kỳ ai.{\i0}
+Dialogue: 0,0:00:51.80,0:00:55.18,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Vì thế, nay đã được tái sinh,{\i0}
+Dialogue: 0,0:00:55.18,0:01:00.06,Font1_OutlineShadow,,0010,0010,0022,,{\i1}tôi muốn sống một cuộc đời{\i0}\N{\i1}không có gì phải hổ thẹn.{\i0}
+Dialogue: 0,0:01:03.48,0:01:06.94,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Làng Elf có thức ăn dồi dào{\i0}\N{\i1}và ánh nắng chan hòa,{\i0}
+Dialogue: 0,0:01:06.94,0:01:10.78,Font1_OutlineShadow,,0010,0010,0022,,{\i1}hiếm khi gặp thiên tai,{\i0}\N{\i1}và quái vật nguy hiểm cũng rất ít xuất hiện.{\i0}
+Dialogue: 0,0:01:18.16,0:01:22.71,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Tôi lớn lên trong yêu thương và bình yên.{\i0}
+Dialogue: 0,0:01:22.71,0:01:27.67,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Phần lớn người Elf sống trọn cả đời{\i0}\N{\i1}mà chưa từng bước chân ra khỏi làng.{\i0}
+Dialogue: 0,0:01:28.55,0:01:29.38,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Thế nhưng…{\i0}
+Dialogue: 0,0:01:34.43,0:01:40.10,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Với tôi, nếu cứ ở lại đây hưởng cuộc sống nhàn hạ,{\i0}\N{\i1}chẳng khác nào lặp lại vết xe đổ của kiếp trước.{\i0}
+Dialogue: 0,0:01:41.14,0:01:43.94,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Tôi có hẳn 1.000 năm tuổi thọ.{\i0}
+Dialogue: 0,0:01:43.94,0:01:46.65,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Tôi không muốn nó kết thúc{\i0}\N{\i1}trong thế giới nhỏ bé này.{\i0}
+Dialogue: 0,0:01:48.53,0:01:49.65,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Lần này…{\i0}
+Dialogue: 0,0:01:53.07,0:01:58.12,Font1_OutlineShadow,,0010,0010,0022,,{\i1}tôi sẽ khắc ghi dấu ấn của mình lên thế giới này.{\i0}
+Dialogue: 0,0:03:36.93,0:03:43.93,Font1_OutlineShadow,,0010,0010,0022,,Anh ơi, Liese lại định một mình sang khu rừng\Nbên cạnh hái quả Kuuko đấy.
+Dialogue: 0,0:03:43.93,0:03:45.64,Font1_OutlineShadow,,0010,0010,0022,,Nghe này, Liese.
+Dialogue: 0,0:03:45.64,0:03:48.69,Font1_OutlineShadow,,0010,0010,0022,,Khu rừng bên cạnh đầy rẫy nguy hiểm.
+Dialogue: 0,0:03:49.31,0:03:52.07,Font1_OutlineShadow,,0010,0010,0022,,Con mới mười tuổi thôi. Mẹ lo lắm.
+Dialogue: 0,0:03:54.03,0:03:58.45,Font1_OutlineShadow,,0010,0010,0022,,Ít nhất cũng phải đợi tới năm ba mươi tuổi đã.\NĐâu có muộn màng gì đâu con.
+Dialogue: 0,0:03:58.95,0:04:01.62,Font1_OutlineShadow,,0010,0010,0022,,Cha mẹ đừng lo cho con mà.
+Dialogue: 0,0:04:01.62,0:04:04.74,Font1_OutlineShadow,,0010,0010,0022,,Mùa này làm gì có Sói Cơ Bắp nguy hiểm\Nxuất hiện đâu chứ.
+Dialogue: 0,0:04:04.74,0:04:09.83,Font1_OutlineShadow,,0010,0010,0022,,Với lại con chán cảnh cứ ở mãi trong rừng,
+Dialogue: 0,0:04:09.83,0:04:12.25,Font1_OutlineShadow,,0010,0010,0022,,ngày nào cũng chỉ ăn rồi ngủ trưa lắm rồi.
+Dialogue: 0,0:04:12.75,0:04:14.25,Font1_OutlineShadow,,0010,0010,0022,,Biết vậy nhưng mà…
+Dialogue: 0,0:04:15.17,0:04:19.34,Font1_OutlineShadow,,0010,0010,0022,,Hôm rồi cha mẹ đi dự tiệc sinh nhật\Nmười tuổi của con nhà Pupe,
+Dialogue: 0,0:04:19.34,0:04:22.43,Font1_OutlineShadow,,0010,0010,0022,,bé đó bây giờ mới bắt đầu tập nói thôi đấy.
+Dialogue: 0,0:04:23.39,0:04:25.77,Font1_OutlineShadow,,0010,0010,0022,,Con vội vàng quá rồi đấy, Liese.
+Dialogue: 0,0:04:25.77,0:04:28.56,Font1_OutlineShadow,,0010,0010,0022,,Tộc Elf chúng ta sống tới tận 1.000 năm cơ mà.
+Dialogue: 0,0:04:29.14,0:04:32.65,Font1_OutlineShadow,,0010,0010,0022,,Dù vậy, con vẫn nóng lòng muốn ra bên ngoài lắm rồi!
+Dialogue: 0,0:04:34.77,0:04:37.99,Font1_OutlineShadow,,0010,0010,0022,,Con trai nhà Klein lúc nào cũng tràn đầy sức sống nhỉ.
+Dialogue: 0,0:04:37.99,0:04:38.95,Font1_OutlineShadow,,0010,0010,0022,,Trưởng tộc.
+Dialogue: 0,0:04:38.95,0:04:39.95,Font1_OutlineShadow,,0010,0010,0022,,Ngài Trưởng tộc.
+Dialogue: 0,0:04:40.70,0:04:47.45,Font1_OutlineShadow,,0010,0010,0022,,Không chỉ biết nói từ năm lên năm,\Nmới mười tuổi đã tò mò về thế giới bên ngoài rồi cơ à.
+Dialogue: 0,0:04:48.08,0:04:50.25,Font1_OutlineShadow,,0010,0010,0022,,Xin lỗi ngài, con trai tôi thật vô lễ.
+Dialogue: 0,0:04:50.25,0:04:51.50,Font1_OutlineShadow,,0010,0010,0022,,Không sao, không sao.
+Dialogue: 0,0:04:51.50,0:04:56.42,Font1_OutlineShadow,,0010,0010,0022,,Thằng bé đâu phải người Elf đầu tiên\Nhứng thú với thế giới bên ngoài.
+Dialogue: 0,0:04:56.42,0:04:57.88,Font1_OutlineShadow,,0010,0010,0022,,Thật sao ạ?!
+Dialogue: 0,0:04:57.88,0:05:00.72,Font1_OutlineShadow,,0010,0010,0022,,Nhưng hãy nhớ, đó là một con đường đầy hiểm nguy.
+Dialogue: 0,0:05:01.97,0:05:05.47,Font1_OutlineShadow,,0010,0010,0022,,Ta đã làm trưởng tộc của bộ tộc này\Nhơn 600 năm rồi.
+Dialogue: 0,0:05:05.47,0:05:10.52,Font1_OutlineShadow,,0010,0010,0022,,Ta nghe nói hầu hết những người Elf rời làng\Nđều phải nhận lấy kết cục bi thương.
+Dialogue: 0,0:05:10.52,0:05:14.48,Font1_OutlineShadow,,0010,0010,0022,,Đặc biệt, kết cục của những kẻ giao du\Nvới loài người lại càng thảm khốc hơn.
+Dialogue: 0,0:05:14.48,0:05:15.48,Font1_OutlineShadow,,0010,0010,0022,,Vì sao ạ?
+Dialogue: 0,0:05:15.48,0:05:19.69,Font1_OutlineShadow,,0010,0010,0022,,Thế giới bên ngoài nguy hiểm\Nđến nhường ấy đấy, Liese.
+Dialogue: 0,0:05:21.28,0:05:26.62,Font1_OutlineShadow,,0010,0010,0022,,Bởi cháu thông minh vượt trội hơn hẳn\Nnhững đứa trẻ khác, nên ta sẽ hỏi cháu:
+Dialogue: 0,0:05:27.87,0:05:31.12,Font1_OutlineShadow,,0010,0010,0022,,Dẫu vậy, cháu vẫn nhất quyết muốn ra ngoài du hành sao?
+Dialogue: 0,0:05:31.58,0:05:35.21,Font1_OutlineShadow,,0010,0010,0022,,Cháu muốn để lại dấu ấn tồn tại\Ncủa mình trên thế gian này!
+Dialogue: 0,0:05:35.21,0:05:41.09,Font1_OutlineShadow,,0010,0010,0022,,Cha, mẹ, con rất biết ơn mọi người trong rừng\Nđã nuôi nấng con suốt bấy lâu nay.
+Dialogue: 0,0:05:42.13,0:05:45.39,Font1_OutlineShadow,,0010,0010,0022,,Nhưng nếu đã có tới 1.000 năm cuộc đời,
+Dialogue: 0,0:05:45.39,0:05:50.60,Font1_OutlineShadow,,0010,0010,0022,,con muốn gặp gỡ nhiều người, học hỏi thật nhiều\Nvà để lại di sản cho đời sau.
+Dialogue: 0,0:05:50.60,0:05:54.90,Font1_OutlineShadow,,0010,0010,0022,,Con muốn sống một cuộc đời không phải hối tiếc!
+Dialogue: 0,0:05:54.90,0:05:56.44,Font1_OutlineShadow,,0010,0010,0022,,Ra vậy…
+Dialogue: 0,0:05:57.57,0:06:02.20,Font1_OutlineShadow,,0010,0010,0022,,Nếu con đã quyết tâm đến thế,\Ncha mẹ cũng sẽ không cản nữa đâu.
+Dialogue: 0,0:06:05.99,0:06:08.37,Font1_OutlineShadow,,0010,0010,0022,,Được rồi, ta hiểu cả rồi.
+Dialogue: 0,0:06:08.37,0:06:14.08,Font1_OutlineShadow,,0010,0010,0022,,Vậy hãy chứng minh cháu có thể vượt qua\Nbài khảo nghiệm của ta đi, Liese Klein!
+Dialogue: 0,0:06:14.75,0:06:15.58,Font1_OutlineShadow,,0010,0010,0022,,Vâng ạ!
+Dialogue: 0,0:06:15.58,0:06:18.09,Font1_OutlineShadow,,0010,0010,0022,,Tốt lắm. Vậy thì…
+Dialogue: 0,0:06:18.54,0:06:24.59,Font1_OutlineShadow,,0010,0010,0022,,hãy chứng minh cháu là một Elf thực thụ:\NTinh thông mọi ma pháp trị liệu trước năm 100 tuổi!
+Dialogue: 0,0:06:24.59,0:06:26.34,Font1_OutlineShadow,,0010,0010,0022,,Hả?! Cháu có tận 100 năm sao?!
+Dialogue: 0,0:06:26.97,0:06:28.14,Font1_OutlineShadow,,0010,0010,0022,,Đúng vậy.
+Dialogue: 0,0:06:28.14,0:06:31.81,Font1_OutlineShadow,,0010,0010,0022,,Thứ duy nhất bảo vệ cháu khỏi hiểm nguy\Nchỉ có ma pháp của chính cháu mà thôi.
+Dialogue: 0,0:06:31.81,0:06:35.14,Font1_OutlineShadow,,0010,0010,0022,,Hãy hoàn thành khảo nghiệm trước năm 100 tuổi,
+Dialogue: 0,0:06:35.14,0:06:37.86,Font1_OutlineShadow,,0010,0010,0022,,rồi ta sẽ chấp thuận cho cháu\Nbước ra thế giới bên ngoài.
+Dialogue: 0,0:06:37.86,0:06:39.52,Font1_OutlineShadow,,0010,0010,0022,,Cháu rõ chưa?
+Dialogue: 0,0:06:39.52,0:06:41.07,Font1_OutlineShadow,,0010,0010,0022,,{\i1}100 năm…{\i0}
+Dialogue: 0,0:06:41.07,0:06:46.20,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Nghe thì dài, nhưng cũng chỉ bằng{\i0}\N{\i1}một phần mười tuổi thọ của tộc Elf.{\i0}
+Dialogue: 0,0:06:46.20,0:06:51.41,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Có được sự đồng ý của Trưởng tộc{\i0}\N{\i1}đã là một bước tiến lớn rồi.{\i0}
+Dialogue: 0,0:06:51.41,0:06:52.95,Font1_OutlineShadow,,0010,0010,0022,,Vâng, cháu đồng ý, Trưởng tộc!
+Dialogue: 0,0:06:52.95,0:06:58.84,Font1_OutlineShadow,,0010,0010,0022,,Tuy nhiên, bài khảo nghiệm này\Nkhông hề dễ xơi đâu.
+Dialogue: 0,0:06:58.84,0:07:02.30,Font1_OutlineShadow,,0010,0010,0022,,Hãy ghi nhớ kỹ điều đó.
+Dialogue: 0,0:07:02.30,0:07:03.67,Font1_OutlineShadow,,0010,0010,0022,,Vâng ạ.
+Dialogue: 0,0:07:08.89,0:07:12.97,Font1_OutlineShadow,,0010,0010,0022,,Ma Pháp Trị Liệu Cực Cảnh: Aldore.
+Dialogue: 0,0:07:21.77,0:07:26.90,Font1_OutlineShadow,,0010,0010,0022,,Ch-Cháu vừa phục hồi cổ thụ tổ tiên\Nhơn 10.000 năm tuổi của tộc ta sao?!
+Dialogue: 0,0:07:26.90,0:07:33.79,Font1_OutlineShadow,,0010,0010,0022,,Đó là một trong những ma pháp trị liệu tối thượng\Nđược tộc Elf lưu truyền qua bao đời đấy!
+Dialogue: 0,0:07:35.71,0:07:39.75,Font1_OutlineShadow,,0010,0010,0022,,Ch-Ch-Cháu ơi, mới trôi qua có mười năm\Nkể từ lời hứa hôm ấy thôi mà!
+Dialogue: 0,0:07:39.75,0:07:42.17,Font1_OutlineShadow,,0010,0010,0022,,Lại còn nguồn ma lực khổng lồ này nữa…
+Dialogue: 0,0:07:42.17,0:07:46.05,Font1_OutlineShadow,,0010,0010,0022,,Cháu đã làm cách nào để đạt được\Ntất cả những điều này vậy, Liese?!
+Dialogue: 0,0:07:47.13,0:07:51.22,Font1_OutlineShadow,,0010,0010,0022,,Cháu đã rèn luyện tổng lượng ma lực\Ntừ hồi còn bé rồi ạ.
+Dialogue: 0,0:07:51.22,0:07:53.43,Font1_OutlineShadow,,0010,0010,0022,,Từ hồi còn bé sao?!
+Dialogue: 0,0:07:53.43,0:07:54.68,Font1_OutlineShadow,,0010,0010,0022,,Để xem nào…
+Dialogue: 0,0:07:54.68,0:07:58.69,Font1_OutlineShadow,,0010,0010,0022,,Năm nay cháu tròn hai mươi,\Nvậy chắc là từ khoảng năm tuổi ấy ạ?
+Dialogue: 0,0:07:58.69,0:08:03.73,Font1_OutlineShadow,,0010,0010,0022,,Cháu đã chuẩn bị từ trước cả khi\NTrưởng tộc cho phép nữa cơ.
+Dialogue: 0,0:08:03.73,0:08:08.24,Font1_OutlineShadow,,0010,0010,0022,,Cháu tìm thấy một cuốn sách của loài người\Ntrong thư viện khu rừng.
+Dialogue: 0,0:08:08.86,0:08:12.70,Font1_OutlineShadow,,0010,0010,0022,,Trong đó viết ba yếu tố quyết định\Ntổng ma lực của con người đến năm 20 tuổi
+Dialogue: 0,0:08:12.70,0:08:15.83,Font1_OutlineShadow,,0010,0010,0022,,là môi trường, thiên phú và nỗ lực.
+Dialogue: 0,0:08:15.83,0:08:22.79,Font1_OutlineShadow,,0010,0010,0022,,Lặp đi lặp lại việc rèn luyện giải phóng ma lực\Ntới cực hạn sẽ giúp tăng tổng lượng ma lực.
+Dialogue: 0,0:08:24.05,0:08:25.59,Font1_OutlineShadow,,0010,0010,0022,,Cháu làm theo sách hướng dẫn,
+Dialogue: 0,0:08:25.59,0:08:31.55,Font1_OutlineShadow,,0010,0010,0022,,dùng cạn sạch ma lực, đợi hồi phục\Nrồi lại vắt kiệt tiếp.
+Dialogue: 0,0:08:32.30,0:08:36.43,Font1_OutlineShadow,,0010,0010,0022,,Một ngày nọ cháu chợt nhận ra, tuổi thọ trung bình\Ncủa loài người là sáu mươi năm,
+Dialogue: 0,0:08:36.43,0:08:42.52,Font1_OutlineShadow,,0010,0010,0022,,còn cháu là Elf sống tới 1.000 năm, nên cháu có thể\Ntăng tổng ma lực cho đến tận năm 300 tuổi!
+Dialogue: 1,0:08:40.02,0:08:43.40,Font1,,0010,0010,0022,,{\an8}300 NĂM!
+Dialogue: 0,0:08:44.86,0:08:50.36,Font1_OutlineShadow,,0010,0010,0022,,T-Ta không bao giờ ngờ cháu lại tinh thông\Nma pháp trị liệu nhanh đến mức này.
+Dialogue: 0,0:08:50.95,0:08:55.08,Font1_OutlineShadow,,0010,0010,0022,,Vẫn còn tận tám mươi năm nữa\Nmới đến kỳ khảo nghiệm cơ mà.
+Dialogue: 0,0:08:55.08,0:08:56.49,Font1_OutlineShadow,,0010,0010,0022,,Trưởng tộc ơi.
+Dialogue: 0,0:08:56.49,0:08:57.91,Font1_OutlineShadow,,0010,0010,0022,,H-Hả?!
+Dialogue: 0,0:08:57.91,0:09:00.83,Font1_OutlineShadow,,0010,0010,0022,,Cháu từng đọc trong một cuốn ma đạo thư rằng
+Dialogue: 0,0:09:00.83,0:09:04.54,Font1_OutlineShadow,,0010,0010,0022,,tộc Elf giỏi ma pháp trị liệu,\NNgười Lùn giỏi thổ ma pháp,
+Dialogue: 0,0:09:04.54,0:09:07.17,Font1_OutlineShadow,,0010,0010,0022,,còn Ma tộc thì giỏi ám ma pháp.
+Dialogue: 0,0:09:07.17,0:09:10.13,Font1_OutlineShadow,,0010,0010,0022,,Mỗi chủng tộc đều có hệ ma pháp\Nsở trường riêng.
+Dialogue: 0,0:09:10.13,0:09:16.14,Font1_OutlineShadow,,0010,0010,0022,,Về lý thuyết, chỉ cần khổ luyện kiên trì,\Ncháu cũng có thể dùng ma pháp của chủng tộc khác.
+Dialogue: 0,0:09:16.14,0:09:20.77,Font1_OutlineShadow,,0010,0010,0022,,Nhưng thư viện khu rừng lại chỉ có\Nma đạo thư về ma pháp trị liệu thôi.
+Dialogue: 0,0:09:20.77,0:09:25.23,Font1_OutlineShadow,,0010,0010,0022,,Ma đạo thư của các chủng tộc khác\Nđược cất ở nơi khác đúng không ạ?
+Dialogue: 0,0:09:25.23,0:09:27.86,Font1_OutlineShadow,,0010,0010,0022,,Đ-Đúng là không thể phủ nhận, nhưng mà…
+Dialogue: 0,0:09:27.86,0:09:32.32,Font1_OutlineShadow,,0010,0010,0022,,Cháu ơi, đừng nói với ta là cháu định\Nhọc cả các hệ ma pháp khác đấy nhé?!
+Dialogue: 0,0:09:32.32,0:09:33.78,Font1_OutlineShadow,,0010,0010,0022,,Tất nhiên rồi ạ.
+Dialogue: 0,0:09:33.78,0:09:38.49,Font1_OutlineShadow,,0010,0010,0022,,Cháu muốn làm tất cả những gì có thể\Ncho đến khi bước vào khảo nghiệm năm 100 tuổi.
+Dialogue: 0,0:09:38.49,0:09:40.41,Font1_OutlineShadow,,0010,0010,0022,,Ma tộc giờ đã không còn tồn tại nữa.
+Dialogue: 0,0:09:40.41,0:09:45.42,Font1_OutlineShadow,,0010,0010,0022,,Ngày nay hiếm có người Elf nào còn tâm huyết\Nhọc ma pháp như cháu lắm.
+Dialogue: 0,0:09:48.71,0:09:51.55,Font1_OutlineShadow,,0010,0010,0022,,Các đời Trưởng tộc đều truyền lại\Nchìa khóa mở căn kho
+Dialogue: 0,0:09:51.55,0:09:54.47,Font1_OutlineShadow,,0010,0010,0022,,cất giữ ma đạo thư về ma pháp\Ncủa đủ mọi chủng tộc.
+Dialogue: 0,0:09:55.47,0:09:58.60,Font1_OutlineShadow,,0010,0010,0022,,Tuy nhiên, chỉ riêng việc thấu hiểu
+Dialogue: 0,0:09:58.60,0:10:01.89,Font1_OutlineShadow,,0010,0010,0022,,ma pháp của chủng tộc khác thôi\Ncũng đã tốn hàng trăm năm rồi.
+Dialogue: 0,0:10:01.89,0:10:03.98,Font1_OutlineShadow,,0010,0010,0022,,– Hãy ghi nhớ điều đó—\N– Cháu cảm ơn Trưởng tộc!
+Dialogue: 0,0:10:06.40,0:10:12.03,Font1_OutlineShadow,,0010,0010,0022,,Trưởng tộc cứ chờ xem, cháu sẽ tinh thông ma pháp\Ncủa các chủng tộc khác trước năm 100 tuổi!
+Dialogue: 0,0:10:12.36,0:10:15.28,Font1_OutlineShadow,,0010,0010,0022,,Đ-Đừng có làm quá sức đấy!
+Dialogue: 0,0:10:18.78,0:10:21.25,Font1_OutlineShadow,,0010,0010,0022,,Hỏa Ma Pháp: Hitzelayer!
+Dialogue: 0,0:10:21.91,0:10:24.17,Font1_OutlineShadow,,0010,0010,0022,,Thổ Ma Pháp: Debris!
+Dialogue: 0,0:10:25.00,0:10:27.42,Font1_OutlineShadow,,0010,0010,0022,,Phong Ma Pháp: Mantis!
+Dialogue: 0,0:10:28.29,0:10:30.92,Font1_OutlineShadow,,0010,0010,0022,,Thủy Ma Pháp: Hyta!
+Dialogue: 0,0:10:35.64,0:10:36.97,Font1_OutlineShadow,,0010,0010,0022,,Nào…
+Dialogue: 0,0:10:36.97,0:10:39.51,Font1_OutlineShadow,,0010,0010,0022,,Phá hỏng rồi thì phải sửa lại mới được…
+Dialogue: 0,0:10:39.51,0:10:42.14,Font1_OutlineShadow,,0010,0010,0022,,Ma Pháp Trị Liệu: Persephone!
+Dialogue: 0,0:10:49.65,0:10:55.74,Font1_OutlineShadow,,0010,0010,0022,,Ch-Cháu đã tinh thông cả bốn hệ ma pháp nguyên tố\Nở cấp độ trung đến cao cấp rồi sao?
+Dialogue: 0,0:10:55.74,0:10:57.37,Font1_OutlineShadow,,0010,0010,0022,,Chỉ trong vỏn vẹn mười năm thôi ư?!
+Dialogue: 0,0:10:59.28,0:11:02.91,Font1_OutlineShadow,,0010,0010,0022,,Cháu vốn hy vọng luyện tất cả\Nlên hẳn cấp cao cơ.
+Dialogue: 0,0:11:02.91,0:11:04.50,Font1_OutlineShadow,,0010,0010,0022,,Đúng là khó thật đấy nhỉ?
+Dialogue: 0,0:11:08.33,0:11:10.54,Font1_OutlineShadow,,0010,0010,0022,,Mời cậu dùng khăn lạnh ạ.
+Dialogue: 0,0:11:10.54,0:11:12.63,Font1_OutlineShadow,,0010,0010,0022,,Cháu cảm ơn!
+Dialogue: 0,0:11:12.63,0:11:15.51,Font1_OutlineShadow,,0010,0010,0022,,Nhân tiện, về thư viện khu rừng ấy ạ…
+Dialogue: 0,0:11:15.51,0:11:20.51,Font1_OutlineShadow,,0010,0010,0022,,Phía trong cùng kho lưu trữ ma đạo thư\Ncó một căn phòng bị khóa.
+Dialogue: 0,0:11:20.51,0:11:23.31,Font1_OutlineShadow,,0010,0010,0022,,Trong đó còn sách nào khác không ạ?
+Dialogue: 0,0:11:25.35,0:11:29.06,Font1_OutlineShadow,,0010,0010,0022,,Không ngờ chưa đầy 100 năm mà cậu\Nkhông chỉ tinh thông ma pháp trị liệu,
+Dialogue: 0,0:11:29.06,0:11:32.32,Font1_OutlineShadow,,0010,0010,0022,,mà còn lĩnh hội luôn toàn bộ nguyên tố nữa…
+Dialogue: 0,0:11:32.32,0:11:35.49,Font1_OutlineShadow,,0010,0010,0022,,Chiếc chìa khóa này, xin cậu cứ tùy ý sử dụng ạ.
+Dialogue: 0,0:11:41.78,0:11:44.91,Font1_OutlineShadow,,0010,0010,0022,,Sắp đến giờ hẹn rồi.
+Dialogue: 0,0:11:45.50,0:11:49.00,Font1_OutlineShadow,,0010,0010,0022,,Không biết hôm nay mình sẽ nhận được\Ncuốn ma đạo thư nào đây.
+Dialogue: 0,0:11:52.09,0:11:56.22,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Người dân lãnh địa Garlanda cai quản vùng này{\i0}
+Dialogue: 0,0:11:56.22,0:11:59.22,Font1_OutlineShadow,,0010,0010,0022,,{\i1}là những con người duy nhất{\i0}\N{\i1}mà tộc Elf có liên hệ thường xuyên.{\i0}
+Dialogue: 0,0:11:59.22,0:12:02.76,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Từ xa xưa, Trưởng tộc của chúng tôi{\i0}\N{\i1}đã lập khế ước với lãnh chúa của họ.{\i0}
+Dialogue: 0,0:12:02.76,0:12:05.39,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Chúng tôi có mối giao hảo{\i0}\N{\i1}với họ đã từ rất lâu rồi.{\i0}
+Dialogue: 0,0:12:06.14,0:12:08.73,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Tôi vẫn hay trao đổi với lãnh chúa của họ,{\i0}\N{\i1}Grillet Garlanda,{\i0}
+Dialogue: 0,0:12:08.73,0:12:11.90,Font1_OutlineShadow,,0010,0010,0022,,{\i1}dùng gỗ quý từ khu rừng cổ thụ của chúng tôi{\i0}
+Dialogue: 0,0:12:11.90,0:12:15.57,Font1_OutlineShadow,,0010,0010,0022,,{\i1}để đổi lấy những cuốn ma đạo thư{\i0}\N{\i1}từ thế giới bên ngoài.{\i0}
+Dialogue: 0,0:12:15.57,0:12:17.24,Font1_OutlineShadow,,0010,0010,0022,,Ồ, anh ấy tới rồi kìa.
+Dialogue: 0,0:12:26.66,0:12:29.79,Font1_OutlineShadow,,0010,0010,0022,,Mình nhớ chắc chắn là ở quanh đây mà…
+Dialogue: 0,0:12:30.50,0:12:33.34,Font1_OutlineShadow,,0010,0010,0022,,Chào anh Grillet.
+Dialogue: 0,0:12:33.34,0:12:35.38,Font1_OutlineShadow,,0010,0010,0022,,Lâu rồi không gặp nhỉ.
+Dialogue: 0,0:12:35.38,0:12:38.34,Font1_OutlineShadow,,0010,0010,0022,,Hôm nay anh mang đến cho tôi\Nnhững cuốn sách ma pháp nào thế?
+Dialogue: 0,0:12:38.80,0:12:41.76,Font1_OutlineShadow,,0010,0010,0022,,Kh-Không thể tin nổi.
+Dialogue: 0,0:12:41.76,0:12:44.22,Font1_OutlineShadow,,0010,0010,0022,,Tộc Elf thực sự tồn tại!
+Dialogue: 0,0:12:44.22,0:12:46.39,Font1_OutlineShadow,,0010,0010,0022,,Cha đã nói đúng!
+Dialogue: 0,0:12:47.14,0:12:48.31,Font1_OutlineShadow,,0010,0010,0022,,"Cha"?
+Dialogue: 0,0:12:48.31,0:12:49.69,Font1_OutlineShadow,,0010,0010,0022,,Vâng!
+Dialogue: 0,0:12:50.90,0:12:54.23,Font1_OutlineShadow,,0010,0010,0022,,Hân hạnh được diện kiến ngài, ngài Liese.
+Dialogue: 0,0:12:56.19,0:13:00.65,Font1_OutlineShadow,,0010,0010,0022,,Tôi là Gallius Garlanda,\Ntrưởng nam của Grillet Garlanda.
+Dialogue: 0,0:13:00.65,0:13:02.36,Font1_OutlineShadow,,0010,0010,0022,,Trưởng nam…
+Dialogue: 0,0:13:02.36,0:13:06.99,Font1_OutlineShadow,,0010,0010,0022,,Tôi đã nghe cha mình là Grillet\Nkể rất nhiều về ngài rồi ạ.
+Dialogue: 0,0:13:08.00,0:13:09.29,Font1_OutlineShadow,,0010,0010,0022,,Vậy ra…
+Dialogue: 0,0:13:09.29,0:13:11.17,Font1_OutlineShadow,,0010,0010,0022,,anh Grillet là…
+Dialogue: 0,0:13:11.17,0:13:13.33,Font1_OutlineShadow,,0010,0010,0022,,cha của cậu sao?
+Dialogue: 0,0:13:13.33,0:13:14.42,Font1_OutlineShadow,,0010,0010,0022,,Vâng!
+Dialogue: 0,0:13:14.42,0:13:16.30,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Khoan đã, vô lý quá.{\i0}
+Dialogue: 0,0:13:16.30,0:13:18.55,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Lần cuối tôi gặp anh ấy…{\i0}
+Dialogue: 0,0:13:18.55,0:13:20.17,Font2_OutlineShadow,,0010,0010,0022,,Thôi nào, ông bạn Liese.
+Dialogue: 0,0:13:20.17,0:13:23.34,Font2_OutlineShadow,,0010,0010,0022,,Chắc ông bạn là người Elf đầu tiên trong lịch sử
+Dialogue: 0,0:13:23.34,0:13:27.52,Font2_OutlineShadow,,0010,0010,0022,,lôi cả loài người vào tập luyện ma pháp chung đấy.
+Dialogue: 0,0:13:28.18,0:13:32.98,Font2_OutlineShadow,,0010,0010,0022,,Tập luyện cùng người khác chẳng phải vui hơn\Nlà tập một mình sao?
+Dialogue: 0,0:13:33.60,0:13:37.11,Font2_OutlineShadow,,0010,0010,0022,,Vả lại tôi biết anh thừa sức theo kịp mà,\Nanh Grillet.
+Dialogue: 0,0:13:37.11,0:13:39.69,Font2_OutlineShadow,,0010,0010,0022,,Này, ông bạn…
+Dialogue: 0,0:13:39.69,0:13:42.61,Font2_OutlineShadow,,0010,0010,0022,,Sắp tới tôi định cầu hôn\Ncô bạn thanh mai trúc mã đấy.
+Dialogue: 0,0:13:42.61,0:13:43.74,Font2_OutlineShadow,,0010,0010,0022,,Tuyệt quá!
+Dialogue: 0,0:13:43.74,0:13:48.33,Font2_OutlineShadow,,0010,0010,0022,,Vậy lần tới mang sách ma pháp đến,\Nbiết đâu anh sẽ dẫn cả vợ đi cùng nhỉ?
+Dialogue: 0,0:13:50.12,0:13:52.50,Font2_OutlineShadow,,0010,0010,0022,,Đừng vội thế chứ, ông bạn.
+Dialogue: 0,0:13:52.50,0:13:54.25,Font2_OutlineShadow,,0010,0010,0022,,Nhưng mà, ừ…
+Dialogue: 0,0:13:55.25,0:14:00.97,Font2_OutlineShadow,,0010,0010,0022,,Tôi cũng rất muốn giới thiệu cô bạn\Ndễ thương hết phần thiên hạ của tôi cho ông bạn gặp.
+Dialogue: 0,0:14:02.88,0:14:05.26,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Chuyện đó mới hôm nọ thôi mà!{\i0}
+Dialogue: 0,0:14:05.76,0:14:12.64,Font1_OutlineShadow,,0010,0010,0022,,Đáng lẽ cha tôi phải tự mình tới đây,\Nnhưng tuổi tác của người đã cao rồi.
+Dialogue: 0,0:14:12.64,0:14:14.52,Font1_OutlineShadow,,0010,0010,0022,,Xin ngài lượng thứ cho chúng tôi.
+Dialogue: 0,0:14:15.90,0:14:19.73,Font1_OutlineShadow,,0010,0010,0022,,Vậy… anh Gri— ý tôi là cậu Gallius,
+Dialogue: 0,0:14:19.73,0:14:23.07,Font1_OutlineShadow,,0010,0010,0022,,lần cuối cha cậu đến đây\Nlà từ khi nào vậy?
+Dialogue: 0,0:14:23.07,0:14:29.70,Font1_OutlineShadow,,0010,0010,0022,,Trước khi cha mẹ tôi kết hôn khoảng hai năm,\Ntức là đã 22 năm trước rồi ạ.
+Dialogue: 0,0:14:30.58,0:14:33.37,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Tôi cứ ngỡ mới chỉ trôi qua vài năm thôi chứ.{\i0}
+Dialogue: 0,0:14:33.37,0:14:35.37,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Đã 22 năm rồi sao?{\i0}
+Dialogue: 0,0:14:36.96,0:14:41.09,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Chỉ trong 22 năm mà mọi thứ thay đổi nhiều đến thế…{\i0}
+Dialogue: 0,0:14:41.88,0:14:48.22,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Tôi chưa từng nghĩ thế giới loài người{\i0}\N{\i1}lại đổi thay nhanh đến nhường này.{\i0}
+Dialogue: 0,0:14:48.22,0:14:54.06,Font1_OutlineShadow,,0010,0010,0022,,Sao cơ ạ? Bảy năm nữa ngài Liese\Nsẽ rời khỏi khu rừng này sao?
+Dialogue: 0,0:14:54.89,0:14:56.02,Font1_OutlineShadow,,0010,0010,0022,,Ừ.
+Dialogue: 0,0:14:56.02,0:14:59.40,Font1_OutlineShadow,,0010,0010,0022,,Khi nào rời khỏi rừng, tôi cũng muốn\Nghé thăm nhà cậu một chuyến.
+Dialogue: 0,0:14:59.73,0:15:01.07,Font1_OutlineShadow,,0010,0010,0022,,Tất nhiên rồi ạ!
+Dialogue: 0,0:15:01.07,0:15:02.90,Font1_OutlineShadow,,0010,0010,0022,,Cha tôi chắc chắn sẽ mừng rỡ lắm.
+Dialogue: 0,0:15:02.90,0:15:07.32,Font1_OutlineShadow,,0010,0010,0022,,Cậu nhắn anh Grillet nhớ giữ gìn sức khỏe\Ncho đến khi tôi tới thăm nhé?
+Dialogue: 0,0:15:07.32,0:15:08.49,Font1_OutlineShadow,,0010,0010,0022,,Vâng ạ!
+Dialogue: 0,0:15:08.49,0:15:11.49,Font1_OutlineShadow,,0010,0010,0022,,Chúng tôi rất mong chờ ngày ngài\Nđến thăm lâu đài của gia tộc.
+Dialogue: 1,0:15:10.37,0:15:11.49,Font1,,0010,0010,0022,,{\an8}LÂU ĐÀI Á?!
+Dialogue: 0,0:15:11.49,0:15:14.04,Font1_OutlineShadow,,0010,0010,0022,,Chúng tôi sẽ chờ đón ngài.
+Dialogue: 0,0:15:14.04,0:15:15.29,Font1_OutlineShadow,,0010,0010,0022,,Nào…
+Dialogue: 0,0:15:16.08,0:15:19.79,Font1_OutlineShadow,,0010,0010,0022,,Tôi đã thu thập đủ mọi loại sách\Ncho ngài đấy, ngài Liese.
+Dialogue: 0,0:15:20.13,0:15:25.55,Font1_OutlineShadow,,0010,0010,0022,,Từ những cuốn mới nhất khắp thế giới\Ncho đến những cuốn bị bán rẻ như đồ bỏ đi…
+Dialogue: 0,0:15:25.55,0:15:29.55,Font1_OutlineShadow,,0010,0010,0022,,Tôi mang hết đến đây rồi.\NTôi tin ngài sẽ hài lòng.
+Dialogue: 0,0:15:29.55,0:15:31.93,Font1_OutlineShadow,,0010,0010,0022,,Cảm ơn nhé, cậu Gallius.
+Dialogue: 0,0:15:35.02,0:15:37.65,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Năm nay tôi đã 93 tuổi rồi.{\i0}
+Dialogue: 0,0:15:37.65,0:15:40.90,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Chỉ cần vượt qua bài khảo nghiệm{\i0}\N{\i1}sau bảy năm nữa,{\i0}
+Dialogue: 0,0:15:40.90,0:15:43.86,Font1_OutlineShadow,,0010,0010,0022,,{\i1}là tôi có thể gặp anh Grillet bất cứ lúc nào rồi.{\i0}
+Dialogue: 0,0:15:46.82,0:15:50.78,Font1_OutlineShadow,,0010,0010,0022,,Đống sách này đủ khiến mình bận rộn\Nvài năm tới đây.
+Dialogue: 0,0:15:50.78,0:15:52.45,Font1_OutlineShadow,,0010,0010,0022,,Bắt đầu thôi nào.
+Dialogue: 0,0:15:55.08,0:15:58.71,Font1_OutlineShadow,,0010,0010,0022,,{\i1}"Anh Hùng Truyện Của Kẻ Phế Ma Pháp"…{\i0}
+Dialogue: 0,0:15:59.38,0:16:02.88,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Là truyện cổ tích kể về anh hùng{\i0}\N{\i1}đánh bại Ma Vương.{\i0}
+Dialogue: 0,0:16:04.00,0:16:08.84,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Nghe nói Ma tộc ở thế giới này{\i0}\N{\i1}đã bị tiêu diệt từ rất lâu rồi.{\i0}
+Dialogue: 0,0:16:08.84,0:16:13.68,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Mà nghĩ lại, loài người thậm chí còn hoài nghi{\i0}\N{\i1}không biết tộc Elf chúng tôi có tồn tại hay không nữa là.{\i0}
+Dialogue: 0,0:16:20.94,0:16:22.56,Font1_OutlineShadow,,0010,0010,0022,,Cuốn này cổ thật đấy.
+Dialogue: 0,0:16:25.57,0:16:29.91,Font1_OutlineShadow,,0010,0010,0022,,"Bàn Về Công Dụng Của Ma Pháp Dịch Chuyển…"
+Dialogue: 0,0:16:29.91,0:16:32.03,Font1_OutlineShadow,,0010,0010,0022,,Mình đọc mà suýt nữa chẳng hiểu nổi.
+Dialogue: 0,0:16:32.49,0:16:35.37,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Kể từ khi học xong{\i0}\N{\i1}ma pháp của mọi nguyên tố,{\i0}
+Dialogue: 0,0:16:35.37,0:16:38.66,Font1_OutlineShadow,,0010,0010,0022,,{\i1}tôi đã chuyển sang nghiên cứu{\i0}\N{\i1}các loại ma pháp cổ đại.{\i0}
+Dialogue: 0,0:16:39.37,0:16:45.50,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Ma pháp cổ đại bao gồm những ma pháp{\i0}\N{\i1}do Á nhân thời thượng cổ sử dụng,{\i0}
+Dialogue: 0,0:16:45.50,0:16:49.68,Font1_OutlineShadow,,0010,0010,0022,,{\i1}cũng như ma pháp mà Ma tộc từng dùng{\i0}\N{\i1}trên con đường thống trị thế giới.{\i0}
+Dialogue: 0,0:16:49.68,0:16:52.26,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Với đủ mọi công dụng và người sử dụng khác nhau,{\i0}
+Dialogue: 0,0:16:52.26,0:16:55.18,Font1_OutlineShadow,,0010,0010,0022,,{\i1}chúng khác với tứ đại ma pháp nguyên tố{\i0}\N{\i1}thông thường ở chỗ{\i0}
+Dialogue: 0,0:16:55.18,0:16:58.27,Font1_OutlineShadow,,0010,0010,0022,,{\i1}điều kiện kích hoạt thường rất kỳ lạ.{\i0}
+Dialogue: 0,0:16:58.27,0:17:01.69,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Tôi cứ tưởng sẽ mất nhiều năm{\i0}\N{\i1}mới giải mã được,{\i0}
+Dialogue: 0,0:17:01.69,0:17:05.48,Font1_OutlineShadow,,0010,0010,0022,,{\i1}nhưng càng đọc lại càng thấy cuốn hút.{\i0}
+Dialogue: 0,0:17:05.48,0:17:08.19,Font1_OutlineShadow,,0010,0010,0022,,Được rồi, không thử sao biết được.\NLàm thử một phen nào.
+Dialogue: 0,0:17:08.49,0:17:11.99,Font1_OutlineShadow,,0010,0010,0022,,Thử dịch chuyển thẳng về nhà xem sao.
+Dialogue: 0,0:17:11.99,0:17:18.16,Font1_OutlineShadow,,0010,0010,0022,,Trưởng tộc cũng dặn thỉnh thoảng\Nnên ghé về thăm cha mẹ mà.
+Dialogue: 0,0:17:18.16,0:17:20.00,Font1_OutlineShadow,,0010,0010,0022,,Xem nào…
+Dialogue: 0,0:17:20.66,0:17:23.50,Font1_OutlineShadow,,0010,0010,0022,,Ma Pháp Dịch Chuyển: Byzander.
+Dialogue: 0,0:17:33.34,0:17:35.18,Font1_OutlineShadow,,0010,0010,0022,,Cảm giác như là…
+Dialogue: 0,0:17:35.18,0:17:38.35,Font1_OutlineShadow,,0010,0010,0022,,mình thi triển thành công ngay lần đầu rồi.
+Dialogue: 0,0:17:43.15,0:17:45.19,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Người nhẹ bẫng đi luôn.{\i0}
+Dialogue: 0,0:17:45.81,0:17:48.44,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Không biết giờ này cha mẹ đang làm gì nhỉ.{\i0}
+Dialogue: 0,0:17:49.11,0:17:52.53,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Có khi tầm này hai người đang phơi{\i0}\N{\i1}quả Kuuko khô cũng nên.{\i0}
+Dialogue: 0,0:17:52.53,0:17:55.28,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Chắc họ sẽ giật mình lắm{\i0}\N{\i1}khi thấy tôi đột nhiên về nhà.{\i0}
+Dialogue: 0,0:17:55.28,0:17:59.04,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Mà thôi, khéo cả hai đang mải ngủ trưa{\i0}\N{\i1}trên võng nên chẳng buồn để ý đâu.{\i0}
+Dialogue: 0,0:18:12.80,0:18:13.97,Font1_OutlineShadow,,0010,0010,0022,,Chuyện gì đây?
+Dialogue: 0,0:18:14.80,0:18:16.39,Font1_OutlineShadow,,0010,0010,0022,,Có mùi máu…
+Dialogue: 0,0:18:19.47,0:18:21.85,Font1_OutlineShadow,,0010,0010,0022,,Mày từ đâu chui ra thế hả?!
+Dialogue: 0,0:18:21.85,0:18:23.52,Font1_OutlineShadow,,0010,0010,0022,,Là người của Hội truy đuổi tới sao?
+Dialogue: 0,0:18:25.69,0:18:30.28,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Dịch chuyển thì thành công rồi,{\i0}\N{\i1}nhưng hình như tôi ra ngoài kết giới mất rồi.{\i0}
+Dialogue: 0,0:18:33.07,0:18:34.74,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Trẻ con loài người sao?!{\i0}
+Dialogue: 0,0:18:34.74,0:18:38.45,Font1_OutlineShadow,,0010,0010,0022,,Bọn bay, nhân lúc lũ quái nhắm vào nó\Nthì chạy mau!
+Dialogue: 0,0:18:38.45,0:18:43.91,Font1_OutlineShadow,,0010,0010,0022,,Nhưng đại ca ơi, cái thằng gầy nhom kia\Nchắc chẳng làm mồi nhử được lâu đâu!
+Dialogue: 0,0:18:43.91,0:18:45.92,Font1_OutlineShadow,,0010,0010,0022,,Câm mồm và đi mau!
+Dialogue: 0,0:18:45.92,0:18:50.55,Font1_OutlineShadow,,0010,0010,0022,,Chuyện các ngươi định dùng ta làm mồi nhử,\Nta có thể tạm bỏ qua.
+Dialogue: 0,0:18:50.55,0:18:56.93,Font1_OutlineShadow,,0010,0010,0022,,Nhưng cái kiểu bỏ mặc đám trẻ này\Nrồi tháo chạy thì ta không ưa chút nào đâu.
+Dialogue: 0,0:18:57.80,0:18:59.68,Font1_OutlineShadow,,0010,0010,0022,,Ám Ma Pháp: Kokku!
+Dialogue: 0,0:19:00.76,0:19:01.97,Font1_OutlineShadow,,0010,0010,0022,,Cái quái gì thế này?!
+Dialogue: 0,0:19:01.97,0:19:05.56,Font1_OutlineShadow,,0010,0010,0022,,Nhớp nháp quá! Không nhúc nhích nổi!
+Dialogue: 0,0:19:12.44,0:19:15.65,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Xem ra chẳng còn ai{\i0}\N{\i1}sống sót rồi…{\i0}
+Dialogue: 0,0:19:19.49,0:19:20.70,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Cô bé còn sống!{\i0}
+Dialogue: 0,0:19:27.08,0:19:29.04,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Vẫn còn một đứa trẻ sống sót!{\i0}
+Dialogue: 0,0:19:29.59,0:19:33.05,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Chỉ cần còn sống… tôi nhất định cứu được!{\i0}
+Dialogue: 0,0:19:33.05,0:19:34.67,Font1_OutlineShadow,,0010,0010,0022,,Cố lên, anh cứu em ngay đây.
+Dialogue: 0,0:19:34.67,0:19:37.22,Font1_OutlineShadow,,0010,0010,0022,,Ma Pháp Cường Hóa: Enchant.
+Dialogue: 0,0:19:37.22,0:19:39.01,Font1_OutlineShadow,,0010,0010,0022,,Mãnh Thú Quyền!
+Dialogue: 0,0:19:39.76,0:19:41.01,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Tôi…{\i0}
+Dialogue: 0,0:19:41.01,0:19:45.77,Font1_OutlineShadow,,0010,0010,0022,,Ma pháp cường hóa nhục thể tương truyền\Nlà bí thuật của Thú Nhân tộc…
+Dialogue: 0,0:19:45.77,0:19:47.19,Font1_OutlineShadow,,0010,0010,0022,,{\i1}lần này nhất định không để uổng phí nữa.{\i0}
+Dialogue: 0,0:19:47.19,0:19:51.52,Font1_OutlineShadow,,0010,0010,0022,,Không ngờ muốn dùng được ma pháp này\Nlại phải rèn luyện tăng cơ bắp cơ đấy!
+Dialogue: 0,0:19:51.52,0:19:54.15,Font1_OutlineShadow,,0010,0010,0022,,{\i1}Tôi sẽ sống một đời thật trọn vẹn…{\i0}
+Dialogue: 0,0:19:54.15,0:19:57.74,Font1_OutlineShadow,,0010,0010,0022,,Đ-Đại ca, thằng đó là Elf sao?!
+Dialogue: 0,0:19:57.74,0:19:59.03,Font1_OutlineShadow,,0010,0010,0022,,Đôi tai của hắn kìa!
+Dialogue: 0,0:19:59.03,0:20:01.74,Font1_OutlineShadow,,0010,0010,0022,,{\i1}và khắc ghi dấu ấn tồn tại của mình…{\i0}
+Dialogue: 0,0:20:01.74,0:20:06.00,Font1_OutlineShadow,,0010,0010,0022,,Tưởng tộc Elf chỉ biết dùng\Nma pháp trị liệu thôi chứ?!
+Dialogue: 0,0:20:07.75,0:20:10.46,Font1_OutlineShadow,,0010,0010,0022,,{\i1}…lên thế giới này!{\i0}
+Dialogue: 0,0:20:19.01,0:20:20.59,Font1_OutlineShadow,,0010,0010,0022,,Đừng lo.
+Dialogue: 0,0:20:20.59,0:20:22.97,Font1_OutlineShadow,,0010,0010,0022,,Em sẽ khỏe lại ngay thôi.
+Dialogue: 0,0:20:22.97,0:20:27.81,Font1_OutlineShadow,,0010,0010,0022,,Siêu Ma Pháp Dung Hợp Hỏa - Trị Liệu: Healia.
+Dialogue: 0,0:21:00.55,0:21:01.84,Font1_OutlineShadow,,0010,0010,0022,,Ra là thế…
+Dialogue: 0,0:21:02.43,0:21:05.89,Font1_OutlineShadow,,0010,0010,0022,,Xem ra chúng đã yểm ma pháp phong ấn\Nlên chiếc vòng cổ này.
+Dialogue: 0,0:21:06.93,0:21:08.35,Font1_OutlineShadow,,0010,0010,0022,,À, hiểu rồi…
+Dialogue: 0,0:21:08.35,0:21:12.06,Font1_OutlineShadow,,0010,0010,0022,,Nghĩa là ngoài chủ nhân của em ra,\Nhễ ai cố tháo nó thì vòng cổ sẽ phát nổ sao.
+Dialogue: 0,0:21:12.48,0:21:15.15,Font1_OutlineShadow,,0010,0010,0022,,Anh nắm rõ tình hình rồi. Đừng lo.
+Dialogue: 0,0:21:15.65,0:21:17.99,Font1_OutlineShadow,,0010,0010,0022,,Hãy tin anh và ngồi yên nhé.
+Dialogue: 0,0:21:23.91,0:21:29.25,Font1_OutlineShadow,,0010,0010,0022,,Chỉ cần truyền ma pháp mạnh hơn áp đảo vào\Nlà có thể vô hiệu hóa phong ấn.
+Dialogue: 0,0:21:29.25,0:21:31.83,Font1_OutlineShadow,,0010,0010,0022,,Ma Pháp Hủy Diệt: Faden Hades.
+Dialogue: 0,0:21:32.79,0:21:35.50,Font1_OutlineShadow,,0010,0010,0022,,Rồi ném nó ra thật xa trước khi phát nổ!
+Dialogue: 0,0:21:44.18,0:21:49.02,Font1_OutlineShadow,,0010,0010,0022,,Anh đã cứu em.
+Dialogue: 0,0:21:50.10,0:21:51.39,Font1_OutlineShadow,,0010,0010,0022,,Anh là ai vậy?
+Dialogue: 0,0:21:54.52,0:21:59.94,Font1_OutlineShadow,,0010,0010,0022,,Anh… là người tộc Elf phải không ạ?
+Dialogue: 0,0:22:00.86,0:22:02.49,Font1_OutlineShadow,,0010,0010,0022,,Ừ.
+Dialogue: 0,0:22:02.49,0:22:06.70,Font1_OutlineShadow,,0010,0010,0022,,Anh là Liese, người của bộ tộc Elf Klein.
+

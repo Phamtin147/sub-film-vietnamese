@@ -1,0 +1,1244 @@
+﻿1
+00:00:12,010 --> 00:00:17,020
+<font face="Segoe UI" size="24"><i>Tôi đã chuyển sinh thành một Elf,</i>
+<i>chủng tộc tương truyền có tuổi thọ lên tới 1.000 năm.</i></font>
+
+2
+00:00:21,020 --> 00:00:23,690
+<font face="Segoe UI" size="24"><i>Tôi cũng không rõ mình đã làm gì để có được cơ duyên này.</i></font>
+
+3
+00:00:28,820 --> 00:00:34,200
+<font face="Segoe UI" size="24"><i>Nhưng đây là cơ hội mà Thượng Đế ban cho tôi</i>
+<i>để sống một cuộc đời thật sự trọn vẹn.</i></font>
+
+4
+00:00:38,460 --> 00:00:43,080
+<font face="Segoe UI" size="24"><i>Khi qua đời ở kiếp trước,</i>
+<i>tôi chẳng để lại bất cứ thứ gì hay bất kỳ ai.</i></font>
+
+5
+00:00:51,800 --> 00:00:55,180
+<font face="Segoe UI" size="24"><i>Vì thế, nay đã được tái sinh,</i></font>
+
+6
+00:00:55,180 --> 00:01:00,060
+<font face="Segoe UI" size="24"><i>tôi muốn sống một cuộc đời</i>
+<i>không có gì phải hổ thẹn.</i></font>
+
+7
+00:01:03,480 --> 00:01:06,940
+<font face="Segoe UI" size="24"><i>Làng Elf có thức ăn dồi dào</i>
+<i>và ánh nắng chan hòa,</i></font>
+
+8
+00:01:06,940 --> 00:01:10,780
+<font face="Segoe UI" size="24"><i>hiếm khi gặp thiên tai,</i>
+<i>và quái vật nguy hiểm cũng rất ít xuất hiện.</i></font>
+
+9
+00:01:18,160 --> 00:01:22,710
+<font face="Segoe UI" size="24"><i>Tôi lớn lên trong yêu thương và bình yên.</i></font>
+
+10
+00:01:22,710 --> 00:01:27,670
+<font face="Segoe UI" size="24"><i>Phần lớn người Elf sống trọn cả đời</i>
+<i>mà chưa từng bước chân ra khỏi làng.</i></font>
+
+11
+00:01:28,550 --> 00:01:29,380
+<font face="Segoe UI" size="24"><i>Thế nhưng…</i></font>
+
+12
+00:01:34,430 --> 00:01:40,100
+<font face="Segoe UI" size="24"><i>Với tôi, nếu cứ ở lại đây hưởng cuộc sống nhàn hạ,</i>
+<i>chẳng khác nào lặp lại vết xe đổ của kiếp trước.</i></font>
+
+13
+00:01:41,140 --> 00:01:43,940
+<font face="Segoe UI" size="24"><i>Tôi có hẳn 1.000 năm tuổi thọ.</i></font>
+
+14
+00:01:43,940 --> 00:01:46,650
+<font face="Segoe UI" size="24"><i>Tôi không muốn nó kết thúc</i>
+<i>trong thế giới nhỏ bé này.</i></font>
+
+15
+00:01:48,530 --> 00:01:49,650
+<font face="Segoe UI" size="24"><i>Lần này…</i></font>
+
+16
+00:01:53,070 --> 00:01:58,120
+<font face="Segoe UI" size="24"><i>tôi sẽ khắc ghi dấu ấn của mình lên thế giới này.</i></font>
+
+17
+00:03:36,930 --> 00:03:43,930
+<font face="Segoe UI" size="24">Anh ơi, Liese lại định một mình sang khu rừng
+bên cạnh hái quả Kuuko đấy.</font>
+
+18
+00:03:43,930 --> 00:03:45,640
+<font face="Segoe UI" size="24">Nghe này, Liese.</font>
+
+19
+00:03:45,640 --> 00:03:48,690
+<font face="Segoe UI" size="24">Khu rừng bên cạnh đầy rẫy nguy hiểm.</font>
+
+20
+00:03:49,310 --> 00:03:52,070
+<font face="Segoe UI" size="24">Con mới mười tuổi thôi. Mẹ lo lắm.</font>
+
+21
+00:03:54,030 --> 00:03:58,450
+<font face="Segoe UI" size="24">Ít nhất cũng phải đợi tới năm ba mươi tuổi đã.
+Đâu có muộn màng gì đâu con.</font>
+
+22
+00:03:58,950 --> 00:04:01,620
+<font face="Segoe UI" size="24">Cha mẹ đừng lo cho con mà.</font>
+
+23
+00:04:01,620 --> 00:04:04,740
+<font face="Segoe UI" size="24">Mùa này làm gì có Sói Cơ Bắp nguy hiểm
+xuất hiện đâu chứ.</font>
+
+24
+00:04:04,740 --> 00:04:09,830
+<font face="Segoe UI" size="24">Với lại con chán cảnh cứ ở mãi trong rừng,</font>
+
+25
+00:04:09,830 --> 00:04:12,250
+<font face="Segoe UI" size="24">ngày nào cũng chỉ ăn rồi ngủ trưa lắm rồi.</font>
+
+26
+00:04:12,750 --> 00:04:14,250
+<font face="Segoe UI" size="24">Biết vậy nhưng mà…</font>
+
+27
+00:04:15,170 --> 00:04:19,340
+<font face="Segoe UI" size="24">Hôm rồi cha mẹ đi dự tiệc sinh nhật
+mười tuổi của con nhà Pupe,</font>
+
+28
+00:04:19,340 --> 00:04:22,430
+<font face="Segoe UI" size="24">bé đó bây giờ mới bắt đầu tập nói thôi đấy.</font>
+
+29
+00:04:23,390 --> 00:04:25,770
+<font face="Segoe UI" size="24">Con vội vàng quá rồi đấy, Liese.</font>
+
+30
+00:04:25,770 --> 00:04:28,560
+<font face="Segoe UI" size="24">Tộc Elf chúng ta sống tới tận 1.000 năm cơ mà.</font>
+
+31
+00:04:29,140 --> 00:04:32,650
+<font face="Segoe UI" size="24">Dù vậy, con vẫn nóng lòng muốn ra bên ngoài lắm rồi!</font>
+
+32
+00:04:34,770 --> 00:04:37,990
+<font face="Segoe UI" size="24">Con trai nhà Klein lúc nào cũng tràn đầy sức sống nhỉ.</font>
+
+33
+00:04:37,990 --> 00:04:38,950
+<font face="Segoe UI" size="24">Trưởng tộc.</font>
+
+34
+00:04:38,950 --> 00:04:39,950
+<font face="Segoe UI" size="24">Ngài Trưởng tộc.</font>
+
+35
+00:04:40,700 --> 00:04:47,450
+<font face="Segoe UI" size="24">Không chỉ biết nói từ năm lên năm,
+mới mười tuổi đã tò mò về thế giới bên ngoài rồi cơ à.</font>
+
+36
+00:04:48,080 --> 00:04:50,250
+<font face="Segoe UI" size="24">Xin lỗi ngài, con trai tôi thật vô lễ.</font>
+
+37
+00:04:50,250 --> 00:04:51,500
+<font face="Segoe UI" size="24">Không sao, không sao.</font>
+
+38
+00:04:51,500 --> 00:04:56,420
+<font face="Segoe UI" size="24">Thằng bé đâu phải người Elf đầu tiên
+hứng thú với thế giới bên ngoài.</font>
+
+39
+00:04:56,420 --> 00:04:57,880
+<font face="Segoe UI" size="24">Thật sao ạ?!</font>
+
+40
+00:04:57,880 --> 00:05:00,720
+<font face="Segoe UI" size="24">Nhưng hãy nhớ, đó là một con đường đầy hiểm nguy.</font>
+
+41
+00:05:01,970 --> 00:05:05,470
+<font face="Segoe UI" size="24">Ta đã làm trưởng tộc của bộ tộc này
+hơn 600 năm rồi.</font>
+
+42
+00:05:05,470 --> 00:05:10,520
+<font face="Segoe UI" size="24">Ta nghe nói hầu hết những người Elf rời làng
+đều phải nhận lấy kết cục bi thương.</font>
+
+43
+00:05:10,520 --> 00:05:14,480
+<font face="Segoe UI" size="24">Đặc biệt, kết cục của những kẻ giao du
+với loài người lại càng thảm khốc hơn.</font>
+
+44
+00:05:14,480 --> 00:05:15,480
+<font face="Segoe UI" size="24">Vì sao ạ?</font>
+
+45
+00:05:15,480 --> 00:05:19,690
+<font face="Segoe UI" size="24">Thế giới bên ngoài nguy hiểm
+đến nhường ấy đấy, Liese.</font>
+
+46
+00:05:21,280 --> 00:05:26,620
+<font face="Segoe UI" size="24">Bởi cháu thông minh vượt trội hơn hẳn
+những đứa trẻ khác, nên ta sẽ hỏi cháu:</font>
+
+47
+00:05:27,870 --> 00:05:31,120
+<font face="Segoe UI" size="24">Dẫu vậy, cháu vẫn nhất quyết muốn ra ngoài du hành sao?</font>
+
+48
+00:05:31,580 --> 00:05:35,210
+<font face="Segoe UI" size="24">Cháu muốn để lại dấu ấn tồn tại
+của mình trên thế gian này!</font>
+
+49
+00:05:35,210 --> 00:05:41,090
+<font face="Segoe UI" size="24">Cha, mẹ, con rất biết ơn mọi người trong rừng
+đã nuôi nấng con suốt bấy lâu nay.</font>
+
+50
+00:05:42,130 --> 00:05:45,390
+<font face="Segoe UI" size="24">Nhưng nếu đã có tới 1.000 năm cuộc đời,</font>
+
+51
+00:05:45,390 --> 00:05:50,600
+<font face="Segoe UI" size="24">con muốn gặp gỡ nhiều người, học hỏi thật nhiều
+và để lại di sản cho đời sau.</font>
+
+52
+00:05:50,600 --> 00:05:54,900
+<font face="Segoe UI" size="24">Con muốn sống một cuộc đời không phải hối tiếc!</font>
+
+53
+00:05:54,900 --> 00:05:56,440
+<font face="Segoe UI" size="24">Ra vậy…</font>
+
+54
+00:05:57,570 --> 00:06:02,200
+<font face="Segoe UI" size="24">Nếu con đã quyết tâm đến thế,
+cha mẹ cũng sẽ không cản nữa đâu.</font>
+
+55
+00:06:05,990 --> 00:06:08,370
+<font face="Segoe UI" size="24">Được rồi, ta hiểu cả rồi.</font>
+
+56
+00:06:08,370 --> 00:06:14,080
+<font face="Segoe UI" size="24">Vậy hãy chứng minh cháu có thể vượt qua
+bài khảo nghiệm của ta đi, Liese Klein!</font>
+
+57
+00:06:14,750 --> 00:06:15,580
+<font face="Segoe UI" size="24">Vâng ạ!</font>
+
+58
+00:06:15,580 --> 00:06:18,090
+<font face="Segoe UI" size="24">Tốt lắm. Vậy thì…</font>
+
+59
+00:06:18,540 --> 00:06:24,590
+<font face="Segoe UI" size="24">hãy chứng minh cháu là một Elf thực thụ:
+Tinh thông mọi ma pháp trị liệu trước năm 100 tuổi!</font>
+
+60
+00:06:24,590 --> 00:06:26,340
+<font face="Segoe UI" size="24">Hả?! Cháu có tận 100 năm sao?!</font>
+
+61
+00:06:26,970 --> 00:06:28,140
+<font face="Segoe UI" size="24">Đúng vậy.</font>
+
+62
+00:06:28,140 --> 00:06:31,810
+<font face="Segoe UI" size="24">Thứ duy nhất bảo vệ cháu khỏi hiểm nguy
+chỉ có ma pháp của chính cháu mà thôi.</font>
+
+63
+00:06:31,810 --> 00:06:35,140
+<font face="Segoe UI" size="24">Hãy hoàn thành khảo nghiệm trước năm 100 tuổi,</font>
+
+64
+00:06:35,140 --> 00:06:37,860
+<font face="Segoe UI" size="24">rồi ta sẽ chấp thuận cho cháu
+bước ra thế giới bên ngoài.</font>
+
+65
+00:06:37,860 --> 00:06:39,520
+<font face="Segoe UI" size="24">Cháu rõ chưa?</font>
+
+66
+00:06:39,520 --> 00:06:41,070
+<font face="Segoe UI" size="24"><i>100 năm…</i></font>
+
+67
+00:06:41,070 --> 00:06:46,200
+<font face="Segoe UI" size="24"><i>Nghe thì dài, nhưng cũng chỉ bằng</i>
+<i>một phần mười tuổi thọ của tộc Elf.</i></font>
+
+68
+00:06:46,200 --> 00:06:51,410
+<font face="Segoe UI" size="24"><i>Có được sự đồng ý của Trưởng tộc</i>
+<i>đã là một bước tiến lớn rồi.</i></font>
+
+69
+00:06:51,410 --> 00:06:52,950
+<font face="Segoe UI" size="24">Vâng, cháu đồng ý, Trưởng tộc!</font>
+
+70
+00:06:52,950 --> 00:06:58,840
+<font face="Segoe UI" size="24">Tuy nhiên, bài khảo nghiệm này
+không hề dễ xơi đâu.</font>
+
+71
+00:06:58,840 --> 00:07:02,300
+<font face="Segoe UI" size="24">Hãy ghi nhớ kỹ điều đó.</font>
+
+72
+00:07:02,300 --> 00:07:03,670
+<font face="Segoe UI" size="24">Vâng ạ.</font>
+
+73
+00:07:08,890 --> 00:07:12,970
+<font face="Segoe UI" size="24">Ma Pháp Trị Liệu Cực Cảnh: Aldore.</font>
+
+74
+00:07:21,770 --> 00:07:26,900
+<font face="Segoe UI" size="24">Ch-Cháu vừa phục hồi cổ thụ tổ tiên
+hơn 10.000 năm tuổi của tộc ta sao?!</font>
+
+75
+00:07:26,900 --> 00:07:33,790
+<font face="Segoe UI" size="24">Đó là một trong những ma pháp trị liệu tối thượng
+được tộc Elf lưu truyền qua bao đời đấy!</font>
+
+76
+00:07:35,710 --> 00:07:39,750
+<font face="Segoe UI" size="24">Ch-Ch-Cháu ơi, mới trôi qua có mười năm
+kể từ lời hứa hôm ấy thôi mà!</font>
+
+77
+00:07:39,750 --> 00:07:42,170
+<font face="Segoe UI" size="24">Lại còn nguồn ma lực khổng lồ này nữa…</font>
+
+78
+00:07:42,170 --> 00:07:46,050
+<font face="Segoe UI" size="24">Cháu đã làm cách nào để đạt được
+tất cả những điều này vậy, Liese?!</font>
+
+79
+00:07:47,130 --> 00:07:51,220
+<font face="Segoe UI" size="24">Cháu đã rèn luyện tổng lượng ma lực
+từ hồi còn bé rồi ạ.</font>
+
+80
+00:07:51,220 --> 00:07:53,430
+<font face="Segoe UI" size="24">Từ hồi còn bé sao?!</font>
+
+81
+00:07:53,430 --> 00:07:54,680
+<font face="Segoe UI" size="24">Để xem nào…</font>
+
+82
+00:07:54,680 --> 00:07:58,690
+<font face="Segoe UI" size="24">Năm nay cháu tròn hai mươi,
+vậy chắc là từ khoảng năm tuổi ấy ạ?</font>
+
+83
+00:07:58,690 --> 00:08:03,730
+<font face="Segoe UI" size="24">Cháu đã chuẩn bị từ trước cả khi
+Trưởng tộc cho phép nữa cơ.</font>
+
+84
+00:08:03,730 --> 00:08:08,240
+<font face="Segoe UI" size="24">Cháu tìm thấy một cuốn sách của loài người
+trong thư viện khu rừng.</font>
+
+85
+00:08:08,860 --> 00:08:12,700
+<font face="Segoe UI" size="24">Trong đó viết ba yếu tố quyết định
+tổng ma lực của con người đến năm 20 tuổi</font>
+
+86
+00:08:12,700 --> 00:08:15,830
+<font face="Segoe UI" size="24">là môi trường, thiên phú và nỗ lực.</font>
+
+87
+00:08:15,830 --> 00:08:22,790
+<font face="Segoe UI" size="24">Lặp đi lặp lại việc rèn luyện giải phóng ma lực
+tới cực hạn sẽ giúp tăng tổng lượng ma lực.</font>
+
+88
+00:08:24,050 --> 00:08:25,590
+<font face="Segoe UI" size="24">Cháu làm theo sách hướng dẫn,</font>
+
+89
+00:08:25,590 --> 00:08:31,550
+<font face="Segoe UI" size="24">dùng cạn sạch ma lực, đợi hồi phục
+rồi lại vắt kiệt tiếp.</font>
+
+90
+00:08:32,300 --> 00:08:36,430
+<font face="Segoe UI" size="24">Một ngày nọ cháu chợt nhận ra, tuổi thọ trung bình
+của loài người là sáu mươi năm,</font>
+
+91
+00:08:36,430 --> 00:08:42,520
+<font face="Segoe UI" size="24">còn cháu là Elf sống tới 1.000 năm, nên cháu có thể
+tăng tổng ma lực cho đến tận năm 300 tuổi!</font>
+
+92
+00:08:40,020 --> 00:08:43,400
+<font face="Segoe UI" size="24">{\an8}300 NĂM!</font>
+
+93
+00:08:44,860 --> 00:08:50,360
+<font face="Segoe UI" size="24">T-Ta không bao giờ ngờ cháu lại tinh thông
+ma pháp trị liệu nhanh đến mức này.</font>
+
+94
+00:08:50,950 --> 00:08:55,080
+<font face="Segoe UI" size="24">Vẫn còn tận tám mươi năm nữa
+mới đến kỳ khảo nghiệm cơ mà.</font>
+
+95
+00:08:55,080 --> 00:08:56,490
+<font face="Segoe UI" size="24">Trưởng tộc ơi.</font>
+
+96
+00:08:56,490 --> 00:08:57,910
+<font face="Segoe UI" size="24">H-Hả?!</font>
+
+97
+00:08:57,910 --> 00:09:00,830
+<font face="Segoe UI" size="24">Cháu từng đọc trong một cuốn ma đạo thư rằng</font>
+
+98
+00:09:00,830 --> 00:09:04,540
+<font face="Segoe UI" size="24">tộc Elf giỏi ma pháp trị liệu,
+Người Lùn giỏi thổ ma pháp,</font>
+
+99
+00:09:04,540 --> 00:09:07,170
+<font face="Segoe UI" size="24">còn Ma tộc thì giỏi ám ma pháp.</font>
+
+100
+00:09:07,170 --> 00:09:10,130
+<font face="Segoe UI" size="24">Mỗi chủng tộc đều có hệ ma pháp
+sở trường riêng.</font>
+
+101
+00:09:10,130 --> 00:09:16,140
+<font face="Segoe UI" size="24">Về lý thuyết, chỉ cần khổ luyện kiên trì,
+cháu cũng có thể dùng ma pháp của chủng tộc khác.</font>
+
+102
+00:09:16,140 --> 00:09:20,770
+<font face="Segoe UI" size="24">Nhưng thư viện khu rừng lại chỉ có
+ma đạo thư về ma pháp trị liệu thôi.</font>
+
+103
+00:09:20,770 --> 00:09:25,230
+<font face="Segoe UI" size="24">Ma đạo thư của các chủng tộc khác
+được cất ở nơi khác đúng không ạ?</font>
+
+104
+00:09:25,230 --> 00:09:27,860
+<font face="Segoe UI" size="24">Đ-Đúng là không thể phủ nhận, nhưng mà…</font>
+
+105
+00:09:27,860 --> 00:09:32,320
+<font face="Segoe UI" size="24">Cháu ơi, đừng nói với ta là cháu định
+học cả các hệ ma pháp khác đấy nhé?!</font>
+
+106
+00:09:32,320 --> 00:09:33,780
+<font face="Segoe UI" size="24">Tất nhiên rồi ạ.</font>
+
+107
+00:09:33,780 --> 00:09:38,490
+<font face="Segoe UI" size="24">Cháu muốn làm tất cả những gì có thể
+cho đến khi bước vào khảo nghiệm năm 100 tuổi.</font>
+
+108
+00:09:38,490 --> 00:09:40,410
+<font face="Segoe UI" size="24">Ma tộc giờ đã không còn tồn tại nữa.</font>
+
+109
+00:09:40,410 --> 00:09:45,420
+<font face="Segoe UI" size="24">Ngày nay hiếm có người Elf nào còn tâm huyết
+học ma pháp như cháu lắm.</font>
+
+110
+00:09:48,710 --> 00:09:51,550
+<font face="Segoe UI" size="24">Các đời Trưởng tộc đều truyền lại
+chìa khóa mở căn kho</font>
+
+111
+00:09:51,550 --> 00:09:54,470
+<font face="Segoe UI" size="24">cất giữ ma đạo thư về ma pháp
+của đủ mọi chủng tộc.</font>
+
+112
+00:09:55,470 --> 00:09:58,600
+<font face="Segoe UI" size="24">Tuy nhiên, chỉ riêng việc thấu hiểu</font>
+
+113
+00:09:58,600 --> 00:10:01,890
+<font face="Segoe UI" size="24">ma pháp của chủng tộc khác thôi
+cũng đã tốn hàng trăm năm rồi.</font>
+
+114
+00:10:01,890 --> 00:10:03,980
+<font face="Segoe UI" size="24">– Hãy ghi nhớ điều đó—
+– Cháu cảm ơn Trưởng tộc!</font>
+
+115
+00:10:06,400 --> 00:10:12,030
+<font face="Segoe UI" size="24">Trưởng tộc cứ chờ xem, cháu sẽ tinh thông ma pháp
+của các chủng tộc khác trước năm 100 tuổi!</font>
+
+116
+00:10:12,360 --> 00:10:15,280
+<font face="Segoe UI" size="24">Đ-Đừng có làm quá sức đấy!</font>
+
+117
+00:10:18,780 --> 00:10:21,250
+<font face="Segoe UI" size="24">Hỏa Ma Pháp: Hitzelayer!</font>
+
+118
+00:10:21,910 --> 00:10:24,170
+<font face="Segoe UI" size="24">Thổ Ma Pháp: Debris!</font>
+
+119
+00:10:25,000 --> 00:10:27,420
+<font face="Segoe UI" size="24">Phong Ma Pháp: Mantis!</font>
+
+120
+00:10:28,290 --> 00:10:30,920
+<font face="Segoe UI" size="24">Thủy Ma Pháp: Hyta!</font>
+
+121
+00:10:35,640 --> 00:10:36,970
+<font face="Segoe UI" size="24">Nào…</font>
+
+122
+00:10:36,970 --> 00:10:39,510
+<font face="Segoe UI" size="24">Phá hỏng rồi thì phải sửa lại mới được…</font>
+
+123
+00:10:39,510 --> 00:10:42,140
+<font face="Segoe UI" size="24">Ma Pháp Trị Liệu: Persephone!</font>
+
+124
+00:10:49,650 --> 00:10:55,740
+<font face="Segoe UI" size="24">Ch-Cháu đã tinh thông cả bốn hệ ma pháp nguyên tố
+ở cấp độ trung đến cao cấp rồi sao?</font>
+
+125
+00:10:55,740 --> 00:10:57,370
+<font face="Segoe UI" size="24">Chỉ trong vỏn vẹn mười năm thôi ư?!</font>
+
+126
+00:10:59,280 --> 00:11:02,910
+<font face="Segoe UI" size="24">Cháu vốn hy vọng luyện tất cả
+lên hẳn cấp cao cơ.</font>
+
+127
+00:11:02,910 --> 00:11:04,500
+<font face="Segoe UI" size="24">Đúng là khó thật đấy nhỉ?</font>
+
+128
+00:11:08,330 --> 00:11:10,540
+<font face="Segoe UI" size="24">Mời cậu dùng khăn lạnh ạ.</font>
+
+129
+00:11:10,540 --> 00:11:12,630
+<font face="Segoe UI" size="24">Cháu cảm ơn!</font>
+
+130
+00:11:12,630 --> 00:11:15,510
+<font face="Segoe UI" size="24">Nhân tiện, về thư viện khu rừng ấy ạ…</font>
+
+131
+00:11:15,510 --> 00:11:20,510
+<font face="Segoe UI" size="24">Phía trong cùng kho lưu trữ ma đạo thư
+có một căn phòng bị khóa.</font>
+
+132
+00:11:20,510 --> 00:11:23,310
+<font face="Segoe UI" size="24">Trong đó còn sách nào khác không ạ?</font>
+
+133
+00:11:25,350 --> 00:11:29,060
+<font face="Segoe UI" size="24">Không ngờ chưa đầy 100 năm mà cậu
+không chỉ tinh thông ma pháp trị liệu,</font>
+
+134
+00:11:29,060 --> 00:11:32,320
+<font face="Segoe UI" size="24">mà còn lĩnh hội luôn toàn bộ nguyên tố nữa…</font>
+
+135
+00:11:32,320 --> 00:11:35,490
+<font face="Segoe UI" size="24">Chiếc chìa khóa này, xin cậu cứ tùy ý sử dụng ạ.</font>
+
+136
+00:11:41,780 --> 00:11:44,910
+<font face="Segoe UI" size="24">Sắp đến giờ hẹn rồi.</font>
+
+137
+00:11:45,500 --> 00:11:49,000
+<font face="Segoe UI" size="24">Không biết hôm nay mình sẽ nhận được
+cuốn ma đạo thư nào đây.</font>
+
+138
+00:11:52,090 --> 00:11:56,220
+<font face="Segoe UI" size="24"><i>Người dân lãnh địa Garlanda cai quản vùng này</i></font>
+
+139
+00:11:56,220 --> 00:11:59,220
+<font face="Segoe UI" size="24"><i>là những con người duy nhất</i>
+<i>mà tộc Elf có liên hệ thường xuyên.</i></font>
+
+140
+00:11:59,220 --> 00:12:02,760
+<font face="Segoe UI" size="24"><i>Từ xa xưa, Trưởng tộc của chúng tôi</i>
+<i>đã lập khế ước với lãnh chúa của họ.</i></font>
+
+141
+00:12:02,760 --> 00:12:05,390
+<font face="Segoe UI" size="24"><i>Chúng tôi có mối giao hảo</i>
+<i>với họ đã từ rất lâu rồi.</i></font>
+
+142
+00:12:06,140 --> 00:12:08,730
+<font face="Segoe UI" size="24"><i>Tôi vẫn hay trao đổi với lãnh chúa của họ,</i>
+<i>Grillet Garlanda,</i></font>
+
+143
+00:12:08,730 --> 00:12:11,900
+<font face="Segoe UI" size="24"><i>dùng gỗ quý từ khu rừng cổ thụ của chúng tôi</i></font>
+
+144
+00:12:11,900 --> 00:12:15,570
+<font face="Segoe UI" size="24"><i>để đổi lấy những cuốn ma đạo thư</i>
+<i>từ thế giới bên ngoài.</i></font>
+
+145
+00:12:15,570 --> 00:12:17,240
+<font face="Segoe UI" size="24">Ồ, anh ấy tới rồi kìa.</font>
+
+146
+00:12:26,660 --> 00:12:29,790
+<font face="Segoe UI" size="24">Mình nhớ chắc chắn là ở quanh đây mà…</font>
+
+147
+00:12:30,500 --> 00:12:33,340
+<font face="Segoe UI" size="24">Chào anh Grillet.</font>
+
+148
+00:12:33,340 --> 00:12:35,380
+<font face="Segoe UI" size="24">Lâu rồi không gặp nhỉ.</font>
+
+149
+00:12:35,380 --> 00:12:38,340
+<font face="Segoe UI" size="24">Hôm nay anh mang đến cho tôi
+những cuốn sách ma pháp nào thế?</font>
+
+150
+00:12:38,800 --> 00:12:41,760
+<font face="Segoe UI" size="24">Kh-Không thể tin nổi.</font>
+
+151
+00:12:41,760 --> 00:12:44,220
+<font face="Segoe UI" size="24">Tộc Elf thực sự tồn tại!</font>
+
+152
+00:12:44,220 --> 00:12:46,390
+<font face="Segoe UI" size="24">Cha đã nói đúng!</font>
+
+153
+00:12:47,140 --> 00:12:48,310
+<font face="Segoe UI" size="24">"Cha"?</font>
+
+154
+00:12:48,310 --> 00:12:49,690
+<font face="Segoe UI" size="24">Vâng!</font>
+
+155
+00:12:50,900 --> 00:12:54,230
+<font face="Segoe UI" size="24">Hân hạnh được diện kiến ngài, ngài Liese.</font>
+
+156
+00:12:56,190 --> 00:13:00,650
+<font face="Segoe UI" size="24">Tôi là Gallius Garlanda,
+trưởng nam của Grillet Garlanda.</font>
+
+157
+00:13:00,650 --> 00:13:02,360
+<font face="Segoe UI" size="24">Trưởng nam…</font>
+
+158
+00:13:02,360 --> 00:13:06,990
+<font face="Segoe UI" size="24">Tôi đã nghe cha mình là Grillet
+kể rất nhiều về ngài rồi ạ.</font>
+
+159
+00:13:08,000 --> 00:13:09,290
+<font face="Segoe UI" size="24">Vậy ra…</font>
+
+160
+00:13:09,290 --> 00:13:11,170
+<font face="Segoe UI" size="24">anh Grillet là…</font>
+
+161
+00:13:11,170 --> 00:13:13,330
+<font face="Segoe UI" size="24">cha của cậu sao?</font>
+
+162
+00:13:13,330 --> 00:13:14,420
+<font face="Segoe UI" size="24">Vâng!</font>
+
+163
+00:13:14,420 --> 00:13:16,300
+<font face="Segoe UI" size="24"><i>Khoan đã, vô lý quá.</i></font>
+
+164
+00:13:16,300 --> 00:13:18,550
+<font face="Segoe UI" size="24"><i>Lần cuối tôi gặp anh ấy…</i></font>
+
+165
+00:13:18,550 --> 00:13:20,170
+<font face="Segoe UI" size="24">Thôi nào, ông bạn Liese.</font>
+
+166
+00:13:20,170 --> 00:13:23,340
+<font face="Segoe UI" size="24">Chắc ông bạn là người Elf đầu tiên trong lịch sử</font>
+
+167
+00:13:23,340 --> 00:13:27,520
+<font face="Segoe UI" size="24">lôi cả loài người vào tập luyện ma pháp chung đấy.</font>
+
+168
+00:13:28,180 --> 00:13:32,980
+<font face="Segoe UI" size="24">Tập luyện cùng người khác chẳng phải vui hơn
+là tập một mình sao?</font>
+
+169
+00:13:33,600 --> 00:13:37,110
+<font face="Segoe UI" size="24">Vả lại tôi biết anh thừa sức theo kịp mà,
+anh Grillet.</font>
+
+170
+00:13:37,110 --> 00:13:39,690
+<font face="Segoe UI" size="24">Này, ông bạn…</font>
+
+171
+00:13:39,690 --> 00:13:42,610
+<font face="Segoe UI" size="24">Sắp tới tôi định cầu hôn
+cô bạn thanh mai trúc mã đấy.</font>
+
+172
+00:13:42,610 --> 00:13:43,740
+<font face="Segoe UI" size="24">Tuyệt quá!</font>
+
+173
+00:13:43,740 --> 00:13:48,330
+<font face="Segoe UI" size="24">Vậy lần tới mang sách ma pháp đến,
+biết đâu anh sẽ dẫn cả vợ đi cùng nhỉ?</font>
+
+174
+00:13:50,120 --> 00:13:52,500
+<font face="Segoe UI" size="24">Đừng vội thế chứ, ông bạn.</font>
+
+175
+00:13:52,500 --> 00:13:54,250
+<font face="Segoe UI" size="24">Nhưng mà, ừ…</font>
+
+176
+00:13:55,250 --> 00:14:00,970
+<font face="Segoe UI" size="24">Tôi cũng rất muốn giới thiệu cô bạn
+dễ thương hết phần thiên hạ của tôi cho ông bạn gặp.</font>
+
+177
+00:14:02,880 --> 00:14:05,260
+<font face="Segoe UI" size="24"><i>Chuyện đó mới hôm nọ thôi mà!</i></font>
+
+178
+00:14:05,760 --> 00:14:12,640
+<font face="Segoe UI" size="24">Đáng lẽ cha tôi phải tự mình tới đây,
+nhưng tuổi tác của người đã cao rồi.</font>
+
+179
+00:14:12,640 --> 00:14:14,520
+<font face="Segoe UI" size="24">Xin ngài lượng thứ cho chúng tôi.</font>
+
+180
+00:14:15,900 --> 00:14:19,730
+<font face="Segoe UI" size="24">Vậy… anh Gri— ý tôi là cậu Gallius,</font>
+
+181
+00:14:19,730 --> 00:14:23,070
+<font face="Segoe UI" size="24">lần cuối cha cậu đến đây
+là từ khi nào vậy?</font>
+
+182
+00:14:23,070 --> 00:14:29,700
+<font face="Segoe UI" size="24">Trước khi cha mẹ tôi kết hôn khoảng hai năm,
+tức là đã 22 năm trước rồi ạ.</font>
+
+183
+00:14:30,580 --> 00:14:33,370
+<font face="Segoe UI" size="24"><i>Tôi cứ ngỡ mới chỉ trôi qua vài năm thôi chứ.</i></font>
+
+184
+00:14:33,370 --> 00:14:35,370
+<font face="Segoe UI" size="24"><i>Đã 22 năm rồi sao?</i></font>
+
+185
+00:14:36,960 --> 00:14:41,090
+<font face="Segoe UI" size="24"><i>Chỉ trong 22 năm mà mọi thứ thay đổi nhiều đến thế…</i></font>
+
+186
+00:14:41,880 --> 00:14:48,220
+<font face="Segoe UI" size="24"><i>Tôi chưa từng nghĩ thế giới loài người</i>
+<i>lại đổi thay nhanh đến nhường này.</i></font>
+
+187
+00:14:48,220 --> 00:14:54,060
+<font face="Segoe UI" size="24">Sao cơ ạ? Bảy năm nữa ngài Liese
+sẽ rời khỏi khu rừng này sao?</font>
+
+188
+00:14:54,890 --> 00:14:56,020
+<font face="Segoe UI" size="24">Ừ.</font>
+
+189
+00:14:56,020 --> 00:14:59,400
+<font face="Segoe UI" size="24">Khi nào rời khỏi rừng, tôi cũng muốn
+ghé thăm nhà cậu một chuyến.</font>
+
+190
+00:14:59,730 --> 00:15:01,070
+<font face="Segoe UI" size="24">Tất nhiên rồi ạ!</font>
+
+191
+00:15:01,070 --> 00:15:02,900
+<font face="Segoe UI" size="24">Cha tôi chắc chắn sẽ mừng rỡ lắm.</font>
+
+192
+00:15:02,900 --> 00:15:07,320
+<font face="Segoe UI" size="24">Cậu nhắn anh Grillet nhớ giữ gìn sức khỏe
+cho đến khi tôi tới thăm nhé?</font>
+
+193
+00:15:07,320 --> 00:15:08,490
+<font face="Segoe UI" size="24">Vâng ạ!</font>
+
+194
+00:15:08,490 --> 00:15:11,490
+<font face="Segoe UI" size="24">Chúng tôi rất mong chờ ngày ngài
+đến thăm lâu đài của gia tộc.</font>
+
+195
+00:15:10,370 --> 00:15:11,490
+<font face="Segoe UI" size="24">{\an8}LÂU ĐÀI Á?!</font>
+
+196
+00:15:11,490 --> 00:15:14,040
+<font face="Segoe UI" size="24">Chúng tôi sẽ chờ đón ngài.</font>
+
+197
+00:15:14,040 --> 00:15:15,290
+<font face="Segoe UI" size="24">Nào…</font>
+
+198
+00:15:16,080 --> 00:15:19,790
+<font face="Segoe UI" size="24">Tôi đã thu thập đủ mọi loại sách
+cho ngài đấy, ngài Liese.</font>
+
+199
+00:15:20,130 --> 00:15:25,550
+<font face="Segoe UI" size="24">Từ những cuốn mới nhất khắp thế giới
+cho đến những cuốn bị bán rẻ như đồ bỏ đi…</font>
+
+200
+00:15:25,550 --> 00:15:29,550
+<font face="Segoe UI" size="24">Tôi mang hết đến đây rồi.
+Tôi tin ngài sẽ hài lòng.</font>
+
+201
+00:15:29,550 --> 00:15:31,930
+<font face="Segoe UI" size="24">Cảm ơn nhé, cậu Gallius.</font>
+
+202
+00:15:35,020 --> 00:15:37,650
+<font face="Segoe UI" size="24"><i>Năm nay tôi đã 93 tuổi rồi.</i></font>
+
+203
+00:15:37,650 --> 00:15:40,900
+<font face="Segoe UI" size="24"><i>Chỉ cần vượt qua bài khảo nghiệm</i>
+<i>sau bảy năm nữa,</i></font>
+
+204
+00:15:40,900 --> 00:15:43,860
+<font face="Segoe UI" size="24"><i>là tôi có thể gặp anh Grillet bất cứ lúc nào rồi.</i></font>
+
+205
+00:15:46,820 --> 00:15:50,780
+<font face="Segoe UI" size="24">Đống sách này đủ khiến mình bận rộn
+vài năm tới đây.</font>
+
+206
+00:15:50,780 --> 00:15:52,450
+<font face="Segoe UI" size="24">Bắt đầu thôi nào.</font>
+
+207
+00:15:55,080 --> 00:15:58,710
+<font face="Segoe UI" size="24"><i>"Anh Hùng Truyện Của Kẻ Phế Ma Pháp"…</i></font>
+
+208
+00:15:59,380 --> 00:16:02,880
+<font face="Segoe UI" size="24"><i>Là truyện cổ tích kể về anh hùng</i>
+<i>đánh bại Ma Vương.</i></font>
+
+209
+00:16:04,000 --> 00:16:08,840
+<font face="Segoe UI" size="24"><i>Nghe nói Ma tộc ở thế giới này</i>
+<i>đã bị tiêu diệt từ rất lâu rồi.</i></font>
+
+210
+00:16:08,840 --> 00:16:13,680
+<font face="Segoe UI" size="24"><i>Mà nghĩ lại, loài người thậm chí còn hoài nghi</i>
+<i>không biết tộc Elf chúng tôi có tồn tại hay không nữa là.</i></font>
+
+211
+00:16:20,940 --> 00:16:22,560
+<font face="Segoe UI" size="24">Cuốn này cổ thật đấy.</font>
+
+212
+00:16:25,570 --> 00:16:29,910
+<font face="Segoe UI" size="24">"Bàn Về Công Dụng Của Ma Pháp Dịch Chuyển…"</font>
+
+213
+00:16:29,910 --> 00:16:32,030
+<font face="Segoe UI" size="24">Mình đọc mà suýt nữa chẳng hiểu nổi.</font>
+
+214
+00:16:32,490 --> 00:16:35,370
+<font face="Segoe UI" size="24"><i>Kể từ khi học xong</i>
+<i>ma pháp của mọi nguyên tố,</i></font>
+
+215
+00:16:35,370 --> 00:16:38,660
+<font face="Segoe UI" size="24"><i>tôi đã chuyển sang nghiên cứu</i>
+<i>các loại ma pháp cổ đại.</i></font>
+
+216
+00:16:39,370 --> 00:16:45,500
+<font face="Segoe UI" size="24"><i>Ma pháp cổ đại bao gồm những ma pháp</i>
+<i>do Á nhân thời thượng cổ sử dụng,</i></font>
+
+217
+00:16:45,500 --> 00:16:49,680
+<font face="Segoe UI" size="24"><i>cũng như ma pháp mà Ma tộc từng dùng</i>
+<i>trên con đường thống trị thế giới.</i></font>
+
+218
+00:16:49,680 --> 00:16:52,260
+<font face="Segoe UI" size="24"><i>Với đủ mọi công dụng và người sử dụng khác nhau,</i></font>
+
+219
+00:16:52,260 --> 00:16:55,180
+<font face="Segoe UI" size="24"><i>chúng khác với tứ đại ma pháp nguyên tố</i>
+<i>thông thường ở chỗ</i></font>
+
+220
+00:16:55,180 --> 00:16:58,270
+<font face="Segoe UI" size="24"><i>điều kiện kích hoạt thường rất kỳ lạ.</i></font>
+
+221
+00:16:58,270 --> 00:17:01,690
+<font face="Segoe UI" size="24"><i>Tôi cứ tưởng sẽ mất nhiều năm</i>
+<i>mới giải mã được,</i></font>
+
+222
+00:17:01,690 --> 00:17:05,480
+<font face="Segoe UI" size="24"><i>nhưng càng đọc lại càng thấy cuốn hút.</i></font>
+
+223
+00:17:05,480 --> 00:17:08,190
+<font face="Segoe UI" size="24">Được rồi, không thử sao biết được.
+Làm thử một phen nào.</font>
+
+224
+00:17:08,490 --> 00:17:11,990
+<font face="Segoe UI" size="24">Thử dịch chuyển thẳng về nhà xem sao.</font>
+
+225
+00:17:11,990 --> 00:17:18,160
+<font face="Segoe UI" size="24">Trưởng tộc cũng dặn thỉnh thoảng
+nên ghé về thăm cha mẹ mà.</font>
+
+226
+00:17:18,160 --> 00:17:20,000
+<font face="Segoe UI" size="24">Xem nào…</font>
+
+227
+00:17:20,660 --> 00:17:23,500
+<font face="Segoe UI" size="24">Ma Pháp Dịch Chuyển: Byzander.</font>
+
+228
+00:17:33,340 --> 00:17:35,180
+<font face="Segoe UI" size="24">Cảm giác như là…</font>
+
+229
+00:17:35,180 --> 00:17:38,350
+<font face="Segoe UI" size="24">mình thi triển thành công ngay lần đầu rồi.</font>
+
+230
+00:17:43,150 --> 00:17:45,190
+<font face="Segoe UI" size="24"><i>Người nhẹ bẫng đi luôn.</i></font>
+
+231
+00:17:45,810 --> 00:17:48,440
+<font face="Segoe UI" size="24"><i>Không biết giờ này cha mẹ đang làm gì nhỉ.</i></font>
+
+232
+00:17:49,110 --> 00:17:52,530
+<font face="Segoe UI" size="24"><i>Có khi tầm này hai người đang phơi</i>
+<i>quả Kuuko khô cũng nên.</i></font>
+
+233
+00:17:52,530 --> 00:17:55,280
+<font face="Segoe UI" size="24"><i>Chắc họ sẽ giật mình lắm</i>
+<i>khi thấy tôi đột nhiên về nhà.</i></font>
+
+234
+00:17:55,280 --> 00:17:59,040
+<font face="Segoe UI" size="24"><i>Mà thôi, khéo cả hai đang mải ngủ trưa</i>
+<i>trên võng nên chẳng buồn để ý đâu.</i></font>
+
+235
+00:18:12,800 --> 00:18:13,970
+<font face="Segoe UI" size="24">Chuyện gì đây?</font>
+
+236
+00:18:14,800 --> 00:18:16,390
+<font face="Segoe UI" size="24">Có mùi máu…</font>
+
+237
+00:18:19,470 --> 00:18:21,850
+<font face="Segoe UI" size="24">Mày từ đâu chui ra thế hả?!</font>
+
+238
+00:18:21,850 --> 00:18:23,520
+<font face="Segoe UI" size="24">Là người của Hội truy đuổi tới sao?</font>
+
+239
+00:18:25,690 --> 00:18:30,280
+<font face="Segoe UI" size="24"><i>Dịch chuyển thì thành công rồi,</i>
+<i>nhưng hình như tôi ra ngoài kết giới mất rồi.</i></font>
+
+240
+00:18:33,070 --> 00:18:34,740
+<font face="Segoe UI" size="24"><i>Trẻ con loài người sao?!</i></font>
+
+241
+00:18:34,740 --> 00:18:38,450
+<font face="Segoe UI" size="24">Bọn bay, nhân lúc lũ quái nhắm vào nó
+thì chạy mau!</font>
+
+242
+00:18:38,450 --> 00:18:43,910
+<font face="Segoe UI" size="24">Nhưng đại ca ơi, cái thằng gầy nhom kia
+chắc chẳng làm mồi nhử được lâu đâu!</font>
+
+243
+00:18:43,910 --> 00:18:45,920
+<font face="Segoe UI" size="24">Câm mồm và đi mau!</font>
+
+244
+00:18:45,920 --> 00:18:50,550
+<font face="Segoe UI" size="24">Chuyện các ngươi định dùng ta làm mồi nhử,
+ta có thể tạm bỏ qua.</font>
+
+245
+00:18:50,550 --> 00:18:56,930
+<font face="Segoe UI" size="24">Nhưng cái kiểu bỏ mặc đám trẻ này
+rồi tháo chạy thì ta không ưa chút nào đâu.</font>
+
+246
+00:18:57,800 --> 00:18:59,680
+<font face="Segoe UI" size="24">Ám Ma Pháp: Kokku!</font>
+
+247
+00:19:00,760 --> 00:19:01,970
+<font face="Segoe UI" size="24">Cái quái gì thế này?!</font>
+
+248
+00:19:01,970 --> 00:19:05,560
+<font face="Segoe UI" size="24">Nhớp nháp quá! Không nhúc nhích nổi!</font>
+
+249
+00:19:12,440 --> 00:19:15,650
+<font face="Segoe UI" size="24"><i>Xem ra chẳng còn ai</i>
+<i>sống sót rồi…</i></font>
+
+250
+00:19:19,490 --> 00:19:20,700
+<font face="Segoe UI" size="24"><i>Cô bé còn sống!</i></font>
+
+251
+00:19:27,080 --> 00:19:29,040
+<font face="Segoe UI" size="24"><i>Vẫn còn một đứa trẻ sống sót!</i></font>
+
+252
+00:19:29,590 --> 00:19:33,050
+<font face="Segoe UI" size="24"><i>Chỉ cần còn sống… tôi nhất định cứu được!</i></font>
+
+253
+00:19:33,050 --> 00:19:34,670
+<font face="Segoe UI" size="24">Cố lên, anh cứu em ngay đây.</font>
+
+254
+00:19:34,670 --> 00:19:37,220
+<font face="Segoe UI" size="24">Ma Pháp Cường Hóa: Enchant.</font>
+
+255
+00:19:37,220 --> 00:19:39,010
+<font face="Segoe UI" size="24">Mãnh Thú Quyền!</font>
+
+256
+00:19:39,760 --> 00:19:41,010
+<font face="Segoe UI" size="24"><i>Tôi…</i></font>
+
+257
+00:19:41,010 --> 00:19:45,770
+<font face="Segoe UI" size="24">Ma pháp cường hóa nhục thể tương truyền
+là bí thuật của Thú Nhân tộc…</font>
+
+258
+00:19:45,770 --> 00:19:47,190
+<font face="Segoe UI" size="24"><i>lần này nhất định không để uổng phí nữa.</i></font>
+
+259
+00:19:47,190 --> 00:19:51,520
+<font face="Segoe UI" size="24">Không ngờ muốn dùng được ma pháp này
+lại phải rèn luyện tăng cơ bắp cơ đấy!</font>
+
+260
+00:19:51,520 --> 00:19:54,150
+<font face="Segoe UI" size="24"><i>Tôi sẽ sống một đời thật trọn vẹn…</i></font>
+
+261
+00:19:54,150 --> 00:19:57,740
+<font face="Segoe UI" size="24">Đ-Đại ca, thằng đó là Elf sao?!</font>
+
+262
+00:19:57,740 --> 00:19:59,030
+<font face="Segoe UI" size="24">Đôi tai của hắn kìa!</font>
+
+263
+00:19:59,030 --> 00:20:01,740
+<font face="Segoe UI" size="24"><i>và khắc ghi dấu ấn tồn tại của mình…</i></font>
+
+264
+00:20:01,740 --> 00:20:06,000
+<font face="Segoe UI" size="24">Tưởng tộc Elf chỉ biết dùng
+ma pháp trị liệu thôi chứ?!</font>
+
+265
+00:20:07,750 --> 00:20:10,460
+<font face="Segoe UI" size="24"><i>…lên thế giới này!</i></font>
+
+266
+00:20:19,010 --> 00:20:20,590
+<font face="Segoe UI" size="24">Đừng lo.</font>
+
+267
+00:20:20,590 --> 00:20:22,970
+<font face="Segoe UI" size="24">Em sẽ khỏe lại ngay thôi.</font>
+
+268
+00:20:22,970 --> 00:20:27,810
+<font face="Segoe UI" size="24">Siêu Ma Pháp Dung Hợp Hỏa - Trị Liệu: Healia.</font>
+
+269
+00:21:00,550 --> 00:21:01,840
+<font face="Segoe UI" size="24">Ra là thế…</font>
+
+270
+00:21:02,430 --> 00:21:05,890
+<font face="Segoe UI" size="24">Xem ra chúng đã yểm ma pháp phong ấn
+lên chiếc vòng cổ này.</font>
+
+271
+00:21:06,930 --> 00:21:08,350
+<font face="Segoe UI" size="24">À, hiểu rồi…</font>
+
+272
+00:21:08,350 --> 00:21:12,060
+<font face="Segoe UI" size="24">Nghĩa là ngoài chủ nhân của em ra,
+hễ ai cố tháo nó thì vòng cổ sẽ phát nổ sao.</font>
+
+273
+00:21:12,480 --> 00:21:15,150
+<font face="Segoe UI" size="24">Anh nắm rõ tình hình rồi. Đừng lo.</font>
+
+274
+00:21:15,650 --> 00:21:17,990
+<font face="Segoe UI" size="24">Hãy tin anh và ngồi yên nhé.</font>
+
+275
+00:21:23,910 --> 00:21:29,250
+<font face="Segoe UI" size="24">Chỉ cần truyền ma pháp mạnh hơn áp đảo vào
+là có thể vô hiệu hóa phong ấn.</font>
+
+276
+00:21:29,250 --> 00:21:31,830
+<font face="Segoe UI" size="24">Ma Pháp Hủy Diệt: Faden Hades.</font>
+
+277
+00:21:32,790 --> 00:21:35,500
+<font face="Segoe UI" size="24">Rồi ném nó ra thật xa trước khi phát nổ!</font>
+
+278
+00:21:44,180 --> 00:21:49,020
+<font face="Segoe UI" size="24">Anh đã cứu em.</font>
+
+279
+00:21:50,100 --> 00:21:51,390
+<font face="Segoe UI" size="24">Anh là ai vậy?</font>
+
+280
+00:21:54,520 --> 00:21:59,940
+<font face="Segoe UI" size="24">Anh… là người tộc Elf phải không ạ?</font>
+
+281
+00:22:00,860 --> 00:22:02,490
+<font face="Segoe UI" size="24">Ừ.</font>
+
+282
+00:22:02,490 --> 00:22:06,700
+<font face="Segoe UI" size="24">Anh là Liese, người của bộ tộc Elf Klein.</font>
+
