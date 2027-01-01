@@ -1,0 +1,320 @@
+﻿[Script Info]
+Title: Vietnamese Fansub (VietSub by Amtia(NOFACE))
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: screen,Segoe UI,80,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,96,96,32,1
+Style: Default,Segoe UI,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3.5,1.5,2,96,96,122,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:02:08.54,0:02:11.78,screen,,0,0,0,,{\fad(750,660)\an5\pos(960,301.614)\b1\c&HF7F7F7&}Đệ Nhất Danh Sách {\c&H28089B&}2
+Dialogue: 1,0:02:11.82,0:02:14.70,screen,,0,0,0,,{\an5\pos(960,405)\fad(500,540)\fs52\c&HF2F3F3&}Chuyển thể từ tiểu thuyết \"Đệ Nhất Danh Sách\"\Ncủa tác giả Hội Thuyết Thoại Đích Trửu Tử trên {\c&H411DDE&}Khởi Điểm Độc Thư
+Dialogue: 1,0:02:14.86,0:02:17.78,screen,,0,0,0,,{\fad(500,500)\an5\fs52\pos(960,155)\b1}Thông Báo Bản Quyền
+Dialogue: 1,0:02:14.86,0:02:17.78,screen,,0,0,0,,{\fad(500,500)\an8\fs36\pos(960,728.13)\b1}Công ty TNHH Công nghệ Kỹ thuật số Khoan Ngu Thượng Hải độc quyền phát hành trực tuyến tác phẩm này trên toàn cầu.\NTác phẩm được chuyển thể từ tiểu thuyết \"Đệ Nhất Danh Sách\" của tác giả Hội Thuyết Thoại Đích Trửu Tử trên Khởi Điểm Độc Thư.\NCông ty TNHH Công nghệ Kỹ thuật số Khoan Ngu Thượng Hải và Công ty TNHH Truyền thông Văn hóa Duyệt Văn (Quảng Đông)\Ncùng nắm giữ toàn bộ bản quyền mọi yếu tố của tác phẩm, bao gồm nhưng không giới hạn ở văn bản, mỹ thuật, kiến trúc và đồ họa.\NNghiêm cấm mọi cá nhân, tổ chức sao chép, chỉnh sửa, ghi hình hay phát tán khi chưa có văn bản cho phép.\NMọi hành vi xâm phạm sẽ bị truy cứu trách nhiệm pháp lý và yêu cầu bồi thường thiệt hại.
+Dialogue: 1,0:02:29.22,0:02:34.62,screen,,0,0,0,,{\fad(660,0)\an5\c&H060205&\b1\pos(970,310)}Tập 04
+Dialogue: 1,0:02:30.54,0:02:34.62,screen,,0,0,0,,{\fad(330,0)\an5\c&H060205&\b1\pos(970,380)\fs60}Bên Trong Bích Lũy
+Dialogue: 1,0:02:34.66,0:02:36.62,screen,,0,0,0,,{\fad(300,300)\an2\fs54\pos(960,450)\c&HF8F8F8&\b0}Tình tiết được xây dựng phục vụ cốt truyện,\Nvui lòng không bắt chước hành vi nguy hiểm.\NHãy xem phim tỉnh táo và tuân thủ pháp luật.
+Dialogue: 1,0:02:19.04,0:02:23.92,Default,,0,0,0,,Các bạn khán giả thân mến, đừng quên nhấn thích, tặng xu và theo dõi bộ phim nhé!
+Dialogue: 1,0:02:24.92,0:02:28.06,Default,,0,0,0,,Hãy cùng ta sang Tây Thiên thỉnh chân kinh nào!
+Dialogue: 1,0:02:46.14,0:02:50.06,Default,,0,0,0,,Anh ơi, phía trước thấy thị trấn rồi kìa!
+Dialogue: 1,0:02:53.46,0:02:55.30,Default,,0,0,0,,Mở cống xả rồi! Chạy mau!
+Dialogue: 1,0:02:55.30,0:02:56.70,Default,,0,0,0,,Nhanh lên! Nhanh lên!
+Dialogue: 1,0:02:56.70,0:02:57.94,Default,,0,0,0,,Của tao đấy!
+Dialogue: 1,0:02:57.94,0:02:59.94,Default,,0,0,0,,Đừng có tranh với tao!
+Dialogue: 1,0:03:05.94,0:03:07.52,Default,,0,0,0,,Bên ngoài Bích Lũy là như thế này sao...
+Dialogue: 1,0:03:07.52,0:03:11.14,Default,,0,0,0,,Sống ở đây kiểu gì được chứ?
+Dialogue: 1,0:03:11.93,0:03:13.89,Default,,0,0,0,,Anh ơi, ở đây cũng giống thị trấn mình quá ha.
+Dialogue: 1,0:03:15.29,0:03:18.94,Default,,0,0,0,,Trước đây các cậu cũng sống ở nơi như thế này à?
+Dialogue: 1,0:03:18.94,0:03:20.24,Default,,0,0,0,,Chúng em cũng ổn thôi,
+Dialogue: 1,0:03:20.24,0:03:21.94,Default,,0,0,0,,không đến nỗi quá khổ đâu ạ.
+Dialogue: 1,0:03:21.94,0:03:24.32,Default,,0,0,0,,Trước đây anh Tiểu Túc là giáo viên dạy thay ở học đường,
+Dialogue: 1,0:03:24.32,0:03:26.28,Default,,0,0,0,,lần này nếu không phải Bích Lũy gặp chuyện,
+Dialogue: 1,0:03:26.28,0:03:29.04,Default,,0,0,0,,có khi quay về anh ấy đã thành thầy giáo chính thức rồi.
+Dialogue: 1,0:03:29.04,0:03:31.20,Default,,0,0,0,,Em chẳng muốn ở lại đây đâu.
+Dialogue: 1,0:03:31.56,0:03:33.21,Default,,0,0,0,,Này, Vô Địch à,
+Dialogue: 1,0:03:33.21,0:03:35.13,Default,,0,0,0,,sắp vào Bích Lũy rồi đấy.
+Dialogue: 1,0:03:35.13,0:03:36.93,Default,,0,0,0,,Nhìn sư phụ cậu nghèo rớt mồng tơi thế kia,
+Dialogue: 1,0:03:36.93,0:03:39.37,Default,,0,0,0,,hay là đợi vào trong rồi theo tôi làm ăn đi?
+Dialogue: 1,0:03:39.37,0:03:40.57,Default,,0,0,0,,Tôi ở trong Bích Lũy...
+Dialogue: 1,0:03:40.57,0:03:42.65,Default,,0,0,0,,Ta không nói chuyện với Bôn Ba Nhi Bá.
+Dialogue: 1,0:03:43.68,0:03:46.08,Default,,0,0,0,,Sao nào, ngươi cũng muốn đi Tây Thiên thỉnh kinh à?
+Dialogue: 1,0:03:47.16,0:03:48.54,Default,,0,0,0,,À, nếu ngươi thật lòng muốn đi,
+Dialogue: 1,0:03:48.54,0:03:51.00,Default,,0,0,0,,bọn ta vẫn còn thiếu một con Bạch Long Mã đấy.
+Dialogue: 1,0:03:51.92,0:03:55.24,Default,,0,0,0,,Hừ, nhìn bộ dạng ngươi cũng chẳng giống Bạch Long Mã chút nào.
+Dialogue: 1,0:03:56.64,0:03:59.70,Default,,0,0,0,,À, bọn ta còn thiếu một chiếc đòn gánh với hai cái thúng.
+Dialogue: 1,0:03:59.70,0:04:01.10,Default,,0,0,0,,Hay là ngươi làm cái thúng tre đi!
+Dialogue: 1,0:04:01.10,0:04:02.38,Default,,0,0,0,,Tôi...
+Dialogue: 1,0:04:15.24,0:04:16.84,Default,,0,0,0,,Mau mở cửa!
+Dialogue: 1,0:04:17.96,0:04:19.60,Default,,0,0,0,,Không có giấy phép, cấm vào!
+Dialogue: 1,0:04:19.60,0:04:21.38,Default,,0,0,0,,Chúng tôi là đại diện của Khánh Thị.
+Dialogue: 1,0:04:21.38,0:04:22.50,Default,,0,0,0,,Làm lỡ việc lớn,
+Dialogue: 1,0:04:22.50,0:04:24.33,Default,,0,0,0,,các người gánh nổi trách nhiệm không?
+Dialogue: 1,0:04:24.33,0:04:25.73,Default,,0,0,0,,Mọi người đừng xuống xe,
+Dialogue: 1,0:04:25.73,0:04:27.80,Default,,0,0,0,,lát nữa lái thẳng xe vào trong Bích Lũy luôn.
+Dialogue: 1,0:04:27.80,0:04:28.92,Default,,0,0,0,,Mở cửa!
+Dialogue: 1,0:04:28.92,0:04:30.24,Default,,0,0,0,,Nghe thấy chưa?!
+Dialogue: 1,0:04:30.24,0:04:31.62,Default,,0,0,0,,Đừng lắm lời với hắn nữa.
+Dialogue: 1,0:04:31.62,0:04:32.62,Default,,0,0,0,,Lục Viễn đâu?
+Dialogue: 1,0:04:32.62,0:04:34.08,Default,,0,0,0,,Gọi Lục Viễn ra đây gặp tôi!
+Dialogue: 1,0:04:34.08,0:04:35.14,Default,,0,0,0,,Hừ!
+Dialogue: 1,0:04:39.42,0:04:42.58,Default,,0,0,0,,Khà khà, gan cũng lớn phết đấy.
+Dialogue: 1,0:04:46.06,0:04:47.76,Default,,0,0,0,,Ông chủ La đại giá quang lâm,
+Dialogue: 1,0:04:47.76,0:04:49.74,Default,,0,0,0,,thật thất lễ vì không ra đón từ xa!
+Dialogue: 1,0:04:50.22,0:04:51.26,Default,,0,0,0,,Mau hạ súng xuống!
+Dialogue: 1,0:04:52.30,0:04:54.36,Default,,0,0,0,,Bên tôi vừa nhận được tin của Ông chủ Khánh
+Dialogue: 1,0:04:54.36,0:04:56.82,Default,,0,0,0,,là lập tức phái người ngày đêm đi đón ngài,
+Dialogue: 1,0:04:56.82,0:04:59.38,Default,,0,0,0,,nhưng nhóm người phái đi cũng mất liên lạc luôn.
+Dialogue: 1,0:04:59.78,0:05:01.60,Default,,0,0,0,,Nên tôi thực sự không hay biết,
+Dialogue: 1,0:05:01.60,0:05:05.43,Default,,0,0,0,,nếu không thì tôi đã đứng sẵn ở đây nghênh đón ngài rồi.
+Dialogue: 1,0:05:06.11,0:05:09.33,Default,,0,0,0,,Đi theo tôi. — Khoan đã!
+Dialogue: 1,0:05:10.85,0:05:13.49,Default,,0,0,0,,Trên xe có những ai cũng phải xuống hết,
+Dialogue: 1,0:05:13.49,0:05:15.82,Default,,0,0,0,,chấp hành kiểm tra cái đã chứ.
+Dialogue: 1,0:05:30.12,0:05:32.26,Default,,0,0,0,,Đúng là đồ cho mặt không biết giữ.
+Dialogue: 1,0:05:32.26,0:05:35.24,Default,,0,0,0,,Xe của Khánh Thị nhà tôi mà ngươi cũng dám khám à?
+Dialogue: 1,0:05:35.86,0:05:36.70,Default,,0,0,0,,Ông chủ La,
+Dialogue: 1,0:05:36.70,0:05:37.34,Default,,0,0,0,,Ông chủ Khánh
+Dialogue: 1,0:05:37.34,0:05:39.28,Default,,0,0,0,,bảo chúng tôi đợi ngài ở đây. — Được,
+Dialogue: 1,0:05:39.28,0:05:41.02,Default,,0,0,0,,các cậu dẫn đường đi.
+Dialogue: 1,0:05:41.42,0:05:43.90,Default,,0,0,0,,Cậu có việc gì cứ đi làm đi.
+Dialogue: 1,0:05:43.90,0:05:46.14,Default,,0,0,0,,Tối nay tôi sẽ cho người mang thông tin cá nhân qua,
+Dialogue: 1,0:05:46.14,0:05:49.54,Default,,0,0,0,,cậu làm cho tôi hơn hai mươi thẻ căn cước cư dân rồi gửi tới nhé.
+Dialogue: 1,0:06:00.14,0:06:02.68,Default,,0,0,0,,Anh ơi, ở đây sạch sẽ quá đi mất!
+Dialogue: 1,0:06:02.68,0:06:04.90,Default,,0,0,0,,Nhà cao tầng chọc trời luôn kìa!
+Dialogue: 1,0:06:07.72,0:06:09.84,Default,,0,0,0,,Đằng kia còn có cả bãi cỏ rộng ghê.
+Dialogue: 1,0:06:10.40,0:06:12.74,Default,,0,0,0,,Đó là công viên đấy. Vào ngày nghỉ,
+Dialogue: 1,0:06:12.74,0:06:14.06,Default,,0,0,0,,mọi người có thể ra đó đi dạo,
+Dialogue: 1,0:06:14.06,0:06:15.84,Default,,0,0,0,,bọn trẻ con cũng ra đó vui chơi.
+Dialogue: 1,0:06:15.84,0:06:17.73,Default,,0,0,0,,Ngày nghỉ là gì thế ạ?
+Dialogue: 1,0:06:18.05,0:06:18.55,Default,,0,0,0,,Ờ...
+Dialogue: 1,0:06:18.55,0:06:22.37,Default,,0,0,0,,Ôi, thơm quá! — Bánh bao ra lò rồi đây!
+Dialogue: 1,0:06:22.37,0:06:23.59,Default,,0,0,0,,Phần này của cháu ạ?
+Dialogue: 1,0:06:23.59,0:06:26.46,Default,,0,0,0,,Ừ đúng rồi, gói mang về cho cháu đây nhé!
+Dialogue: 1,0:06:30.78,0:06:35.50,Default,,0,0,0,,Bún ốc tô lớn xong rồi đây!
+Dialogue: 1,0:06:43.16,0:06:44.96,Default,,0,0,0,,Sao chiếc xe này lại không có mui thế?
+Dialogue: 1,0:06:44.96,0:06:47.02,Default,,0,0,0,,Loại này gọi là xe mui trần đấy,
+Dialogue: 1,0:06:47.02,0:06:49.36,Default,,0,0,0,,chỉ có người giàu trong Bích Lũy mới có tiền chạy thôi.
+Dialogue: 1,0:06:49.36,0:06:51.72,Default,,0,0,0,,Chà, làm người giàu thích thật,
+Dialogue: 1,0:06:51.72,0:06:54.35,Default,,0,0,0,,đến cả tóc tai cũng chơi kiểu "mui trần" luôn.
+Dialogue: 1,0:07:00.46,0:07:05.00,Default,,0,0,0,,Anh ơi, hay mình vẫn ra ngoài thị trấn sống đi?
+Dialogue: 1,0:07:05.00,0:07:06.04,Default,,0,0,0,,Đừng nói linh tinh.
+Dialogue: 1,0:07:06.04,0:07:07.70,Default,,0,0,0,,Anh em mình cứ ở thử trước đã,
+Dialogue: 1,0:07:08.21,0:07:09.65,Default,,0,0,0,,nếu thực sự không quen nổi,
+Dialogue: 1,0:07:09.65,0:07:12.05,Default,,0,0,0,,anh sẽ tìm cách đưa em ra ngoài.
+Dialogue: 1,0:07:15.88,0:07:19.00,Default,,0,0,0,,Đây chính là cửa tiệm Ông chủ La tặng cho các người.
+Dialogue: 1,0:07:19.00,0:07:21.56,Default,,0,0,0,,Cũng giống mặt hàng trước đây các người kinh doanh,
+Dialogue: 1,0:07:21.56,0:07:23.45,Default,,0,0,0,,ông tiếp quản cũng dễ dàng hơn.
+Dialogue: 1,0:07:23.45,0:07:24.99,Default,,0,0,0,,Cảm ơn Ông chủ La đã chu đáo.
+Dialogue: 1,0:07:24.99,0:07:26.63,Default,,0,0,0,,Phía sau này còn có một khoảng sân,
+Dialogue: 1,0:07:26.63,0:07:28.43,Default,,0,0,0,,mấy gian phòng đủ cho mọi người ở đấy.
+Dialogue: 1,0:07:28.43,0:07:29.59,Default,,0,0,0,,Từ nay về sau,
+Dialogue: 1,0:07:29.59,0:07:32.61,Default,,0,0,0,,La Lam tôi không còn nợ nần gì các cậu nữa đâu nhé.
+Dialogue: 1,0:07:33.38,0:07:36.20,Default,,0,0,0,,Thẻ căn cước cư dân làm xong tôi sẽ gửi qua sớm nhất.
+Dialogue: 1,0:07:36.20,0:07:36.86,Default,,0,0,0,,Cô Khương Vô
+Dialogue: 1,0:07:36.86,0:07:38.00,Default,,0,0,0,,và các học sinh thì sắp xếp sao?
+Dialogue: 1,0:07:38.00,0:07:39.12,Default,,0,0,0,,Cậu cứ yên tâm,
+Dialogue: 1,0:07:39.12,0:07:41.63,Default,,0,0,0,,tôi sẽ lo cho họ vào trường học bên này.
+Dialogue: 1,0:07:41.91,0:07:44.01,Default,,0,0,0,,Cô Khương Vô có thể tiếp tục đi dạy,
+Dialogue: 1,0:07:44.01,0:07:46.03,Default,,0,0,0,,còn các em học sinh tiếp tục đi học,
+Dialogue: 1,0:07:46.03,0:07:50.96,Default,,0,0,0,,ở ký túc xá trường còn được lĩnh trợ cấp nữa. — Trợ cấp? — Ừ.
+Dialogue: 1,0:07:50.96,0:07:55.02,Default,,0,0,0,,Thế tiền trợ cấp trường phát cho học sinh là bao nhiêu vậy?
+Dialogue: 1,0:07:55.02,0:07:57.15,Default,,0,0,0,,Một tháng chín trăm tệ.
+Dialogue: 1,0:07:57.15,0:07:58.63,Default,,0,0,0,,Mỗi Bích Lũy có hơi khác nhau một chút,
+Dialogue: 1,0:07:58.63,0:07:59.95,Default,,0,0,0,,nhưng chắc chắn đủ trang trải sinh hoạt.
+Dialogue: 1,0:07:59.95,0:08:02.61,Default,,0,0,0,,Vậy tôi với Nhan Lục Nguyên cũng muốn đi học!
+Dialogue: 1,0:08:02.61,0:08:03.93,Default,,0,0,0,,Đừng hiểu lầm nhé,
+Dialogue: 1,0:08:03.93,0:08:05.59,Default,,0,0,0,,tiền nong chẳng quan trọng đâu,
+Dialogue: 1,0:08:05.59,0:08:08.15,Default,,0,0,0,,chủ yếu là chúng tôi khao khát tri thức.
+Dialogue: 1,0:08:08.15,0:08:09.45,Default,,0,0,0,,À khoan, không chỉ
+Dialogue: 1,0:08:09.45,0:08:11.93,Default,,0,0,0,,hai anh em tôi đâu, còn cả mấy người bọn họ nữa.
+Dialogue: 1,0:08:11.93,0:08:15.30,Default,,0,0,0,,Một, hai, ba... tổng cộng sáu người đều muốn đi học.
+Dialogue: 1,0:08:15.30,0:08:17.08,Default,,0,0,0,,Tri thức là sức mạnh,
+Dialogue: 1,0:08:17.08,0:08:18.30,Default,,0,0,0,,ông nói có đúng không?
+Dialogue: 1,0:08:18.30,0:08:22.89,Default,,0,0,0,,Ờ... nhưng tuổi tác mấy người họ đâu có phù hợp.
+Dialogue: 1,0:08:22.89,0:08:24.72,Default,,0,0,0,,Ba đứa các cậu thì được đấy.
+Dialogue: 1,0:08:24.72,0:08:26.34,Default,,0,0,0,,Cháu không muốn đi học đâu!
+Dialogue: 1,0:08:26.34,0:08:27.94,Default,,0,0,0,,Ở đây không tới lượt em lên tiếng!
+Dialogue: 1,0:08:27.94,0:08:30.94,Default,,0,0,0,,Này, chuyện này không nằm trong thỏa thuận ban đầu đâu nhé.
+Dialogue: 1,0:08:30.94,0:08:33.80,Default,,0,0,0,,Khánh Thị với các cậu đã sòng phẳng rồi.
+Dialogue: 1,0:08:36.26,0:08:38.72,Default,,0,0,0,,Ừm, muốn làm suất nhập học,
+Dialogue: 1,0:08:38.72,0:08:40.62,Default,,0,0,0,,thì phải mang đồ ra đổi.
+Dialogue: 1,0:08:42.25,0:08:46.14,Default,,0,0,0,,Biết thừa Ông chủ La muốn thứ này mà. Cầm lấy đi.
+Dialogue: 1,0:08:46.14,0:08:47.28,Default,,0,0,0,,Được rồi.
+Dialogue: 1,0:08:47.28,0:08:50.06,Default,,0,0,0,,Ngày mai tôi làm xong thẻ căn cước và thủ tục nhập học
+Dialogue: 1,0:08:50.06,0:08:50.74,Default,,0,0,0,,sẽ cho người mang qua.
+Dialogue: 1,0:08:50.74,0:08:52.58,Default,,0,0,0,,Ngày kia các cậu có thể đến trường rồi.
+Dialogue: 1,0:08:52.58,0:08:54.39,Default,,0,0,0,,Ừ, làm phiền ông rồi nhé.
+Dialogue: 1,0:08:56.81,0:08:59.57,Default,,0,0,0,,Tôi đâu có biết y thuật gì đâu.
+Dialogue: 1,0:08:59.57,0:09:00.57,Default,,0,0,0,,Lão Vương à,
+Dialogue: 1,0:09:01.65,0:09:03.21,Default,,0,0,0,,hay ông cứ mở lại tiệm tạp hóa đi?
+Dialogue: 1,0:09:03.21,0:09:04.31,Default,,0,0,0,,Tiểu Túc à,
+Dialogue: 1,0:09:04.31,0:09:07.09,Default,,0,0,0,,cửa tiệm này là cậu lấy mạng ra đổi về,
+Dialogue: 1,0:09:07.09,0:09:08.59,Default,,0,0,0,,đây là tiệm của cậu.
+Dialogue: 1,0:09:08.59,0:09:09.97,Default,,0,0,0,,Dù cậu muốn bán cái gì,
+Dialogue: 1,0:09:09.97,0:09:11.21,Default,,0,0,0,,tôi cũng nghe theo cậu hết.
+Dialogue: 1,0:09:11.21,0:09:13.33,Default,,0,0,0,,Tôi chỉ làm quản lý trông tiệm cho cậu thôi,
+Dialogue: 1,0:09:13.33,0:09:17.48,Default,,0,0,0,,cậu trả lương cho tôi cao chút là được. — Được,
+Dialogue: 1,0:09:17.48,0:09:18.48,Default,,0,0,0,,vậy cứ theo ý ông đi.
+Dialogue: 1,0:09:19.48,0:09:20.54,Default,,0,0,0,,Thế này nhé,
+Dialogue: 1,0:09:20.54,0:09:23.48,Default,,0,0,0,,ông cứ bày mấy hộp kháng sinh ông mang theo ra bán trước,
+Dialogue: 1,0:09:23.48,0:09:25.28,Default,,0,0,0,,sau này tiệm này chia cho ông ba phần cổ phần,
+Dialogue: 1,0:09:25.28,0:09:27.72,Default,,0,0,0,,tiền bán chỗ thuốc của ông thì ông cứ giữ hết.
+Dialogue: 1,0:09:27.72,0:09:31.42,Default,,0,0,0,,Nhưng chúng ta vẫn cần một mặt hàng chủ lực cung cấp lâu dài.
+Dialogue: 1,0:09:31.42,0:09:32.32,Default,,0,0,0,,Cậu nhìn xem,
+Dialogue: 1,0:09:32.32,0:09:34.02,Default,,0,0,0,,ở đây có nhiều dược liệu thế này,
+Dialogue: 1,0:09:34.02,0:09:36.80,Default,,0,0,0,,cậu có điều chế được loại hắc dược của cậu không?
+Dialogue: 1,0:09:37.20,0:09:39.48,Default,,0,0,0,,Được thì cũng được,
+Dialogue: 1,0:09:39.48,0:09:41.08,Default,,0,0,0,,nhưng không thể bán số lượng lớn,
+Dialogue: 1,0:09:41.08,0:09:42.36,Default,,0,0,0,,một tuần tối đa chỉ bán một lần thôi.
+Dialogue: 1,0:09:42.36,0:09:43.78,Default,,0,0,0,,Thế là quá ổn rồi!
+Dialogue: 1,0:09:43.78,0:09:47.00,Default,,0,0,0,,Có thứ này rồi thì lo gì không có khách tìm tới.
+Dialogue: 1,0:09:47.00,0:09:48.28,Default,,0,0,0,,Trần Vô Địch đâu rồi?
+Dialogue: 1,0:09:48.28,0:09:49.82,Default,,0,0,0,,Mọi người có thấy Trần Vô Địch đâu không?
+Dialogue: 1,0:09:49.82,0:09:52.44,Default,,0,0,0,,Phải đấy, Đại sư huynh... ủa nhầm,
+Dialogue: 1,0:09:52.44,0:09:53.86,Default,,0,0,0,,Trần Vô Địch chạy đi đâu mất rồi?
+Dialogue: 1,0:09:53.86,0:09:54.96,Default,,0,0,0,,Hả?
+Dialogue: 1,0:10:09.48,0:10:11.16,Default,,0,0,0,,Này, cậu bị mù à?!
+Dialogue: 1,0:10:11.16,0:10:11.76,Default,,0,0,0,,Làm cái trò gì thế?!
+Dialogue: 1,0:10:26.28,0:10:28.98,Default,,0,0,0,,Hú!
+Dialogue: 1,0:10:32.10,0:10:39.22,Default,,0,0,0,,Ta, Vương Quyền Cương, há chẳng từng mơ ước trở thành một vũ công vĩ đại sao!
+Dialogue: 1,0:10:40.48,0:10:46.23,Default,,0,0,0,,Hỡi các con, bắt đầu thao luyện thôi nào!
+Dialogue: 1,0:10:46.23,0:10:50.33,Default,,0,0,0,,Chiếc loa siêu trầm chống ồn cao cấp của ta!
+Dialogue: 1,0:10:52.18,0:10:54.06,Default,,0,0,0,,Vô Địch, cuối cùng anh cũng về rồi!
+Dialogue: 1,0:10:55.66,0:10:57.66,Default,,0,0,0,,Vô Địch, có chuyện gì thế này?
+Dialogue: 1,0:10:57.66,0:10:59.81,Default,,0,0,0,,Cậu đã đi đâu vậy?
+Dialogue: 1,0:11:00.61,0:11:01.65,Default,,0,0,0,,Ai đánh cậu thế?
+Dialogue: 1,0:11:03.17,0:11:05.47,Default,,0,0,0,,Trong Bích Lũy này có cao thủ cỡ nào
+Dialogue: 1,0:11:05.47,0:11:07.74,Default,,0,0,0,,mà đánh cậu ra nông nỗi này chứ?
+Dialogue: 1,0:11:08.14,0:11:09.86,Default,,0,0,0,,Rốt cuộc là ai?!
+Dialogue: 1,0:11:09.86,0:11:12.56,Default,,0,0,0,,Đây chính là trạm xe điện trong Bích Lũy.
+Dialogue: 1,0:11:12.56,0:11:13.72,Default,,0,0,0,,Lát nữa xe tới,
+Dialogue: 1,0:11:13.72,0:11:15.28,Default,,0,0,0,,mỗi người lên xe hết hai hào,
+Dialogue: 1,0:11:15.28,0:11:17.30,Default,,0,0,0,,muốn đi đâu thì cứ tới trạm đó rồi xuống.
+Dialogue: 1,0:11:17.30,0:11:18.94,Default,,0,0,0,,Vừa rẻ lại vừa tiện,
+Dialogue: 1,0:11:18.94,0:11:20.78,Default,,0,0,0,,sau này chúng ta đi lại trong Bích Lũy
+Dialogue: 1,0:11:20.78,0:11:22.70,Default,,0,0,0,,đều có thể đi bằng loại xe này.
+Dialogue: 1,0:11:28.04,0:11:31.30,Default,,0,0,0,,Ở đây có Công ty Hỏa Chủng kìa!
+Dialogue: 1,0:11:34.24,0:11:35.46,Default,,0,0,0,,Hay cậu tới thử xem sao?
+Dialogue: 1,0:11:35.46,0:11:36.32,Default,,0,0,0,,Chú Phú Quý!
+Dialogue: 1,0:11:36.32,0:11:37.98,Default,,0,0,0,,Công ty này nhìn là thấy có vấn đề rồi,
+Dialogue: 1,0:11:37.98,0:11:39.62,Default,,0,0,0,,anh em không được tới đâu!
+Dialogue: 1,0:11:40.84,0:11:44.82,Default,,0,0,0,,Anh ơi, người sống trong Bích Lũy vừa tiện nghi vừa an toàn thế này,
+Dialogue: 1,0:11:44.82,0:11:46.72,Default,,0,0,0,,có phải ai cũng không còn phiền muộn gì nữa,
+Dialogue: 1,0:11:46.72,0:11:49.87,Default,,0,0,0,,ngày nào cũng vui vẻ hạnh phúc đúng không? — Hừm.
+Dialogue: 1,0:11:50.54,0:11:52.18,Default,,0,0,0,,Người nghèo có nỗi khổ của người nghèo,
+Dialogue: 1,0:11:52.18,0:11:54.24,Default,,0,0,0,,người giàu cũng có nỗi phiền muộn của người giàu.
+Dialogue: 1,0:11:54.24,0:11:57.82,Default,,0,0,0,,Vậy trên đời này chẳng lẽ không có ai không hề có phiền muộn sao?
+Dialogue: 1,0:11:58.94,0:12:00.36,Default,,0,0,0,,Chỉ cần còn là người sống,
+Dialogue: 1,0:12:00.36,0:12:03.86,Default,,0,0,0,,kể cả tên ngốc như Trần Vô Địch cũng có phiền muộn đấy thôi.
+Dialogue: 1,0:12:04.30,0:12:06.32,Default,,0,0,0,,Thật hay đùa đấy?
+Dialogue: 1,0:12:06.32,0:12:09.08,Default,,0,0,0,,Cậu bảo Bích Lũy 113 bị động đất làm sập rồi á?
+Dialogue: 1,0:12:09.08,0:12:10.48,Default,,0,0,0,,Chứ còn gì nữa!
+Dialogue: 1,0:12:10.48,0:12:13.09,Default,,0,0,0,,Thế thì trận động đất đó phải khủng khiếp cỡ nào chứ?
+Dialogue: 1,0:12:13.09,0:12:14.45,Default,,0,0,0,,Thảm quá đi mất,
+Dialogue: 1,0:12:14.45,0:12:15.74,Default,,0,0,0,,thế người bên trong sao rồi?
+Dialogue: 1,0:12:15.74,0:12:17.48,Default,,0,0,0,,Nghe đâu chẳng sống sót được bao nhiêu.
+Dialogue: 1,0:12:17.48,0:12:20.56,Default,,0,0,0,,Đồn rằng ngay cả người của Khánh Thị cũng chạy sang Bích Lũy mình,
+Dialogue: 1,0:12:20.56,0:12:22.77,Default,,0,0,0,,còn dẫn theo mấy chục tên dân lưu vong vào nữa.
+Dialogue: 1,0:12:22.77,0:12:25.03,Default,,0,0,0,,Sao lại đưa dân lưu vong vào Bích Lũy chúng ta chứ?
+Dialogue: 1,0:12:25.03,0:12:26.83,Default,,0,0,0,,Bạn tôi có quen người bên Lý Thị,
+Dialogue: 1,0:12:26.83,0:12:28.93,Default,,0,0,0,,nghe nói bọn đó ăn mặc rách rưới lắm,
+Dialogue: 1,0:12:28.93,0:12:30.54,Default,,0,0,0,,nhìn là biết ngay dân lưu vong.
+Dialogue: 1,0:12:30.86,0:12:33.48,Default,,0,0,0,,Liệu có mang virus hay ô nhiễm bên ngoài vào đây không?
+Dialogue: 1,0:12:33.48,0:12:36.66,Default,,0,0,0,,Nghe nói trên người dân lưu vong đầy vi khuẩn gây bệnh đấy.
+Dialogue: 1,0:12:36.66,0:12:40.18,Default,,0,0,0,,Này, nhìn mấy đứa ngồi phía sau đi, không lẽ chính là lũ dân lưu vong đó à?
+Dialogue: 1,0:12:40.18,0:12:42.42,Default,,0,0,0,,Đừng nhìn nữa!
+Dialogue: 1,0:12:49.38,0:12:53.34,Default,,0,0,0,,Nhưng hôm qua em đã tắm rồi,
+Dialogue: 1,0:12:53.34,0:12:55.56,Default,,0,0,0,,hôm nay trước khi ra ngoài cũng rửa mặt sạch sẽ mà.
+Dialogue: 1,0:12:55.56,0:12:57.80,Default,,0,0,0,,Anh biết. Chúng ta không bẩn,
+Dialogue: 1,0:12:57.80,0:12:59.06,Default,,0,0,0,,cũng chẳng có virus gì cả.
+Dialogue: 1,0:12:59.29,0:13:03.53,Default,,0,0,0,,Chiều nay anh bảo Chị Tiểu Ngọc đi mua cho mọi người bộ đồ mới kiểu trong Bích Lũy để thay,
+Dialogue: 1,0:13:03.53,0:13:05.90,Default,,0,0,0,,như vậy sẽ trông giống cư dân Bích Lũy hơn.
+Dialogue: 1,0:13:06.18,0:13:08.44,Default,,0,0,0,,Em không muốn trở thành người của Bích Lũy đâu.
+Dialogue: 1,0:13:08.44,0:13:10.76,Default,,0,0,0,,Em thấy bọn họ chẳng thân thiện chút nào cả.
+Dialogue: 1,0:13:10.76,0:13:15.23,Default,,0,0,0,,Chẳng hiểu sao tôi cũng thấy sống ở bên ngoài thoải mái hơn.
+Dialogue: 1,0:13:15.43,0:13:17.87,Default,,0,0,0,,Dù là nơi hoang dã hay trong Bích Lũy,
+Dialogue: 1,0:13:17.87,0:13:18.99,Default,,0,0,0,,muốn sinh tồn,
+Dialogue: 1,0:13:18.99,0:13:20.83,Default,,0,0,0,,trước hết luôn phải hòa nhập với môi trường,
+Dialogue: 1,0:13:20.83,0:13:22.18,Default,,0,0,0,,thấu hiểu môi trường,
+Dialogue: 1,0:13:22.18,0:13:24.08,Default,,0,0,0,,rồi mới đủ sức mà phản kháng.
+Dialogue: 1,0:13:24.08,0:13:26.18,Default,,0,0,0,,Khi chưa thể thay đổi hoàn cảnh,
+Dialogue: 1,0:13:26.18,0:13:28.08,Default,,0,0,0,,phải học cách ngụy trang bản thân trước đã.
+Dialogue: 1,0:13:28.08,0:13:31.42,Default,,0,0,0,,Có lẽ một ngày nào đó chúng ta vẫn sẽ rời khỏi Bích Lũy này,
+Dialogue: 1,0:13:31.72,0:13:32.88,Default,,0,0,0,,nhưng trước lúc đó,
+Dialogue: 1,0:13:32.88,0:13:36.28,Default,,0,0,0,,hãy tranh thủ tìm hiểu kỹ tình hình bên trong Bích Lũy đã.
+Dialogue: 1,0:13:59.68,0:14:00.42,Default,,0,0,0,,Xin chào,
+Dialogue: 1,0:14:00.42,0:14:01.76,Default,,0,0,0,,hoan nghênh quý khách!
+Dialogue: 1,0:14:01.76,0:14:03.80,Default,,0,0,0,,Hề hề, chào cậu nhé!
+Dialogue: 1,0:14:03.80,0:14:07.71,Default,,0,0,0,,Xin hỏi ông cần gì... ủa, ơ?
+Dialogue: 1,0:14:10.20,0:14:13.92,Default,,0,0,0,,Ờ, ông chủ, người trên lệnh truy nã này đã làm gì thế
+Dialogue: 1,0:14:13.92,0:14:15.04,Default,,0,0,0,,mà tiền thưởng cao vậy?
+Dialogue: 1,0:14:16.08,0:14:18.98,Default,,0,0,0,,Nghe đâu hắn ăn trộm vàng của Khánh Thị,
+Dialogue: 1,0:14:19.09,0:14:21.07,Default,,0,0,0,,bây giờ khắp nơi đều đang truy nã hắn,
+Dialogue: 1,0:14:21.07,0:14:22.17,Default,,0,0,0,,nhất là mấy tiệm vàng.
+Dialogue: 1,0:14:23.17,0:14:25.17,Default,,0,0,0,,Gần đây hễ thấy số vàng nào không rõ nguồn gốc
+Dialogue: 1,0:14:25.17,0:14:27.34,Default,,0,0,0,,là phải trình báo ngay. — Tôi...
+Dialogue: 1,0:14:27.34,0:14:30.22,Default,,0,0,0,,Tôi đã làm cái quái gì đâu chứ?!
+Dialogue: 1,0:14:30.78,0:14:32.18,Default,,0,0,0,,Sao dán khắp nơi thế này?!
+Dialogue: 1,0:14:33.22,0:14:35.24,Default,,0,0,0,,Tiền thưởng cao ngất ngưởng luôn!
+Dialogue: 1,0:14:35.24,0:14:36.74,Default,,0,0,0,,Hứa Hiển Sở!
+Dialogue: 1,0:14:38.21,0:14:39.73,Default,,0,0,0,,Ê, Hứa Hiển Sở kìa!
+Dialogue: 1,0:14:39.73,0:14:40.61,Default,,0,0,0,,Mọi người mau xông lên!
+Dialogue: 1,0:14:40.61,0:14:41.09,Default,,0,0,0,,Bắt lấy hắn!
+Dialogue: 1,0:14:41.09,0:14:41.65,Default,,0,0,0,,Có tiền thưởng đấy!
+Dialogue: 1,0:14:44.17,0:14:45.82,Default,,0,0,0,,Xem mày chạy đằng trời!
+Dialogue: 1,0:14:49.04,0:14:52.68,Default,,0,0,0,,Trả bánh ngô lại cho tôi! Đứng lại!
+Dialogue: 1,0:14:52.68,0:14:55.36,Default,,0,0,0,,Mấy người chạy qua đằng kia chặn hắn lại! Chặn lại!
+Dialogue: 1,0:14:55.36,0:15:00.23,Default,,0,0,0,,Á! — Ôi, Tiểu Túc,
+Dialogue: 1,0:15:00.23,0:15:03.15,Default,,0,0,0,,mấy thứ cậu dặn tôi mua đủ cả rồi đây.
+Dialogue: 1,0:15:03.15,0:15:04.01,Default,,0,0,0,,Tuyệt quá,
+Dialogue: 1,0:15:04.01,0:15:04.51,Default,,0,0,0,,vất vả cho ông rồi,
+Dialogue: 1,0:15:04.51,0:15:05.97,Default,,0,0,0,,Lão Vương. — Có gì đâu.
+Dialogue: 1,0:15:05.97,0:15:09.01,Default,,0,0,0,,Tiểu Túc, hai đứa xem cái này đi.
+Dialogue: 1,0:15:19.82,0:15:22.60,Default,,0,0,0,,Này, các cậu nghe tin gì chưa?
+Dialogue: 1,0:15:22.60,0:15:24.64,Default,,0,0,0,,Bích Lũy mình có dân lưu vong trà trộn vào đấy.
+Dialogue: 1,0:15:24.64,0:15:26.36,Default,,0,0,0,,Sao dân lưu vong lại vào được chứ?
+Dialogue: 1,0:15:26.36,0:15:29.99,Default,,0,0,0,,Thật đấy, nghe bảo hôm qua có người đi chung chuyến xe điện với dân lưu vong,
+Dialogue: 1,0:15:29.99,0:15:31.61,Default,,0,0,0,,về đến nhà là đổ bệnh luôn.
+Dialogue: 1,0:15:31.61,0:15:34.29,Default,,0,0,0,,Mẹ tớ bảo trên người dân lưu vong toàn vi khuẩn từ bên ngoài,
+Dialogue: 1,0:15:34.29,0:15:36.17,Default,,0,0,0,,rồi còn cái gì nữa ấy...
+Dialogue: 1,0:15:36.17,0:15:37.55,Default,,0,0,0,,Nói chung là kinh tởm lắm.
+Dialogue: 1,0:15:37.55,0:15:38.73,Default,,0,0,0,,Bố tớ cũng bảo thế...
+Dialogue: 1,0:15:38.73,0:15:39.79,Default,,0,0,0,,Anh ơi, về chuyện dân lưu vong,
+Dialogue: 1,0:15:39.79,0:15:41.82,Default,,0,0,0,,chúng ta không phản bác họ sao?
+Dialogue: 1,0:15:42.18,0:15:43.40,Default,,0,0,0,,Phản bác cũng vô ích thôi.
+Dialogue: 1,0:15:43.40,0:15:45.78,Default,,0,0,0,,Tại sao ạ? Họ đang vu khống bọn mình mà!
+Dialogue: 1,0:15:47.06,0:15:49.10,Default,,0,0,0,,Một người, mười người nói xấu chúng ta,
+Dialogue: 1,0:15:49.10,0:15:50.93,Default,,0,0,0,,thì gọi là vu khống.
+Dialogue: 1,0:15:51.29,0:15:53.73,Default,,0,0,0,,Nhưng nếu một ngàn người, một vạn người đều nói xấu chúng ta,
+Dialogue: 1,0:15:54.73,0:15:56.89,Default,,0,0,0,,thì đó không còn là vu khống nữa,
+Dialogue: 1,0:15:57.39,0:15:59.15,Default,,0,0,0,,mà là chính nghĩa.
+Dialogue: 1,0:16:00.86,0:16:04.28,Default,,0,0,0,,Anh ơi, em không hiểu nhiều đạo lý như anh,
+Dialogue: 1,0:16:04.68,0:16:06.92,Default,,0,0,0,,nhưng kể cả có mười triệu người vu khống bọn mình,
+Dialogue: 1,0:16:06.92,0:16:08.64,Default,,0,0,0,,chỉ cần lời họ nói không phải sự thật,
+Dialogue: 1,0:16:08.64,0:16:10.68,Default,,0,0,0,,thì đó mãi mãi không thể là chính nghĩa.
+Dialogue: 1,0:16:11.80,0:16:14.35,Default,,0,0,0,,Ừ, em nói đúng đấy.
+Dialogue: 1,0:16:14.83,0:16:18.43,Default,,0,0,0,,Ê, bọn mày nghe chuyện học sinh chuyển trường ở lớp 12-2 chưa?
+Dialogue: 1,0:16:18.43,0:16:19.85,Default,,0,0,0,,Mày nói cô bạn nữ đó hả?
+Dialogue: 1,0:16:19.85,0:16:21.51,Default,,0,0,0,,Hôm kia tao còn gặp cậu ấy nữa cơ.
+Dialogue: 1,0:16:21.51,0:16:23.55,Default,,0,0,0,,Nghe tụi lớp bên bảo cậu ấy xinh cực kỳ luôn.
+Dialogue: 1,0:16:23.55,0:16:24.91,Default,,0,0,0,,Ủa, mày gặp rồi
+Dialogue: 1,0:16:24.91,0:16:26.99,Default,,0,0,0,,sao còn phải nghe người khác kể xinh hay không?
+Dialogue: 1,0:16:26.99,0:16:29.11,Default,,0,0,0,,Thì cậu ấy lúc nào cũng đội mũ che kín,
+Dialogue: 1,0:16:29.11,0:16:30.81,Default,,0,0,0,,tao đứng từ xa có nhìn rõ mặt đâu,
+Dialogue: 1,0:16:30.81,0:16:33.09,Default,,0,0,0,,lại ngại không dám mon men lại gần.
+Dialogue: 1,0:17:03.36,0:17:08.16,Default,,0,0,0,,Hửm?
+Dialogue: 1,0:17:16.44,0:17:18.68,Default,,0,0,0,,Trả con dao găm lại cho tôi đi.
+Dialogue: 1,0:17:22.48,0:17:24.78,Default,,0,0,0,,Này, đứng đực ra đây làm gì thế?
+Dialogue: 1,0:17:24.78,0:17:26.41,Default,,0,0,0,,Sao còn chưa vào trường đi?
+Dialogue: 1,0:17:26.41,0:17:29.43,Default,,0,0,0,,Cô ta định cướp đồ của tôi kìa!
+Dialogue: 1,0:17:29.43,0:17:31.95,Default,,0,0,0,,Có người cướp đồ của học sinh này!
+Dialogue: 1,0:17:31.95,0:17:38.75,Default,,0,0,0,,Khoan đã! Này! Đừng chạy!
+Dialogue: 1,0:17:38.75,0:17:42.21,Default,,0,0,0,,Giữa thanh thiên bạch nhật mà làm cái trò gì thế?!
+Dialogue: 1,0:17:42.21,0:17:43.95,Default,,0,0,0,,Cậu định làm gì đấy hả?!
+Dialogue: 1,0:18:05.00,0:18:20.00,Default,CREDITS,0,0,0,,{\an7\pos(48,40)\fs40\bord3\fad(300,300)}Phụ đề Việt ngữ (VietSub): Amtia(NOFACE)\NDịch thuật, Biên tập & QC: Amtia(NOFACE)

@@ -1,0 +1,412 @@
+﻿[Script Info]
+Title: Vietnamese Fansub (VietSub by Amtia(NOFACE))
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[Aegisub Project Garbage]
+Last Style Storage: Default
+Audio File: CR_TheFledglingDem_S1E1_DGLSIM0001_392674_video_ja-jp_J12626029.mp4
+Video File: CR_TheFledglingDem_S1E1_DGLSIM0001_392674_video_ja-jp_J12626029.mp4
+Video AR Mode: 4
+Video AR Value: 1.777778
+Video Zoom Percent: 1.000000
+Scroll Position: 244
+Active Line: 254
+Video Position: 18431
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: top,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: italics,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: italicstop,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: flashback,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashback italics,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: flashbacktop,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: flashbackitalicstop,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: overlap,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: overlaptop,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: overlap italics,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: main,Segoe UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: sign_generic,Segoe UI,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,10,10,18,1
+Style: high,Segoe UI,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,50,1
+Style: highitalics,Segoe UI,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,50,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.14,0:00:05.45,italics,VILLAGER,0,0,0,,Hôm nay lại là một ngày yên bình nữa...
+Dialogue: 0,0:00:05.98,0:00:08.27,sign_generic,Sign,0,0,0,,{\fs9\bord1\fnSegoe UI\b1\c&H0D1022&\3c&H326B7A&\pos(181.334,228.667)}Thuốc Hồi Máu Tiệm Rời Tổ
+Dialogue: 0,0:00:05.98,0:00:07.61,sign_generic,Sign,0,0,0,,{\fs9\bord1\fnSegoe UI\b1\c&H0D1022&\3c&H326B7A&\pos(326.001,226.667)}Thuốc Hồi Máu Tiệm Rời Tổ
+Dialogue: 0,0:00:07.61,0:00:07.69,sign_generic,Sign,0,0,0,,{\fs9\bord1\fnSegoe UI\b1\c&H0D1022&\3c&H326B7A&\pos(326.001,226.667)\iclip(m 312 286 l 304 256 297 233 297 228 301 228 308 224 314 225 318 228 326 234 333 243 336 252 344 264 351 273 370 289 378 294 382 296 394 287 397 273 405 246 409 220 405 218 400 216 400 211 401 203 403 192 402 184 398 172 396 168 389 168 384 176 372 182 360 182 354 180 356 174 360 167 362 155 367 150 371 141 374 138 382 137 392 136 402 136 414 136 426 136 434 146 438 153 442 157 451 157 461 157 469 159 475 169 476 172 485 172 497 172 503 174 508 184 515 187 521 187 531 188 541 194 564 216 571 226 578 244 575 269 568 300 566 330 566 349 564 363)}Thuốc Hồi Máu Tiệm Rời Tổ
+Dialogue: 0,0:00:07.69,0:00:07.77,sign_generic,Sign,0,0,0,,{\fs9\bord1\fnSegoe UI\b1\c&H0D1022&\3c&H326B7A&\pos(326.001,226.667)\iclip(m 376 334 l 293 245 283 214 274 200 274 190 277 185 284 184 291 184 298 184 303 188 308 194 314 202 318 209 322 217 327 225 333 230 339 234 346 237 354 245 364 253 366 254 372 252 378 245 384 236 390 228 396 218 399 207 387 227 396 201 398 184)}Thuốc Hồi Máu Tiệm Rời Tổ
+Dialogue: 0,0:00:07.77,0:00:07.90,sign_generic,Sign,0,0,0,,{\fs9\bord1\fnSegoe UI\b1\c&H0D1022&\3c&H326B7A&\pos(326.001,226.667)\iclip(m 364 286 l 296 223 272 201 256 163 253 144 269 136 373 134 548 144)}Thuốc Hồi Máu Tiệm Rời Tổ
+Dialogue: 0,0:00:07.90,0:00:08.02,sign_generic,Sign,0,0,0,,{\fs9\bord1\fnSegoe UI\b1\c&H0D1022&\3c&H326B7A&\pos(326.001,226.667)\iclip(m 334 266 l 294 228 274 210 264 197 370 177 484 178 544 198)}Thuốc Hồi Máu Tiệm Rời Tổ
+Dialogue: 0,0:00:08.02,0:00:08.15,sign_generic,Sign,0,0,0,,{\fs9\bord1\fnSegoe UI\b1\c&H0D1022&\3c&H326B7A&\pos(326.001,226.667)\iclip(m 343 280 l 280 217 260 198 260 189 382 184 532 186)}Thuốc Hồi Máu Tiệm Rời Tổ
+Dialogue: 0,0:00:08.15,0:00:08.27,sign_generic,Sign,0,0,0,,{\fs9\bord1\fnSegoe UI\b1\c&H0D1022&\3c&H326B7A&\pos(326.001,226.667)\iclip(m 326 270 l 285 226 268 210 419 200 512 198)}Thuốc Hồi Máu Tiệm Rời Tổ
+Dialogue: 0,0:00:08.51,0:00:13.24,italics,VILLAGER,0,0,0,,Tất cả là nhờ Anh Hùng\Nđã đánh bại Ma Vương.
+Dialogue: 0,0:00:14.78,0:00:18.78,italics,VILLAGER,0,0,0,,Chẳng còn ai phải dấn thân vào\Nnhững chuyến phiêu lưu hiểm nguy nữa.
+Dialogue: 0,0:00:14.78,0:00:18.78,sign_generic,Sign,0,0,0,,{\fs8\fnSegoe UI\bord0\c&H464F60&\3c&HDEE6EB&\frz32.6\pos(406,256)}Thuốc Hết Hạn Cần Tiêu Hủy
+Dialogue: 0,0:00:20.12,0:00:21.79,italics,VILLAGER,0,0,0,,Chính vì thế mà...
+Dialogue: 0,0:00:21.79,0:00:32.57,sign_generic,Sign,0,0,0,,{\bord1\fs8\t(0,10780,\fs7)\fnSegoe UI\b1\c&H16171B&\3c&HD6DBDD&\frz5.725\move(408.334,163.333,388.667,154.666,0,10742)}Tiệm Khởi Đầu\NCủa Anh Hùng
+Dialogue: 0,0:00:21.79,0:00:32.57,sign_generic,Sign,0,0,0,,{\bord1.5\fs15\t(0,10780,\fs14)\fnSegoe UI\b1\c&H372A3D&\3c&H5185BE&\frz348.7\move(282.667,162.667,292,156,0,10742)}Tiệm Rời Tổ
+Dialogue: 0,0:00:21.79,0:00:32.57,sign_generic,Sign,0,0,0,,{\bord1\fs8\t(0,10780,\fs7)\fnSegoe UI\b1\c&H16171B&\3c&HD6DBDD&\frz2.141\move(419.334,293.333,398.667,259.333,0,10742)}Tiệm Rời Tổ
+Dialogue: 0,0:00:23.56,0:00:29.38,italics,VILLAGER,0,0,0,,tiệm đạo cụ ở ngôi làng cấp 1 của tôi\Nđang đứng trước nguy cơ đóng cửa.
+Dialogue: 0,0:00:35.92,0:00:39.56,Default,TAILOR,0,0,0,,Này, Dân Làng! Đừng cố quá sức đấy!
+Dialogue: 0,0:00:39.56,0:00:41.56,Default,TAILOR,0,0,0,,Cẩn thận kẻo bị thương nhé!
+Dialogue: 0,0:00:41.84,0:00:45.19,Default,VILLAGER,0,0,0,,Bác yên tâm, cháu làm sắp xong rồi!
+Dialogue: 0,0:00:50.49,0:00:51.86,Default,VILLAGER,0,0,0,,Ái chà...
+Dialogue: 0,0:00:51.86,0:00:53.94,Default,VILLAGER,0,0,0,,Cháu sửa xong rồi ạ.
+Dialogue: 0,0:00:52.21,0:00:53.97,sign_generic,Sign,0,0,0,,{\b1\an4\fs12\fnSegoe UI\bord0\c&HFCFCFC&\pos(42,90.667)}Làng Khởi Đầu
+Dialogue: 0,0:00:52.21,0:00:53.97,sign_generic,Sign,0,0,0,,{\b1\an4\fs12\fnSegoe UI\bord0\c&HFCFCFC&\pos(181.333,90.667)}Dân Làng
+Dialogue: 0,0:00:52.21,0:00:53.97,sign_generic,Sign,0,0,0,,{\b1\an4\fs16\fnSegoe UI\bord0\c&HFCFCFC&\pos(41.999,134.667)}Dân Làng
+Dialogue: 0,0:00:53.94,0:00:55.60,Default,TAILOR,0,0,0,,Cháu không sao chứ?
+Dialogue: 0,0:00:55.60,0:00:56.95,Default,VILLAGER,0,0,0,,Bác đừng lo cho cháu.
+Dialogue: 0,0:00:56.95,0:00:59.41,Default,VILLAGER,0,0,0,,Vết thương này nhằm nhò gì đâu ạ.
+Dialogue: 0,0:00:57.95,0:00:58.07,sign_generic,Sign,0,0,0,,{\fs8\bord1\fnSegoe UI\b1\c&H0D1022&\3c&H326B7A&\frx16\fry0\frz351.6\pos(134.001,274.667)\iclip(m 80 277 l 94 285 103 284 106 281 107 279 108 275 105 268 94 260 85 254 74 249)}Thuốc Hồi Máu Tiệm Rời Tổ
+Dialogue: 0,0:00:58.07,0:00:58.16,sign_generic,Sign,0,0,0,,{\fs8\bord1\fnSegoe UI\b1\c&H232A44&\3c&H5796A5&\frz5.828\pos(168.001,163.333)\frx24\fry6\iclip(m 111 179 l 128 186 137 184 141 178 141 172 136 168 128 163 119 160 107 156)}Thuốc Hồi Máu Tiệm Rời Tổ
+Dialogue: 0,0:00:58.16,0:00:58.24,sign_generic,Sign,0,0,0,,{\fs8\bord1\fnSegoe UI\b1\c&H232A44&\3c&H5796A5&\frz5.828\frx24\fry6\pos(166.668,204.666)\iclip(m 114 222 l 128 227 138 225 141 216 139 212 133 208 128 206 119 203)}Thuốc Hồi Máu Tiệm Rời Tổ
+Dialogue: 0,0:00:58.24,0:00:58.32,sign_generic,Sign,0,0,0,,{\fs8\bord1\fnSegoe UI\b1\c&H232A44&\3c&H5796A5&\frx24\fry6\pos(167.335,226.666)\iclip(m 117 244 l 130 250 141 244 141 238 140 232 132 228 119 224)\frz8.429}Thuốc Hồi Máu Tiệm Rời Tổ
+Dialogue: 0,0:00:58.32,0:00:59.41,sign_generic,Sign,0,0,0,,{\fs8\bord1\fnSegoe UI\b1\c&H232A44&\3c&H5796A5&\frx24\fry6\pos(168.001,246)\frz9.114\iclip(m 114 265 l 128 269 137 267 140 264 140 258 140 254 134 250 123 246 114 242)}Thuốc Hồi Máu Tiệm Rời Tổ
+Dialogue: 0,0:01:03.66,0:01:05.74,Default,VILLAGER,0,0,0,,Thấy chưa, khỏi hẳn luôn rồi!
+Dialogue: 0,0:01:06.17,0:01:10.09,Default,VILLAGER,0,0,0,,Chú có muốn mua ít Thuốc Hồi Máu không?\NChữa vết thương với đau nhức cực hiệu nghiệm đấy ạ.
+Dialogue: 0,0:01:10.36,0:01:14.17,Default,CART,0,0,0,,Thôi khỏi. Cần thì tôi đi khám\Nbác sĩ đàng hoàng cho lành.
+Dialogue: 0,0:01:15.67,0:01:17.16,Default,TAILOR,0,0,0,,Ăn nói cho cẩn thận vào!
+Dialogue: 0,0:01:17.16,0:01:21.19,Default,CART,0,0,0,,Xin lỗi nhé! Chú không có ý chê\Ntiệm của cháu đâu!
+Dialogue: 0,0:01:21.19,0:01:22.00,Default,VILLAGER,0,0,0,,Không sao đâu ạ...
+Dialogue: 0,0:01:22.90,0:01:23.64,Default,VILLAGER,0,0,0,,Nhưng mà!
+Dialogue: 0,0:01:24.56,0:01:29.27,Default,VILLAGER,0,0,0,,Nếu sau này có lúc cần gấp,\Nhãy ghé Tiệm Rời Tổ ủng hộ cháu nhé!
+Dialogue: 0,0:01:23.81,0:01:29.27,sign_generic,Sign,0,0,0,,{\bord0.75\fad(232,0)\fnSegoe UI\c&H61BEF4&\3c&H192C2A&\frz19.55\move(205.333,78,182,7.333,0,5445)}Chào Hàng
+Dialogue: 0,0:01:29.76,0:01:31.50,Default,CART,0,0,0,,Thằng nhóc lanh lợi phết nhỉ?
+Dialogue: 0,0:01:31.50,0:01:34.61,Default,TAILOR,0,0,0,,Nó nên chuyển hẳn sang làm thợ vặt luôn đi.
+Dialogue: 0,0:01:34.61,0:01:38.78,Default,TAILOR,0,0,0,,Thời buổi này mở tiệm đạo cụ\Ncó kiếm ra tiền nữa đâu.
+Dialogue: 0,0:01:38.78,0:01:41.28,Default,CHIEF FARMER,0,0,0,,Này, Dân Làng! Con lợn nhà bác sổng chuồng rồi!
+Dialogue: 0,0:01:41.28,0:01:42.38,Default,VILLAGER,0,0,0,,Cháu đi bắt ngay ạ!
+Dialogue: 0,0:01:42.38,0:01:44.72,Default,PRINCIPAL,0,0,0,,Ra sửa lại bến tàu đi! Thế này sao ta câu cá được!
+Dialogue: 0,0:01:44.72,0:01:45.41,Default,VILLAGER,0,0,0,,Vâng, cháu tới liền!
+Dialogue: 0,0:01:45.41,0:01:48.80,Default,INNKEEPER,0,0,0,,Dân Làng ơi, cháu rửa bát với\Nđổ rác giúp cô được không?
+Dialogue: 0,0:01:48.80,0:01:49.90,Default,VILLAGER,0,0,0,,Cháu làm ngay đây ạ!
+Dialogue: 0,0:01:54.28,0:01:56.64,italics,VILLAGER,0,0,0,,Tên tôi là Dân Làng.
+Dialogue: 0,0:01:56.64,0:01:58.97,italics,VILLAGER,0,0,0,,Sinh ra và lớn lên tại Làng Khởi Đầu,
+Dialogue: 0,0:01:58.97,0:02:02.37,italics,VILLAGER,0,0,0,,tôi là một dân làng thuần chủng 100%\Nkhông pha tạp chất.
+Dialogue: 0,0:02:04.37,0:02:11.10,italics,VILLAGER,0,0,0,,Cha tôi — người đặt cho tôi cái tên kỳ quặc này —\Ntừng mở Tiệm Rời Tổ, một tiệm đạo cụ trong làng.
+Dialogue: 0,0:02:11.86,0:02:23.87,sign_generic,Sign,0,0,0,,{\fs12\fnSegoe UI\b1\c&H3B322D&\3c&HFBFAF8&\frz336\move(304.666,21.333,296.667,70,0,11992)}Tiệm Khởi Đầu Của Anh Hùng
+Dialogue: 0,0:02:12.16,0:02:14.78,italics,VILLAGER,0,0,0,,Đó là cửa tiệm đầu tiên mà Anh Hùng ghé qua
+Dialogue: 0,0:02:14.78,0:02:20.45,italics,VILLAGER,0,0,0,,mười năm trước trên hành trình\Ntiêu diệt Ma Vương.
+Dialogue: 0,0:02:20.45,0:02:23.87,italics,VILLAGER,0,0,0,,Nói cách khác, đây chính là\Nmột tiệm đạo cụ huyền thoại!
+Dialogue: 0,0:02:34.00,0:02:39.01,sign_generic,Sign,0,0,0,,{\fs15\bord1.5\an2\fnSegoe UI\fad(529,435)\c&HF8F9F9&\3c&H171818&\pos(58.667,318.667)}Tập 1
+Dialogue: 0,0:02:34.00,0:02:39.01,sign_generic,Sign,0,0,0,,{\fs15\bord1.5\an1\fnSegoe UI\fad(529,435)\c&HF8F9F9&\3c&H171818&\pos(106.667,318.667)}Không Đổi Trả?
+Dialogue: 0,0:02:34.00,0:02:41.51,sign_generic,Sign,0,0,0,,{\fs8\bord1\fnSegoe UI\b1\c&H100E10&\3c&H87979D&\pos(504,70.666)\frx8\fry350\frz6.531}Tiệm Khởi Đầu\NCủa Anh Hùng
+Dialogue: 0,0:02:34.00,0:02:41.51,sign_generic,Sign,0,0,0,,{\fs8\bord0\fnSegoe UI\b1\c&H000000&\3c&H87979D&\frx8\fry350\pos(518.667,226.666)\frz4.767}Tiệm Rời Tổ
+Dialogue: 0,0:02:37.53,0:02:42.29,italicstop,VILLAGER,0,0,0,,Sau khi Ma Vương bị tiêu diệt mười năm trước,\Nsố lượng mạo hiểm giả sụt giảm thê thảm,
+Dialogue: 1,0:02:41.51,0:02:47.27,sign_generic,Sign,0,0,0,,{\fs15\fnSegoe UI\b1\c&H3B3D40&\3c&HBDC5C9&\frz340\frx30\fry46\pos(428.667,283.333)}Thuốc\NHồi Máu
+Dialogue: 0,0:02:41.51,0:02:47.27,sign_generic,Sign,0,0,0,,{\blur2\an7\bord0\p1\fscy220\alpha&H5&\c&HBDC5C9&\frx20\fry42\pos(404.001,277.999)\frz344.7}m 0 0 l 60 0 60 10 0 10
+Dialogue: 0,0:02:42.29,0:02:45.80,italicstop,VILLAGER,0,0,0,,khiến những tiệm đạo cụ bán đồ mạo hiểm\Ndần dần làm ăn thua lỗ.
+Dialogue: 0,0:02:47.27,0:02:52.12,italics,VILLAGER,0,0,0,,Ngay cả Tiệm Rời Tổ, nơi từng nhộn nhịp\Nnhững mạo hiểm giả tân thủ,
+Dialogue: 0,0:02:52.12,0:02:56.00,italics,VILLAGER,0,0,0,,cũng không phải ngoại lệ,\Ngiờ trở nên vắng tanh như chùa bà đanh.
+Dialogue: 0,0:02:58.78,0:03:01.99,Default,VILLAGER,0,0,0,,Nhưng hòa bình vẫn là điều tốt nhất.
+Dialogue: 0,0:02:58.78,0:03:04.05,sign_generic,Sign,0,0,0,,{\fs8\bord1\fnSegoe UI\b1\c&H100E10&\3c&H87979D&\pos(504,70.666)\frx8\fry350\frz6.531}Tiệm Khởi Đầu\NCủa Anh Hùng
+Dialogue: 0,0:02:58.78,0:03:04.05,sign_generic,Sign,0,0,0,,{\fs8\bord0\fnSegoe UI\b1\c&H000000&\3c&H87979D&\frx8\fry350\pos(518.667,226.666)\frz4.767}Tiệm Rời Tổ
+Dialogue: 0,0:03:01.99,0:03:03.30,Default,MOUTHMOLE,0,0,0,,Điện hạ!
+Dialogue: 0,0:03:09.71,0:03:11.17,Default,VILLAGER,0,0,0,,Cô không sao chứ?
+Dialogue: 0,0:03:20.81,0:03:25.68,italics,VILLAGER,0,0,0,,Đôi mắt cô ấy ánh lên sắc vàng kim,\Nnhư thể chứa đựng cả mặt trời vậy.
+Dialogue: 0,0:03:28.47,0:03:29.77,Default,VILLAGER,0,0,0,,Đẹp quá...
+Dialogue: 0,0:03:31.85,0:03:35.44,Default,VILLAGER,0,0,0,,Xin lỗi nhé. Tôi cứ tưởng đã cố định nó chắc chắn rồi.
+Dialogue: 0,0:03:35.84,0:03:37.17,Default,VILLAGER,0,0,0,,Cô có bị thương không?
+Dialogue: 0,0:03:37.94,0:03:41.30,Default,VILLAGER,0,0,0,,Ờ, cô gái ơi?
+Dialogue: 0,0:03:47.97,0:03:50.53,Default,VILLAGER,0,0,0,,Ủa, đó là tiếng gì vậy nhỉ?
+Dialogue: 0,0:03:55.08,0:04:02.61,sign_generic,Sign,0,0,0,,{\fs8\bord1\fnSegoe UI\b1\c&H151723&\3c&H9CB1BB&\pos(504,70.666)\frx8\fry350\frz6.531}Tiệm Khởi Đầu\NCủa Anh Hùng
+Dialogue: 0,0:03:55.08,0:04:02.61,sign_generic,Sign,0,0,0,,{\fs8\bord0\fnSegoe UI\b1\c&H151723&\3c&H9CB1BB&\frx8\fry350\pos(518.667,226.666)\frz4.767}Tiệm Rời Tổ
+Dialogue: 0,0:03:55.35,0:03:57.26,Default,VILLAGER,0,0,0,,Cô ấy là ai thế nhỉ?
+Dialogue: 0,0:03:57.26,0:03:59.53,Default,VILLAGER,0,0,0,,Chắc chắn không phải người trong làng rồi.
+Dialogue: 0,0:04:00.44,0:04:02.59,Default,VILLAGER,0,0,0,,Hay là bán tinh linh nhỉ?
+Dialogue: 0,0:04:04.72,0:04:09.05,Default,VILLAGER,0,0,0,,Mắt vàng là đặc trưng của Ma tộc sao?
+Dialogue: 0,0:04:09.85,0:04:16.27,Default,VILLAGER,0,0,0,,Làm gì có chuyện đó. Người ta bảo Anh Hùng\Nđã tiêu diệt sạch bóng Ma tộc rồi mà.
+Dialogue: 1,0:04:16.27,0:04:20.40,Default,MAYOR,0,0,0,,Này, Dân Làng! Ta nói chuyện chút đi!
+Dialogue: 0,0:04:16.33,0:04:18.44,sign_generic,Sign,0,0,0,,{\b1\fad(176,182)\fnSegoe UI\an4\bord0\pos(450.667,325.333)}Trưởng Làng
+Dialogue: 1,0:04:22.76,0:04:28.12,sign_generic,Sign,0,0,0,,{\fad(150,0)\fnSegoe UI\b1\fs18\3c&HC0D7E4&\c&H394245&\pos(180.667,50)}Đặc Sản Tiệm Rời Tổ\N"Thuốc Hồi Máu Ngâm Muối"\N(Pha Loãng Nước Nóng)
+Dialogue: 0,0:04:22.76,0:04:28.12,sign_generic,Sign,0,0,0,,{\fad(150,0)\blur4\an7\bord0\p1\fscy220\alpha&H5&\c&HB7D2E0&\pos(72.667,33.334)}m 0 0 l 220 0 220 42 0 42
+Dialogue: 0,0:04:23.52,0:04:25.38,Default,VILLAGER,0,0,0,,Thánh địa hành hương ạ?
+Dialogue: 0,0:04:25.38,0:04:28.12,Default,MAYOR,0,0,0,,Phải đấy! Giờ đang là mốt cực kỳ thịnh hành luôn!
+Dialogue: 0,0:04:28.12,0:04:30.94,Default,MAYOR,0,0,0,,Cơn sốt hành hương theo dấu chân Anh Hùng!
+Dialogue: 1,0:04:28.12,0:04:35.62,sign_generic,Sign,0,0,0,,{\bord1.25\b1\c&HCFD0EC&\3c&H363FA7&\frz351.5\t(0,4735,\fs15)\move(74,31.333,135.334,32.666,0,4735)}Hành Trình Anh Hùng
+Dialogue: 0,0:04:28.12,0:04:35.62,sign_generic,Sign,0,0,0,,{\bord2.5\b1\c&HCFD0EC&\3c&HCFD0EC&\frz351.5\t(0,4735,\fs15)\move(74,31.333,135.334,32.666,0,4735)}Hành Trình Anh Hùng
+Dialogue: 0,0:04:28.12,0:04:35.62,sign_generic,Sign,0,0,0,,{\bord0.5\fs12\t(0,4735,\fs9.5)\fnSegoe UI\c&H29B0C6&\3c&H9AD5E5&\frz9.639\move(534.666,99.333,487.333,84.666,0,4735)}Tour Xe Ngựa Hành Hương Dấu Chân Anh Hùng
+Dialogue: 0,0:04:30.94,0:04:33.20,Default,MAYOR,0,0,0,,Ngôi làng mình chẳng phải cũng làm thánh địa được sao?
+Dialogue: 0,0:04:33.20,0:04:35.62,Default,VILLAGER,0,0,0,,Vâng, nhưng ông muốn cháu giúp gì ạ?
+Dialogue: 0,0:04:35.62,0:04:37.38,Default,MAYOR,0,0,0,,Trước mắt thì...
+Dialogue: 0,0:04:37.38,0:04:41.88,Default,MAYOR,0,0,0,,Chú muốn mua lại tiệm của cháu để cải tạo\Nthành Bảo Tàng Ký Ức Anh Hùng!
+Dialogue: 0,0:04:37.38,0:04:43.63,sign_generic,Sign,0,0,0,,{\bord1.5\fs8\fnSegoe UI\c&H4D5E72&\3c&HD6E5F5&\frx10\fry354\t(3942,4276,\fs7)\frz6.038\move(316.667,101.334,366,95.333,3942,4276)}Bảo Tàng Ký Ức Anh Hùng
+Dialogue: 0,0:04:41.88,0:04:43.63,Default,MAYOR,0,0,0,,Nào, đóng dấu vào đây đi.
+Dialogue: 0,0:04:43.63,0:04:47.24,Default,VILLAGER,0,0,0,,Ông Trưởng Làng, ông mau chạy đi\Ntrước khi cháu lỡ tay đấy.
+Dialogue: 0,0:04:47.24,0:04:49.47,Default,MAYOR,0,0,0,,Cháu làm chú sợ đấy! Bình tĩnh lại nào!
+Dialogue: 0,0:04:49.47,0:04:51.77,Default,VILLAGER,0,0,0,,Quá đáng lắm rồi! Cháu không bao giờ đồng ý đâu!
+Dialogue: 0,0:04:51.77,0:04:54.22,Default,MAYOR,0,0,0,,Chú làm thế cũng là vì muốn tốt cho cháu thôi.
+Dialogue: 0,0:04:55.03,0:04:57.00,Default,MAYOR,0,0,0,,Ai trong làng cũng lo cho cháu cả.
+Dialogue: 0,0:04:57.00,0:05:00.00,Default,MAYOR,0,0,0,,Ngày nào cháu cũng làm đủ thứ việc vặt\Nchỉ để giữ lấy cái tiệm này.
+Dialogue: 0,0:05:00.00,0:05:03.92,Default,MAYOR,0,0,0,,Mọi người đều lo cháu đang đánh mất\Ncuộc sống mà mình thực sự muốn.
+Dialogue: 0,0:05:03.92,0:05:05.20,Default,VILLAGER,0,0,0,,Chuyện đó thì...
+Dialogue: 0,0:05:07.03,0:05:09.81,Default,VILLAGER,0,0,0,,Cháu cảm ơn tấm lòng của mọi người,\Nnhưng câu trả lời vẫn là không!
+Dialogue: 0,0:05:09.81,0:05:12.33,Default,MAYOR,0,0,0,,Cháu phải tận hưởng tuổi trẻ đi chứ!\NCháu đã trưởng thành rồi mà!
+Dialogue: 0,0:05:12.33,0:05:14.64,Default,MAYOR,0,0,0,,Cứ cắm đầu làm việc suốt ngày,\Nđến bạn gái cháu còn chẳng có!
+Dialogue: 0,0:05:14.64,0:05:15.79,Default,VILLAGER,0,0,0,,Không có thì đã sao nào?!
+Dialogue: 0,0:05:16.48,0:05:21.30,Default,MAYOR,0,0,0,,Muốn tiếp tục giữ gìn tiệm này,\Ncháu phải có người kế thừa chứ.
+Dialogue: 0,0:05:22.38,0:05:26.55,Default,MAYOR,0,0,0,,Nếu cháu không kiếm được vợ, thì đóng cửa ngay bây giờ\Ncũng chẳng khác gì nhau, đúng không?
+Dialogue: 0,0:05:27.55,0:05:27.68,sign_generic,Sign,0,0,0,,{\fs40\fnSegoe UI\b1\bord0\c&H313744&\frz6.378\frx8\fry356\pos(276.666,57.333)}Cần Bán
+Dialogue: 0,0:05:27.68,0:05:27.80,sign_generic,Sign,0,0,0,,{\fs40\fnSegoe UI\b1\bord0\c&H313744&\frz6.378\frx8\fry356\pos(206.666,63.333)}Cần Bán
+Dialogue: 0,0:05:27.80,0:05:31.56,sign_generic,Sign,0,0,0,,{\fs40\fnSegoe UI\b1\bord0\c&H313744&\frx8\fry356\frz11.72\pos(130.666,72.667)}Cần Bán
+Dialogue: 0,0:05:28.50,0:05:31.56,Default,MAYOR,0,0,0,,Vậy nên buông bỏ cái tiệm này để sống tự do đi cháu.
+Dialogue: 0,0:05:35.19,0:05:36.27,Default,VILLAGER,0,0,0,,Được thôi.
+Dialogue: 0,0:05:36.91,0:05:42.52,Default,VILLAGER,0,0,0,,Nếu cháu tìm được vợ, thì ông\Nsẽ không mua lại Tiệm Rời Tổ nữa chứ gì?!
+Dialogue: 0,0:05:42.52,0:05:43.83,Default,VILLAGER,0,0,0,,Được! Cháu đi tìm ngay đây!
+Dialogue: 0,0:05:43.83,0:05:46.19,Default,MAYOR,0,0,0,,Khoan đã, Dân Làng!
+Dialogue: 0,0:05:47.52,0:05:51.63,Default,MAYOR,0,0,0,,Cái tính mê tiệm đạo cụ y hệt bố nó.
+Dialogue: 0,0:05:50.53,0:05:55.04,sign_generic,Sign,0,0,0,,{\an4\fs10\fnSegoe UI\b1\bord0\pos(393,75.5)}Thị Trấn Lân Cận Làng Khởi Đầu
+Dialogue: 0,0:05:50.53,0:05:55.04,sign_generic,Sign,0,0,0,,{\an4\fs15\fnSegoe UI\b1\bord0\pos(395.333,113.333)}Thị Trấn Thứ Hai
+Dialogue: 0,0:05:55.04,0:05:56.54,Default,ALL,0,0,0,,Cạn ly!
+Dialogue: 0,0:05:57.28,0:05:59.75,Default,ALICE,0,0,0,,Anh Hùng thực sự từng ghé tiệm của anh sao?
+Dialogue: 0,0:05:59.75,0:06:01.04,Default,VILLAGER,0,0,0,,À, vâng.
+Dialogue: 0,0:06:01.04,0:06:03.34,Default,WOMAN 1,0,0,0,,Khi nào thế? Mới đây hay lâu lắm rồi?
+Dialogue: 0,0:06:03.34,0:06:05.43,Default,ALICE,0,0,0,,Trước cả khi ngài ấy trở thành Anh Hùng ư?
+Dialogue: 0,0:06:05.43,0:06:06.41,Default,VILLAGER,0,0,0,,Đúng vậy.
+Dialogue: 0,0:06:06.41,0:06:08.63,Default,WOMEN,0,0,0,,Ồ!
+Dialogue: 0,0:06:09.32,0:06:12.39,italics,VILLAGER,0,0,0,,Anh Hùng nổi tiếng với phái nữ cỡ này cơ à?
+Dialogue: 0,0:06:12.67,0:06:16.23,Default,ALICE,0,0,0,,Anh có bí mật nào về Anh Hùng\Nkể cho bọn em nghe với được không?
+Dialogue: 0,0:06:16.23,0:06:18.52,italics,VILLAGER,0,0,0,,Họ hứng thú rồi! Cơ hội của mình đây rồi!
+Dialogue: 0,0:06:18.52,0:06:20.91,Default,VILLAGER,0,0,0,,À, nếu các cô đã hỏi vậy thì...
+Dialogue: 0,0:06:20.91,0:06:26.19,Default,VILLAGER,0,0,0,,Lần đầu tiên ghé tiệm, trang bị duy nhất\Ncủa Anh Hùng chỉ là một cây Gậy Gỗ thôi.
+Dialogue: 0,0:06:27.33,0:06:31.00,Default,ALICE,0,0,0,,Gậy Gỗ á? Đừng có bịa chuyện, đồ nói dối!
+Dialogue: 0,0:06:32.18,0:06:35.58,Default,VILLAGER,0,0,0,,Ái... Tôi chỉ nói sự thật thôi mà.
+Dialogue: 0,0:06:35.58,0:06:37.54,Default,VILLAGER,0,0,0,,Hừ, họ chẳng biết gì cả!
+Dialogue: 0,0:06:37.54,0:06:40.00,Default,VILLAGER,0,0,0,,Rõ ràng ngay từ đầu ngài ấy đâu phải\Nngười hoàn hảo sẵn đâu chứ!
+Dialogue: 0,0:06:40.84,0:06:42.46,italics,VILLAGER,0,0,0,,Không phải nói dối.
+Dialogue: 0,0:06:42.46,0:06:44.24,italics,VILLAGER,0,0,0,,Là sự thật mà.
+Dialogue: 0,0:06:46.25,0:06:48.79,Default,VILLAGER,0,0,0,,Đúng không, bố?
+Dialogue: 0,0:06:52.67,0:06:55.43,Default,VILLAGER,0,0,0,,Ngày xưa vui biết bao nhiêu.
+Dialogue: 0,0:06:55.43,0:07:01.44,sign_generic,Sign,0,0,0,,{\fs13\an4\fnSegoe UI\b1\c&HFFFFFF&\bord0\pos(477.333,322.667)}Nhiều Năm Trước
+Dialogue: 0,0:06:55.43,0:07:01.44,sign_generic,Sign,0,0,0,,{\fnSegoe UI\b1\fs14\fscx145\blur5\bord0\t(0,360,\blur0)\t(360,485,\bord4.5)\c&H3C4155&\3c&HBFCEE7&\frx20\fry324\move(228.333,246.667,347.332,246.667,0,5991)\frz9.462}Hạt\NTăng Lực
+Dialogue: 0,0:06:55.43,0:07:01.44,sign_generic,Sign,0,0,0,,{\fnSegoe UI\b1\fs11.5\fscx115\blur5\bord0\t(0,360,\blur0)\t(360,485,\bord3)\c&H656D81&\3c&HBFCEE7&\frz11.98\frx30\fry318\move(247,76,366,76,0,5991)}Thuốc\NHồi Máu
+Dialogue: 0,0:06:55.43,0:07:01.44,sign_generic,Sign,0,0,0,,{\fnSegoe UI\b1\fs14\fscx125\blur5\bord0\t(0,360,\blur0)\t(360,485,\bord4)\c&H3C4155&\3c&HBFCEE7&\frx20\fry324\move(458,209.334,577.999,209.334,0,5991)\frz8.658}Thảo\NDược
+Dialogue: 0,0:06:56.17,0:06:57.80,flashbacktop,TACHIBANA,0,0,0,,Chào mừng quý khách!
+Dialogue: 0,0:06:57.80,0:07:01.44,flashbacktop,TACHIBANA,0,0,0,,Tiệm Rời Tổ chúng tôi chuyên cung cấp\Nđạo cụ chất lượng cao với giá cả phải chăng!
+Dialogue: 1,0:07:01.44,0:07:04.19,flashback,YOUNG VILLAGER,0,0,0,,Bố ơi, lại hụt tiền nữa rồi!
+Dialogue: 0,0:07:01.81,0:07:04.19,sign_generic,Sign,0,0,0,,{\b1\fnSegoe UI\an4\fs15\bord0\pos(439.333,326.667)\c&HFCFCFC&}Dân Làng (6 Tuổi)
+Dialogue: 0,0:07:04.19,0:07:06.86,flashback,YOUNG VILLAGER,0,0,0,,Bố lại giảm giá cho mấy vị khách\Nkhông có tiền nữa đúng không?
+Dialogue: 0,0:07:06.86,0:07:09.19,flashback,YOUNG VILLAGER,0,0,0,,Bình thường mình đã bán giá\Nchẳng đủ bù vốn rồi mà!
+Dialogue: 0,0:07:09.19,0:07:11.71,flashback,YOUNG VILLAGER,0,0,0,,Bố có định nuôi con khôn lớn đàng hoàng không đấy?
+Dialogue: 0,0:07:11.71,0:07:13.28,flashback,TACHIBANA,0,0,0,,Con có chắc mình mới sáu tuổi không vậy?
+Dialogue: 0,0:07:14.54,0:07:18.50,flashback,TACHIBANA,0,0,0,,Xin lỗi con. Tại bố thực sự muốn giúp đỡ họ.
+Dialogue: 0,0:07:18.50,0:07:22.15,flashback,YOUNG VILLAGER,0,0,0,,Đợi sau này con kế thừa tiệm,\Ncon sẽ đặt lợi nhuận lên hàng đầu!
+Dialogue: 0,0:07:22.15,0:07:24.64,flashback,TACHIBANA,0,0,0,,Ừ, con cứ làm thế đi.
+Dialogue: 0,0:07:24.64,0:07:25.71,flashback,TACHIBANA,0,0,0,,Khi nào con tiếp quản...
+Dialogue: 0,0:07:26.61,0:07:30.96,flashback,TACHIBANA,0,0,0,,cứ dẹp bỏ Tiệm Rời Tổ rồi\Nmở cửa tiệm mà con muốn.
+Dialogue: 0,0:07:30.96,0:07:33.01,flashback,TACHIBANA,0,0,0,,Một cửa tiệm thật sự sinh lời ấy.
+Dialogue: 0,0:07:34.39,0:07:36.72,flashback italics,YOUNG VILLAGER,0,0,0,,Bố hiểu lầm rồi, bố ơi.
+Dialogue: 0,0:07:36.72,0:07:38.72,sign_generic,Sign,0,0,0,,{\fnSegoe UI\an4\b1\fs32\bord0\pos(66.667,315.333)\c&HFFFFFF&}Ngài ấy chính là Anh Hùng!!
+Dialogue: 0,0:07:40.60,0:07:44.48,sign_generic,Sign,0,0,0,,{\bord0\fs10\fnSegoe UI\b1\c&H252A1B&\frz11.31\frx10\fry10\move(195.333,20.667,226.667,20.667,0,3864)}Tiệm Khởi Đầu\NCủa Anh Hùng
+Dialogue: 0,0:07:44.89,0:07:47.04,flashback italics,YOUNG VILLAGER,0,0,0,,Cửa tiệm mà con muốn giữ gìn chính là...
+Dialogue: 0,0:07:49.71,0:07:52.99,flashback,MAYOR,0,0,0,,Dân Làng, nguy rồi! Bố cháu...
+Dialogue: 0,0:07:55.98,0:07:59.24,flashback,YOUNG VILLAGER,0,0,0,,Bố ơi! Bố ơi!
+Dialogue: 0,0:07:57.75,0:07:59.24,flashback,MAYOR,0,0,0,,Đừng lại gần! Nguy hiểm lắm!
+Dialogue: 0,0:07:59.24,0:08:00.67,flashback,CHIEF FARMER,0,0,0,,Không trụ nổi nữa đâu!
+Dialogue: 0,0:08:00.67,0:08:01.50,flashback,CART,0,0,0,,Mau rút khỏi đây thôi!
+Dialogue: 0,0:08:01.50,0:08:06.00,sign_generic,Sign,0,0,0,,{\fs10\fnSegoe UI\b1\c&H2F1C15&\3c&H625240&\frz327.1\pos(398.666,73.333)\frx6\fry4}Tiệm Khởi Đầu Của Anh Hùng
+Dialogue: 0,0:08:02.19,0:08:04.49,flashback italics,YOUNG VILLAGER,0,0,0,,Điều mà con yêu quý chính là...
+Dialogue: 0,0:08:06.50,0:08:09.38,flashback,CART,0,0,0,,Sao anh ấy lại phải cố chở hàng\Ngiữa trời mưa tầm tã thế chứ?
+Dialogue: 0,0:08:09.38,0:08:12.01,flashback,MAYOR,0,0,0,,Còn nhớ trận chiến ở đồng bằng\Nphía bắc không?
+Dialogue: 0,0:08:12.01,0:08:13.73,flashback,MAYOR,0,0,0,,Rất nhiều binh sĩ đã bị thương.
+Dialogue: 0,0:08:13.73,0:08:16.23,flashback,CHIEF FARMER,0,0,0,,Vậy là anh ấy chở thuốc men\Nra tận chiến trường sao?
+Dialogue: 0,0:08:16.23,0:08:20.92,flashback,INNKEEPER,0,0,0,,Anh ấy dốc hết tâm huyết vào cái tiệm đó,\Ngiờ lại chẳng trụ nổi bao lâu nữa.
+Dialogue: 0,0:08:16.80,0:08:19.98,flashbacktop,TAILOR,0,0,0,,Đúng tính cách của anh ấy. Tiếc quá đi mất.
+Dialogue: 0,0:08:20.92,0:08:22.43,flashback,INNKEEPER,0,0,0,,Sẽ nhớ anh ấy lắm đây.
+Dialogue: 0,0:08:23.12,0:08:24.52,flashback,YOUNG VILLAGER,0,0,0,,Con sẽ không để nó kết thúc đâu.
+Dialogue: 0,0:08:24.78,0:08:29.94,flashback,YOUNG VILLAGER,0,0,0,,Dù Ma Vương không còn nữa,\Ncon vẫn sẽ tiếp tục giữ gìn Tiệm Rời Tổ.
+Dialogue: 0,0:08:32.00,0:08:34.91,Default,VILLAGER,0,0,0,,Giá mà Ma Vương vẫn còn sống,
+Dialogue: 0,0:08:34.91,0:08:38.58,Default,VILLAGER,0,0,0,,thì các tiệm đạo cụ đã chẳng phải đóng cửa.
+Dialogue: 0,0:08:41.38,0:08:45.27,Default,VILLAGER,0,0,0,,Không, không! Mình đang nghĩ cái quái gì thế này?
+Dialogue: 0,0:08:53.15,0:08:55.76,Default,VILLAGER,0,0,0,,Đó là cô gái đứng trước tiệm\Nchiều nay mà.
+Dialogue: 0,0:09:02.99,0:09:05.22,italics,VILLAGER,0,0,0,,Không xong rồi! Cô ấy ngã xuống rồi!
+Dialogue: 0,0:09:05.22,0:09:06.31,italics,VILLAGER,0,0,0,,Cô gái đó...
+Dialogue: 0,0:09:06.77,0:09:08.36,italics,VILLAGER,0,0,0,,Cô ấy sẽ chết mất!
+Dialogue: 0,0:09:09.47,0:09:10.52,Default,VILLAGER,0,0,0,,Thuốc Tăng Tốc...
+Dialogue: 0,0:09:10.52,0:09:12.11,Default,VILLAGER,0,0,0,,Nước Ép Cỏ Thiên Túc!
+Dialogue: 0,0:09:12.11,0:09:15.01,italics,VILLAGER,0,0,0,,Đạo cụ hệ Phong — Ủng Cánh Sylfcocco!
+Dialogue: 0,0:09:15.74,0:09:18.82,italics,VILLAGER,0,0,0,,Nhanh lên, nhanh lên, nhanh lên nào!
+Dialogue: 0,0:09:20.27,0:09:23.37,Default,VILLAGER,0,0,0,,Kịp đi mà!
+Dialogue: 0,0:09:24.58,0:09:25.58,Default,VILLAGER,0,0,0,,Đỡ được rồi!
+Dialogue: 0,0:09:29.29,0:09:31.92,italics,VILLAGER,0,0,0,,À, hết thật rồi.
+Dialogue: 0,0:09:32.80,0:09:36.05,italics,VILLAGER,0,0,0,,Ra là vậy. Nếu thế thì...
+Dialogue: 0,0:09:36.65,0:09:39.64,Default,VILLAGER,0,0,0,,Không sao đâu. Đừng sợ nhé.
+Dialogue: 0,0:09:41.30,0:09:42.14,italics,VILLAGER,0,0,0,,Ít nhất thì...
+Dialogue: 0,0:09:42.89,0:09:46.66,italics,VILLAGER,0,0,0,,Ít nhất hãy để cô ấy được sống.
+Dialogue: 0,0:10:08.53,0:10:09.57,Default,MAO,0,0,0,,Tên này là ai vậy?
+Dialogue: 0,0:10:14.96,0:10:18.34,Default,MAO,0,0,0,,Chết đuối, thiêu sống, giật sét,
+Dialogue: 0,0:10:18.34,0:10:20.30,Default,MAO,0,0,0,,đóng băng, rồi cả uống độc.
+Dialogue: 0,0:10:20.83,0:10:22.80,Default,MAO,0,0,0,,Ta đã thử đủ mọi cách rồi...
+Dialogue: 0,0:10:25.97,0:10:28.65,Default,MAO,0,0,0,,nhưng đây là lần đầu tiên\Ncó kẻ nhảy vào cản trở đấy.
+Dialogue: 0,0:10:29.48,0:10:32.27,Default,MOUTHMOLE,0,0,0,,Điện hạ hiểu lầm rồi.
+Dialogue: 0,0:10:32.27,0:10:35.96,top,MOUTHMOLE,0,0,0,,Tên nhân loại đó đang cố bảo vệ ngài đấy.
+Dialogue: 0,0:10:33.48,0:10:36.49,sign_generic,Sign,0,0,0,,{\bord0\fs15\an4\fnSegoe UI\b1\pos(402,332)}Kuchimogura
+Dialogue: 0,0:10:37.20,0:10:38.59,Default,MAO,0,0,0,,Bảo vệ ta sao?
+Dialogue: 0,0:10:38.59,0:10:42.72,Default,MOUTHMOLE,0,0,0,,Hiện tại ngài đang mang dáng vẻ\Ncủa một thiếu nữ loài người.
+Dialogue: 0,0:10:42.72,0:10:45.74,Default,MOUTHMOLE,0,0,0,,Hắn tưởng nhầm ngài là con người\Nvà đã chết khi che chở cho ngài.
+Dialogue: 0,0:10:46.29,0:10:48.68,Default,MOUTHMOLE,0,0,0,,Thật là đáng thương.
+Dialogue: 0,0:10:48.68,0:10:52.71,Default,MOUTHMOLE,0,0,0,,Hắn đâu ngờ "cô gái" ấy lại bất tử.
+Dialogue: 0,0:10:54.86,0:10:56.05,Default,MAO,0,0,0,,Nói cách khác...
+Dialogue: 0,0:10:56.51,0:10:58.32,Default,MAO,0,0,0,,Là lỗi của ta sao?
+Dialogue: 0,0:10:58.32,0:10:59.81,Default,MOUTHMOLE,0,0,0,,Đúng vậy.
+Dialogue: 0,0:10:59.81,0:11:02.04,Default,MAO,0,0,0,,Một kẻ chẳng hề có ác ý gì với ta ư?
+Dialogue: 0,0:11:02.04,0:11:03.48,Default,MOUTHMOLE,0,0,0,,Khả năng cao là vậy.
+Dialogue: 0,0:11:03.48,0:11:04.92,Default,MAO,0,0,0,,Thế chẳng phải rất tệ sao?
+Dialogue: 0,0:11:04.92,0:11:06.47,Default,MOUTHMOLE,0,0,0,,Thần thấy chẳng có gì đáng bận tâm cả.
+Dialogue: 0,0:11:08.27,0:11:10.84,Default,MAO,0,0,0,,Thật phiền phức.
+Dialogue: 0,0:11:11.51,0:11:14.14,Default,MOUTHMOLE,0,0,0,,Khoan đã. Hắn đang mỉm cười kìa.
+Dialogue: 0,0:11:16.33,0:11:18.32,Default,MAO,0,0,0,,Là tên nhân loại hồi chiều.
+Dialogue: 0,0:11:19.32,0:11:21.69,flashback,VILLAGER,0,0,0,,Cô có bị thương không, cô gái?
+Dialogue: 0,0:11:24.45,0:11:26.20,Default,MAO,0,0,0,,Nhân loại...
+Dialogue: 0,0:11:26.69,0:11:29.42,Default,MAO,0,0,0,,Sao hắn dám thương hại ta tới tận hai lần chứ?
+Dialogue: 0,0:11:29.96,0:11:32.06,Default,MOUTHMOLE,0,0,0,,Điện hạ, ngài định làm gì vậy?
+Dialogue: 0,0:11:32.06,0:11:34.21,Default,MAO,0,0,0,,Thế này khiến ta thấy khó chịu lắm.
+Dialogue: 0,0:11:34.52,0:11:36.81,Default,MAO,0,0,0,,Ít ra ta cũng có thể bố thí cho hắn chút lòng thương xót.
+Dialogue: 0,0:11:38.06,0:11:41.00,Default,MAO,0,0,0,,Ta chưa từng ban máu của mình cho nhân loại bao giờ.
+Dialogue: 0,0:11:41.00,0:11:44.44,Default,MAO,0,0,0,,Hắn sẽ hóa thành quyến thuộc của ta, hay vẫn bỏ mạng?
+Dialogue: 0,0:11:44.44,0:11:47.72,Default,MAO,0,0,0,,Ngay cả ta cũng không biết chuyện gì sẽ xảy ra.
+Dialogue: 0,0:11:48.48,0:11:52.81,Default,MAO,0,0,0,,Ít nhất thì hãy cầu nguyện\Nđừng biến thành một cái xác xấu xí đấy.
+Dialogue: 0,0:12:04.97,0:12:07.18,Default,VILLAGER,0,0,0,,Ủa? Mình đang ở trong phòng sao?
+Dialogue: 0,0:12:09.88,0:12:14.71,italics,VILLAGER,0,0,0,,Mình đã lao ra cứu cô gái đó, rồi sau đó...
+Dialogue: 0,0:12:16.54,0:12:18.34,Default,VILLAGER,0,0,0,,Mình uống quá chén rồi à?
+Dialogue: 0,0:12:16.54,0:12:20.30,sign_generic,Sign,0,0,0,,{\fad(0,186)\an4\fnSegoe UI\bord1\c&H26201E&\3c&HDDDDDD&\pos(526,207.333)}Giấc mơ\Nđáng sợ quá...
+Dialogue: 0,0:12:18.34,0:12:21.30,Default,MAYOR,0,0,0,,Dân Làng ơi, chuyện khẩn cấp!
+Dialogue: 0,0:12:21.73,0:12:25.39,Default,MAYOR,0,0,0,,Đoàn Kỵ Sĩ Hoàng Gia — những người từng\Nchiến đấu chống quân Ma Vương
+Dialogue: 0,0:12:25.55,0:12:29.31,sign_generic,Sign,0,0,0,,{\an4\fs8\fnSegoe UI\bord0\c&HF6F2F1&\pos(94,300)}Kỵ Sĩ Hoàng Gia
+Dialogue: 0,0:12:25.55,0:12:29.31,sign_generic,Sign,0,0,0,,{\an4\fs8\fnSegoe UI\bord0\c&HF6F2F1&\pos(207.333,300)}Đội Trưởng
+Dialogue: 0,0:12:25.55,0:12:29.31,sign_generic,Sign,0,0,0,,{\fs15\fnSegoe UI\b1\bord0\an4\pos(95.333,332)}Julius
+Dialogue: 0,0:12:25.85,0:12:29.31,top,MAYOR,0,0,0,,trong trận đại chiến bên cạnh Anh Hùng\Nđã ghé thăm tiệm chúng ta đấy!
+Dialogue: 0,0:12:30.34,0:12:32.31,Default,VILLAGER & MAYOR,0,0,0,,Chào mừng quý khách!
+Dialogue: 0,0:12:32.83,0:12:35.00,Default,KNIGHT 1,0,0,0,,Hàng hóa ở đây nghèo nàn quá nhỉ.
+Dialogue: 0,0:12:35.81,0:12:38.08,Default,VILLAGER,0,0,0,,Kỵ Sĩ Hoàng Gia tới đây làm gì thế ạ?
+Dialogue: 0,0:12:38.08,0:12:41.74,Default,MAYOR,0,0,0,,Xe ngựa của họ bị gãy bánh\Nkhi đang đi thị sát.
+Dialogue: 0,0:12:41.74,0:12:45.32,Default,MAYOR,0,0,0,,Cả đống thuốc hồi máu của họ bị vỡ hết rồi.
+Dialogue: 0,0:12:47.00,0:12:48.33,Default,JULIS,0,0,0,,Cho ta hỏi chút...
+Dialogue: 0,0:12:48.33,0:12:55.58,sign_generic,Sign,0,0,0,,{\bord\fs15\fnSegoe UI\b1\c&H4F4439&\frz336.2\pos(299.333,71.333)\3c&HFAF9F6&}Tiệm Khởi Đầu Của Anh Hùng
+Dialogue: 0,0:12:48.69,0:12:51.36,Default,JULIS,0,0,0,,Bên ngoài ta cũng thấy một lá cờ thế này.\NCó nghĩa là gì vậy?
+Dialogue: 0,0:12:51.36,0:12:54.92,Default,VILLAGER,0,0,0,,À, đó là niềm tự hào của tiệm cháu ạ.
+Dialogue: 0,0:12:55.58,0:13:01.05,Default,JULIS,0,0,0,,Ra vậy. Anh Hùng từng ghé tiệm này\Nkhi còn là cậu bé cầm Gậy Gỗ sao.
+Dialogue: 0,0:13:01.05,0:13:05.80,Default,VILLAGER,0,0,0,,Bọn cháu treo lên vì mong ngài ấy sẽ có dịp quay lại.
+Dialogue: 0,0:13:07.13,0:13:08.52,Default,JULIS,0,0,0,,Hiểu rồi.
+Dialogue: 0,0:13:12.53,0:13:14.14,Default,JULIS,0,0,0,,Tội xúc phạm Anh Hùng.
+Dialogue: 0,0:13:14.14,0:13:16.23,Default,MAYOR,0,0,0,,Ngài... ngài vừa nói gì cơ ạ?
+Dialogue: 0,0:13:16.23,0:13:18.90,Default,JULIS,0,0,0,,Gần đây rộ lên không ít kẻ
+Dialogue: 0,0:13:18.90,0:13:25.00,Default,JULIS,0,0,0,,tự nhận là thánh địa hành hương\Nđể trục lợi từ danh tiếng của Anh Hùng.
+Dialogue: 0,0:13:25.00,0:13:26.15,Default,MAYOR,0,0,0,,Á!
+Dialogue: 0,0:13:26.56,0:13:27.66,Default,JULIS,0,0,0,,Nghe cho rõ đây.
+Dialogue: 0,0:13:28.00,0:13:31.28,Default,JULIS,0,0,0,,Quê quán và danh tính của Anh Hùng là điều tuyệt mật.
+Dialogue: 0,0:13:31.28,0:13:33.66,Default,JULIS,0,0,0,,Ngài là một sự tồn tại thiêng liêng.
+Dialogue: 0,0:13:33.66,0:13:37.37,Default,JULIS,0,0,0,,Đã thế các ngươi còn dám tung tin đồn\Nvề chuyện cầm Gậy Gỗ!
+Dialogue: 0,0:13:37.37,0:13:39.17,Default,JULIS,0,0,0,,Tội đáng muôn chết!
+Dialogue: 0,0:13:39.17,0:13:42.06,Default,VILLAGER,0,0,0,,K-Không, khoan đã! Anh Hùng thực sự đã—
+Dialogue: 0,0:13:42.06,0:13:43.00,Default,KNIGHT 1,0,0,0,,Nhân tiện, thưa Đội trưởng,
+Dialogue: 0,0:13:43.38,0:13:48.34,Default,KNIGHT 1,0,0,0,,chẳng phải chuyện xe ngựa của ta bỗng dưng\Ngãy bánh rất đáng ngờ sao?
+Dialogue: 0,0:13:49.65,0:13:51.30,Default,KNIGHT 2,0,0,0,,Đúng vậy.
+Dialogue: 0,0:13:51.30,0:13:57.42,Default,KNIGHT 2,0,0,0,,Lẽ nào bọn chúng đã giở trò trên đường\Nđể ép chúng ta phải ghé đây mua đồ?
+Dialogue: 0,0:13:57.42,0:14:01.18,Default,KNIGHT 3,0,0,0,,Hoàn toàn có thể.\NDù sao đây cũng là một ngôi làng nghèo rớt mà.
+Dialogue: 0,0:14:01.73,0:14:04.03,italics,VILLAGER,0,0,0,,Mấy tên này đang ám chỉ cái gì thế?
+Dialogue: 0,0:14:04.56,0:14:10.03,Default,KNIGHT 3,0,0,0,,Chắc tấm lòng của dân làng ở đây cũng\Nnghèo nàn y như hàng hóa trong tiệm thôi.
+Dialogue: 0,0:14:12.72,0:14:17.66,flashback,ADVENTURER,0,0,0,,Bố cháu từng rất tốt với bọn chú, nhưng giờ\Nbọn chú không cần Thuốc Hồi Máu nữa rồi.
+Dialogue: 0,0:14:25.46,0:14:27.10,flashback,MAYOR,0,0,0,,Bao nhiêu tiền...
+Dialogue: 0,0:14:29.28,0:14:30.67,flashback,MAYOR,0,0,0,,Dân Làng?
+Dialogue: 0,0:14:34.67,0:14:36.33,Default,VILLAGER,0,0,0,,Mời các vị rời khỏi đây.
+Dialogue: 0,0:14:37.33,0:14:38.22,Default,JULIS,0,0,0,,Cái gì?
+Dialogue: 0,0:14:39.09,0:14:43.88,Default,VILLAGER,0,0,0,,Chúng tôi không có hàng để bán cho các người!
+Dialogue: 0,0:14:43.88,0:14:45.44,Default,MAYOR,0,0,0,,Đừng mà, Dân Làng.
+Dialogue: 0,0:14:46.51,0:14:48.82,Default,MAYOR,0,0,0,,Thần vô cùng xin lỗi, thưa ngài.
+Dialogue: 0,0:14:49.17,0:14:54.83,Default,MAYOR,0,0,0,,Là tôi đã sai thằng bé làm mấy lá cờ đó\Nđể vực dậy ngôi làng.
+Dialogue: 0,0:14:55.52,0:14:59.71,Default,MAYOR,0,0,0,,Một mình tôi xin gánh chịu mọi hình phạt.
+Dialogue: 0,0:15:01.28,0:15:03.08,Default,JULIS,0,0,0,,Ít ra ngươi còn biết điều.
+Dialogue: 0,0:15:03.60,0:15:10.03,Default,JULIS,0,0,0,,Vậy ta sẽ tha thứ cho các ngươi,\Nđổi lại toàn bộ hàng hóa trong tiệm này.
+Dialogue: 0,0:15:10.65,0:15:12.71,Default,MAYOR,0,0,0,,Đa tạ ngài.
+Dialogue: 0,0:15:13.89,0:15:16.65,Default,VILLAGER,0,0,0,,Cái gì? Ông Trưởng Làng, sao lại thế?!
+Dialogue: 0,0:15:17.28,0:15:19.35,Default,MAYOR,0,0,0,,Chú xin lỗi, Dân Làng.
+Dialogue: 0,0:15:20.55,0:15:22.64,Default,MAYOR,0,0,0,,Xin lỗi vì chú quá hèn nhát.
+Dialogue: 0,0:15:23.28,0:15:25.57,Default,MAYOR,0,0,0,,Xin lỗi vì chú không đủ dũng khí...
+Dialogue: 0,0:15:26.19,0:15:27.36,Default,MAYOR,0,0,0,,để nổi giận.
+Dialogue: 0,0:15:37.20,0:15:40.87,italics,VILLAGER,0,0,0,,Bọn chúng còn ngang nhiên đòi ở trọ miễn phí.
+Dialogue: 0,0:15:42.35,0:15:47.38,italics,VILLAGER,0,0,0,,Bố ơi, xin lỗi vì con trai bố thật vô dụng.
+Dialogue: 0,0:15:48.16,0:15:50.74,Default,JULIS,0,0,0,,Đúng là một lũ ngu ngốc.
+Dialogue: 0,0:15:50.74,0:15:53.39,Default,JULIS,0,0,0,,Làm quái gì có tội xúc phạm Anh Hùng chứ.
+Dialogue: 0,0:15:53.79,0:15:55.02,Default,VILLAGER,0,0,0,,Hả?
+Dialogue: 0,0:15:55.02,0:15:59.39,Default,KNIGHT 1,0,0,0,,Cứ tưởng vỡ ngần ấy bình thuốc thì\Nkhông biết xoay xở sao nữa.
+Dialogue: 0,0:15:59.39,0:16:02.99,Default,JULIS,0,0,0,,Phải kiếm cớ để còn làm giấy báo hủy chứ.
+Dialogue: 0,0:16:02.99,0:16:07.28,Default,KNIGHT 2,0,0,0,,Mà khai thật là gãy bánh do lười bảo dưỡng\Nthì kiểu gì cũng bị khiển trách nặng.
+Dialogue: 0,0:16:16.53,0:16:18.12,Default,KNIGHT 2,0,0,0,,Cái... cái quái gì thế kia?!
+Dialogue: 0,0:16:18.40,0:16:19.61,Default,JULIS,0,0,0,,Thắp sáng lên mau!
+Dialogue: 0,0:16:19.61,0:16:20.57,Default,KNIGHT 1,0,0,0,,Lửa kìa!
+Dialogue: 0,0:16:37.67,0:16:39.38,Default,MAO,0,0,0,,Ta vẫn chẳng thể chết được.
+Dialogue: 0,0:16:40.78,0:16:45.86,Default,MAO,0,0,0,,Hóa ra tin đồn làng cấp 1 làm suy yếu\Nkhách vãng lai chỉ là nói xạo.
+Dialogue: 0,0:16:46.56,0:16:48.33,Default,MOUTHMOLE,0,0,0,,Điện hạ, thần có chuyện muốn bẩm báo.
+Dialogue: 0,0:16:49.70,0:16:56.69,Default,MOUTHMOLE,0,0,0,,Kể từ giây phút này, thần\Nkhông còn là bề tôi của ngài nữa.
+Dialogue: 0,0:16:58.62,0:17:02.62,Default,MAO,0,0,0,,Ta vốn chẳng mượn ngươi hầu hạ,\Nnhưng cũng thử hỏi lý do xem sao.
+Dialogue: 0,0:17:03.84,0:17:07.96,Default,MOUTHMOLE,0,0,0,,Bởi vì ngài không còn là thủ lĩnh của chúng thần nữa.
+Dialogue: 0,0:17:09.88,0:17:10.99,Default,MAO,0,0,0,,Cái gì?
+Dialogue: 0,0:17:13.75,0:17:15.13,Default,JULIS,0,0,0,,Tại sao chứ?!
+Dialogue: 0,0:17:15.42,0:17:18.01,Default,JULIS,0,0,0,,Vô lý quá mức rồi!
+Dialogue: 0,0:17:18.63,0:17:21.56,Default,JULIS,0,0,0,,Đây là ngôi làng cấp 1 mà!
+Dialogue: 0,0:17:21.90,0:17:26.02,Default,JULIS,0,0,0,,Sao lại có quái vật tầm cỡ\Nhầm ngục cuối cùng ở đây chứ?!
+Dialogue: 0,0:17:26.02,0:17:29.52,Default,VILLAGER,0,0,0,,Chính các người mới là lũ nghèo nàn tấm lòng.
+Dialogue: 0,0:17:30.34,0:17:36.03,Default,VILLAGER,0,0,0,,Mau xin lỗi ông Trưởng Làng và tất cả\Ndân làng mà các người đã chế giễu đi.
+Dialogue: 0,0:17:36.03,0:17:39.16,Default,JULIS,0,0,0,,Ngươi là thằng chủ tiệm đạo cụ chết tiệt đó!
+Dialogue: 0,0:17:39.16,0:17:41.56,Default,JULIS,0,0,0,,Chuyện quái gì đang xảy ra thế này?!
+Dialogue: 0,0:17:43.29,0:17:45.79,Default,VILLAGER,0,0,0,,Các người không nghe thấy tôi nói gì à?
+Dialogue: 0,0:17:49.05,0:17:53.59,Default,VILLAGER,0,0,0,,Xin lỗi họ ngay!
+Dialogue: 0,0:17:56.38,0:17:59.05,Default,JULIS,0,0,0,,T-Tôi xin lỗi!
+Dialogue: 0,0:18:00.09,0:18:03.66,Default,JULIS,0,0,0,,Mau lên! Gọi Anh Hùng tới đây!
+Dialogue: 0,0:18:03.66,0:18:09.10,Default,JULIS,0,0,0,,M-M-Mắt vàng! Không thể nhầm lẫn được!\NLà Ma Vương!
+Dialogue: 0,0:18:09.10,0:18:13.55,Default,JULIS,0,0,0,,Ma Vương đã hồi sinh rồi!
+Dialogue: 0,0:18:17.03,0:18:18.41,Default,VILLAGER,0,0,0,,Ma Vương á?
+Dialogue: 0,0:18:29.33,0:18:30.39,Default,VILLAGER,0,0,0,,Ái!
+Dialogue: 0,0:18:30.39,0:18:32.09,Default,VILLAGER,0,0,0,,Ôi, xin lỗi...
+Dialogue: 0,0:18:47.81,0:18:50.24,Default,VILLAGER,0,0,0,,Chuyện gì thế này?
+Dialogue: 0,0:18:50.68,0:18:54.82,Default,VILLAGER,0,0,0,,Sao trên người mình lại mọc ra mấy thứ này?!
+Dialogue: 0,0:18:54.82,0:18:57.40,Default,VILLAGER,0,0,0,,Nếu có ai nhìn thấy mình thế này thì...
+Dialogue: 0,0:18:57.40,0:18:58.32,Default,MAO,0,0,0,,Này.
+Dialogue: 0,0:18:59.49,0:19:00.82,Default,MAO,0,0,0,,Ta bất ngờ thật đấy.
+Dialogue: 0,0:19:01.19,0:19:04.36,Default,MAO,0,0,0,,Ngươi không chỉ hồi sinh\Ndưới thân phận quyến thuộc của ta,
+Dialogue: 0,0:19:04.36,0:19:07.83,Default,MAO,0,0,0,,mà còn đoạt luôn một phần sức mạnh của ta.
+Dialogue: 0,0:19:09.40,0:19:13.78,Default,MAO,0,0,0,,Ngươi là ai?
+Dialogue: 0,0:19:15.60,0:19:17.01,Default,VILLAGER,0,0,0,,Là cô...
+Dialogue: 0,0:19:17.84,0:19:21.34,Default,VILLAGER,0,0,0,,Cô là ai? Cô đã làm gì tôi thế này?
+Dialogue: 0,0:19:24.64,0:19:26.16,Default,MAO,0,0,0,,Vừa hay lắm.
+Dialogue: 0,0:19:26.16,0:19:30.10,Default,MAO,0,0,0,,Tuy nhiên, làm người kế vị của ta\Nthì ngươi hơi yếu một chút.
+Dialogue: 0,0:19:30.10,0:19:32.16,Default,MAO,0,0,0,,Vì danh dự của bản thân,
+Dialogue: 0,0:19:32.16,0:19:36.78,Default,MAO,0,0,0,,ta sẽ đích thân kiểm chứng xem ngươi\Ncó xứng đáng nhận máu của ta không.
+Dialogue: 0,0:19:38.59,0:19:42.22,Default,MAO,0,0,0,,Cậu nhóc, tại sao ngươi lại cứu ta?
+Dialogue: 0,0:19:42.86,0:19:47.03,Default,MAO,0,0,0,,Sức mạnh? Tiền bạc? Hẳn ngươi phải\Nmưu cầu điều gì đó báo đáp chứ.
+Dialogue: 0,0:19:47.89,0:19:53.98,Default,MAO,0,0,0,,Nếu không thì đời nào ngươi lại\Nra tay cứu một kẻ Ma tộc như ta.
+Dialogue: 0,0:19:57.59,0:19:59.10,Default,VILLAGER,0,0,0,,Tôi xin lỗi.
+Dialogue: 0,0:19:59.63,0:20:02.58,Default,VILLAGER,0,0,0,,Tôi không biết cô là Ma tộc.
+Dialogue: 0,0:20:03.63,0:20:11.10,Default,VILLAGER,0,0,0,,Trong mắt tôi, cô chỉ là một cô gái dễ thương thôi.
+Dialogue: 0,0:20:13.84,0:20:14.53,Default,MAO,0,0,0,,Cái gì?
+Dialogue: 0,0:20:20.96,0:20:22.72,Default,MAO,0,0,0,,Tên ngươi là gì?
+Dialogue: 0,0:20:23.37,0:20:25.36,Default,VILLAGER,0,0,0,,D-Dân Làng.
+Dialogue: 0,0:20:42.40,0:20:43.68,Default,MAO,0,0,0,,Cắn đi.
+Dialogue: 0,0:20:43.68,0:20:44.68,Default,VILLAGER,0,0,0,,Cái gì?
+Dialogue: 0,0:20:44.68,0:20:46.18,Default,MAO,0,0,0,,Cắn đi, không ta giết ngươi đấy.
+Dialogue: 0,0:20:51.56,0:20:55.09,Default,MAO,0,0,0,,Nói cách khác, đơn thuần là\Ntiếng sét ái tình ngay từ cái nhìn đầu tiên.
+Dialogue: 0,0:20:55.09,0:20:56.45,Default,MAO,0,0,0,,Chuyện này khiến ta rất hài lòng.
+Dialogue: 0,0:20:56.45,0:20:59.33,Default,MAO,0,0,0,,Vậy ta sẽ nhận lời cầu hôn đó.
+Dialogue: 0,0:21:03.37,0:21:04.95,Default,MAO,0,0,0,,Tên ta là Mao.
+Dialogue: 0,0:21:04.95,0:21:10.52,Default,MAO,0,0,0,,Ta là cựu Ma Vương đời thứ 776,\Nkẻ đáng lẽ đã chết từ mười năm trước.
+Dialogue: 0,0:21:11.95,0:21:15.95,Default,MAO,0,0,0,,Ta chính thức công nhận ngươi là phu quân của ta...
+Dialogue: 0,0:21:47.28,0:21:51.87,Default,MAO,0,0,0,,và sắc phong ngươi làm Ma Vương đời thứ 777.
+Dialogue: 0,0:21:53.16,0:21:59.92,sign_generic,Sign,0,0,0,,{\an4\fs40\fnSegoe UI\b1\bord0\c&HFFFFFF&\pos(127.333,164.667)}Dân Làng
+Dialogue: 0,0:21:54.16,0:21:59.92,sign_generic,Sign,0,0,0,,{\an4\fs28\fnSegoe UI\b1\bord0\c&HFFFFFF&\pos(86.666,270)}Nghề: Dân Làng
+Dialogue: 0,0:21:56.24,0:21:57.25,Default,VILLAGER,0,0,0,,Cái gì?
+Dialogue: 0,0:21:57.12,0:21:57.58,sign_generic,Sign,0,0,0,,{\an4\fs28\fnSegoe UI\b1\bord0\c&HFFFFFF&\pos(337.666,270)}Nghề: {\c&H010101&\4c&HFDFDFD&\shad1.5\bord1\3c&HFEFEFE&}Ma Vương
+Dialogue: 0,0:21:57.58,0:21:59.92,sign_generic,Sign,0,0,0,,{\an4\fs28\fnSegoe UI\b1\bord0\c&HFFFFFF&\pos(337.666,270)}Nghề: {\c&H010101&\4c&HFDFDFD&\shad1.5\bord1\3c&HFEFEFE&}Ma Vương ?
+Dialogue: 0,0:22:10.43,0:22:18.29,sign_generic,Credits,0,0,0,,{\fad(274,275)\an7\fs15\b1\c&HEDEAEB&\3c&H0B1211&\blur1}Phụ đề Việt ngữ (VietSub):\N{\fs17.5}Amtia(NOFACE)\N\N{\fs15}Timing & Kỹ thuật:\N{\fs17.5}Amtia(NOFACE)\N\N{\fs15}Biên tập & Typesetting:\N{\fs17.5}Amtia(NOFACE)\N\N{\fs15}Kiểm định chất lượng (QC):\N{\fs17.5}Amtia(NOFACE)
+
