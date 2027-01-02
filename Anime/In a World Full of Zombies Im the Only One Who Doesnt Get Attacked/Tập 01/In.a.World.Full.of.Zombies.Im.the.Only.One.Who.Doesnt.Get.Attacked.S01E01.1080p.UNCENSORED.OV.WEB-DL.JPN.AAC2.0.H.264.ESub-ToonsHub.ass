@@ -1,0 +1,142 @@
+﻿[Script Info]
+Title: Vietnamese Fansub (VietSub by Amtia(NOFACE))
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,58,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3.8,1.5,2,60,60,165,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:39.00,0:01:41.00,Default,,0,0,0,,Cái quái gì vừa xảy ra thế?
+Dialogue: 0,0:01:50.33,0:01:51.67,Default,,0,0,0,,Cái gì đây?
+Dialogue: 0,0:03:35.00,0:03:37.00,Default,,0,0,0,,Đói muốn xỉu rồi...
+Dialogue: 0,0:03:38.33,0:03:44.67,Default,,0,0,0,,Chắc phải ra cửa hàng tiện lợi mua gì ăn thôi.
+Dialogue: 0,0:03:49.00,0:03:52.33,Default,,0,0,0,,Hả? Đã qua ba ngày rồi sao?! Thật đấy à?
+Dialogue: 0,0:03:52.67,0:03:54.33,Default,,0,0,0,,Không thể nào...
+Dialogue: 0,0:03:54.67,0:03:56.00,Default,,0,0,0,,Hửm? Thối thế!
+Dialogue: 0,0:03:56.33,0:03:58.00,Default,,0,0,0,,Cái mùi kinh tởm gì thế này?
+Dialogue: 0,0:04:04.67,0:04:07.33,Default,,0,0,0,,Cảm ơn quý khách đã mua hàng hôm nay.
+Dialogue: 0,0:04:26.00,0:04:28.00,Default,,0,0,0,,Mọi người đi đâu hết cả rồi?
+Dialogue: 0,0:04:33.67,0:04:35.33,Default,,0,0,0,,Ồ, có người kìa.
+Dialogue: 0,0:04:36.33,0:04:38.67,Default,,0,0,0,,Xin lỗi, có chuyện gì xảy ra vậy?
+Dialogue: 0,0:04:48.67,0:04:49.67,Default,,0,0,0,,Zombie sao?!
+Dialogue: 0,0:05:03.67,0:05:05.33,Default,,0,0,0,,Tại sao bọn chúng... không tấn công mình?
+Dialogue: 0,0:05:06.33,0:05:08.33,Default,,0,0,0,,Sao chúng lại lờ mình đi thế?
+Dialogue: 0,0:05:11.33,0:05:13.67,Default,,0,0,0,,Mấy con lúc nãy cũng không hề cắn mình...
+Dialogue: 0,0:05:15.33,0:05:16.33,Default,,0,0,0,,Bọn chúng thật sự...
+Dialogue: 0,0:05:17.67,0:05:19.00,Default,,0,0,0,,không tấn công mình.
+Dialogue: 0,0:05:22.00,0:05:24.33,Default,,0,0,0,,Chẳng lẽ chúng tưởng mình là đồng loại?
+Dialogue: 0,0:05:26.67,0:05:28.33,Default,,0,0,0,,Nghe hoang đường quá mức rồi...
+Dialogue: 0,0:05:34.33,0:05:35.33,Default,,0,0,0,,Có người!
+Dialogue: 0,0:05:45.00,0:05:46.33,Default,,0,0,0,,"Kurose" sao?
+Dialogue: 0,0:05:54.00,0:05:55.67,Default,,0,0,0,,Xin lỗi, có ai không?!
+Dialogue: 0,0:06:07.67,0:06:08.67,Default,,0,0,0,,Cửa không khóa à...?
+Dialogue: 0,0:06:10.33,0:06:11.67,Default,,0,0,0,,Xin phép...
+Dialogue: 0,0:06:16.00,0:06:17.33,Default,,0,0,0,,Xin lỗi vì đã tự tiện vào nhà.
+Dialogue: 0,0:06:18.67,0:06:21.00,Default,,0,0,0,,Có ai ở nhà không?
+Dialogue: 0,0:06:52.67,0:06:54.67,Default,,0,0,0,,Hả? Cái quái gì đây?
+Dialogue: 0,0:07:09.33,0:07:11.33,Default,,0,0,0,,Tôi xin lỗi! Cô có sao không?
+Dialogue: 0,0:07:14.67,0:07:17.00,Default,,0,0,0,,Vì gọi cửa không thấy ai trả lời nên tôi mới...
+Dialogue: 0,0:07:17.33,0:07:18.33,Default,,0,0,0,,Người lạnh ngắt luôn!
+Dialogue: 0,0:07:20.33,0:07:22.33,Default,,0,0,0,,Cô... không phải chết rồi chứ?
+Dialogue: 0,0:07:28.00,0:07:30.67,Default,,0,0,0,,{\i1}Mình đã trói cô ấy lại cho chắc ăn, nhưng mà...{\i0}
+Dialogue: 0,0:07:36.00,0:07:36.67,Default,,0,0,0,,{\i1}Sau đó,{\i0}
+Dialogue: 0,0:07:38.00,0:07:40.00,Default,,0,0,0,,{\i1}mình cũng giật bắn mình khi cô ấy\Nđột nhiên cử động, cơ mà...{\i0}
+Dialogue: 0,0:07:44.00,0:07:47.67,Default,,0,0,0,,Kurose Tokiko, 23 tuổi.
+Dialogue: 0,0:07:49.33,0:07:50.67,Default,,0,0,0,,Nhân viên kinh doanh à?
+Dialogue: 0,0:07:53.33,0:07:55.67,Default,,0,0,0,,Đeo kính áp tròng trông xinh hơn hẳn đấy.
+Dialogue: 0,0:07:56.67,0:08:00.67,Default,,0,0,0,,Cơ mà... chẳng ngờ zombie cũng có thể\Nquyến rũ đến thế này.
+Dialogue: 0,0:08:03.00,0:08:04.00,Default,,0,0,0,,Zombie sao...
+Dialogue: 0,0:08:05.00,0:08:06.33,Default,,0,0,0,,Cô ấy thật sự là zombie à?
+Dialogue: 0,0:08:09.00,0:08:13.33,Default,,0,0,0,,Dù sao thì cũng phải về nhà\Ntìm hiểu tình hình trước đã...
+Dialogue: 0,0:08:20.00,0:08:21.33,Default,,0,0,0,,Hả?!
+Dialogue: 0,0:08:21.33,0:08:26.33,Default,,0,0,0,,Một căn bệnh bí ẩn... Trong vòng 24 giờ\Nkể từ khi phát bệnh...
+Dialogue: 0,0:08:26.67,0:08:28.67,Default,,0,0,0,,Bị người nhiễm bệnh tấn công sao?
+Dialogue: 0,0:08:32.67,0:08:34.33,Default,,0,0,0,,Đùa nhau chắc.
+Dialogue: 0,0:08:34.67,0:08:35.67,Default,,0,0,0,,Thôi nào...
+Dialogue: 0,0:08:40.67,0:08:42.67,Default,,0,0,0,,Rốt cuộc đang có chuyện quái gì xảy ra vậy?
+Dialogue: 0,0:09:11.67,0:09:13.67,Default,,0,0,0,,Chẳng có gì thay đổi cả...
+Dialogue: 0,0:09:21.00,0:09:23.67,Default,,0,0,0,,Trước tiên, phải thử xem quanh đây
+Dialogue: 0,0:09:24.33,0:09:26.00,Default,,0,0,0,,còn ai sống sót không đã.
+Dialogue: 0,0:09:51.33,0:09:52.33,Default,,0,0,0,,Đằng kia!
+Dialogue: 0,0:09:57.67,0:10:00.00,Default,,0,0,0,,Nó làm gì ở chỗ này thế?
+Dialogue: 0,0:10:00.67,0:10:02.33,Default,,0,0,0,,Nó nhìn thấy gì bên trong à?
+Dialogue: 0,0:10:05.33,0:10:06.67,Default,,0,0,0,,Ngáng đường quá đấy.
+Dialogue: 0,0:10:11.67,0:10:13.00,Default,,0,0,0,,Này thì!
+Dialogue: 0,0:10:29.33,0:10:30.67,Default,,0,0,0,,Mẹ ơi...
+Dialogue: 0,0:10:39.33,0:10:41.33,Default,,0,0,0,,Này... có ai ở trong không?
+Dialogue: 0,0:10:43.67,0:10:47.00,Default,,0,0,0,,À, xin lỗi, xin lỗi... Chị có sao không?
+Dialogue: 0,0:10:47.67,0:10:49.00,Default,,0,0,0,,V-vâng...
+Dialogue: 0,0:10:51.67,0:10:54.00,Default,,0,0,0,,Con zombie này đang chắn lối đúng không?
+Dialogue: 0,0:10:54.33,0:10:58.00,Default,,0,0,0,,Đ-đúng vậy! Mẹ con tôi đã bị mắc kẹt\Ntrong này lâu lắm rồi!
+Dialogue: 0,0:10:58.33,0:11:01.67,Default,,0,0,0,,Được rồi, đợi tôi một chút.\NĐể tôi xử lý nó.
+Dialogue: 0,0:11:11.67,0:11:13.67,Default,,0,0,0,,Mình thật sự... giết được nó không?
+Dialogue: 0,0:11:20.67,0:11:22.33,Default,,0,0,0,,Cảm giác ghê tởm thật sự.
+Dialogue: 0,0:11:33.33,0:11:36.33,Default,,0,0,0,,Chào chị. Là người lúc nãy đây.
+Dialogue: 0,0:11:36.67,0:11:37.67,Default,,0,0,0,,Xong xuôi rồi đấy.
+Dialogue: 0,0:11:41.67,0:11:43.67,Default,,0,0,0,,Vậy tôi... mở cửa ngay đây...
+Dialogue: 0,0:11:47.33,0:11:49.00,Default,,0,0,0,,Cảm ơn anh nhiều lắm!
+Dialogue: 0,0:11:49.67,0:11:53.00,Default,,0,0,0,,Tôi cứ chờ chồng về mãi,\Nđến lúc muốn chạy thì đã quá muộn...
+Dialogue: 0,0:11:54.67,0:11:55.67,Default,,0,0,0,,Ra vậy.
+Dialogue: 0,0:11:56.67,0:11:58.33,Default,,0,0,0,,Vất vả cho hai mẹ con chị rồi.
+Dialogue: 0,0:12:00.33,0:12:02.67,Default,,0,0,0,,Anh có thể dẫn chúng tôi tới khu lánh nạn được không?
+Dialogue: 0,0:12:03.33,0:12:04.00,Default,,0,0,0,,"Khu lánh nạn" sao?
+Dialogue: 0,0:12:04.67,0:12:06.33,Default,,0,0,0,,Trường tiểu học gần đây ấy ạ.
+Dialogue: 0,0:12:06.67,0:12:09.33,Default,,0,0,0,,Chồng tôi đang đợi mẹ con tôi ở đó...
+Dialogue: 0,0:12:11.33,0:12:14.33,Default,,0,0,0,,Thôi được rồi. Chúng ta cùng đi.
+Dialogue: 0,0:12:15.33,0:12:17.00,Default,,0,0,0,,Cảm ơn anh!
+Dialogue: 0,0:12:17.67,0:12:19.67,Default,,0,0,0,,Tuyệt quá phải không, Micchan?
+Dialogue: 0,0:12:20.00,0:12:21.67,Default,,0,0,0,,Chúng ta sắp được gặp bố rồi!
+Dialogue: 0,0:12:22.33,0:12:23.00,Default,,0,0,0,,Vâng ạ!
+Dialogue: 0,0:12:24.00,0:12:25.33,Default,,0,0,0,,Chú ơi!
+Dialogue: 0,0:12:25.67,0:12:26.67,Default,,0,0,0,,Cháu cảm ơn chú!
+Dialogue: 0,0:12:27.67,0:12:29.67,Default,,0,0,0,,Mấy thứ đó vẫn còn lảng vảng ngoài kia sao?
+Dialogue: 0,0:12:30.33,0:12:33.00,Default,,0,0,0,,Tôi có thấy vài con đi lang thang, nhưng...
+Dialogue: 0,0:12:36.00,0:12:38.67,Default,,0,0,0,,tôi chưa từng bị con nào tấn công cả.
+Dialogue: 0,0:12:38.67,0:12:40.33,Default,,0,0,0,,Thật sao?
+Dialogue: 0,0:12:42.00,0:12:44.67,Default,,0,0,0,,Vừa đi chúng ta vừa quan sát xung quanh nhé.
+Dialogue: 0,0:12:46.33,0:12:49.67,Default,,0,0,0,,Mà nhắc mới nhớ,\Nđội cứu hộ đâu hết rồi nhỉ?
+Dialogue: 0,0:12:50.67,0:12:53.33,Default,,0,0,0,,Trước đó có tin bảo họ sẽ tới\Ngiải cứu mọi người, nhưng...
+Dialogue: 0,0:12:54.33,0:12:55.33,Default,,0,0,0,,rồi bặt vô âm tín luôn.
+Dialogue: 0,0:13:12.33,0:13:13.67,Default,,0,0,0,,Ở đây an toàn chứ?
+Dialogue: 0,0:13:14.00,0:13:16.00,Default,,0,0,0,,Chắc là ổn...
+Dialogue: 0,0:13:16.67,0:13:18.33,Default,,0,0,0,,Trường học ở hướng nào vậy?
+Dialogue: 0,0:13:20.00,0:13:21.00,Default,,0,0,0,,Hướng kia ạ!
+Dialogue: 0,0:13:21.33,0:13:24.00,Default,,0,0,0,,Được rồi, cứ thận trọng mà đi nhé.
+Dialogue: 0,0:13:47.67,0:13:49.00,Default,,0,0,0,,Chạy mau lên!
+Dialogue: 0,0:14:15.67,0:14:17.67,Default,,0,0,0,,Quay lại phòng ngay! Mau lên!
+Dialogue: 0,0:14:18.00,0:14:19.33,Default,,0,0,0,,V-vâng!
+Dialogue: 0,0:14:23.33,0:14:25.00,Default,,0,0,0,,Đông đến mức nào vậy chứ?!
+Dialogue: 0,0:15:09.33,0:15:13.33,Default,,0,0,0,,Cứu... tôi... với...
+Dialogue: 0,0:17:01.00,0:17:03.00,Default,,0,0,0,,Mày hôi thối chết đi được,
+Dialogue: 0,0:17:03.33,0:17:04.67,Default,,0,0,0,,đồ zombie khốn kiếp!
+Dialogue: 0,0:17:36.67,0:17:37.67,Default,,0,0,0,,Tại sao chứ?!
+Dialogue: 0,0:17:53.33,0:17:55.67,Default,,0,0,0,,Làm sao mày tự cởi trói được thế?
+Dialogue: 0,0:17:59.00,0:18:01.67,Default,,0,0,0,,Tao từng bị một con cùng loại với mày cắn đấy.
+Dialogue: 0,0:18:08.33,0:18:09.67,Default,,0,0,0,,Nói gì đi chứ, mẹ kiếp!
+Dialogue: 0,0:18:10.33,0:18:14.33,Default,,0,0,0,,Tại sao tao không biến thành zombie?!
+Dialogue: 0,0:18:15.33,0:18:17.33,Default,,0,0,0,,Tao bị miễn nhiễm hay sao hả?
+Dialogue: 0,0:18:18.00,0:18:20.33,Default,,0,0,0,,Vì thế nên lũ zombie mới không tấn công tao à?
+Dialogue: 0,0:18:20.67,0:18:22.33,Default,,0,0,0,,Rốt cuộc thì...
+Dialogue: 0,0:18:22.67,0:18:24.33,Default,,0,0,0,,mày là cái thứ quái gì vậy?!
+Dialogue: 0,0:18:28.67,0:18:30.00,Default,,0,0,0,,Chết tiệt...
+Dialogue: 0,0:18:32.00,0:18:33.33,Default,,0,0,0,,Khốn kiếp!
+Dialogue: 0,0:18:50.67,0:18:52.33,Default,,0,0,0,,Tôi đã muốn cứu họ.
+Dialogue: 0,0:18:55.33,0:18:57.67,Default,,0,0,0,,Tôi đã cố cứu họ rồi mà!
+Dialogue: 0,0:18:59.67,0:19:01.00,Default,,0,0,0,,Tôi đã cố rồi...
+Dialogue: 0,0:19:02.67,0:19:04.33,Default,,0,0,0,,Chết quách đi...
+Dialogue: 0,0:19:10.67,0:19:12.67,Default,,0,0,0,,Chết hết đi cho rảnh nợ!
+Dialogue: 0,0:20:19.00,0:20:21.67,Default,,0,0,0,,Lặn lội đến tận đây, chỉ vì thế này thôi sao...
+Dialogue: 0,0:21:30.33,0:21:34.33,Default,,0,0,0,,“Xin lỗi nhé”
+Dialogue: 0,0:22:04.67,0:22:06.67,Default,,0,0,0,,Em đói quá...
+Dialogue: 0,0:22:07.33,0:22:07.67,Default,,0,0,0,,Chị biết rồi.
+Dialogue: 0,0:22:08.67,0:22:11.67,Default,,0,0,0,,Bố mẹ... sẽ không về nữa sao?
+Dialogue: 0,0:22:12.33,0:22:15.33,Default,,0,0,0,,Bố mẹ sẽ về thôi. Hai chị em mình chỉ cần\Ncố gắng thêm chút nữa, nhé?
+Dialogue: 0,0:22:19.33,0:22:20.33,Default,,0,0,0,,Ai đó...
+Dialogue: 0,0:22:25.00,0:22:32.00,Default,,0,0,0,,{\b1}Tập 1: Đại Dịch{\b0}
+Dialogue: 0,0:22:40.00,0:22:48.00,Default,,0,0,0,,Phụ đề Việt ngữ (VietSub): Amtia(NOFACE)\NDịch thuật, Timing & QC: Amtia(NOFACE)
